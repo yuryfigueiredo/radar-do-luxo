@@ -1760,5 +1760,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-28T11:34:00.000Z"
+  },
+  {
+    "id": "art-rembrandt-bugatti-elefante-monaco-8742",
+    "slug": "rembrandt-bugatti-elefante-bronze-87-000-euros-71-lotes-primeiro-leilao-judicial-monaco",
+    "title": "Elefante de Rembrandt Bugatti: € 87.000 contra um Teto de € 50.000 nos 71 Lotes do Primeiro Leilão Judicial de Mônaco",
+    "image": "https://monacolife.net/wp-content/uploads/2026/11/b74a2375-6b0998d7905ef.webp",
+    "sourceUrl": "https://monacolife.net/confiscated-bugatti-elephant-fetches-e87000-at-monacos-first-judicial-auction/",
+    "categorySlug": "supercarros",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-11-28T15:25:00.000Z"
   }
 ];

@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-rembrandt-bugatti-elefante-monaco-8742",
+    "slug": "rembrandt-bugatti-elefante-bronze-87-000-euros-71-lotes-primeiro-leilao-judicial-monaco",
+    "title": "Elefante de Rembrandt Bugatti: € 87.000 contra um Teto de € 50.000 nos 71 Lotes do Primeiro Leilão Judicial de Mônaco",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "28 de novembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://monacolife.net/wp-content/uploads/2026/11/b74a2375-6b0998d7905ef.webp",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Mônaco realizou na quinta-feira, 26 de novembro de 2026, o primeiro leilão de bens apreendidos e confiscados de sua história, rendeu mais de € 330.000 e viu um elefante em bronze de Rembrandt Bugatti sair por € 87.000 contra estimativa de € 30.000 a € 50.000. Os 71 lotes vieram de uma única coleção confiscada pelos tribunais do Principado, o pregão correu às 15h no Palais de Justice com licitação on-line pela Drouot, e o serviço que organizou tudo — criado por lei em dezembro de 2022 — administra uma carteira de € 434.091.129 distribuída em 321 bens.",
+    "contentParagraphs": [
+      "Mônaco vendeu pela primeira vez, na quinta-feira 26 de novembro de 2026, bens apreendidos e confiscados por seus próprios tribunais, e a sessão rendeu mais de € 330.000. O lote que puxou a praça não era um carro, uma joia ou um relógio: um elefante em bronze de Rembrandt Bugatti, arrematado por € 87.000 contra estimativa de € 30.000 a € 50.000. O pregão abriu às 15h no Palais de Justice, conduzido pela oficiala de justiça Patricia Grimaud-Palmero, com licitação on-line pelo canal da Drouot. Os 71 lotes ofertados tinham uma característica em comum: todos haviam sido confiscados pela jurisdição monegasca.",
+      "O vendedor não é uma casa comercial, é um serviço do Estado — o Service de Gestion des Avoirs Saisis ou Confisqués (SGA), instituído por legislação adotada em dezembro de 2022 e, portanto, com menos de três anos de existência na data da venda. Richard Dubant, diretor do serviço, dimensionou o acontecimento sem rodeios: 'Nestas jurisdições, é a primeira vez que estamos fazendo isso em Mônaco', disse ao Monaco Life. 'Com o serviço há menos de três anos, esta venda de estreia é um evento muito importante.' Dubant afirmou que os lotes provinham de uma única coleção confiscada pelos tribunais — 'é um procedimento legal, todos estes itens foram confiscados pela jurisdição de Mônaco' — e emendou, sobre o que vem depois: 'É a primeira, mas vamos fazer outras. Há muito a vender.'",
+      "Uma venda judicial se distingue de um leilão de oportunidade por um único atributo: a cadeia de custódia e de atribuição escrita antes do martelo cair. Aqui essa cadeia tem nomes. Um time de especialistas assessora o SGA na valoração dos lotes — Morgan Blaise para mobiliário, obras de arte e tapeçarias; Patrice Dubois para pinturas de Old Masters; Amélie Marcilhac para art déco; Serge Reynes para arte tribal. Cada um desses nomes entra no lote como entra um tabelião na escritura: como a pessoa que respondeu pelo objeto antes que o objeto respondesse por si. O que o comprador recebe nesse arranjo não é só um bronze. É um decreto de confisco, uma estimativa assinada e um recibo emitido pelo Estado.",
+      "Os números que o próprio SGA publicou em 25 de novembro medem a carteira que ainda não foi a leilão: 85 dossiês ativos cobrindo 321 bens, com valor combinado de € 434.091.129. Desdobrados, são 95 contas bancárias por € 227.430.152, depósitos de € 166.652.162 na Caisse des Dépôts et Consignations, 16 imóveis por € 40.008.815 e 30 veículos por € 19.356.425. A soma das três primeiras rubricas fecha exatamente em € 434.091.129 — o total anunciado. Os veículos ficam de fora dessa conta, como se a frota confiscada fosse administrada à parte do patrimônio bancário, depositário e imobiliário. Colocado contra esses € 434 milhões, o elefante de € 87.000 representa 0,02% da carteira: o Principado mal começou a vender.",
+      "O preço do bronze merece leitura separada, porque não bateu o teto da estimativa por pouco. € 87.000 sobre um topo de € 50.000 é 74% acima do limite alto e 190% acima do piso de € 30.000. Numa praça em que a oferta veio inteira, de um único confisco e sem curadoria de escassez, um ágio dessa grandeza não se explica pela ocasião — explica-se pelo objeto. O que a fonte não informa são as três linhas que um comprador de proveniência exigiria antes de repetir o lance: se houve reserva, de que data é a fundição e quantos exemplares a tiragem comporta. Está documentado o resultado; não está documentada a justificativa dele.",
+      "A mudança desta sessão está na infraestrutura, não no lote. Até 26 de novembro de 2026, Mônaco tinha confisco sem mercado: bens apreendidos por tribunais e nenhuma praça onde virassem dinheiro com documentação auditável. Passou a ter uma, com serviço próprio, endereço no Palais de Justice, oficiala nomeada e canal eletrônico operado pela Drouot. Para quem aloca patrimônio em objetos, a consequência é prática e fria: uma peça que entra por decreto e sai por recibo carrega histórico ininterrupto desde o primeiro dia, e histórico ininterrupto é a única coisa que um bronze conserva quando o martelo já não está mais na mão de quem bateu. O elefante de Rembrandt Bugatti agora tem o dele."
+    ],
+    "content_paragraphs": [
+      "Mônaco vendeu pela primeira vez, na quinta-feira 26 de novembro de 2026, bens apreendidos e confiscados por seus próprios tribunais, e a sessão rendeu mais de € 330.000. O lote que puxou a praça não era um carro, uma joia ou um relógio: um elefante em bronze de Rembrandt Bugatti, arrematado por € 87.000 contra estimativa de € 30.000 a € 50.000. O pregão abriu às 15h no Palais de Justice, conduzido pela oficiala de justiça Patricia Grimaud-Palmero, com licitação on-line pelo canal da Drouot. Os 71 lotes ofertados tinham uma característica em comum: todos haviam sido confiscados pela jurisdição monegasca.",
+      "O vendedor não é uma casa comercial, é um serviço do Estado — o Service de Gestion des Avoirs Saisis ou Confisqués (SGA), instituído por legislação adotada em dezembro de 2022 e, portanto, com menos de três anos de existência na data da venda. Richard Dubant, diretor do serviço, dimensionou o acontecimento sem rodeios: 'Nestas jurisdições, é a primeira vez que estamos fazendo isso em Mônaco', disse ao Monaco Life. 'Com o serviço há menos de três anos, esta venda de estreia é um evento muito importante.' Dubant afirmou que os lotes provinham de uma única coleção confiscada pelos tribunais — 'é um procedimento legal, todos estes itens foram confiscados pela jurisdição de Mônaco' — e emendou, sobre o que vem depois: 'É a primeira, mas vamos fazer outras. Há muito a vender.'",
+      "Uma venda judicial se distingue de um leilão de oportunidade por um único atributo: a cadeia de custódia e de atribuição escrita antes do martelo cair. Aqui essa cadeia tem nomes. Um time de especialistas assessora o SGA na valoração dos lotes — Morgan Blaise para mobiliário, obras de arte e tapeçarias; Patrice Dubois para pinturas de Old Masters; Amélie Marcilhac para art déco; Serge Reynes para arte tribal. Cada um desses nomes entra no lote como entra um tabelião na escritura: como a pessoa que respondeu pelo objeto antes que o objeto respondesse por si. O que o comprador recebe nesse arranjo não é só um bronze. É um decreto de confisco, uma estimativa assinada e um recibo emitido pelo Estado.",
+      "Os números que o próprio SGA publicou em 25 de novembro medem a carteira que ainda não foi a leilão: 85 dossiês ativos cobrindo 321 bens, com valor combinado de € 434.091.129. Desdobrados, são 95 contas bancárias por € 227.430.152, depósitos de € 166.652.162 na Caisse des Dépôts et Consignations, 16 imóveis por € 40.008.815 e 30 veículos por € 19.356.425. A soma das três primeiras rubricas fecha exatamente em € 434.091.129 — o total anunciado. Os veículos ficam de fora dessa conta, como se a frota confiscada fosse administrada à parte do patrimônio bancário, depositário e imobiliário. Colocado contra esses € 434 milhões, o elefante de € 87.000 representa 0,02% da carteira: o Principado mal começou a vender.",
+      "O preço do bronze merece leitura separada, porque não bateu o teto da estimativa por pouco. € 87.000 sobre um topo de € 50.000 é 74% acima do limite alto e 190% acima do piso de € 30.000. Numa praça em que a oferta veio inteira, de um único confisco e sem curadoria de escassez, um ágio dessa grandeza não se explica pela ocasião — explica-se pelo objeto. O que a fonte não informa são as três linhas que um comprador de proveniência exigiria antes de repetir o lance: se houve reserva, de que data é a fundição e quantos exemplares a tiragem comporta. Está documentado o resultado; não está documentada a justificativa dele.",
+      "A mudança desta sessão está na infraestrutura, não no lote. Até 26 de novembro de 2026, Mônaco tinha confisco sem mercado: bens apreendidos por tribunais e nenhuma praça onde virassem dinheiro com documentação auditável. Passou a ter uma, com serviço próprio, endereço no Palais de Justice, oficiala nomeada e canal eletrônico operado pela Drouot. Para quem aloca patrimônio em objetos, a consequência é prática e fria: uma peça que entra por decreto e sai por recibo carrega histórico ininterrupto desde o primeiro dia, e histórico ininterrupto é a única coisa que um bronze conserva quando o martelo já não está mais na mão de quem bateu. O elefante de Rembrandt Bugatti agora tem o dele."
+    ],
+    "specs": {
+      "Lote / Arrematação": "Elefante em bronze de Rembrandt Bugatti — € 87.000, contra estimativa de € 30.000 a € 50.000",
+      "Pregão / Praça": "Quinta-feira, 26 de novembro de 2026, 15h, Palais de Justice de Mônaco, com licitação on-line pela Drouot",
+      "Vendedor / Origem": "Service de Gestion des Avoirs Saisis ou Confisqués (SGA), criado por legislação de dezembro de 2022; 71 lotes confiscados pelos tribunais monegascos, todos de uma única coleção",
+      "Arrecadação / Sessão": "Mais de € 330.000 no primeiro leilão de bens apreendidos e confiscados do Principado",
+      "Peritagem / Nomes": "Morgan Blaise (mobiliário, obras de arte e tapeçarias), Patrice Dubois (pinturas de Old Masters), Amélie Marcilhac (art déco), Serge Reynes (arte tribal)",
+      "Carteira / 25 de novembro": "85 dossiês ativos, 321 bens, € 434.091.129 — 95 contas (€ 227.430.152), € 166.652.162 na Caisse des Dépôts, 16 imóveis (€ 40.008.815), 30 veículos (€ 19.356.425)"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 88,
+    "ranking_score": 88,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-11-28T15:25:00.000Z",
+    "published_at": "2026-11-28T15:25:00.000Z",
+    "sourceUrl": "https://monacolife.net/confiscated-bugatti-elephant-fetches-e87000-at-monacos-first-judicial-auction/",
+    "source_url": "https://monacolife.net/confiscated-bugatti-elephant-fetches-e87000-at-monacos-first-judicial-auction/"
+  },
+  {
     "id": "art-ford-gt41-7300-km-aragon-dinamometro-7148",
     "slug": "ford-gt41-7300-km-24-horas-30-aragon-v8-5-4-dinamometro-motor-trocado-2h30",
     "title": "Ford GT41: 7.300 km, 24 Horas das 30 Previstas em Aragón e um V8 5,4 que Só Tinha Girado em Dinamômetro",
@@ -158,8 +215,8 @@ export const ARTICLES = [
       "Estreia / 2027": "95ª edição das 24 Horas de Le Mans entre 9 e 13 de junho de 2027, quinta etapa do FIA World Endurance Championship"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1455,63 +1512,6 @@ export const ARTICLES = [
     "published_at": "2026-11-20T11:23:33.000Z",
     "sourceUrl": "https://www.thesupercarblog.com/clarksons-ferrari-not-only-finds-new-owner-but-also-sets-auction-record/",
     "source_url": "https://www.thesupercarblog.com/clarksons-ferrari-not-only-finds-new-owner-but-also-sets-auction-record/"
-  },
-  {
-    "id": "art-koenigsegg-acao-300-coroas-valua-marca-sueca-5826",
-    "slug": "koenigsegg-acao-a-300-coroas-valua-marca-sueca-em-eur-1-3-bilhao-cfo-ekdahl-listagem-dois-anos-5826",
-    "title": "Koenigsegg: Ação a 300 Coroas Valua a Marca Sueca em €1,3 Bilhão Enquanto o CFO Situa a Listagem a 'Pelo Menos Dois Anos'",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "19 de novembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/06/Koenigsegg-Sadairs-Spear-USA-2.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "Koenigsegg vendeu € 20 milhões em ações novas e existentes à 65 Equity Partners, unidade da Temasek, a 300 coroas o papel — 57% acima das 191 coroas de 2024 — num valuation de € 1,3 bilhão. O CFO Johan Ekdahl diz que a operação traz um sócio, não caixa, e que uma listagem, se decidida, está a 'pelo menos dois anos' de distância.",
-    "contentParagraphs": [
-      "A Koenigsegg colocou um número no próprio volante. A emissão que cedeu pouco mais de 7% da empresa à 65 Equity Partners, unidade integral da Temasek, a investidora estatal de Singapura, foi precificada a 300 coroas suecas por ação, contra 191 coroas da rodada de 2024. São € 20 milhões em capital novo e um valuation de aproximadamente € 1,3 bilhão, ou US$ 1,4 bilhão, segundo a Bloomberg, que divulgou os termos nesta quinta-feira, 19 de novembro. Em dois anos, o papel subiu 57% — a aritmética mais direta que a fábrica de Ängelholm já publicou sobre o próprio valor.",
-      "A transação combina ações novas e papéis existentes. A Chieftain Capital Management, family office de Nova York que já era acionista, participou da oferta e ficará com uma fatia um pouco maior que a da 65 Equity; Alex Stirling, co-diretor de Europa da compradora, assume um assento no conselho. É o primeiro investimento da firma na Suécia — a mesma 65 Equity que gere cerca de US$ 4,2 bilhões, foi lançada pela Temasek em 2021 e já aportou na britânica Kee Safety e na francesa Theop. Para a Koenigsegg, é o segundo dono institucional em 32 anos de operação.",
-      "O CFO Johan Ekdahl, ex-Volvo Cars, enquadrou a operação com precisão de bancada: 'Trata-se primordialmente de trazer um bom parceiro como acionista minoritário para o futuro, não de levantar caixa.' A empresa, diz ele, financia investimentos e desenvolvimento de produto com o próprio fluxo de caixa; a emissão cria folga, não sobrevivência. Os números sustentam o tom. No ano passado, as vendas cresceram 24%, para SEK 1,76 bilhão — cerca de US$ 170 milhões —, e o lucro operacional mais que triplicou, para SEK 115 milhões. Com pouco mais de 800 funcionários, a Koenigsegg espera montar cerca de 70 carros em 2026.",
-      "O produto não mudou de escala: continua sendo o oposto de uma linha de montagem. O portfólio reúne o Sadair's Spear, de US$ 4 milhões, o CC850 de inspiração retrô e o Gemera, híbrido plug-in de 2.300 cavalos com quatro lugares para adultos. Um novo modelo está previsto para o ano que vem. A carteira de pedidos cobre mais de três anos — para Stirling, 'forte visibilidade' num mundo de incerteza —, e entre os clientes citados pela Bloomberg está Sam Altman, CEO da OpenAI, dono de um Regera. É uma base de receita com horizonte raro num setor de ciclos curtos.",
-      "A listagem, porém, não está no cronômetro curto. A empresa se converteu em public limited company em 2025, contratou Ekdahl e trata a abertura de capital como uma entre várias opções estratégicas. 'Estamos trabalhando para deixar a empresa pronta caso os donos decidam buscar uma listagem', disse o CFO. 'Não é algo que vá acontecer no curto prazo; se a decisão for tomada, estaria a pelo menos uns dois anos de distância.' Stirling segue a mesma régua: 'poderia fazer muito sentido, mas também existem outras opções.'",
-      "O que o mercado comprou, portanto, foi tempo e governança, não velocidade. A € 1,3 bilhão (US$ 1,4 bilhão) e uma receita de US$ 170 milhões, o múltiplo implícito é de cerca de oito vezes as vendas de 2025, para uma empresa que entrega menos de 100 carros por ano. É um prêmio que se paga com fila de pedidos, não com volume. A capa desta matéria mostra dois Koenigsegg no pátio da fábrica, sob o letreiro da marca; a fonte identifica o modelo em primeiro plano como o Sadair's Spear. Até 2028, os indicadores a acompanhar são três: a produção anual diante da meta de 70 unidades, a estreia do novo modelo e a distância entre a estrutura de public limited company e uma listagem de fato. O resto é ruído de pista."
-    ],
-    "content_paragraphs": [
-      "A Koenigsegg colocou um número no próprio volante. A emissão que cedeu pouco mais de 7% da empresa à 65 Equity Partners, unidade integral da Temasek, a investidora estatal de Singapura, foi precificada a 300 coroas suecas por ação, contra 191 coroas da rodada de 2024. São € 20 milhões em capital novo e um valuation de aproximadamente € 1,3 bilhão, ou US$ 1,4 bilhão, segundo a Bloomberg, que divulgou os termos nesta quinta-feira, 19 de novembro. Em dois anos, o papel subiu 57% — a aritmética mais direta que a fábrica de Ängelholm já publicou sobre o próprio valor.",
-      "A transação combina ações novas e papéis existentes. A Chieftain Capital Management, family office de Nova York que já era acionista, participou da oferta e ficará com uma fatia um pouco maior que a da 65 Equity; Alex Stirling, co-diretor de Europa da compradora, assume um assento no conselho. É o primeiro investimento da firma na Suécia — a mesma 65 Equity que gere cerca de US$ 4,2 bilhões, foi lançada pela Temasek em 2021 e já aportou na britânica Kee Safety e na francesa Theop. Para a Koenigsegg, é o segundo dono institucional em 32 anos de operação.",
-      "O CFO Johan Ekdahl, ex-Volvo Cars, enquadrou a operação com precisão de bancada: 'Trata-se primordialmente de trazer um bom parceiro como acionista minoritário para o futuro, não de levantar caixa.' A empresa, diz ele, financia investimentos e desenvolvimento de produto com o próprio fluxo de caixa; a emissão cria folga, não sobrevivência. Os números sustentam o tom. No ano passado, as vendas cresceram 24%, para SEK 1,76 bilhão — cerca de US$ 170 milhões —, e o lucro operacional mais que triplicou, para SEK 115 milhões. Com pouco mais de 800 funcionários, a Koenigsegg espera montar cerca de 70 carros em 2026.",
-      "O produto não mudou de escala: continua sendo o oposto de uma linha de montagem. O portfólio reúne o Sadair's Spear, de US$ 4 milhões, o CC850 de inspiração retrô e o Gemera, híbrido plug-in de 2.300 cavalos com quatro lugares para adultos. Um novo modelo está previsto para o ano que vem. A carteira de pedidos cobre mais de três anos — para Stirling, 'forte visibilidade' num mundo de incerteza —, e entre os clientes citados pela Bloomberg está Sam Altman, CEO da OpenAI, dono de um Regera. É uma base de receita com horizonte raro num setor de ciclos curtos.",
-      "A listagem, porém, não está no cronômetro curto. A empresa se converteu em public limited company em 2025, contratou Ekdahl e trata a abertura de capital como uma entre várias opções estratégicas. 'Estamos trabalhando para deixar a empresa pronta caso os donos decidam buscar uma listagem', disse o CFO. 'Não é algo que vá acontecer no curto prazo; se a decisão for tomada, estaria a pelo menos uns dois anos de distância.' Stirling segue a mesma régua: 'poderia fazer muito sentido, mas também existem outras opções.'",
-      "O que o mercado comprou, portanto, foi tempo e governança, não velocidade. A € 1,3 bilhão (US$ 1,4 bilhão) e uma receita de US$ 170 milhões, o múltiplo implícito é de cerca de oito vezes as vendas de 2025, para uma empresa que entrega menos de 100 carros por ano. É um prêmio que se paga com fila de pedidos, não com volume. A capa desta matéria mostra dois Koenigsegg no pátio da fábrica, sob o letreiro da marca; a fonte identifica o modelo em primeiro plano como o Sadair's Spear. Até 2028, os indicadores a acompanhar são três: a produção anual diante da meta de 70 unidades, a estreia do novo modelo e a distância entre a estrutura de public limited company e uma listagem de fato. O resto é ruído de pista."
-    ],
-    "specs": {
-      "Avaliação": "€ 1,3 bilhão (US$ 1,4 bilhão), na emissão a 300 coroas suecas por ação — ante 191 coroas em 2024",
-      "Aporte": "€ 20 milhões da 65 Equity Partners, unidade da Temasek; fatia pouco acima de 7%",
-      "Produção": "Cerca de 70 carros em 2026, menos de 100 por ano, em Ängelholm, Suécia",
-      "Receita 2025": "SEK 1,76 bilhão (US$ 170 milhões), alta de 24%; lucro operacional de SEK 115 milhões",
-      "Linha": "Sadair's Spear (US$ 4 milhões), CC850 e Gemera híbrido plug-in de 2.300 cv para quatro lugares",
-      "Listagem": "Public limited company desde 2025; IPO a 'pelo menos dois anos', segundo o CFO Johan Ekdahl"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 94,
-    "ranking_score": 94,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-11-19T18:23:01.000Z",
-    "published_at": "2026-11-19T18:23:01.000Z",
-    "sourceUrl": "https://www.thesupercarblog.com/koenigsegg-valued-at-e1-3-billion-as-hypercar-maker-considers-going-public/",
-    "source_url": "https://www.thesupercarblog.com/koenigsegg-valued-at-e1-3-billion-as-hypercar-maker-considers-going-public/"
   }
 
 ];
