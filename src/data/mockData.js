@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-sf90-xx-stradale-799-mph-4127",
+    "slug": "ferrari-sf90-xx-1016-hp-799-exemplares-25-km-eletricos-us-2749895",
+    "title": "Ferrari SF90 XX: 1.016 hp, 799 Exemplares e os 25 km de Elétrica que Não Explicam os US$ 2.749.895",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "28 de novembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://s1.cdn.autoevolution.com/images/news/gallery/dealer-selling-rare-ferrari-sf90-xx-can-you-afford-this-hardcore-supercar_1.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O sufixo XX mora na Ferrari desde o FXX construído sobre a Enzo e só chegou ao asfalto com o SF90 XX. A fonte registra as três frentes de mudança sobre a SF90 comum — mais carga aerodinâmica, menos peso e mais potência — e um dado que desmonta a leitura fácil do conjunto: a bateria de 7,9 kWh e os 25 quilômetros de autonomia elétrica são exatamente os mesmos do carro sem sufixo. Um exemplar 2025 com 295 milhas (475 km) rodados está à venda nos Estados Unidos por US$ 2.749.895, contra tabela de € 770.000 no lançamento.",
+    "contentParagraphs": [
+      "O sufixo XX mora na Ferrari desde o FXX original, construído sobre a Enzo, e até o SF90 XX jamais havia descido para a estrada: o Stradale é o primeiro modelo de rua da fábrica a assiná-lo. A lista de mudanças que a fonte registra é curta e exata — carga aerodinâmica muito maior, peso menor e um acréscimo de potência sobre a SF90 convencional. Este exemplar é de 2025, marcou 295 milhas no odômetro, o que dá 475 quilômetros, e está à venda nos Estados Unidos por US$ 2.749.895, valor anunciado pela revenda MPH em seu canal.",
+      "A conta de potência é o primeiro lugar onde o XX aparece. O V8 4,0 litros biturbo trabalha com três motores elétricos e entrega 1.016 hp — 1.030 cv, 758 kW — contra os 986 hp (1.000 cv, 735 kW) da SF90 de série: trinta cavalos de diferença. Traduzido em relógio, o Stradale e o Spider cumprem 0 a 100 km/h em 2,3 segundos, duas décimas menos que as versões sem sufixo; o coupé de teto fixo leva 6,5 segundos para chegar a 200 km/h e alcança 320 km/h (199 mph) no fim da reta. Duas décimas em cem não são uma revolução de cavalos — são o que sobra quando o carro está mais grudado no asfalto e mais leve.",
+      "O detalhe que desmonta a leitura confortável está no pacote químico: a bateria do XX é a mesma. São 7,9 kWh de capacidade e 16 milhas, 25 quilômetros, de autonomia em modo elétrico — número que a fonte registra como idêntico ao dos SF90 sem sufixo. O conjunto de três motores não ganhou uma vírgula de armazenagem. Ele existe para somar torque instantâneo ao V8 e para atravessar homologação, não para transformar o carro em algo que se usa elétrico na segunda-feira. Os trinta cavalos e as duas décimas vieram de onde a aerodinâmica sempre ganha tempo: do ar que passa por cima e por baixo da carroceria e dos quilos que saíram dela.",
+      "O que a fonte não mede é justamente o que produz a décima. Ela afirma que o XX é mais leve que a SF90 padrão sem publicar o peso em ordem de marcha, e descreve a carga aerodinâmica como enorme sem dar um valor de downforce a uma velocidade definida. Massa e arrasto são as duas variáveis que separam 2,5 segundos de 2,3, e nenhuma das duas vem em número. Sem a balança e sem o coeficiente, o ágio sobre a tabela fica apoiado em adjetivo de fábrica. Os 475 quilômetros rodados não compensam essa ausência: quem paga está comprando uma declaração, não uma medição.",
+      "O exemplar concreto tem leitura própria. Pintura verde com detalhes pretos, interior em Alcântara preta pontuada por bronze e fibra de carbono, bancos no mesmo material composto — o item do catálogo XX que se percebe no pescoço numa freada de 200 km/h, não no assento. Completam o anúncio o kit de elevação do nariz, as rodas two-tone sobre pinças pretas, o som premium e as câmeras dianteira e traseira. A Ferrari levou o XX às lojas a partir de € 770.000 no exterior, valor que a fonte converte em mais de US$ 840.000 na cotação atual: US$ 2.749.895 é cerca de 3,3 vezes esse piso de tabela.",
+      "O que sustenta esse múltiplo não é o carro, é o calendário. A fonte registra que o SF90 saiu de linha em Maranello e que a 849 Testarossa é o sucessor colocado no lugar dele, o que fecha a janela de produção e congela a série em 799 coupés Stradale contra 599 Spider. É essa escassez numerada que segura um híbrido no mercado de coleção: não os 7,9 kWh, que envelhecem em ciclo químico e um dia pedem substituição, mas o bloco 4,0 forçado, o teto fixo que abriu a série XX para a rua e a tiragem que só decresce. Os 25 quilômetros elétricos são o pedágio pago para ficar com o resto."
+    ],
+    "content_paragraphs": [
+      "O sufixo XX mora na Ferrari desde o FXX original, construído sobre a Enzo, e até o SF90 XX jamais havia descido para a estrada: o Stradale é o primeiro modelo de rua da fábrica a assiná-lo. A lista de mudanças que a fonte registra é curta e exata — carga aerodinâmica muito maior, peso menor e um acréscimo de potência sobre a SF90 convencional. Este exemplar é de 2025, marcou 295 milhas no odômetro, o que dá 475 quilômetros, e está à venda nos Estados Unidos por US$ 2.749.895, valor anunciado pela revenda MPH em seu canal.",
+      "A conta de potência é o primeiro lugar onde o XX aparece. O V8 4,0 litros biturbo trabalha com três motores elétricos e entrega 1.016 hp — 1.030 cv, 758 kW — contra os 986 hp (1.000 cv, 735 kW) da SF90 de série: trinta cavalos de diferença. Traduzido em relógio, o Stradale e o Spider cumprem 0 a 100 km/h em 2,3 segundos, duas décimas menos que as versões sem sufixo; o coupé de teto fixo leva 6,5 segundos para chegar a 200 km/h e alcança 320 km/h (199 mph) no fim da reta. Duas décimas em cem não são uma revolução de cavalos — são o que sobra quando o carro está mais grudado no asfalto e mais leve.",
+      "O detalhe que desmonta a leitura confortável está no pacote químico: a bateria do XX é a mesma. São 7,9 kWh de capacidade e 16 milhas, 25 quilômetros, de autonomia em modo elétrico — número que a fonte registra como idêntico ao dos SF90 sem sufixo. O conjunto de três motores não ganhou uma vírgula de armazenagem. Ele existe para somar torque instantâneo ao V8 e para atravessar homologação, não para transformar o carro em algo que se usa elétrico na segunda-feira. Os trinta cavalos e as duas décimas vieram de onde a aerodinâmica sempre ganha tempo: do ar que passa por cima e por baixo da carroceria e dos quilos que saíram dela.",
+      "O que a fonte não mede é justamente o que produz a décima. Ela afirma que o XX é mais leve que a SF90 padrão sem publicar o peso em ordem de marcha, e descreve a carga aerodinâmica como enorme sem dar um valor de downforce a uma velocidade definida. Massa e arrasto são as duas variáveis que separam 2,5 segundos de 2,3, e nenhuma das duas vem em número. Sem a balança e sem o coeficiente, o ágio sobre a tabela fica apoiado em adjetivo de fábrica. Os 475 quilômetros rodados não compensam essa ausência: quem paga está comprando uma declaração, não uma medição.",
+      "O exemplar concreto tem leitura própria. Pintura verde com detalhes pretos, interior em Alcântara preta pontuada por bronze e fibra de carbono, bancos no mesmo material composto — o item do catálogo XX que se percebe no pescoço numa freada de 200 km/h, não no assento. Completam o anúncio o kit de elevação do nariz, as rodas two-tone sobre pinças pretas, o som premium e as câmeras dianteira e traseira. A Ferrari levou o XX às lojas a partir de € 770.000 no exterior, valor que a fonte converte em mais de US$ 840.000 na cotação atual: US$ 2.749.895 é cerca de 3,3 vezes esse piso de tabela.",
+      "O que sustenta esse múltiplo não é o carro, é o calendário. A fonte registra que o SF90 saiu de linha em Maranello e que a 849 Testarossa é o sucessor colocado no lugar dele, o que fecha a janela de produção e congela a série em 799 coupés Stradale contra 599 Spider. É essa escassez numerada que segura um híbrido no mercado de coleção: não os 7,9 kWh, que envelhecem em ciclo químico e um dia pedem substituição, mas o bloco 4,0 forçado, o teto fixo que abriu a série XX para a rua e a tiragem que só decresce. Os 25 quilômetros elétricos são o pedágio pago para ficar com o resto."
+    ],
+    "specs": {
+      "Propulsão / Conjunto": "V8 4,0 litros biturbo com três motores elétricos — 1.016 hp (1.030 cv / 758 kW), 30 hp acima dos 986 hp da SF90 de série",
+      "Aceleração / Cronometragem": "0–100 km/h em 2,3 s (duas décimas menos que o não-XX), 0–200 km/h em 6,5 s no coupé de teto fixo, máxima de 320 km/h (199 mph)",
+      "Bateria / Autonomia": "7,9 kWh e 25 km (16 milhas) em modo elétrico — capacidade e alcance idênticos aos da SF90 sem sufixo",
+      "Tiragem / Escassez": "799 exemplares Stradale e 599 Spider; primeiro carro de estrada da Ferrari a usar o sufixo XX, herdado do FXX baseado na Enzo",
+      "Exemplar / Configuração": "Unidade 2025 com 295 milhas (475 km), verde com detalhes pretos, Alcântara preta com bronze e fibra de carbono, bancos em carbono, elevador de nariz, rodas two-tone e câmeras dianteira e traseira",
+      "Cotação / Ágio": "Tabela de € 770.000 no lançamento (mais de US$ 840.000 na cotação atual); anúncio de US$ 2.749.895 pela revenda MPH, nos Estados Unidos"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-11-28T18:24:00.000Z",
+    "published_at": "2026-11-28T18:24:00.000Z",
+    "sourceUrl": "https://www.autoevolution.com/news/dealer-selling-rare-ferrari-sf90-xx-can-you-afford-this-hardcore-supercar-278904.html",
+    "source_url": "https://www.autoevolution.com/news/dealer-selling-rare-ferrari-sf90-xx-can-you-afford-this-hardcore-supercar-278904.html"
+  },
+  {
     "id": "art-rembrandt-bugatti-elefante-monaco-8742",
     "slug": "rembrandt-bugatti-elefante-bronze-87-000-euros-71-lotes-primeiro-leilao-judicial-monaco",
     "title": "Elefante de Rembrandt Bugatti: € 87.000 contra um Teto de € 50.000 nos 71 Lotes do Primeiro Leilão Judicial de Mônaco",
@@ -158,8 +215,8 @@ export const ARTICLES = [
       "Carteira / 25 de novembro": "85 dossiês ativos, 321 bens, € 434.091.129 — 95 contas (€ 227.430.152), € 166.652.162 na Caisse des Dépôts, 16 imóveis (€ 40.008.815), 30 veículos (€ 19.356.425)"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1456,63 +1513,6 @@ export const ARTICLES = [
       "sourceUrl": "https://autotrader.co.nz/news/crashed-ferrari-296-gts-up-for-auction-at-turners",
       "source_url": "https://autotrader.co.nz/news/crashed-ferrari-296-gts-up-for-auction-at-turners"
   },
-  {
-    "id": "art-f355-gts-de-clarkson-405-mil-birmingham-6175",
-    "slug": "f355-gts-de-clarkson-405-mil-pela-placa-p199-ypl-e-o-recorde-mundial-em-birmingham-6175",
-    "title": "F355 GTS de Clarkson: £405 Mil pela Placa P199 YPL e o Recorde Mundial em Birmingham",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "20 de novembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/11/jeremy-clarkson-s-1996-ferrari-f355-gts-2.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "Dezesseis meses depois de ficar sem comprador na RM Sotheby's, em Cliveden House, o F355 GTS de 1996 que Jeremy Clarkson comprou zero-quilômetro fechou em £ 405.000 na Iconic Auctioneers, no NEC Classic Motor Show, em Birmingham — quase o dobro da estimativa e recorde mundial em leilão ao vivo para o modelo. O V8 aspirado de 3,5 litros, a caixa manual de seis marchas com grade exposta e o cartão de garantia com o nome do primeiro dono explicam o ágio.",
-    "contentParagraphs": [
-      "£ 405 mil. Foi esse o martelo da Iconic Auctioneers no dia 14 de novembro de 2026, no salão NEC Classic Motor Show, em Birmingham, pelo Ferrari F355 GTS de 1996 que Jeremy Clarkson comprou novo. O valor quase dobrou a estimativa de £ 200 mil a £ 250 mil publicada antes do pregão e estabeleceu o recorde mundial em leilão ao vivo para o modelo, segundo a casa. O chassi é o ZFFXR42C000106175, com registro britânico P199 YPL, e o hodômetro marca cerca de 15.200 milhas desde zero.",
-      "Na traseira, o V8 de 3,5 litros aspirado é o motor original de fábrica, com números coincidentes, e entrega 380 cv. A caixa é a manual de seis marchas com grade exposta — a peça que separa esta unidade da maioria dos F355 que saíram de Maranello com o câmbio F1 automatizado. O conjunto está em Rosso Corsa sobre couro Crema, com bancos esportivos de encosto em carbono instalados desde zero. A papelada fecha o lote: a correspondência original do pedido foi a leilão junto com o cartão de garantia que identifica Clarkson como primeiro proprietário.",
-      "A procedência é o que se arrematou ali. Clarkson encomendou o carro novo e o recebeu em agosto de 1996, rodou cerca de 6.000 milhas e o entregou como prêmio de um concurso de leitores em 2000. Segundo a cobertura do próprio The Supercar Blog, é o único Ferrari que ele possuiu em nome próprio e o único que comprou zero-quilômetro. O carro passou por suas colunas e por programas de televisão, e ficou associado à declaração, feita em VHS, de que era o melhor carro do mundo de todos os tempos. Há ainda a história do teste de direção reprovado ao volante dele, publicada no The Sunday Times.",
-      "Em julho de 2025, o mesmo chassi foi a leilão na RM Sotheby's, em Cliveden House, com estimativa de £ 180 mil a £ 220 mil, e ficou sem venda. Entre uma praça e outra, recebeu revisões mecânicas leves e uma limpeza profunda, e voltou ao noticiário. O resultado em Birmingham mostra que a diferença não estava no metal: estava na praça, na data e no público certo para um F355 com nome de dono no documento.",
-      "Para medir o prêmio, basta olhar o mercado comum. Um F355 GTS manual de volante à direita em bom estado gira entre £ 120 mil e £ 150 mil, segundo a análise publicada pelo Ciclo Otto — patamar que transforma os £ 405 mil em um ágio de 170% a 200%, o que a publicação chama de imposto Clarkson. Não é um F355 melhor que os outros: é um carro com cadeia de custódia documentada, primeiro dono identificado no cartão de garantia e uma história televisiva que nenhum restaurador consegue fabricar.",
-      "O que o comprador levou foi um F355 que não precisou de atualização para valer o dobro. O V8 aspirado e a grade exposta já estavam lá desde 1996, e o preço foi pago pela linhagem, não pela potência. A capa desta matéria mostra o carro com a placa P199 YPL à vista, ainda no Rosso Corsa de fábrica. Para os próximos pregões, os números a acompanhar são três: quantos F355 GTS manuais aparecem com procedência fechada, a que preço fecham longe dos £ 150 mil de tabela e se o recorde de Birmingham será citado como piso ou como exceção."
-    ],
-    "content_paragraphs": [
-      "£ 405 mil. Foi esse o martelo da Iconic Auctioneers no dia 14 de novembro de 2026, no salão NEC Classic Motor Show, em Birmingham, pelo Ferrari F355 GTS de 1996 que Jeremy Clarkson comprou novo. O valor quase dobrou a estimativa de £ 200 mil a £ 250 mil publicada antes do pregão e estabeleceu o recorde mundial em leilão ao vivo para o modelo, segundo a casa. O chassi é o ZFFXR42C000106175, com registro britânico P199 YPL, e o hodômetro marca cerca de 15.200 milhas desde zero.",
-      "Na traseira, o V8 de 3,5 litros aspirado é o motor original de fábrica, com números coincidentes, e entrega 380 cv. A caixa é a manual de seis marchas com grade exposta — a peça que separa esta unidade da maioria dos F355 que saíram de Maranello com o câmbio F1 automatizado. O conjunto está em Rosso Corsa sobre couro Crema, com bancos esportivos de encosto em carbono instalados desde zero. A papelada fecha o lote: a correspondência original do pedido foi a leilão junto com o cartão de garantia que identifica Clarkson como primeiro proprietário.",
-      "A procedência é o que se arrematou ali. Clarkson encomendou o carro novo e o recebeu em agosto de 1996, rodou cerca de 6.000 milhas e o entregou como prêmio de um concurso de leitores em 2000. Segundo a cobertura do próprio The Supercar Blog, é o único Ferrari que ele possuiu em nome próprio e o único que comprou zero-quilômetro. O carro passou por suas colunas e por programas de televisão, e ficou associado à declaração, feita em VHS, de que era o melhor carro do mundo de todos os tempos. Há ainda a história do teste de direção reprovado ao volante dele, publicada no The Sunday Times.",
-      "Em julho de 2025, o mesmo chassi foi a leilão na RM Sotheby's, em Cliveden House, com estimativa de £ 180 mil a £ 220 mil, e ficou sem venda. Entre uma praça e outra, recebeu revisões mecânicas leves e uma limpeza profunda, e voltou ao noticiário. O resultado em Birmingham mostra que a diferença não estava no metal: estava na praça, na data e no público certo para um F355 com nome de dono no documento.",
-      "Para medir o prêmio, basta olhar o mercado comum. Um F355 GTS manual de volante à direita em bom estado gira entre £ 120 mil e £ 150 mil, segundo a análise publicada pelo Ciclo Otto — patamar que transforma os £ 405 mil em um ágio de 170% a 200%, o que a publicação chama de imposto Clarkson. Não é um F355 melhor que os outros: é um carro com cadeia de custódia documentada, primeiro dono identificado no cartão de garantia e uma história televisiva que nenhum restaurador consegue fabricar.",
-      "O que o comprador levou foi um F355 que não precisou de atualização para valer o dobro. O V8 aspirado e a grade exposta já estavam lá desde 1996, e o preço foi pago pela linhagem, não pela potência. A capa desta matéria mostra o carro com a placa P199 YPL à vista, ainda no Rosso Corsa de fábrica. Para os próximos pregões, os números a acompanhar são três: quantos F355 GTS manuais aparecem com procedência fechada, a que preço fecham longe dos £ 150 mil de tabela e se o recorde de Birmingham será citado como piso ou como exceção."
-    ],
-    "specs": {
-      "Motor": "V8 aspirado de 3,5 litros, 380 cv, motor original com números coincidentes",
-      "Câmbio": "Manual de seis marchas com grade exposta, não o F1 automatizado",
-      "Chassi / Placa": "ZFFXR42C000106175 · registro britânico P199 YPL",
-      "Quilometragem": "Cerca de 15.200 milhas desde zero (6.000 milhas com Clarkson)",
-      "Resultado": "£ 405.000 na Iconic Auctioneers, NEC Classic Motor Show, Birmingham, 14/11/2026",
-      "Estimativa": "£ 200.000 a £ 250.000, quase dobrada; recorde mundial em leilão ao vivo para o F355"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 95,
-    "ranking_score": 95,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-11-20T11:23:33.000Z",
-    "published_at": "2026-11-20T11:23:33.000Z",
-    "sourceUrl": "https://www.thesupercarblog.com/clarksons-ferrari-not-only-finds-new-owner-but-also-sets-auction-record/",
-    "source_url": "https://www.thesupercarblog.com/clarksons-ferrari-not-only-finds-new-owner-but-also-sets-auction-record/"
-  }
 
 ];
 

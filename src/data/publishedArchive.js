@@ -1770,5 +1770,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "henrique-vianna",
     "publishedAt": "2026-11-28T15:25:00.000Z"
+  },
+  {
+    "id": "art-sf90-xx-stradale-799-mph-4127",
+    "slug": "ferrari-sf90-xx-1016-hp-799-exemplares-25-km-eletricos-us-2749895",
+    "title": "Ferrari SF90 XX: 1.016 hp, 799 Exemplares e os 25 km de Elétrica que Não Explicam os US$ 2.749.895",
+    "image": "https://s1.cdn.autoevolution.com/images/news/gallery/dealer-selling-rare-ferrari-sf90-xx-can-you-afford-this-hardcore-supercar_1.jpg",
+    "sourceUrl": "https://www.autoevolution.com/news/dealer-selling-rare-ferrari-sf90-xx-can-you-afford-this-hardcore-supercar-278904.html",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-28T18:24:00.000Z"
   }
 ];
