@@ -1780,5 +1780,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-28T18:24:00.000Z"
+  },
+  {
+    "id": "art-daytona-sp3-paris-6318",
+    "slug": "daytona-sp3-paris-11-000-000-v12-6-5-supera-laferrari-963-ps-broad-arrow",
+    "title": "Daytona SP3 em Paris: € 11.000.000 de Teto para o V12 6,5 que Supera a LaFerrari de 963 PS na Folha da Broad Arrow",
+    "image": "https://cdn.dealeraccelerate.com/bagauction/marketing_assets/2400/PA27_r0006_2025_Ferrari_Daytona_SP3_001.webp",
+    "sourceUrl": "https://www.broadarrowauctions.com/news/Iconic-Models-Set-to-Continue-Ferrari-Fever-at-Broad-Arrows-Inaugural-Paris-Auction",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-29T01:22:08.000Z"
   }
 ];
