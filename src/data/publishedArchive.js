@@ -1790,5 +1790,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-29T01:22:08.000Z"
+  },
+  {
+    "id": "art-f40-lm-92237-osaka-4183",
+    "slug": "f40-lm-92237-osaka-1996-us-17-000-000-mr-miura-bingo-sports",
+    "title": "F40 LM 92237: US$ 17.000.000 sobre a Mesa 30 Anos Depois dos US$ 400.000 Pagos em Osaka",
+    "image": "https://www.italpassion.fr/wp-content/uploads/2026/11/f40-00.jpg",
+    "sourceUrl": "https://www.italpassion.fr/en/ferrari/at-age-75-he-is-selling-his-ferrari-which-he-has-owned-for-30-years-after-three-refusals-and-an-offer-of-17-million/",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-29T15:28:27.000Z"
   }
 ];
