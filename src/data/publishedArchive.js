@@ -1810,5 +1810,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-30T01:27:09.000Z"
+  },
+  {
+    "id": "art-bugatti-destrier-solitaire-w16-1600-4271",
+    "slug": "bugatti-destrier-1-metro-altura-1600-ps-w16-sapphire-celeste-385-carros-wynn",
+    "title": "Bugatti Destrier: 1 Metro de Altura, 1.600 PS de W16 e o Alumínio Batido à Mão no Meio de 385 Carros de US$ 1,3 Bilhão",
+    "image": "https://bugatti-newsroom.imgix.net/6a71d408ac08108981b0760b/01%20BUGATTI-Solitaire-Destrier.jpg",
+    "sourceUrl": "https://autos.yahoo.com/auto-shows/articles/las-vegas-car-show-features-231626129.html",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-30T11:25:00.000Z"
   }
 ];

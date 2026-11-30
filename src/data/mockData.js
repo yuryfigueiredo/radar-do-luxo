@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-bugatti-destrier-solitaire-w16-1600-4271",
+    "slug": "bugatti-destrier-1-metro-altura-1600-ps-w16-sapphire-celeste-385-carros-wynn",
+    "title": "Bugatti Destrier: 1 Metro de Altura, 1.600 PS de W16 e o Alumínio Batido à Mão no Meio de 385 Carros de US$ 1,3 Bilhão",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "30 de novembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://bugatti-newsroom.imgix.net/6a71d408ac08108981b0760b/01%20BUGATTI-Solitaire-Destrier.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O Bugatti Destrier, terceiro one-of-one do Programme Solitaire, mede 1 metro de altura e leva o W16 8,0 litros quad-turbo do Bolide no seu ponto mais alto de desenvolvimento: 1.600 PS. Ele dominou o vídeo de 24 de novembro sobre o quinto Concours at Wynn Las Vegas — 385 veículos somando mais de US$ 1,3 bilhão, entre 43 Pagani, 25 Porsche Carrera GT e 10 McLaren F1, com rodas de 20 e 21 polegadas no lugar das 18 do Bolide.",
+    "contentParagraphs": [
+      "A cota que desmente a fotografia é 1 metro. O Bugatti Destrier é mais baixo que qualquer outro modelo da marca, e a razão não é cosmética: ele nasce do monocoque de fibra de carbono do Bolide, o pacote mais extremo que Molsheim montou, e como a cabine se agacha entre as duas asas dianteiras sobrou margem para as rodas subirem a 20 polegadas na frente e 21 atrás, contra as 18 do Bolide. É esse par de medidas — altura baixa e aro grande — que faz o corpo ser lido como escultura em vez de máquina de downforce. Saíram as asas, as aletas e os apêndices; ficou a proporção, com a C-line tradicional da marca interrompida antes da caixa de roda dianteira para deixar a chapa nua aparecer e só então reencontrar a grade ferradura, agora mais larga que a do Bolide.",
+      "Debaixo dessa casca está o W16 8,0 litros quad-turbo do Bolide no ponto mais alto do seu desenvolvimento: 1.600 PS. A Bugatti entrega esse número quase de passagem, e faz bem, porque não é por ele que o carro existe. O que se mede aqui é outra coisa: dezesseis cilindros e quatro turbos montados num objeto concebido para durar gerações, sem visor no painel e sem atualização que o transforme em peça obsoleta. A tampa de óleo é peça visível dessa decisão — leva o emblema do Destrier e a designação 1/1, marcação de que não há segunda unidade a encomendar. Patrimônio, não acessório de ciclo curto.",
+      "A cena é o quinto Concours at Wynn Las Vegas, realizado entre 31 de outubro e 1 de novembro, com 385 veículos avaliados em conjunto por mais de US$ 1,3 bilhão e mais de 7.500 visitantes, segundo o próprio Wynn. O inventário do gramado: 43 Pagani, 25 Porsche Carrera GT — entre eles o protótipo original do Carrera GT, posto ao lado do carro de série para quem quisesse comparar as diferenças — e 10 McLaren F1, com Mercedes-Benz CLK GTR e Porsche 911 GT1 fechando a fileira de homologadas de corrida. O canal Vehicle Virgins publicou sobre o evento um vídeo em 24 de novembro que passou de 109.000 visualizações, e o apresentador fechou a visita com uma frase de medição, não de entusiasmo: “escolher um favorito nesse lineup é legitimamente impossível”.",
+      "A Bugatti tinha motivo próprio para estar ali. São vinte anos desde que a marca moderna voltou aos Estados Unidos, e a celebração levou vinte hipercarros de clientes mais o Destrier. O número que sustenta a escolha é 353: a quantidade de Bugatti rodando em solo americano, o maior mercado individual da casa no mundo. E a aposta já está precificada adiante — um em cada três Tourbillon tem destino americano. Não é simpatia de marketing; é a leitura de quem sabe que um W16 só continua em produção porque existe uma lista de donos disposta a custodiá-lo.",
+      "Interessa o acabamento, porque é ali que o carro entrega a tese. O azul Sapphire Celeste é uma laca de várias camadas criada exclusivamente para este chassi e este dono, com faísca de brilho na estrutura da tinta e ferragens em alumínio polido; a fibra de carbono exposta ficou restrita ao splitter dianteiro e ao difusor traseiro, tingida para casar com o azul. Nos componentes de brilho do cofre e em quatro pontos da cabine — maçaneta, difusores de ar, cubo do volante e soleira de entrada — o alumínio recebeu acabamento martelado, referência à armadura batida à mão dos cavaleiros medievais que deu nome ao cavalo de guerra: destrier. Dentro, couro e nubuck Ambre Voyageur e um têxtil tricotado em três dimensões com fios de cobre formando o padrão circular halo-line, repetido no bordado dos encostos e nas linhas do console central. Nada ali é impresso em série.",
+      "A genealogia é o argumento final, e a Bugatti a gravou a laser à mão numa placa acima do para-brisa: o chassi Type 57 que serviu aos 57G e 57C “Tank” vencedores de Le Mans em 1937 e 1939 é o mesmo do Type 57SC Atlantic. Um carroço, duas expressões opostas — corrida e objeto. Destrier e Bolide repetem o gesto. Quanto ao dinheiro: o leilão de coleção da Broad Arrow no mesmo evento fez US$ 92,8 milhões, com US$ 18,7 milhões pagos por um Ferrari F50 de 1997, e o Vehicle Virgins estimou o Destrier em US$ 15 milhões — número do vídeo, não da fábrica, que nunca divulgou preço oficial. Hendrik Malinowski, executivo da Bugatti, explicou quem é autorizado a encomendar um Solitaire: cliente de várias gerações de modelos da marca, tratado como custódio e não como comprador, com a expectativa explícita de que o carro apareça num gramado elegante daqui a um século. É a única métrica que serve para uma máquina de 1.600 PS sem tela."
+    ],
+    "content_paragraphs": [
+      "A cota que desmente a fotografia é 1 metro. O Bugatti Destrier é mais baixo que qualquer outro modelo da marca, e a razão não é cosmética: ele nasce do monocoque de fibra de carbono do Bolide, o pacote mais extremo que Molsheim montou, e como a cabine se agacha entre as duas asas dianteiras sobrou margem para as rodas subirem a 20 polegadas na frente e 21 atrás, contra as 18 do Bolide. É esse par de medidas — altura baixa e aro grande — que faz o corpo ser lido como escultura em vez de máquina de downforce. Saíram as asas, as aletas e os apêndices; ficou a proporção, com a C-line tradicional da marca interrompida antes da caixa de roda dianteira para deixar a chapa nua aparecer e só então reencontrar a grade ferradura, agora mais larga que a do Bolide.",
+      "Debaixo dessa casca está o W16 8,0 litros quad-turbo do Bolide no ponto mais alto do seu desenvolvimento: 1.600 PS. A Bugatti entrega esse número quase de passagem, e faz bem, porque não é por ele que o carro existe. O que se mede aqui é outra coisa: dezesseis cilindros e quatro turbos montados num objeto concebido para durar gerações, sem visor no painel e sem atualização que o transforme em peça obsoleta. A tampa de óleo é peça visível dessa decisão — leva o emblema do Destrier e a designação 1/1, marcação de que não há segunda unidade a encomendar. Patrimônio, não acessório de ciclo curto.",
+      "A cena é o quinto Concours at Wynn Las Vegas, realizado entre 31 de outubro e 1 de novembro, com 385 veículos avaliados em conjunto por mais de US$ 1,3 bilhão e mais de 7.500 visitantes, segundo o próprio Wynn. O inventário do gramado: 43 Pagani, 25 Porsche Carrera GT — entre eles o protótipo original do Carrera GT, posto ao lado do carro de série para quem quisesse comparar as diferenças — e 10 McLaren F1, com Mercedes-Benz CLK GTR e Porsche 911 GT1 fechando a fileira de homologadas de corrida. O canal Vehicle Virgins publicou sobre o evento um vídeo em 24 de novembro que passou de 109.000 visualizações, e o apresentador fechou a visita com uma frase de medição, não de entusiasmo: “escolher um favorito nesse lineup é legitimamente impossível”.",
+      "A Bugatti tinha motivo próprio para estar ali. São vinte anos desde que a marca moderna voltou aos Estados Unidos, e a celebração levou vinte hipercarros de clientes mais o Destrier. O número que sustenta a escolha é 353: a quantidade de Bugatti rodando em solo americano, o maior mercado individual da casa no mundo. E a aposta já está precificada adiante — um em cada três Tourbillon tem destino americano. Não é simpatia de marketing; é a leitura de quem sabe que um W16 só continua em produção porque existe uma lista de donos disposta a custodiá-lo.",
+      "Interessa o acabamento, porque é ali que o carro entrega a tese. O azul Sapphire Celeste é uma laca de várias camadas criada exclusivamente para este chassi e este dono, com faísca de brilho na estrutura da tinta e ferragens em alumínio polido; a fibra de carbono exposta ficou restrita ao splitter dianteiro e ao difusor traseiro, tingida para casar com o azul. Nos componentes de brilho do cofre e em quatro pontos da cabine — maçaneta, difusores de ar, cubo do volante e soleira de entrada — o alumínio recebeu acabamento martelado, referência à armadura batida à mão dos cavaleiros medievais que deu nome ao cavalo de guerra: destrier. Dentro, couro e nubuck Ambre Voyageur e um têxtil tricotado em três dimensões com fios de cobre formando o padrão circular halo-line, repetido no bordado dos encostos e nas linhas do console central. Nada ali é impresso em série.",
+      "A genealogia é o argumento final, e a Bugatti a gravou a laser à mão numa placa acima do para-brisa: o chassi Type 57 que serviu aos 57G e 57C “Tank” vencedores de Le Mans em 1937 e 1939 é o mesmo do Type 57SC Atlantic. Um carroço, duas expressões opostas — corrida e objeto. Destrier e Bolide repetem o gesto. Quanto ao dinheiro: o leilão de coleção da Broad Arrow no mesmo evento fez US$ 92,8 milhões, com US$ 18,7 milhões pagos por um Ferrari F50 de 1997, e o Vehicle Virgins estimou o Destrier em US$ 15 milhões — número do vídeo, não da fábrica, que nunca divulgou preço oficial. Hendrik Malinowski, executivo da Bugatti, explicou quem é autorizado a encomendar um Solitaire: cliente de várias gerações de modelos da marca, tratado como custódio e não como comprador, com a expectativa explícita de que o carro apareça num gramado elegante daqui a um século. É a única métrica que serve para uma máquina de 1.600 PS sem tela."
+    ],
+    "specs": {
+      "Propulsão / Mecânica": "W16 8,0 litros quad-turbo herdado do Bolide no seu ponto mais alto de desenvolvimento: 1.600 PS, sob monocoque de fibra de carbono do próprio Bolide",
+      "Estrutura / Materiais": "Altura de 1 metro; rodas de 20 polegadas à frente e 21 atrás (18 no Bolide); fibra de carbono exposta só no splitter dianteiro e no difusor traseiro; ferragens em alumínio polido e martelado à mão",
+      "Procedência / Ateliê": "Molsheim, França — terceiro one-of-one do Programme Solitaire depois de Brouillard e F.K.P. Hommage, apresentado na Monterey Car Week com Pebble Beach Concours em 16 de agosto de 2026",
+      "Tiragem / Escassez": "1/1 — designação gravada na tampa de óleo junto ao emblema Destrier, com placa de dedicação gravada a laser à mão acima do para-brisa citando o Type 57G Tank e o Type 57SC Atlantic",
+      "Habitáculo / Acabamento": "Couro e nubuck Ambre Voyageur, têxtil tricotado em 3D com fios de cobre em padrão halo-line, alumínio martelado em quatro pontos: maçaneta, difusores, cubo do volante e soleira",
+      "Cotação / Avaliação": "US$ 15 milhões estimados pelo Vehicle Virgins no vídeo de 24 de novembro; a Bugatti não divulgou preço oficial. O leilão Broad Arrow do mesmo evento fez US$ 92,8 milhões"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 93,
+    "ranking_score": 93,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-11-30T11:25:00.000Z",
+    "published_at": "2026-11-30T11:25:00.000Z",
+    "sourceUrl": "https://autos.yahoo.com/auto-shows/articles/las-vegas-car-show-features-231626129.html",
+    "source_url": "https://autos.yahoo.com/auto-shows/articles/las-vegas-car-show-features-231626129.html"
+  },
+  {
     "id": "art-f355-challenge-107994-6742",
     "slug": "f355-107994-108-fabrica-11351-km-bloco-nikasil-45000-walkersport",
     "title": "F355 107994: Um dos 108 de Fábrica, 11.351 km e o Bloco Nikasil Novo que Custou £ 45.000 na WalkerSport",
@@ -158,8 +215,8 @@ export const ARTICLES = [
       "Cotação / Avaliação": "Estimativa de € 275.000 a € 325.000 no The Paris Auction 2027 (Broad Arrow, 3 de fevereiro de 2027, Peninsula Paris); mais de £ 70.000 investidos desde 2022 e 11.351 km catalogados"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1461,62 +1518,6 @@ export const ARTICLES = [
       "sourceUrl": "https://monochrome-watches.com/nomos-noir-series-tangente-ludwig-tertra-hand-wound-steel-or-gold-review-price/",
       "source_url": "https://monochrome-watches.com/nomos-noir-series-tangente-ludwig-tertra-hand-wound-steel-or-gold-review-price/"
   },
-  {
-      "id": "art-roger-w-smith-series-7-calendario-anual-turbilhao-40-mm-duas-pecas-por-ano-5162",
-      "slug": "roger-w-smith-series-7-calendario-anual-turbilhao-40-mm-duas-pecas-por-ano-5162",
-      "title": "Roger W. Smith Series 7: Calendário Anual e Turbilhão de 40 mm com Escape Co-Axial a Duas Peças por Ano",
-      "category": "Alta Relojoaria",
-      "categorySlug": "relogios",
-      "category_slug": "relogios",
-      "authorSlug": "clara-meirelles",
-      "author_slug": "clara-meirelles",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "21 de novembro de 2026",
-      "readTime": "5 min de leitura",
-      "read_time": "5 min de leitura",
-      "image": "https://hodinkee.imgix.net/uploads/images/8ca685ea-dfd0-4836-b76f-604c15a4f586/RWSSeriesSevenFront.jpg?ixlib=rails-1.1.0&fm=jpg&q=80&w=2400",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "Na noite de 20 de novembro, em Londres, Roger W. Smith desvendou o Series 7 nos 25 anos da marca: calendário anual, turbilhão e escape co-axial numa caixa de 40 mm, com o primeiro segundeiro central da casa. São cerca de duas peças por ano, por encomenda direta ao ateliê, e o preço não foi divulgado.",
-      "contentParagraphs": [
-        "A cena não podia ser mais inglesa: um jantar em Londres, na noite de 20 de novembro de 2026, com colecionadores e amigos da casa, e uma peça guardada até o último copo. Roger W. Smith comemorava 25 anos de oficina na Ilha de Man e apresentou o Series 7 — calendário anual, turbilhão e escape co-axial sob a mesma arquitetura. É a primeira vez que a marca reúne as três coisas num relógio de pulso, e não por acaso: o turbilhão fica simetricamente entre os dois barriletes, na posição técnica das 9 horas, acionando indiretamente o segundeiro central. O eixo é a obra de George Daniels; o desenho é o de um homem que passou duas décadas e meia separando o essencial do decorativo.",
-        "O calendário é o primeiro 'inteligente' de Smith: acerta os meses de 30 e 31 dias e só pede correção em fevereiro — e a correção mora em botões recuados na própria caixa, o que exige a unha ou a ponta de uma ferramenta, nunca o descuido do pulso. É também o primeiro segundeiro central da casa, homenagem direta ao Millennium de Daniels, o relógio que Smith construiu sob instrução do mestre a partir de um ETA 2892 fortemente modificado, com escape co-axial instalado. O mostrador abandonou a simetria: horas e minutos deslocados para o alto, a data num submostrador inferior e o mês numa abertura às 12 horas. Nos ponteiros, as espadas tridimensionais de sempre; no segundeiro central, um contrapeso redondo, e não o 'T' curvo do Millennium.",
-        "O verso é onde a casa cobra o preço da paciência. Granulado inglês, ângulos de 90 graus nas bordas das pontes empilhadas — uma reverência ao segundo relógio de Smith e, por tabela, à construção em degraus dos cronômetros marinhos de Henri Motel —, gravação manual e granulado nos dois barriletes. Sob o mostrador, o mínimo possível de pontes e alavancas, misturando polimento negro espelhado a escovados verticais e circulares. O calibre bate a 3 Hz, guarda 48 horas de corda manual e não informa no comunicado qual geração do escape co-axial carrega: a casa migrou para a versão MK2 de roda única, e o turbilhão talvez peça uma escala menor do que a habitual. A caixa mede 40 mm por 14,6 mm, em ouro rosa, amarelo, branco ou platina, com personalização por encomenda.",
-        "O Series 7 não é edição limitada, mas a aritmética da bancada é mais restritiva que qualquer número cunhado: cerca de duas peças por ano, pela complexidade do movimento, com os dois primeiros protótipos em platina (número 1) e ouro rosa (número 2). A pulseira é de jacaré, a resistência à água não foi revelada e o relógio não traz certificado de cronômetro — decisões de oficina, não de catálogo. Preço também não divulgado; quem encomenda, negocia direto com o ateliê. O anúncio veio junto com outra marca: a entrega do 200º relógio de Smith, um Series 6 com gravação especial.",
-        "O mercado, porém, já sabe o que a bancada vale. O Millennium pessoal de Smith, o único duplamente assinado por ele e Daniels, foi vendido por mais de US$ 2,4 milhões na Sotheby's em 2023; o Smith nº 2, calendário perpétuo com turbilhão que financiou a abertura da própria oficina, alcançou US$ 4,9 milhões na Phillips de Nova York no mesmo ano. Diante disso, duas peças anuais parecem pouco — e são. É exatamente o ponto: num mercado em que a produção pode ser comprimida por software e a tiragem inflada por planilha, a casa de Roger Smith continua medindo o tempo pela mão que o monta, não pelo calendário de lançamentos."
-      ],
-      "content_paragraphs": [
-        "A cena não podia ser mais inglesa: um jantar em Londres, na noite de 20 de novembro de 2026, com colecionadores e amigos da casa, e uma peça guardada até o último copo. Roger W. Smith comemorava 25 anos de oficina na Ilha de Man e apresentou o Series 7 — calendário anual, turbilhão e escape co-axial sob a mesma arquitetura. É a primeira vez que a marca reúne as três coisas num relógio de pulso, e não por acaso: o turbilhão fica simetricamente entre os dois barriletes, na posição técnica das 9 horas, acionando indiretamente o segundeiro central. O eixo é a obra de George Daniels; o desenho é o de um homem que passou duas décadas e meia separando o essencial do decorativo.",
-        "O calendário é o primeiro 'inteligente' de Smith: acerta os meses de 30 e 31 dias e só pede correção em fevereiro — e a correção mora em botões recuados na própria caixa, o que exige a unha ou a ponta de uma ferramenta, nunca o descuido do pulso. É também o primeiro segundeiro central da casa, homenagem direta ao Millennium de Daniels, o relógio que Smith construiu sob instrução do mestre a partir de um ETA 2892 fortemente modificado, com escape co-axial instalado. O mostrador abandonou a simetria: horas e minutos deslocados para o alto, a data num submostrador inferior e o mês numa abertura às 12 horas. Nos ponteiros, as espadas tridimensionais de sempre; no segundeiro central, um contrapeso redondo, e não o 'T' curvo do Millennium.",
-        "O verso é onde a casa cobra o preço da paciência. Granulado inglês, ângulos de 90 graus nas bordas das pontes empilhadas — uma reverência ao segundo relógio de Smith e, por tabela, à construção em degraus dos cronômetros marinhos de Henri Motel —, gravação manual e granulado nos dois barriletes. Sob o mostrador, o mínimo possível de pontes e alavancas, misturando polimento negro espelhado a escovados verticais e circulares. O calibre bate a 3 Hz, guarda 48 horas de corda manual e não informa no comunicado qual geração do escape co-axial carrega: a casa migrou para a versão MK2 de roda única, e o turbilhão talvez peça uma escala menor do que a habitual. A caixa mede 40 mm por 14,6 mm, em ouro rosa, amarelo, branco ou platina, com personalização por encomenda.",
-        "O Series 7 não é edição limitada, mas a aritmética da bancada é mais restritiva que qualquer número cunhado: cerca de duas peças por ano, pela complexidade do movimento, com os dois primeiros protótipos em platina (número 1) e ouro rosa (número 2). A pulseira é de jacaré, a resistência à água não foi revelada e o relógio não traz certificado de cronômetro — decisões de oficina, não de catálogo. Preço também não divulgado; quem encomenda, negocia direto com o ateliê. O anúncio veio junto com outra marca: a entrega do 200º relógio de Smith, um Series 6 com gravação especial.",
-        "O mercado, porém, já sabe o que a bancada vale. O Millennium pessoal de Smith, o único duplamente assinado por ele e Daniels, foi vendido por mais de US$ 2,4 milhões na Sotheby's em 2023; o Smith nº 2, calendário perpétuo com turbilhão que financiou a abertura da própria oficina, alcançou US$ 4,9 milhões na Phillips de Nova York no mesmo ano. Diante disso, duas peças anuais parecem pouco — e são. É exatamente o ponto: num mercado em que a produção pode ser comprimida por software e a tiragem inflada por planilha, a casa de Roger Smith continua medindo o tempo pela mão que o monta, não pelo calendário de lançamentos."
-      ],
-      "specs": {
-        "Calibre": "Turbilhão com escape co-axial, corda manual, 3 Hz (21.600 A/h) e 48 h de reserva",
-        "Complicações": "Calendário anual com ajuste apenas em fevereiro (botões recuados na caixa) e segundeiro central",
-        "Caixa": "40 mm × 14,6 mm em ouro rosa, amarelo, branco ou platina, com personalização",
-        "Mostrador": "Off-center, data em submostrador inferior e mês em abertura às 12 h; ponteiros em espada tridimensionais",
-        "Produção": "Sem edição limitada, por encomenda direta; cerca de duas peças por ano (protótipos em platina e ouro rosa)",
-        "Procedência": "Roger W. Smith, Ilha de Man — lançamento em Londres, 20/11/2026, nos 25 anos da marca"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 85,
-      "ranking_score": 85,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-11-21T11:28:04.000Z",
-      "published_at": "2026-11-21T11:28:04.000Z",
-      "sourceUrl": "https://www.hodinkee.com/articles/the-roger-w-smith-series-7-annual-calendar-tourbillon",
-      "source_url": "https://www.hodinkee.com/articles/the-roger-w-smith-series-7-annual-calendar-tourbillon"
-  },
-
 ];
 
 export const FILMSTRIP_ITEMS = [
