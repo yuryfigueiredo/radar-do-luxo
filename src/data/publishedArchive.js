@@ -1830,5 +1830,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-30T15:35:00.000Z"
+  },
+  {
+    "id": "art-phi-585-metros-canary-wharf-4137",
+    "slug": "phi-royal-huisman-585-metros-canary-wharf-cinco-estacoes-sem-docagem-seca",
+    "title": "PHI: O Royal Huisman de 58,5 Metros Preso Há Cinco Estações em Canary Wharf Sem Nunca Entrar em Docagem Seca",
+    "image": "https://s1.cdn.autoevolution.com/images/news/abandoned-50m-superyacht-phi-is-a-ticking-time-bomb-279250_1.jpg",
+    "sourceUrl": "https://www.autoevolution.com/news/abandoned-50m-superyacht-phi-is-a-ticking-time-bomb-279250.html",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-30T18:24:30.000Z"
   }
 ];
