@@ -1800,5 +1800,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-29T15:28:27.000Z"
+  },
+  {
+    "id": "art-f355-challenge-107994-6742",
+    "slug": "f355-107994-108-fabrica-11351-km-bloco-nikasil-45000-walkersport",
+    "title": "F355 107994: Um dos 108 de Fábrica, 11.351 km e o Bloco Nikasil Novo que Custou £ 45.000 na WalkerSport",
+    "image": "https://cdn.dealeraccelerate.com/bagauction/49/6890/338624/1920x1440/1997-ferrari-f355-challenge",
+    "sourceUrl": "https://www.broadarrowauctions.com/vehicles/pa27_r0002/release",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-30T01:27:09.000Z"
   }
 ];
