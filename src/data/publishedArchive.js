@@ -1820,5 +1820,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-30T11:25:00.000Z"
+  },
+  {
+    "id": "art-812-competizione-942-milhas-dr-live-5821",
+    "slug": "812-competizione-2940000-dolares-942-milhas-v12-819-hp-296-speciale-1264200-dupont-live",
+    "title": "Ferrari 812 Competizione a US$ 2.940.000: 942 Milhas, 819 hp Aspirados e o 296 Speciale a US$ 1.264.200 no dR Live",
+    "image": "https://news.dupontregistry.com/cdn/shop/articles/dR_Live_November_Week_4.jpg?v=1795964844",
+    "sourceUrl": "https://news.dupontregistry.com/blogs/dr-live/dr-live-november-week-4-recap-1",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-30T15:35:00.000Z"
   }
 ];
