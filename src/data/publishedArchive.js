@@ -1840,5 +1840,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "destinos",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-30T18:24:30.000Z"
+  },
+  {
+    "id": "art-nausicaa-2511-candidatos-4173",
+    "slug": "nausicaa-2511-candidatos-usd-10-10-hora-lurssen-375-pes-500-milhoes",
+    "title": "Nausicaä: 2.511 Candidatos por US$ 10,10 a Hora a Bordo do Lürssen de 375 Pés Avaliado em US$ 500 Milhões",
+    "image": "https://luxurylaunches.com/wp-content/uploads/2026/11/nausicaa-yacht-3.jpg",
+    "sourceUrl": "https://luxurylaunches.com/celebrities/yusaku-maezawa-assistant-job-11302026.php",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-11-30T22:27:00.000Z"
   }
 ];
