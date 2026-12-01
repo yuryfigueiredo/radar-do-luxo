@@ -1880,5 +1880,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "relogios",
     "authorSlug": "clara-meirelles",
     "publishedAt": "2026-12-01T11:28:00.000Z"
+  },
+  {
+    "id": "art-breguet-3355pt-317500-7412",
+    "slug": "breguet-ref-3355pt-chf-317500-teto-60000-phillips-genebra-turbilhoes-acima-do-estimado",
+    "title": "Breguet Ref. 3355PT: CHF 317.500 contra um Teto de CHF 60.000 e a Sala da Phillips que Vendeu Cada Breguet Acima do Estimado",
+    "image": "https://swisswatches-magazine.com/uploads/2026/11/breguet-classique-complications-tourbillon-ref-3355pt-in-platinum-on-its-wellendorff-bracelet.webp",
+    "sourceUrl": "https://swisswatches-magazine.com/auction-season-watches-geneva-november-2026/",
+    "categorySlug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "publishedAt": "2026-12-01T18:33:00.000Z"
   }
 ];
