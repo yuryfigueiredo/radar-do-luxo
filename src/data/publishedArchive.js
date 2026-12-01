@@ -1860,5 +1860,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-01T01:37:00.000Z"
+  },
+  {
+    "id": "art-fp-journe-regence-8680500-4862",
+    "slug": "fp-journe-regence-chf-8680500-genebra-217-lotes-usd-112-milhoes",
+    "title": "F.P. Journe Chronomètre à Résonance “Régence”: CHF 8.680.500 pelo Quadrante Gravado à Mão na Venda de Genebra que Passou de US$ 112 Milhões",
+    "image": "https://dist.phillips.com/content/web/press/images/image_19f39a90-c4c9-43c0-a4fa-cc2f20f2e38c.png",
+    "sourceUrl": "https://www.phillips.com/press/release/phillips-makes-auction-history-with-the-first-ever-live-watch-auction-to-surpass-us-100-million",
+    "categorySlug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "publishedAt": "2026-12-01T11:28:00.000Z"
   }
 ];
