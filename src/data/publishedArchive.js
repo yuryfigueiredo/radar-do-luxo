@@ -1850,5 +1850,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "destinos",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-11-30T22:27:00.000Z"
+  },
+  {
+    "id": "art-bugatti-chiron-1479-hp-2841",
+    "slug": "bugatti-chiron-1479-hp-comprado-sem-ver-mega-charizard-x-garantia-abril-2027",
+    "title": "Bugatti Chiron de 1.479 hp Comprado sem Ver: 1.800 km no Odômetro, Mega Charizard X nas Portas e Garantia até Abril de 2027",
+    "image": "https://s1.cdn.autoevolution.com/images/news/gallery/33-year-old-drives-around-in-a-bugatti-chiron-in-pokemon-inspired-livery-still-flies-economy_11.jpg",
+    "sourceUrl": "https://www.autoevolution.com/news/33-year-old-drives-around-in-a-bugatti-chiron-in-pokemon-inspired-livery-still-flies-economy-278448.html",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-01T01:37:00.000Z"
   }
 ];
