@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+      "id": "art-l-observatoire-105000-6314",
+      "slug": "l-observatoire-vagao-us-105-000-por-noite-334-pes-quadrados-jr-belmond",
+      "title": "L'Observatoire: O Vagão de US$ 105.000 por Noite com 9.800 Elementos Festonados e um Trem de Bolso de Dois Anos",
+      "image": "https://luxurylaunches.com/wp-content/uploads/2026/11/venice-simplon-orient-express%EF%BB%BF-7.jpg",
+      "sourceUrl": "https://luxurylaunches.com/celebrities/katy-perry-and-justin-trudeu-on-orient-express-11292026.php",
+      "categorySlug": "destinos",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-01T15:31:00.000Z"
+  },
+  {
       "id": "art-venus-30-toneladas-diesel-las-palmas-7428",
       "slug": "venus-257-pes-30-toneladas-de-diesel-em-las-palmas-e-tanque-de-145-600-litros",
       "title": "Venus: 30 Toneladas de Diesel em 3,5 Horas e 145.600 Litros de Tanque no Iate de 257 Pés de Laurene Powell Jobs",
