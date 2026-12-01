@@ -1890,5 +1890,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "relogios",
     "authorSlug": "clara-meirelles",
     "publishedAt": "2026-12-01T18:33:00.000Z"
+  },
+  {
+    "id": "art-benetti-fb297-262-pes-3318",
+    "slug": "benetti-fb297-262-pes-terceiro-pedido-beach-club-aberto-2031",
+    "title": "Benetti FB297: 262 Pés de Aço, Terceiro Pedido do Mesmo Armador e um Beach Club que Abre pelos Dois Bordos",
+    "image": "https://www.pressmare.it/storage/app/uploads/public/6b0/d57/d3c/6b0d57d3c3177251947414.jpg",
+    "sourceUrl": "https://www.pressmare.it/it/comunicazione/press-mare/2026-11-30/benetti-fb297-venduto-un-custom-yacht-di-80-metri-94422",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-01T22:26:00.000Z"
   }
 ];
