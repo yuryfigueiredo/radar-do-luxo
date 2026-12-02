@@ -1900,5 +1900,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "destinos",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-01T22:26:00.000Z"
+  },
+  {
+    "id": "art-ferrari-250-super-monza-0432m-6147",
+    "slug": "ferrari-250-super-monza-0432m-catalogado-1959-construido-1954-colombo-v12-mecum-kissimmee",
+    "title": "Ferrari 250 Super Monza 0432M: Catalogado como 1959, Construído em 1954, com Colombo V12 de 2.953 cc e 240 cv",
+    "image": "https://sportscardigest.com/wp-content/uploads/2026/12/1959-Ferrari-250-Super-Monza-12.jpg",
+    "sourceUrl": "https://sportscardigest.com/1959-ferrari-250-super-monza-rare-v12-racing-legend-heads-to-auction/",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-02T22:24:35.000Z"
   }
 ];
