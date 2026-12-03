@@ -1930,5 +1930,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-03T11:26:00.000Z"
+  },
+  {
+    "id": "art-safe-harbor-marinamax-7264",
+    "slug": "safe-harbor-marinamax-us-15-bilhao-53-por-acao-fechamento-1-dezembro-2026",
+    "title": "Safe Harbor–MarineMax: US$ 1,5 Bilhão em Enterprise Value, US$ 53 por Ação em Dinheiro e as Corretoras Fraser e Northrop & Johnson no Pacote",
+    "image": "https://superyachtguide.com/media/original_images/syg-20261202-news-b01-safe-hero.jpg",
+    "sourceUrl": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-03T15:23:00.000Z"
   }
 ];

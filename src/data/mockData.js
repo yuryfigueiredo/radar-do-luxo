@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-safe-harbor-marinamax-7264",
+    "slug": "safe-harbor-marinamax-us-15-bilhao-53-por-acao-fechamento-1-dezembro-2026",
+    "title": "Safe Harbor–MarineMax: US$ 1,5 Bilhão em Enterprise Value, US$ 53 por Ação em Dinheiro e as Corretoras Fraser e Northrop & Johnson no Pacote",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "3 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://superyachtguide.com/media/original_images/syg-20261202-news-b01-safe-hero.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Safe Harbor Marinas concluiu em 1º de dezembro de 2026 a aquisição da MarineMax por enterprise value próximo de US$ 1,5 bilhão, conforme anúncio conjunto protocolado na SEC americana como Exhibit 99.1 do Form 8-K da MarineMax. Os termos do take-private pagam US$ 53 em dinheiro por ação elegível — aprovados em assembleia especial de acionistas em 11 de novembro — e o ticker saiu do NYSE. No pacote entram mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento, as corretoras Fraser e Northrop & Johnson e a rede IGY Marinas, sob uma controladora que declara mais de 200 destinos aquáticos.",
+    "contentParagraphs": [
+      "A notícia tem data de fechamento: 1º de dezembro de 2026. A Safe Harbor Marinas concluiu a compra da MarineMax por um enterprise value próximo de US$ 1,5 bilhão, segundo o anúncio conjunto protocolado na Securities and Exchange Commission como Exhibit 99.1 do Form 8-K da MarineMax. O que era acordo anunciado em agosto passou pela assembleia especial de acionistas de 11 de novembro e virou ato consumado: cada ação comum elegível detida imediatamente antes da fusão dá direito a US$ 53 em dinheiro, o ticker deixou o pregão da New York Stock Exchange e a MarineMax passa a existir como subsidiária indireta da holding compradora. Há uma coluna que a manchete esconde: enterprise value embute dívida e componentes financeiros, e não se confunde com preço de equity nem com receita — quem lê US$ 1,5 bilhão como cheque entregue aos acionistas está medindo a grandeza errada.",
+      "O motivo pelo qual o comunicado importa acima da linha d'água é o inventário físico. A Safe Harbor se descreve como a maior proprietária e operadora de marinas e estaleiros do mundo, com mais de 200 destinos aquáticos sob gestão no ato do anúncio; a MarineMax soma à coluna mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento. Mas carteira de marina não é planilha: dentro da mesma contagem existem vagas para lanchas de recreio, berthas de iate de grande porte, armazenamento seco e bases de serviço com profundidade, equipamento de içamento e efetivo próprios. Um iate de 70 metros exige calado, folga de boca, condições de aproximação, energia de cais e serviços especializados — e nenhuma transação corporativa cria direito automático de berthamento. A propriedade da rede muda numa canetada; cada vaga continua sendo um contrato físico com o mar.",
+      "Dentro da adquirida trabalham duas casas que negociam o mercado internacional de iates usados e novos: Fraser e Northrop & Johnson. A presença dessas corretoras — e da IGY Marinas, cujo portfólio toca destinos conhecidos do cruzeiro superyacht — é o que explica o interesse da indústria acima do varejo náutico: intermediação de alto valor vive de mandados exclusivos de venda, representação de charter, consultoria de construção e relações construídas em anos, não de volume de mostrário. O anúncio de conclusão não declara fusão das duas marcas em uma única empresa de fachada nem mudança automática de mandados ou de estruturas de comissão. A escala corporativa ampara o estaleiro de negócios; a obrigação com o cliente continua escrita no termo de cada corretagem.",
+      "Os executivos-chaves das duas pontas — Baxter Underwood, CEO da Safe Harbor, e Brett McGill, CEO da MarineMax — falaram no fechamento em rede mais forte para membros e parceiros e em melhorar a oferta dentro da organização ampliada. Entre a intenção e o cais está a integração, difícil mesmo quando os negócios são complementares: sistemas de informação, contratos, equipes e regulações locais não se uniformizam por decreto de propriedade, e o anúncio não publicou cronograma detalhado de plataforma unificada de reserva, tarifas comuns ou benefícios entre marcas. A operação também se dá sob apetite de grupos de investimento por ativos de waterfront: a Safe Harbor é associada à Blackstone Infrastructure, e o negócio é uma peça da consolidação de infraestrutura marina — patrimônio que não se duplica em novo terreno.",
+      "Para quem conduz um refit programado ou um calendário de charter, a pergunta útil é local: quem responde pelo pórtico rolante, quem autoriza o trabalho, se o contato da marina ainda atende no mesmo escritório. Nenhum aplicativo substitui equipamento de içamento certificado, e nenhuma plataforma corporativa cria a vaga que a baía não tem. O que sobrevive a ciclos — financeiros ou tecnológicos — é a infraestrutura que encosta na água: cais de concreto, profundidade protegida, bólas de amarração e estaleiro de serviço. Foi essa matéria-prima que os US$ 1,5 bilhão acabam de trocar de dono. Se a rede ampliada serve ao iate de verdade, a medição acontece berth a berth, nó por nó, nos próximos meses."
+    ],
+    "content_paragraphs": [
+      "A notícia tem data de fechamento: 1º de dezembro de 2026. A Safe Harbor Marinas concluiu a compra da MarineMax por um enterprise value próximo de US$ 1,5 bilhão, segundo o anúncio conjunto protocolado na Securities and Exchange Commission como Exhibit 99.1 do Form 8-K da MarineMax. O que era acordo anunciado em agosto passou pela assembleia especial de acionistas de 11 de novembro e virou ato consumado: cada ação comum elegível detida imediatamente antes da fusão dá direito a US$ 53 em dinheiro, o ticker deixou o pregão da New York Stock Exchange e a MarineMax passa a existir como subsidiária indireta da holding compradora. Há uma coluna que a manchete esconde: enterprise value embute dívida e componentes financeiros, e não se confunde com preço de equity nem com receita — quem lê US$ 1,5 bilhão como cheque entregue aos acionistas está medindo a grandeza errada.",
+      "O motivo pelo qual o comunicado importa acima da linha d'água é o inventário físico. A Safe Harbor se descreve como a maior proprietária e operadora de marinas e estaleiros do mundo, com mais de 200 destinos aquáticos sob gestão no ato do anúncio; a MarineMax soma à coluna mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento. Mas carteira de marina não é planilha: dentro da mesma contagem existem vagas para lanchas de recreio, berthas de iate de grande porte, armazenamento seco e bases de serviço com profundidade, equipamento de içamento e efetivo próprios. Um iate de 70 metros exige calado, folga de boca, condições de aproximação, energia de cais e serviços especializados — e nenhuma transação corporativa cria direito automático de berthamento. A propriedade da rede muda numa canetada; cada vaga continua sendo um contrato físico com o mar.",
+      "Dentro da adquirida trabalham duas casas que negociam o mercado internacional de iates usados e novos: Fraser e Northrop & Johnson. A presença dessas corretoras — e da IGY Marinas, cujo portfólio toca destinos conhecidos do cruzeiro superyacht — é o que explica o interesse da indústria acima do varejo náutico: intermediação de alto valor vive de mandados exclusivos de venda, representação de charter, consultoria de construção e relações construídas em anos, não de volume de mostrário. O anúncio de conclusão não declara fusão das duas marcas em uma única empresa de fachada nem mudança automática de mandados ou de estruturas de comissão. A escala corporativa ampara o estaleiro de negócios; a obrigação com o cliente continua escrita no termo de cada corretagem.",
+      "Os executivos-chaves das duas pontas — Baxter Underwood, CEO da Safe Harbor, e Brett McGill, CEO da MarineMax — falaram no fechamento em rede mais forte para membros e parceiros e em melhorar a oferta dentro da organização ampliada. Entre a intenção e o cais está a integração, difícil mesmo quando os negócios são complementares: sistemas de informação, contratos, equipes e regulações locais não se uniformizam por decreto de propriedade, e o anúncio não publicou cronograma detalhado de plataforma unificada de reserva, tarifas comuns ou benefícios entre marcas. A operação também se dá sob apetite de grupos de investimento por ativos de waterfront: a Safe Harbor é associada à Blackstone Infrastructure, e o negócio é uma peça da consolidação de infraestrutura marina — patrimônio que não se duplica em novo terreno.",
+      "Para quem conduz um refit programado ou um calendário de charter, a pergunta útil é local: quem responde pelo pórtico rolante, quem autoriza o trabalho, se o contato da marina ainda atende no mesmo escritório. Nenhum aplicativo substitui equipamento de içamento certificado, e nenhuma plataforma corporativa cria a vaga que a baía não tem. O que sobrevive a ciclos — financeiros ou tecnológicos — é a infraestrutura que encosta na água: cais de concreto, profundidade protegida, bólas de amarração e estaleiro de serviço. Foi essa matéria-prima que os US$ 1,5 bilhão acabam de trocar de dono. Se a rede ampliada serve ao iate de verdade, a medição acontece berth a berth, nó por nó, nos próximos meses."
+    ],
+    "specs": {
+      "Transação / Fechamento": "conclusão em 1º de dezembro de 2026, acordo anunciado em agosto de 2026, aprovação dos acionistas em 11 de novembro e comunicado conjunto na SEC como Exhibit 99.1 do Form 8-K",
+      "Consideração / Preço": "US$ 53 em dinheiro por ação comum elegível da MarineMax; os US$ 1,5 bilhão são enterprise value — incluem dívida e componentes financeiros, não são preço de equity nem receita",
+      "Rede / Infraestrutura": "mais de 200 destinos aquáticos sob gestão da Safe Harbor no ato do anúncio, mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento da MarineMax",
+      "Corretoras / Marcas": "Fraser e Northrop & Johnson no mercado internacional de iates, rede IGY Marinas nos destinos de cruzeiro e MarineMax Yachts na venda de unidades novas",
+      "Procedência / Capital": "take-private: delistagem da NYSE e continuação da MarineMax como subsidiária indireta da holding compradora, associada à Blackstone Infrastructure",
+      "Gestão / Palavras": "Baxter Underwood (Safe Harbor) e Brett McGill (MarineMax) falam em rede mais forte e oferta ampliada; sem cronograma publicado de reserva unificada, tarifas comuns ou benefícios entre marcas"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-03T15:23:00.000Z",
+    "published_at": "2026-12-03T15:23:00.000Z",
+    "sourceUrl": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/",
+    "source_url": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/"
+  },
+  {
     "id": "art-icona-monza-sp2-tailor-made-1189",
     "slug": "icona-monza-sp2-tailor-made-chassi-zff94msb000271826-lote-118-abu-dhabi",
     "title": "Icona Monza SP2 'Tailor Made': Chassi ZFF94MSB000271826, 799 cv a 9.000 rpm e US$ 5 Milhões no Lote 118 de Abu Dhabi",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Cotação / Leilão": "RM Sotheby's Abu Dhabi Collectors' Week 2026, lote 118, quarta-feira 9 de dezembro de 2026 — estimativa de US$ 4.000.000 a US$ 5.000.000"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1462,64 +1517,7 @@ export const ARTICLES = [
       "published_at": "2026-11-25T01:22:37.000Z",
       "sourceUrl": "https://luxurylaunches.com/transport/steve-jobs-venus-superyacht-tops-up-tank-at-spain-11242026.php",
       "source_url": "https://luxurylaunches.com/transport/steve-jobs-venus-superyacht-tops-up-tank-at-spain-11242026.php"
-  },
-  {
-      "id": "art-holthinrichs-ornament-heritage-gravados-a-mao-6900",
-      "slug": "holthinrichs-signature-ornament-heritage-100-relogios-de-titanio-com-mostradores-gravados-a-mao-a-6900",
-      "title": "Holthinrichs Signature Ornament Heritage: 100 Relógios de Titânio com Mostradores Gravados à Mão em Seis Horas, a € 6.900",
-      "category": "Alta Relojoaria",
-      "categorySlug": "relogios",
-      "category_slug": "relogios",
-      "authorSlug": "clara-meirelles",
-      "author_slug": "clara-meirelles",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "24 de novembro de 2026",
-      "readTime": "6 min de leitura",
-      "read_time": "6 min de leitura",
-      "image": "https://monochrome-watches.com/app/uploads/2026/11/Holthinrichs-Signature-Ornament-Heritage-Hand-Engraved-Review-1.jpg",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "Quatro edições de 25 peças, € 6.900 cada: a Holthinrichs volta à mão humana com mostradores de prata alemã gravados em cerca de seis horas por Camille Jean-Mairet, sobre caixas de titânio de 38,5 mm e o Sellita SW360 de 56 horas de reserva.",
-      "contentParagraphs": [
-        "Durante dez anos, a Holthinrichs construiu seu nome sobre a promessa oposta à desta coleção: caixas de titânio impressas em 3D, geometria de vanguarda, a máquina no centro do gesto. A Signature Ornament Heritage Hand Engraved, agora apresentada pela casa holandesa fundada por Michiel Holthinrichs, inverte a equação sem abandonar a arquitetura. São quatro edições de 25 peças — 100 relógios no total — a € 6.900 sem impostos, nos quais o mostrador deixa de ser superfície industrial e volta a ser território da mão. Num ano em que quase tudo no pulso se resolve num toque de tela, a Holthinrichs aposta o contrário: o miolo de prata alemã é gravado à mão, cerca de seis horas por mostrador.",
-        "O mostrador não é uma chapa, e sim um relevo em camadas. Em prata alemã, reúne um subsegundeiro rebaixado com padrão de raillures, um disco interno gravado em nível intermediário e um anel externo elevado onde os numerais foram burilados um a um. Michiel desenhou o algarismo: uma variação art nouveau do numeral Breguet, escultural e curva, gravada sobre o capítulo escovado. Um chanfro trabalhado com ferramenta de diamante contorna o anel e emoldura o miolo rebaixado, acentuando a profundidade do relevo — o mesmo princípio de claro-escuro que separa a luz da sombra numa medalha antiga.",
-        "A mão que executa tem nome. Camille Jean-Mairet nasceu e cresceu em La Chaux-de-Fonds e, em 2019, concluiu o programa de quatro anos de gravação manual na École d'art da cidade. Passou por ateliês na Suíça e nos Países Baixos, gravou peças da Bovet em Fleurier, e hoje é acabadora de movimentos e gravadora da Holthinrichs. Cada mostrador leva cerca de seis horas de buril, e cada uma das quatro edições recebe um padrão distinto: garras de tigre sobre ouro rosa, escama de dragão sobre ouro amarelo, o hagelslag — o granulado de chocolate holandês — sobre ródio negro, e linhas livres, sem nome, sobre ródio branco. A imperfeição contida do traço é justamente o que a máquina não reproduz.",
-        "A caixa permanece fiel ao início da série e não disputa o olhar: titânio grau 5 usinado em CNC, 38,5 mm de diâmetro, 9,85 mm de espessura total (7,8 mm sem os cristais) e 46 mm entre as hastes, com 37 gramas só a cabeça. As orelhas esculturais e torcidas parecem flutuar em torno da carrura, alternando superfícies escovadas à mão e o acabamento fosco RAW da casa. Cristais de safira dos dois lados e 50 metros de estanqueidade completam a ficha. Sobre um relevo tão denso, a legibilidade foi resolvida com ponteiros folha de duas texturas: metade polida em alto brilho, metade jateada, para que a hora se leia sob qualquer incidência de luz.",
-        "Por trás do fundo de safira, o coração é deliberadamente conhecido: um Sellita SW360, a versão de pequenos segundos do SW300, automático, com 25,60 x 4,35 mm, 31 rubis, 28.800 alternâncias por hora e cerca de 56 horas de reserva. A Holthinrichs não esconde a origem seriada do calibre; concentra o gesto autoral no rotor sob medida, em cinco segmentos que lembram o reflexo do nascer do sol, superfície escovada com chanfros polidos em contraste, banho de ouro e massa de tungstênio. É a divisão honesta do trabalho: a máquina entrega a regularidade, a mão entrega o que o dinheiro não acelera. Seis horas de buril não se comprimem por decreto de produção.",
-        "A coleção será vendida apenas no site da Holthinrichs. As 30 primeiras peças ficam prontas antes de junho de 2027; as demais, ao longo daquele ano, por ordem de chegada. Cada relógio vem em pulseira de couro curtido vegetal — marrom conhaque, azul-marinho ou verde-floresta, 20/16 mm — com fivela e pino de titânio, a € 6.900 sem impostos e com frete internacional incluído. O número explica o resto: quatro edições de 25 peças, cada uma gravada por seis horas de dedo e buril. A obsolescência programada é o oposto do que se guarda por gerações; e um mostrador que só existe porque alguém passou a tarde inclinado sobre ele é a forma mais silenciosa de durar."
-      ],
-      "content_paragraphs": [
-        "Durante dez anos, a Holthinrichs construiu seu nome sobre a promessa oposta à desta coleção: caixas de titânio impressas em 3D, geometria de vanguarda, a máquina no centro do gesto. A Signature Ornament Heritage Hand Engraved, agora apresentada pela casa holandesa fundada por Michiel Holthinrichs, inverte a equação sem abandonar a arquitetura. São quatro edições de 25 peças — 100 relógios no total — a € 6.900 sem impostos, nos quais o mostrador deixa de ser superfície industrial e volta a ser território da mão. Num ano em que quase tudo no pulso se resolve num toque de tela, a Holthinrichs aposta o contrário: o miolo de prata alemã é gravado à mão, cerca de seis horas por mostrador.",
-        "O mostrador não é uma chapa, e sim um relevo em camadas. Em prata alemã, reúne um subsegundeiro rebaixado com padrão de raillures, um disco interno gravado em nível intermediário e um anel externo elevado onde os numerais foram burilados um a um. Michiel desenhou o algarismo: uma variação art nouveau do numeral Breguet, escultural e curva, gravada sobre o capítulo escovado. Um chanfro trabalhado com ferramenta de diamante contorna o anel e emoldura o miolo rebaixado, acentuando a profundidade do relevo — o mesmo princípio de claro-escuro que separa a luz da sombra numa medalha antiga.",
-        "A mão que executa tem nome. Camille Jean-Mairet nasceu e cresceu em La Chaux-de-Fonds e, em 2019, concluiu o programa de quatro anos de gravação manual na École d'art da cidade. Passou por ateliês na Suíça e nos Países Baixos, gravou peças da Bovet em Fleurier, e hoje é acabadora de movimentos e gravadora da Holthinrichs. Cada mostrador leva cerca de seis horas de buril, e cada uma das quatro edições recebe um padrão distinto: garras de tigre sobre ouro rosa, escama de dragão sobre ouro amarelo, o hagelslag — o granulado de chocolate holandês — sobre ródio negro, e linhas livres, sem nome, sobre ródio branco. A imperfeição contida do traço é justamente o que a máquina não reproduz.",
-        "A caixa permanece fiel ao início da série e não disputa o olhar: titânio grau 5 usinado em CNC, 38,5 mm de diâmetro, 9,85 mm de espessura total (7,8 mm sem os cristais) e 46 mm entre as hastes, com 37 gramas só a cabeça. As orelhas esculturais e torcidas parecem flutuar em torno da carrura, alternando superfícies escovadas à mão e o acabamento fosco RAW da casa. Cristais de safira dos dois lados e 50 metros de estanqueidade completam a ficha. Sobre um relevo tão denso, a legibilidade foi resolvida com ponteiros folha de duas texturas: metade polida em alto brilho, metade jateada, para que a hora se leia sob qualquer incidência de luz.",
-        "Por trás do fundo de safira, o coração é deliberadamente conhecido: um Sellita SW360, a versão de pequenos segundos do SW300, automático, com 25,60 x 4,35 mm, 31 rubis, 28.800 alternâncias por hora e cerca de 56 horas de reserva. A Holthinrichs não esconde a origem seriada do calibre; concentra o gesto autoral no rotor sob medida, em cinco segmentos que lembram o reflexo do nascer do sol, superfície escovada com chanfros polidos em contraste, banho de ouro e massa de tungstênio. É a divisão honesta do trabalho: a máquina entrega a regularidade, a mão entrega o que o dinheiro não acelera. Seis horas de buril não se comprimem por decreto de produção.",
-        "A coleção será vendida apenas no site da Holthinrichs. As 30 primeiras peças ficam prontas antes de junho de 2027; as demais, ao longo daquele ano, por ordem de chegada. Cada relógio vem em pulseira de couro curtido vegetal — marrom conhaque, azul-marinho ou verde-floresta, 20/16 mm — com fivela e pino de titânio, a € 6.900 sem impostos e com frete internacional incluído. O número explica o resto: quatro edições de 25 peças, cada uma gravada por seis horas de dedo e buril. A obsolescência programada é o oposto do que se guarda por gerações; e um mostrador que só existe porque alguém passou a tarde inclinado sobre ele é a forma mais silenciosa de durar."
-      ],
-      "specs": {
-        "Calibre": "Sellita SW360 automático, versão de pequenos segundos do SW300 — 25,60 x 4,35 mm, 31 rubis, 28.800 alt/h (4 Hz), cerca de 56 h de reserva",
-        "Caixa": "Titânio grau 5 usinado em CNC — 38,5 mm de diâmetro x 9,85 mm (7,8 mm sem cristais) x 46 mm entre hastes, 37 g a cabeça, safira dos dois lados, 50 m",
-        "Mostrador": "Prata alemã em perfil multicamadas; anel externo escovado com numerais gravados à mão; miolo gravado à mão em cerca de 6 h por peça",
-        "Acabamentos gravados": "Garras de tigre sobre ouro rosa, escama de dragão sobre ouro amarelo, hagelslag sobre ródio negro e linhas livres sobre ródio branco",
-        "Procedência / Ateliê": "Holthinrichs, Países Baixos; gravação de Camille Jean-Mairet, formada em La Chaux-de-Fonds",
-        "Tiragem / Preço": "Quatro edições de 25 peças (100 no total), € 6.900 sem impostos; 30 primeiras entregues antes de junho de 2027"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 89,
-      "ranking_score": 89,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-11-24T22:20:00.000Z",
-      "published_at": "2026-11-24T22:20:00.000Z",
-      "sourceUrl": "https://monochrome-watches.com/holthinrichs-signature-ornament-heritage-hand-engraved-collection-new-hand-applied-dial-textures-review-price/",
-      "source_url": "https://monochrome-watches.com/holthinrichs-signature-ornament-heritage-hand-engraved-collection-new-hand-applied-dial-textures-review-price/"
-  },
+  }
 ];
 
 export const FILMSTRIP_ITEMS = [
