@@ -1910,5 +1910,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-02T22:24:35.000Z"
+  },
+  {
+    "id": "art-bugatti-mistral-le-diamant-noir-r803-5218",
+    "slug": "bugatti-mistral-le-diamant-noir-unico-99-carbono-preto-exposto-1578-cv-28203-mph",
+    "title": "Bugatti Mistral Le Diamant Noir: O Único dos 99 em Carbono Preto Exposto, com 1.578 cv do W-16 que Marcou 282,03 mph",
+    "image": "https://moderncarcollector.com/wp-content/uploads/2026/12/2025-bugatti-mistral-mecum-kissimmee-2027-1.jpg",
+    "sourceUrl": "https://moderncarcollector.com/2025-bugatti-mistral-le-diamant-noir-mecum-kissimmee-2027/",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-03T01:27:44.000Z"
   }
 ];
