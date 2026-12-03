@@ -1920,5 +1920,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-03T01:27:44.000Z"
+  },
+  {
+    "id": "art-icona-monza-sp2-tailor-made-1189",
+    "slug": "icona-monza-sp2-tailor-made-chassi-zff94msb000271826-lote-118-abu-dhabi",
+    "title": "Icona Monza SP2 'Tailor Made': Chassi ZFF94MSB000271826, 799 cv a 9.000 rpm e US$ 5 Milhões no Lote 118 de Abu Dhabi",
+    "image": "https://cdn.rmsothebys.com/3/9/7/1/3/3/397133d3a5c4a032811db3c89d99ed394e4df592.jpg",
+    "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-03T11:26:00.000Z"
   }
 ];
