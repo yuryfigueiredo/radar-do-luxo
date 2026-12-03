@@ -1940,5 +1940,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "destinos",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-03T15:23:00.000Z"
+  },
+  {
+    "id": "art-vacheron-acanthus-836-4712",
+    "slug": "vacheron-constantin-acanthus-leaves-47mm-duplo-836-pecas-tres-meses-de-gravura",
+    "title": "Vacheron Constantin Acanthus Leaves: 836 Peças em 12,15 mm, 15 Complicações nos Dois Lados e Três Meses de Buril numa Caixa de Ouro de 47 mm",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Vacheron-Constantin-Les-Cabinotiers-Grand-Complication-Acanthus-Leaves-1.jpg",
+    "sourceUrl": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
+    "categorySlug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "publishedAt": "2026-12-03T18:23:37.000Z"
   }
 ];

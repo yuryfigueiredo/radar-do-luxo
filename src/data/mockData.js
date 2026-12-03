@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-vacheron-acanthus-836-4712",
+    "slug": "vacheron-constantin-acanthus-leaves-47mm-duplo-836-pecas-tres-meses-de-gravura",
+    "title": "Vacheron Constantin Acanthus Leaves: 836 Peças em 12,15 mm, 15 Complicações nos Dois Lados e Três Meses de Buril numa Caixa de Ouro de 47 mm",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "3 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Vacheron-Constantin-Les-Cabinotiers-Grand-Complication-Acanthus-Leaves-1.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Vacheron Constantin revelou o Les Cabinotiers Grand Complication Acanthus Leaves, peça única de 47 mm por 19,1 mm de espessura em ouro branco 18k com caixa dupla: um dos gravadores-mestres do ateliê levou quase três meses de microescultura para abrir as folhas de acanto a 0,3 e 0,4 mm de profundidade, cobrindo alças, coroa, botão e fecho dobrável. Dentro trabalha o calibre 2755 GC15 — 836 componentes, 42 rubis, 33,9 mm x 12,15 mm, 18.000 aph, 58 horas de reserva e 15 complicações divididas entre hora civil e fenômenos solares de um lado e astronomia do outro, mais uma repetição de minutos de dois gongos com regulador centrípeto silencioso. Referência 9700C/000G-204C, preço sob consulta.",
+    "contentParagraphs": [
+      "O ouro branco não perdoa pressa. A Vacheron Constantin apresentou o Les Cabinotiers Grand Complication Acanthus Leaves como exemplar único: uma caixa dupla de 47 mm de diâmetro por 19,1 mm de espessura, em ouro branco 18 quilates, cujas folhas de acanto descem a 0,3 e 0,4 mm de profundidade na própria matéria. Relevo aplicado não é: um dos gravadores-mestres do ateliê Les Cabinotiers trabalhou quase três meses com técnica de microescultura para que o acanto cobrisse tudo, e as alças, a coroa, o botão e o fecho dobrável saem do mesmo desenho contínuo. Quem já prendeu o polegar numa caixa godron sabe o preço dessa decisão em horas de gente. O buril é a ferramenta mais honesta que existe dentro de uma manufatura — não esconde o tremor, e o acanto exige que ele não exista.",
+      "Debaixo das duas faces trabalha o calibre 2755 GC15, e a régua dele é de volume, não de discurso: 33,9 mm de diâmetro por 12,15 mm de altura, 836 componentes, 42 rubis, corda manual, 18.000 alternâncias por hora (2,5 Hz) e 58 horas de reserva de corda. A linhagem é documental — o 2755 GC15 evolui do calibre 2750, desenvolvido em 2005 para o Tour de l'Île, a peça do 250º aniversário da casa. E a casa escreve o parentesco em algarismos: o Bacchus, outro duplo-face de Les Cabinotiers, carregava uma complicação a mais e 839 peças contra estas 836, e as duas planilhas se fecham em pouco mais de doze milímetros. Cada componente é decorado e acabado à mão, inclusive o que nenhuma lupa de cliente vai alcançar, e o conjunto recebe o Poinçon de Genève. Miniaturizar não é encolher: é resolver atrito, altura de corda e folga de agulha num espaço onde não sobra milímetro para erro.",
+      "A leitura se divide em dois mundos, e o critério é temático. Na frente, sobre um quadrante opalina azul com ponteiros e índices aplicados em ouro branco, ficam a hora civil e os fenômenos solares: o turbilhão às 6 horas com os pequenos segundos montados na própria gaiola, o calendário perpétuo na metade superior com dia da semana, data, mês e indicação de ano bissexto, o indicador de reserva, a equação do tempo e as horas de nascer e pôr do sol. Atrás, um disco celeste giratório traz o mapa das estrelas do hemisfério norte, as horas e os minutos siderais, a idade e as fases da Lua, as estações com solstícios e equinócios e os signos do zodíaco. Entre os dois existe um terceiro idioma, esse acústico: a repetição de minutos de dois gongos armada pelo cursor na lateral esquerda da caixa, com regulador centrípeto silencioso. Regulador centrípeto é o que o nome anuncia — a frenagem do trem vai para dentro do mecanismo, e o que sobra entre dois toques é o silêncio limpo que a liga dos gongos decide conservar.",
+      "O Acanthus Leaves não corre atrás de recorde, e a apresentação deixa isso explícito. A mesa de comparação está montada pelos vizinhos de ateliê: o Berkley Grand Complication, relógio de bolso de 63 complicações lançado em 2024 e hoje o mais complicado do mundo, e o Solaria Ultra Grand Complication, revelado em 2025 com 41 complicações e o título de relógio de pulso mais complicado já construído. Quinze complicações — astronômicas, de calendário e de sonaria — não disputam nenhuma das duas coroas; a filiação declarada é de espírito com os duplos Phoenix e Bacchus. Por isso o número que importa aqui é de outra ordem: referência 9700C/000G-204C, tiragem de um exemplar, correia de couro de jacaré azul costurada à mão, fecho dobrável em ouro branco 18 quilates gravado à mão, preço sob consulta. Escassez verdadeira não é uma lista de espera com mil nomes na porta — é a impossibilidade aritmética de fabricar dois.",
+      "Resta o que esses quase três meses de gravura dizem sobre o tempo que o orçamento não compra. Se o relevo de uma caixa exige um trimestre de mão, nenhum valor acelera o trimestre: o movimento estava pronto, a caixa estava pronta, e ainda assim o acanto levou noventa dias de buril antes de existir uma peça entregável. Numa época em que o luxo se oferece cada vez mais como atualização de software — tela, pareamento, ciclo de descarte em três anos —, o Acanthus Leaves é resistência escrita em ouro: 836 componentes que dependem de gravidade e de mola, nenhuma linha automatizada repetindo o relevo daquele ateliê de Genebra, e uma folha de acanto que existe uma única vez no mundo. Quem a recebe no pulso não leva um instrumento de medir tempo. Leva o tempo de homem que já foi gasto dentro dele — e que ninguém consegue gastar outra vez."
+    ],
+    "content_paragraphs": [
+      "O ouro branco não perdoa pressa. A Vacheron Constantin apresentou o Les Cabinotiers Grand Complication Acanthus Leaves como exemplar único: uma caixa dupla de 47 mm de diâmetro por 19,1 mm de espessura, em ouro branco 18 quilates, cujas folhas de acanto descem a 0,3 e 0,4 mm de profundidade na própria matéria. Relevo aplicado não é: um dos gravadores-mestres do ateliê Les Cabinotiers trabalhou quase três meses com técnica de microescultura para que o acanto cobrisse tudo, e as alças, a coroa, o botão e o fecho dobrável saem do mesmo desenho contínuo. Quem já prendeu o polegar numa caixa godron sabe o preço dessa decisão em horas de gente. O buril é a ferramenta mais honesta que existe dentro de uma manufatura — não esconde o tremor, e o acanto exige que ele não exista.",
+      "Debaixo das duas faces trabalha o calibre 2755 GC15, e a régua dele é de volume, não de discurso: 33,9 mm de diâmetro por 12,15 mm de altura, 836 componentes, 42 rubis, corda manual, 18.000 alternâncias por hora (2,5 Hz) e 58 horas de reserva de corda. A linhagem é documental — o 2755 GC15 evolui do calibre 2750, desenvolvido em 2005 para o Tour de l'Île, a peça do 250º aniversário da casa. E a casa escreve o parentesco em algarismos: o Bacchus, outro duplo-face de Les Cabinotiers, carregava uma complicação a mais e 839 peças contra estas 836, e as duas planilhas se fecham em pouco mais de doze milímetros. Cada componente é decorado e acabado à mão, inclusive o que nenhuma lupa de cliente vai alcançar, e o conjunto recebe o Poinçon de Genève. Miniaturizar não é encolher: é resolver atrito, altura de corda e folga de agulha num espaço onde não sobra milímetro para erro.",
+      "A leitura se divide em dois mundos, e o critério é temático. Na frente, sobre um quadrante opalina azul com ponteiros e índices aplicados em ouro branco, ficam a hora civil e os fenômenos solares: o turbilhão às 6 horas com os pequenos segundos montados na própria gaiola, o calendário perpétuo na metade superior com dia da semana, data, mês e indicação de ano bissexto, o indicador de reserva, a equação do tempo e as horas de nascer e pôr do sol. Atrás, um disco celeste giratório traz o mapa das estrelas do hemisfério norte, as horas e os minutos siderais, a idade e as fases da Lua, as estações com solstícios e equinócios e os signos do zodíaco. Entre os dois existe um terceiro idioma, esse acústico: a repetição de minutos de dois gongos armada pelo cursor na lateral esquerda da caixa, com regulador centrípeto silencioso. Regulador centrípeto é o que o nome anuncia — a frenagem do trem vai para dentro do mecanismo, e o que sobra entre dois toques é o silêncio limpo que a liga dos gongos decide conservar.",
+      "O Acanthus Leaves não corre atrás de recorde, e a apresentação deixa isso explícito. A mesa de comparação está montada pelos vizinhos de ateliê: o Berkley Grand Complication, relógio de bolso de 63 complicações lançado em 2024 e hoje o mais complicado do mundo, e o Solaria Ultra Grand Complication, revelado em 2025 com 41 complicações e o título de relógio de pulso mais complicado já construído. Quinze complicações — astronômicas, de calendário e de sonaria — não disputam nenhuma das duas coroas; a filiação declarada é de espírito com os duplos Phoenix e Bacchus. Por isso o número que importa aqui é de outra ordem: referência 9700C/000G-204C, tiragem de um exemplar, correia de couro de jacaré azul costurada à mão, fecho dobrável em ouro branco 18 quilates gravado à mão, preço sob consulta. Escassez verdadeira não é uma lista de espera com mil nomes na porta — é a impossibilidade aritmética de fabricar dois.",
+      "Resta o que esses quase três meses de gravura dizem sobre o tempo que o orçamento não compra. Se o relevo de uma caixa exige um trimestre de mão, nenhum valor acelera o trimestre: o movimento estava pronto, a caixa estava pronta, e ainda assim o acanto levou noventa dias de buril antes de existir uma peça entregável. Numa época em que o luxo se oferece cada vez mais como atualização de software — tela, pareamento, ciclo de descarte em três anos —, o Acanthus Leaves é resistência escrita em ouro: 836 componentes que dependem de gravidade e de mola, nenhuma linha automatizada repetindo o relevo daquele ateliê de Genebra, e uma folha de acanto que existe uma única vez no mundo. Quem a recebe no pulso não leva um instrumento de medir tempo. Leva o tempo de homem que já foi gasto dentro dele — e que ninguém consegue gastar outra vez."
+    ],
+    "specs": {
+      "Calibre / Complicações": "calibre 2755 GC15 de corda manual, desenvolvido e fabricado pela Vacheron Constantin — 836 componentes, 42 rubis, 15 complicações astronômicas, de calendário e de sonaria, Poinçon de Genève",
+      "Dimensões / Frequência": "movimento de 33,9 mm x 12,15 mm de espessura, 18.000 aph (2,5 Hz) e 58 horas de reserva; caixa dupla de 47 mm de diâmetro por 19,1 mm de altura em ouro branco 18k",
+      "Gravura / Ateliê": "caixa, alças, coroa, botão e fecho dobrável gravados à mão em microescultura por um dos gravadores-mestres de Les Cabinotiers — quase três meses de trabalho, acanto aberto a 0,3 e 0,4 mm de profundidade",
+      "Duas faces / Sonaria": "opalina azul com turbilhão e pequenos segundos às 6h, calendário perpétuo, reserva, equação do tempo, nascer e pôr do sol; verso com disco celeste, mapa do hemisfério norte, horas e minutos siderais, idade e fases da Lua, estações e zodíaco; repetição de minutos de dois gongos com regulador centrípeto silencioso, cursor na lateral esquerda",
+      "Linhagem / Vizinhos": "evolução do calibre 2750 de 2005, feito para o Tour de l'Île do 250º aniversário; aparentado ao Bacchus (839 peças, uma complicação a mais); espírito dos duplos Phoenix e Bacchus, fora da disputa dos 63 do Berkley e dos 41 do Solaria",
+      "Referência / Escassez": "9700C/000G-204C — exemplar único, correia de jacaré azul costurada à mão, fecho dobrável em ouro branco 18k gravado à mão, preço sob consulta"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-03T18:23:37.000Z",
+    "published_at": "2026-12-03T18:23:37.000Z",
+    "sourceUrl": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
+    "source_url": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/"
+  },
+  {
     "id": "art-safe-harbor-marinamax-7264",
     "slug": "safe-harbor-marinamax-us-15-bilhao-53-por-acao-fechamento-1-dezembro-2026",
     "title": "Safe Harbor–MarineMax: US$ 1,5 Bilhão em Enterprise Value, US$ 53 por Ação em Dinheiro e as Corretoras Fraser e Northrop & Johnson no Pacote",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Gestão / Palavras": "Baxter Underwood (Safe Harbor) e Brett McGill (MarineMax) falam em rede mais forte e oferta ampliada; sem cronograma publicado de reserva unificada, tarifas comuns ou benefícios entre marcas"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1460,63 +1515,6 @@ export const ARTICLES = [
       "published_at": "2026-11-26T22:26:00.000Z",
       "sourceUrl": "https://www.theolivepress.es/spain-news/2026-11-25/superyacht-docks-in-gibraltar-warner-music-billionaire/",
       "source_url": "https://www.theolivepress.es/spain-news/2026-11-25/superyacht-docks-in-gibraltar-warner-music-billionaire/"
-  },
-  {
-      "id": "art-venus-30-toneladas-diesel-las-palmas-7428",
-      "slug": "venus-257-pes-30-toneladas-de-diesel-em-las-palmas-e-tanque-de-145-600-litros",
-      "title": "Venus: 30 Toneladas de Diesel em 3,5 Horas e 145.600 Litros de Tanque no Iate de 257 Pés de Laurene Powell Jobs",
-      "category": "Destinos & Iates",
-      "categorySlug": "destinos",
-      "category_slug": "destinos",
-      "authorSlug": "gabriel-fontes",
-      "author_slug": "gabriel-fontes",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "24 de novembro de 2026",
-      "readTime": "6 min de leitura",
-      "read_time": "6 min de leitura",
-      "image": "https://luxurylaunches.com/wp-content/uploads/2026/11/superyacht-venus.jpeg",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "O iate de 257 pés que Steve Jobs encomendou e não chegou a conhecer atracou no Muelle Sanapú, em Las Palmas, em 18 de novembro: 30 toneladas métricas de diesel marítimo — cerca de 9.300 galões, um quarto de um tanque de 145.600 litros — custaram de US$ 40 mil a US$ 45 mil. O destino seguinte, segundo a fonte, é Palm Beach.",
-      "contentParagraphs": [
-        "O Venus atracou no Muelle Sanapú, ao lado do aquário Poema del Mar, no porto de Las Palmas de Gran Canaria, na quarta-feira, 18 de novembro, e ficou pouco mais de três horas e meia. Não era turismo: era diesel. O casco de 257 pés — cerca de 78 metros — chegou de Gibraltar no encerramento da temporada do Mediterrâneo, recebeu 30 toneladas métricas de diesel marítimo, ou cerca de 9.300 galões norte-americanos, e partiu. A rádio espanhola Cadena SER registrou tripulantes polindo e aplicando primer nos conveses; na hora em que a Luxurylaunches publicou a matéria, o rastreamento do MarineTraffic ainda mostrava o iate nas águas de Las Palmas.",
-        "A conta do abastecimento é a parte que interessa. O tanque do Venus tem 145.600 litros, ou 38.463 galões, e a publicação informa autonomia de 5.000 milhas náuticas a 12 nós. As 30 toneladas representam cerca de um quarto dessa capacidade. Pelos preços de diesel marítimo em Las Palmas naquela semana, o complemento saiu entre US$ 40 mil e US$ 45 mil; encher o tanque até a borda custaria perto de US$ 170 mil. Para traduzir o valor, a matéria recorre a 31 a 35 iPhones 18 Pro Max — uma régua que mede melhor o noticiário de consumo do que a escala do casco.",
-        "A aritmética da própria publicação não fecha. Um quarto de tanque, na autonomia declarada de 5.000 milhas náuticas a 12 nós, cobre cerca de 1.250 milhas — menos de metade das 4.000 milhas da viagem até a Flórida anunciadas no título. Ou o Venus volta a abastecer no caminho, ou o combustível tomado 'só para chegar em casa' é figura de estilo. O que os números garantem é o essencial: 30 toneladas, a 12 nós, valem um quarto de alcance, não uma travessia.",
-        "O barco em si carrega a história que o alimenta. Foi encomendado por Steve Jobs, com desenho de Philippe Starck, e o fundador da Apple morreu antes do lançamento — nunca pisou no convés. Laurene Powell Jobs herdou o casco e o levou do Mediterrâneo à Austrália. As janelas assinatura de 40 pés, contínuas ao longo do costado, dão ao Venus a silhueta de uma loja da Apple flutuante; na ponte, sete iMacs de 27 polegadas ficavam alinhados, um gesto de Cupertino no meio do Atlântico. Vidro desse porte é peso, inércia e carga térmica: cada janela de 40 pés exige estrutura que a sustente, e é aí que o desenho deixa de ser cosmético e vira conta de engenharia.",
-        "O custo de manter tudo isso é a parte que o abastecimento de Las Palmas mal arranha. Segundo a publicação, o Venus exige de US$ 10 milhões a US$ 12 milhões por ano para operar — cerca de US$ 1 milhão por mês, ou US$ 33 mil por dia. Diante disso, uma fatura de US$ 45 mil de diesel é menos de um dia e meio de operação. Laurene Powell Jobs, fundadora da Emerson Collective, tem fortuna estimada em US$ 16 bilhões; o iate de US$ 120 milhões que ela herdou é, na escala do balanço, item de patrimônio, não de fluxo.",
-        "O que sobra depois da conta é o ponto que interessa a quem mede cascos. O Venus queima diesel marítimo, tem tanque de 145,6 mil litros, autonomia declarada em milhas náuticas e uma parada de três horas e meia para encher um quarto do tanque. O iate do homem que pôs um computador no bolso do mundo viaja a 12 nós queimando óleo, e o próximo compromisso registrado é Palm Beach, na Flórida. A elegância, aqui, é a mesma de sempre: quilogramas de combustível, litros de tanque e uma rota traçada sobre água salgada."
-      ],
-      "content_paragraphs": [
-        "O Venus atracou no Muelle Sanapú, ao lado do aquário Poema del Mar, no porto de Las Palmas de Gran Canaria, na quarta-feira, 18 de novembro, e ficou pouco mais de três horas e meia. Não era turismo: era diesel. O casco de 257 pés — cerca de 78 metros — chegou de Gibraltar no encerramento da temporada do Mediterrâneo, recebeu 30 toneladas métricas de diesel marítimo, ou cerca de 9.300 galões norte-americanos, e partiu. A rádio espanhola Cadena SER registrou tripulantes polindo e aplicando primer nos conveses; na hora em que a Luxurylaunches publicou a matéria, o rastreamento do MarineTraffic ainda mostrava o iate nas águas de Las Palmas.",
-        "A conta do abastecimento é a parte que interessa. O tanque do Venus tem 145.600 litros, ou 38.463 galões, e a publicação informa autonomia de 5.000 milhas náuticas a 12 nós. As 30 toneladas representam cerca de um quarto dessa capacidade. Pelos preços de diesel marítimo em Las Palmas naquela semana, o complemento saiu entre US$ 40 mil e US$ 45 mil; encher o tanque até a borda custaria perto de US$ 170 mil. Para traduzir o valor, a matéria recorre a 31 a 35 iPhones 18 Pro Max — uma régua que mede melhor o noticiário de consumo do que a escala do casco.",
-        "A aritmética da própria publicação não fecha. Um quarto de tanque, na autonomia declarada de 5.000 milhas náuticas a 12 nós, cobre cerca de 1.250 milhas — menos de metade das 4.000 milhas da viagem até a Flórida anunciadas no título. Ou o Venus volta a abastecer no caminho, ou o combustível tomado 'só para chegar em casa' é figura de estilo. O que os números garantem é o essencial: 30 toneladas, a 12 nós, valem um quarto de alcance, não uma travessia.",
-        "O barco em si carrega a história que o alimenta. Foi encomendado por Steve Jobs, com desenho de Philippe Starck, e o fundador da Apple morreu antes do lançamento — nunca pisou no convés. Laurene Powell Jobs herdou o casco e o levou do Mediterrâneo à Austrália. As janelas assinatura de 40 pés, contínuas ao longo do costado, dão ao Venus a silhueta de uma loja da Apple flutuante; na ponte, sete iMacs de 27 polegadas ficavam alinhados, um gesto de Cupertino no meio do Atlântico. Vidro desse porte é peso, inércia e carga térmica: cada janela de 40 pés exige estrutura que a sustente, e é aí que o desenho deixa de ser cosmético e vira conta de engenharia.",
-        "O custo de manter tudo isso é a parte que o abastecimento de Las Palmas mal arranha. Segundo a publicação, o Venus exige de US$ 10 milhões a US$ 12 milhões por ano para operar — cerca de US$ 1 milhão por mês, ou US$ 33 mil por dia. Diante disso, uma fatura de US$ 45 mil de diesel é menos de um dia e meio de operação. Laurene Powell Jobs, fundadora da Emerson Collective, tem fortuna estimada em US$ 16 bilhões; o iate de US$ 120 milhões que ela herdou é, na escala do balanço, item de patrimônio, não de fluxo.",
-        "O que sobra depois da conta é o ponto que interessa a quem mede cascos. O Venus queima diesel marítimo, tem tanque de 145,6 mil litros, autonomia declarada em milhas náuticas e uma parada de três horas e meia para encher um quarto do tanque. O iate do homem que pôs um computador no bolso do mundo viaja a 12 nós queimando óleo, e o próximo compromisso registrado é Palm Beach, na Flórida. A elegância, aqui, é a mesma de sempre: quilogramas de combustível, litros de tanque e uma rota traçada sobre água salgada."
-      ],
-      "specs": {
-        "Casco / Dimensão": "257 pés (cerca de 78 m), com janelas assinatura de 40 pés ao longo do costado",
-        "Tanque / Combustível": "Diesel marítimo; tanque de 145.600 litros (38.463 galões)",
-        "Autonomia": "5.000 milhas náuticas a 12 nós com o tanque cheio",
-        "Abastecimento em Las Palmas": "30 toneladas métricas (~9.300 galões), cerca de um quarto do tanque, em ~3,5 h atracado no Muelle Sanapú",
-        "Custo do diesel": "US$ 40 mil a US$ 45 mil pelo complemento; cerca de US$ 170 mil o tanque cheio",
-        "Procedência / Comando": "Encomendado por Steve Jobs, desenho de Philippe Starck; hoje de Laurene Powell Jobs (Emerson Collective, US$ 16 bi); destino seguinte Palm Beach, Flórida"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 89,
-      "ranking_score": 89,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-11-25T01:22:37.000Z",
-      "published_at": "2026-11-25T01:22:37.000Z",
-      "sourceUrl": "https://luxurylaunches.com/transport/steve-jobs-venus-superyacht-tops-up-tank-at-spain-11242026.php",
-      "source_url": "https://luxurylaunches.com/transport/steve-jobs-venus-superyacht-tops-up-tank-at-spain-11242026.php"
   }
 ];
 
