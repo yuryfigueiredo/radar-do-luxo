@@ -1950,5 +1950,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "relogios",
     "authorSlug": "clara-meirelles",
     "publishedAt": "2026-12-03T18:23:37.000Z"
+  },
+  {
+    "id": "art-bugatti-bad-man-copper-6182",
+    "slug": "bugatti-bad-man-copper-w16-1500-ps-empresa-dubai-funcionaria-tates",
+    "title": "Bugatti de US$ 5 Milhões em Bad Man Copper: o W16 de 1.500 PS e a Empresa de Dubai de Uma Funcionária dos Tates",
+    "image": "https://www.occrp.org/processed/containers/assets/scoops/tate-cars-post-banner.jpg/458cd42dab5715e69bfb6622257298af/tate-cars-post-banner.jpg",
+    "sourceUrl": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-03T22:38:57.000Z"
   }
 ];
