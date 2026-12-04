@@ -1970,5 +1970,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "relogios",
     "authorSlug": "clara-meirelles",
     "publishedAt": "2026-12-04T01:24:28.000Z"
+  },
+  {
+    "id": "art-laurentia-heesen-genova-166-nos-4517",
+    "slug": "laurentia-heesen-55-metros-genova-fdhf-166-nos-4500-milhas-365-milhoes-euro",
+    "title": "Laurentia em Gênova: o Heesen de 55 Metros que Marcou 16,6 Nós Acima do Contrato e Agora Pede € 36,5 Milhões",
+    "image": "https://www.dailynautica.com/wp-content/uploads/2026/12/the-55-metre-heesen-yachts-superyacht-laurentia-off-genoa.jpg",
+    "sourceUrl": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-04T11:25:45.000Z"
   }
 ];
