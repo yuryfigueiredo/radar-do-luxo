@@ -2000,5 +2000,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "destinos",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-04T18:25:00.000Z"
+  },
+  {
+    "id": "art-sri-italian-sea-group-4193",
+    "slug": "sri-global-arremata-the-italian-sea-group-220-milhoes-florenca-leilao-sem-segundo-lance-perini-navi-picchiotti",
+    "title": "SRI Global Arremata a The Italian Sea Group por € 220 Milhões em Florença: o Leilão que Fechou Sem Segundo Lance e Entrega Perini Navi e Picchiotti a Dois Sócios",
+    "image": "https://powerboat.news/wp-content/uploads/2026/08/italian-sea-group-signage.webp",
+    "sourceUrl": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/",
+    "categorySlug": "destinos",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-04T22:30:18.000Z"
   }
 ];

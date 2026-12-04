@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-sri-italian-sea-group-4193",
+    "slug": "sri-global-arremata-the-italian-sea-group-220-milhoes-florenca-leilao-sem-segundo-lance-perini-navi-picchiotti",
+    "title": "SRI Global Arremata a The Italian Sea Group por € 220 Milhões em Florença: o Leilão que Fechou Sem Segundo Lance e Entrega Perini Navi e Picchiotti a Dois Sócios",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "4 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://powerboat.news/wp-content/uploads/2026/08/italian-sea-group-signage.webp",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O Powerboat News e a Baird Maritime registram a mesma sessão: em 16 de novembro, sob procedimento do tribunal de Florença, a SRI Global arrematou todo o negócio operacional da The Italian Sea Group por € 220 milhões (US$ 242,3 milhões), e o leilão eletrônico terminou sem que o valor subisse — a Azimut-Benetti, única outra proponente admitida, manteve € 210 milhões e renunciou ao direito de lançar mais. Duas ofertas ficaram fora: € 221 milhões da Palumbo, protocolados em 13 de novembro fora dos prazos e sem incluir o estaleiro turco, e € 250 milhões da T.I.S.G. Asia Investment Holding, de Hong Kong, sobre a qual não há decisão judicial de habilitação nem prova de fundos. O comprador são dois nomes: Giulio Gallazzi com 52% e a Finvacchi, de Bernardo Vacchi, com 48%. Recebem quatro sites produtivos — Marina di Carrara, La Spezia, Viareggio e Terni — e seis marcas: Admiral, Tecnomar, Perini Navi, Picchiotti, NCA Refit e a marcenaria Celi 1920. O grupo pediu concordato preventivo em 1º de julho depois de € 170,9 milhões de prejuízo líquido em 2025 sobre € 295 milhões de receita (–27%); as ações não negociam desde 3 de novembro, os créditos privilegiados recebem integralmente, os quirografários cerca de 10% e os subordinados nada. A locação anterior à venda correria desde 1º de dezembro a € 10.000 mensais por cinco meses, prorrogáveis por três, com cerca de 500 empregados diretos e aproximadamente 2.000 postos em jogo.",
+    "contentParagraphs": [
+      "Existe um número que define um leilão e não é o do vencedor: é o do lance que ninguém deu depois. Em 16 de novembro, num procedimento conduzido sob controle do tribunal de Florença, a SRI Global arrematou todo o negócio operacional da The Italian Sea Group por € 220 milhões (US$ 242,3 milhões), e o leilão eletrônico se encerrou sem que o valor subisse um euro. A Azimut-Benetti, única outra proponente admitida, mantinha € 210 milhões em pé e abriu mão do direito de apresentar lances superiores. A ausência de disputa no fechamento não significa ausência de disputa: ela ocorreu antes, por documentos, e deixou duas propostas de fora — a de € 221 milhões do grupo Palumbo e a de € 250 milhões de uma holding de Hong Kong. Um ativo deste porte não foi barato porque ninguém quis; foi barato porque quem quis chegou depois do prazo.",
+      "O que o tribunal examinou não foi o montante, foi o papel. A oferta de € 221 milhões da Palumbo foi protocolada em 13 de novembro, fora dos prazos do procedimento e sem incluir o estaleiro turco, e ficou de fora. A T.I.S.G. Asia Investment Holding Limited — constituída em Hong Kong, com 50% da Lit Yachting Limited e 50% do próprio chief executive, Traugott Kaminski — declarou em 15 de novembro ter depositado € 250 milhões (US$ 278,6 milhões) na corte e pedido habilitação no processo. O Powerboat News não encontrou decisão judicial sobre esse pedido e, contatada, a empresa respondeu em 17 de novembro apenas que sua oferta havia sido excluída, em declaração que não traz prova de fundos. Aqui vale a régua que separa um patrimônio de uma promessa: preço sem demonstração de caixa não é lance, é comunicado. A regularidade documental custou, nesta sala, trinta milhões de euros a mais do que o numerário anunciado.",
+      "O comprador é mais enxuto que o objeto. Giulio Gallazzi e Bernardo Vacchi compareceram à sessão pela SRI Global: Gallazzi detém 52% da sociedade e a Finvacchi, veículo de investimento de Vacchi, os 48% restantes. Dois nomes recebem quatro sites produtivos — Marina di Carrara, La Spezia, Viareggio e Terni — e seis marcas: Admiral, Tecnomar, Perini Navi, Picchiotti, a NCA Refit e a marcenaria Celi 1920, instalada na Úmbria. Do outro lado estavam o presidente do conselho da The Italian Sea Group, Saverio Schiavone, e o chief executive Giovanni Costantino, com seus assessores. Não há fundo soberano, consórcio bancário ou lista de herdeiros nesta transação: há quatro pessoas nomeadas pela reportagem e um cartório de tribunal. É a forma mais silenciosa de mudança de controle disponível a um grupo industrial — e exatamente a que o capital dinástico prefere quando o preço cai abaixo do que o ativo fatura.",
+      "O preço só faz sentido contra a receita. A The Italian Sea Group abriu procedimento de composição negociada em 16 de março de 2026 e pediu o concordato preventivo em 1º de julho, depois de registrar € 170,9 milhões de prejuízo líquido no exercício de 2025 sobre € 295 milhões de faturamento — queda de 27% na receita. O processo competitivo reuniu 11 propostas não vinculantes até 15 de setembro e cinco vinculantes, e em 2 de novembro o conselho escolheu a da SRI como oferta de referência do plano de reestruturação. € 220 milhões equivale, portanto, a cerca de 74,6% de um único ano de faturamento do grupo: quatro estaleiros e seis marcas trocam de dono por menos do que vendem em doze meses. As ações não negociam desde 3 de novembro. O plano de composição paga integralmente os créditos privilegiados, aproximadamente 10% aos quirografários e nada aos subordinados — a hierarquia de quem perde está escrita antes do nome de quem compra.",
+      "Resta o pedaço mais banal e mais decisivo: a data em que alguém é dono de fato. O plano aluga o negócio à SRI Global antes da venda — pelos relatórios citados antes do leilão, locação a partir de 1º de dezembro por € 10.000 mensais, por cinco meses, prorrogáveis por três. A conta é obscena na sua modéstia: € 20 por empregado direto por mês para uma força de aproximadamente 500 pessoas, num grupo cuja cadeia envolve cerca de 2.000 postos, sendo cerca de 1.500 na rede de fornecedores. A Baird Maritime acrescenta € 40 milhões destinados a reativar a operação, elevando o comprometimento a € 260 milhões, e registra que a própria escassez de caixa deixou em risco os salários de novembro e o décimo terceiro. O conselho tinha reunião marcada para 23 de novembro a fim de pedir ao tribunal a autorização da locação e de um acordo preliminar de venda, sob três condições documentais: prova dos fundos disponíveis da SRI, aprovações das autoridades competentes — incluídas as portuárias — e acordos com os sindicatos; a fonte não relata o resultado dessa reunião. A audiência de admissão do concordato está marcada para 23 de dezembro, e o Powerboat News não encontrou decisão sobre o próprio concordato. A empresa havia declarado considerar possível assinar a locação na primeira semana de dezembro — que é esta. Quatro estaleiros, seis marcas e 2.000 empregos custam hoje € 10.000 por mês: enquanto o tribunal de Florença não assinar, isso é aluguel, não patrimônio."
+    ],
+    "content_paragraphs": [
+      "Existe um número que define um leilão e não é o do vencedor: é o do lance que ninguém deu depois. Em 16 de novembro, num procedimento conduzido sob controle do tribunal de Florença, a SRI Global arrematou todo o negócio operacional da The Italian Sea Group por € 220 milhões (US$ 242,3 milhões), e o leilão eletrônico se encerrou sem que o valor subisse um euro. A Azimut-Benetti, única outra proponente admitida, mantinha € 210 milhões em pé e abriu mão do direito de apresentar lances superiores. A ausência de disputa no fechamento não significa ausência de disputa: ela ocorreu antes, por documentos, e deixou duas propostas de fora — a de € 221 milhões do grupo Palumbo e a de € 250 milhões de uma holding de Hong Kong. Um ativo deste porte não foi barato porque ninguém quis; foi barato porque quem quis chegou depois do prazo.",
+      "O que o tribunal examinou não foi o montante, foi o papel. A oferta de € 221 milhões da Palumbo foi protocolada em 13 de novembro, fora dos prazos do procedimento e sem incluir o estaleiro turco, e ficou de fora. A T.I.S.G. Asia Investment Holding Limited — constituída em Hong Kong, com 50% da Lit Yachting Limited e 50% do próprio chief executive, Traugott Kaminski — declarou em 15 de novembro ter depositado € 250 milhões (US$ 278,6 milhões) na corte e pedido habilitação no processo. O Powerboat News não encontrou decisão judicial sobre esse pedido e, contatada, a empresa respondeu em 17 de novembro apenas que sua oferta havia sido excluída, em declaração que não traz prova de fundos. Aqui vale a régua que separa um patrimônio de uma promessa: preço sem demonstração de caixa não é lance, é comunicado. A regularidade documental custou, nesta sala, trinta milhões de euros a mais do que o numerário anunciado.",
+      "O comprador é mais enxuto que o objeto. Giulio Gallazzi e Bernardo Vacchi compareceram à sessão pela SRI Global: Gallazzi detém 52% da sociedade e a Finvacchi, veículo de investimento de Vacchi, os 48% restantes. Dois nomes recebem quatro sites produtivos — Marina di Carrara, La Spezia, Viareggio e Terni — e seis marcas: Admiral, Tecnomar, Perini Navi, Picchiotti, a NCA Refit e a marcenaria Celi 1920, instalada na Úmbria. Do outro lado estavam o presidente do conselho da The Italian Sea Group, Saverio Schiavone, e o chief executive Giovanni Costantino, com seus assessores. Não há fundo soberano, consórcio bancário ou lista de herdeiros nesta transação: há quatro pessoas nomeadas pela reportagem e um cartório de tribunal. É a forma mais silenciosa de mudança de controle disponível a um grupo industrial — e exatamente a que o capital dinástico prefere quando o preço cai abaixo do que o ativo fatura.",
+      "O preço só faz sentido contra a receita. A The Italian Sea Group abriu procedimento de composição negociada em 16 de março de 2026 e pediu o concordato preventivo em 1º de julho, depois de registrar € 170,9 milhões de prejuízo líquido no exercício de 2025 sobre € 295 milhões de faturamento — queda de 27% na receita. O processo competitivo reuniu 11 propostas não vinculantes até 15 de setembro e cinco vinculantes, e em 2 de novembro o conselho escolheu a da SRI como oferta de referência do plano de reestruturação. € 220 milhões equivale, portanto, a cerca de 74,6% de um único ano de faturamento do grupo: quatro estaleiros e seis marcas trocam de dono por menos do que vendem em doze meses. As ações não negociam desde 3 de novembro. O plano de composição paga integralmente os créditos privilegiados, aproximadamente 10% aos quirografários e nada aos subordinados — a hierarquia de quem perde está escrita antes do nome de quem compra.",
+      "Resta o pedaço mais banal e mais decisivo: a data em que alguém é dono de fato. O plano aluga o negócio à SRI Global antes da venda — pelos relatórios citados antes do leilão, locação a partir de 1º de dezembro por € 10.000 mensais, por cinco meses, prorrogáveis por três. A conta é obscena na sua modéstia: € 20 por empregado direto por mês para uma força de aproximadamente 500 pessoas, num grupo cuja cadeia envolve cerca de 2.000 postos, sendo cerca de 1.500 na rede de fornecedores. A Baird Maritime acrescenta € 40 milhões destinados a reativar a operação, elevando o comprometimento a € 260 milhões, e registra que a própria escassez de caixa deixou em risco os salários de novembro e o décimo terceiro. O conselho tinha reunião marcada para 23 de novembro a fim de pedir ao tribunal a autorização da locação e de um acordo preliminar de venda, sob três condições documentais: prova dos fundos disponíveis da SRI, aprovações das autoridades competentes — incluídas as portuárias — e acordos com os sindicatos; a fonte não relata o resultado dessa reunião. A audiência de admissão do concordato está marcada para 23 de dezembro, e o Powerboat News não encontrou decisão sobre o próprio concordato. A empresa havia declarado considerar possível assinar a locação na primeira semana de dezembro — que é esta. Quatro estaleiros, seis marcas e 2.000 empregos custam hoje € 10.000 por mês: enquanto o tribunal de Florença não assinar, isso é aluguel, não patrimônio."
+    ],
+    "specs": {
+      "Objeto / Perímetro": "Todo o negócio operacional da The Italian Sea Group, com os sites de Marina di Carrara, La Spezia, Viareggio e Terni",
+      "Marcas / Ativos": "Admiral, Tecnomar, Perini Navi, Picchiotti, NCA Refit e a marcenaria Celi 1920, na Úmbria",
+      "Preço / Martelo": "€ 220 milhões (US$ 242,3 milhões) no leilão do tribunal de Florença em 16 de novembro de 2026, encerrado sem lance superior",
+      "Compromisso / Caixa": "€ 40 milhões adicionais para reativar a operação — € 260 milhões de comprometimento declarado",
+      "Ofertas / Excluídas": "Palumbo € 221 milhões (fora do prazo, sem o estaleiro turco) e T.I.S.G. Asia € 250 milhões (sem habilitação nem prova de fundos); Azimut-Benetti manteve € 210 milhões",
+      "Credores / Classes": "Privilegiados integralmente, quirografários cerca de 10%, subordinados nada; admissão do concordato em 23 de dezembro"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-04T22:30:18.000Z",
+    "published_at": "2026-12-04T22:30:18.000Z",
+    "sourceUrl": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/",
+    "source_url": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/"
+  },
+  {
     "id": "art-feadship-love-charter-4821",
     "slug": "feadship-love-262-pes-220-milhoes-piscina-fundo-vidro-charter-2100000-camper-nicholsons",
     "title": "Feadship Love: 262 Pés, US$ 220 Milhões e a Piscina de Fundo de Vidro que Vai a Charta por US$ 2,1 Milhões Semanais",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Praça / Temporada": "Caribe no inverno 2026/2027, com transladação ao Mediterrâneo no verão de 2027"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1457,63 +1512,6 @@ export const ARTICLES = [
     "sourceUrl": "https://monacolife.net/confiscated-bugatti-elephant-fetches-e87000-at-monacos-first-judicial-auction/",
     "source_url": "https://monacolife.net/confiscated-bugatti-elephant-fetches-e87000-at-monacos-first-judicial-auction/"
   },
-  {
-    "id": "art-ford-gt41-7300-km-aragon-dinamometro-7148",
-    "slug": "ford-gt41-7300-km-24-horas-30-aragon-v8-5-4-dinamometro-motor-trocado-2h30",
-    "title": "Ford GT41: 7.300 km, 24 Horas das 30 Previstas em Aragón e um V8 5,4 que Só Tinha Girado em Dinamômetro",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "28 de novembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://www.lemans.org/assets/fileuploads/6b/05/6b055bdb05692.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "MotorLand Aragón devolveu à Ford Racing mais de 7.300 quilômetros entre dois carros e 24 das 30 horas previstas, com uma falha de refrigeração que forçou a troca do V8 5,4 aspirado às 2h30 da madrugada. Antes disso, a especificação nova do motor só havia rodado em dinamômetro. Dan Sayers diz que o Hypercar está 95% definido, que a homologação vem em dezembro e que Sebring é o filtro seguinte.",
-    "contentParagraphs": [
-      "A Ford Racing levou o GT41 a MotorLand Aragón com uma meta que não é cronometragem: trinta horas seguidas de pista. O saldo medido no fim da atividade foi de mais de 7.300 quilômetros acumulados entre os dois carros empregados — um no teste de resistência, o outro em desenvolvimento de desempenho e controles — e mais de 24 das 30 horas previstas efetivamente rodadas. Uma falha no sistema de arrefecimento provocou interrupções não planejadas e forçou a troca do motor às 2h30 da madrugada. Dan Sayers, gerente do programa Hypercar, classificou a estreia em endurance como muito bem-sucedida e registrou o que a equipe considerou decisivo: nenhuma falha que preocupe o time.",
-      "Um teste de trinta horas não mede velocidade. Mede o que não aparece em fotografia. O chassi Oreca já tinha histórico em ambiente de competição, mas a orquestração entre o motor projetado pela Ford, a carroceria e uma quantidade de componentes específicos era terreno desconhecido: chicotes, fiação e roteamento precisam funcionar em harmonia por muitas horas seguidas. Nenhuma das inspeções intermediárias previstas apontou desvio, e o que os dados apontaram foi calor — o ponto fraco foi refrigeração. É assim que um programa de resistência aprende, por exceção, nunca por recorde.",
-      "A segunda lição veio do compartimento do motor. O carro recebeu uma especificação nova do V8 5,4 litros aspirado, projetado e desenvolvido internamente, com mais potência e massa reduzida, combinação que altera o desempenho global do conjunto. Antes de girar pela primeira vez em um autódromo, essa versão havia cumprido trinta horas em dinamômetro de powertrain. Sayers admite que foi um risco e explica de onde veio a disposição de correr esse risco: projeto contínuo ao longo de dezoito meses a dois anos e um cronograma condensado, que não permite aguardar validação perfeita para então acelerar. Manter aspiração natural num grid de motores sobrealimentados é decisão de engenharia assumida publicamente pela fábrica.",
-      "O conhecimento vindo da Fórmula 1 não foi transplantado pronto. A colaboração com a Red Bull serviu para observar a interação entre as partes do conjunto elétrico — software, gestão de híbrido, processos de manufatura e método de desenvolvimento — e aplicar esse aprendizado ao programa de endurance, sem transferência direta de tecnologia. Em paralelo, nos Estados Unidos, um carro específico avança em túnel de vento para a homologação aerodinâmica, enquanto os carros de pista recebem os ajustes que o laboratório aprova. Sayers afirma que o protótipo está 95% definido e a homologação está marcada para dezembro. É esse diálogo entre banco de ensaio e asfalto que congela a definição técnica de um Hypercar.",
-      "A agenda depois de Aragón foi anunciada com critério estrutural, não por conveniência de calendário. A Ford Racing vai a Sebring na metade de dezembro, circuito escolhido exatamente pelo concreto ondulado que expõe fraqueza mecânica e estrutural em suspensão, chassi e fixações; o objetivo declarado da sessão não é tempo, é revelação. Um segundo teste de 30 horas está programado para janeiro. A apresentação pública do carro estava marcada para a quinta-feira, 26 de novembro de 2026 — o programa congelou a definição em 95% depois de uma troca de motor de madrugada, não antes de ela acontecer.",
-      "O julgamento acontece em junho. A 95ª edição das 24 Horas de Le Mans vai de 9 a 13 de junho de 2027, quinta etapa do Mundial de Endurance, e o grid reúne Aston Martin, BMW, Cadillac, Ferrari, Genesis, McLaren e Toyota. De um lado, sete fabricantes com anos de Hypercar acumulados; do outro, um carro 95% definido, um V8 aspirado mais leve e mais potente que só pisou em pista depois de esgotar trinta horas de dinamômetro. A contagem de 24 horas não aceita narração: aceita refrigeração estável, chicote íntegro e um motor que atravessa a madrugada sem pedir substituição às 2h30."
-    ],
-    "content_paragraphs": [
-      "A Ford Racing levou o GT41 a MotorLand Aragón com uma meta que não é cronometragem: trinta horas seguidas de pista. O saldo medido no fim da atividade foi de mais de 7.300 quilômetros acumulados entre os dois carros empregados — um no teste de resistência, o outro em desenvolvimento de desempenho e controles — e mais de 24 das 30 horas previstas efetivamente rodadas. Uma falha no sistema de arrefecimento provocou interrupções não planejadas e forçou a troca do motor às 2h30 da madrugada. Dan Sayers, gerente do programa Hypercar, classificou a estreia em endurance como muito bem-sucedida e registrou o que a equipe considerou decisivo: nenhuma falha que preocupe o time.",
-      "Um teste de trinta horas não mede velocidade. Mede o que não aparece em fotografia. O chassi Oreca já tinha histórico em ambiente de competição, mas a orquestração entre o motor projetado pela Ford, a carroceria e uma quantidade de componentes específicos era terreno desconhecido: chicotes, fiação e roteamento precisam funcionar em harmonia por muitas horas seguidas. Nenhuma das inspeções intermediárias previstas apontou desvio, e o que os dados apontaram foi calor — o ponto fraco foi refrigeração. É assim que um programa de resistência aprende, por exceção, nunca por recorde.",
-      "A segunda lição veio do compartimento do motor. O carro recebeu uma especificação nova do V8 5,4 litros aspirado, projetado e desenvolvido internamente, com mais potência e massa reduzida, combinação que altera o desempenho global do conjunto. Antes de girar pela primeira vez em um autódromo, essa versão havia cumprido trinta horas em dinamômetro de powertrain. Sayers admite que foi um risco e explica de onde veio a disposição de correr esse risco: projeto contínuo ao longo de dezoito meses a dois anos e um cronograma condensado, que não permite aguardar validação perfeita para então acelerar. Manter aspiração natural num grid de motores sobrealimentados é decisão de engenharia assumida publicamente pela fábrica.",
-      "O conhecimento vindo da Fórmula 1 não foi transplantado pronto. A colaboração com a Red Bull serviu para observar a interação entre as partes do conjunto elétrico — software, gestão de híbrido, processos de manufatura e método de desenvolvimento — e aplicar esse aprendizado ao programa de endurance, sem transferência direta de tecnologia. Em paralelo, nos Estados Unidos, um carro específico avança em túnel de vento para a homologação aerodinâmica, enquanto os carros de pista recebem os ajustes que o laboratório aprova. Sayers afirma que o protótipo está 95% definido e a homologação está marcada para dezembro. É esse diálogo entre banco de ensaio e asfalto que congela a definição técnica de um Hypercar.",
-      "A agenda depois de Aragón foi anunciada com critério estrutural, não por conveniência de calendário. A Ford Racing vai a Sebring na metade de dezembro, circuito escolhido exatamente pelo concreto ondulado que expõe fraqueza mecânica e estrutural em suspensão, chassi e fixações; o objetivo declarado da sessão não é tempo, é revelação. Um segundo teste de 30 horas está programado para janeiro. A apresentação pública do carro estava marcada para a quinta-feira, 26 de novembro de 2026 — o programa congelou a definição em 95% depois de uma troca de motor de madrugada, não antes de ela acontecer.",
-      "O julgamento acontece em junho. A 95ª edição das 24 Horas de Le Mans vai de 9 a 13 de junho de 2027, quinta etapa do Mundial de Endurance, e o grid reúne Aston Martin, BMW, Cadillac, Ferrari, Genesis, McLaren e Toyota. De um lado, sete fabricantes com anos de Hypercar acumulados; do outro, um carro 95% definido, um V8 aspirado mais leve e mais potente que só pisou em pista depois de esgotar trinta horas de dinamômetro. A contagem de 24 horas não aceita narração: aceita refrigeração estável, chicote íntegro e um motor que atravessa a madrugada sem pedir substituição às 2h30."
-    ],
-    "specs": {
-      "Motor / Especificação": "V8 5,4 litros aspirado, nova especificação, projetado e desenvolvido internamente pela Ford Racing, com potência maior e massa reduzida",
-      "Endurance / Aragón": "Mais de 7.300 km acumulados entre os dois carros e 24 das 30 horas previstas; troca de motor às 2h30 por falha no sistema de arrefecimento",
-      "Validação / Dinamômetro": "30 horas em banco de powertrain antes da primeira volta em autódromo, admitidas por Dan Sayers como risco de cronograma",
-      "Próximos / Filtros": "Sebring na metade de dezembro, pelo concreto ondulado, e um segundo teste de 30 horas programado para janeiro",
-      "Homologação / Estado": "Carro 95% definido, com homologação prevista para dezembro e um segundo carro em túnel de vento nos Estados Unidos",
-      "Estreia / 2027": "95ª edição das 24 Horas de Le Mans entre 9 e 13 de junho de 2027, quinta etapa do FIA World Endurance Championship"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 86,
-    "ranking_score": 86,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-11-28T11:34:00.000Z",
-    "published_at": "2026-11-28T11:34:00.000Z",
-    "sourceUrl": "https://www.24h-lemans.com/en/news/what-did-ford-learn-from-the-30-hour-hypercar-test-at-motorland-aragon-61202",
-    "source_url": "https://www.24h-lemans.com/en/news/what-did-ford-learn-from-the-30-hour-hypercar-test-at-motorland-aragon-61202"
-},
 ];
 
 export const FILMSTRIP_ITEMS = [
