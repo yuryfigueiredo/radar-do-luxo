@@ -1960,5 +1960,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-03T22:38:57.000Z"
+  },
+  {
+    "id": "art-goldin-85-lotes-5271",
+    "slug": "goldin-estreia-alta-relojoaria-rolex-pepsi-1982-85-lotes-laudo-terceiro",
+    "title": "Goldin Estreia na Alta Relojoaria com um Rolex “Pepsi” de circa 1982: os 85 Lotes de Nova Jersey que Chegam com Laudo de Terceiro",
+    "image": "https://robbreport.com/wp-content/uploads/2026/12/goldin-gmt-rolex-pepsi.jpg",
+    "sourceUrl": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
+    "categorySlug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "publishedAt": "2026-12-04T01:24:28.000Z"
   }
 ];

@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-goldin-85-lotes-5271",
+    "slug": "goldin-estreia-alta-relojoaria-rolex-pepsi-1982-85-lotes-laudo-terceiro",
+    "title": "Goldin Estreia na Alta Relojoaria com um Rolex “Pepsi” de circa 1982: os 85 Lotes de Nova Jersey que Chegam com Laudo de Terceiro",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "3 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://robbreport.com/wp-content/uploads/2026/12/goldin-gmt-rolex-pepsi.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Goldin, leiloeiro de colecionáveis de Nova Jersey conhecido por cartas de beisbol, memorabilia esportiva e itens de cultura pop, abriu sua primeira venda dedicada só a relógios: 85 lotes com lances encerrando em 9 de dezembro, reportou Victoria Gomelsky ao Robb Report. A peça que dá nome à manchete é um Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, ao lado de um Jacob & Co. Casino Tourbillon de 2023 em ouro rosa de 18 quilates com roleta funcional, um IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021, um Omega Seamaster “Commander’s Watch” de James Bond, um Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022 e um Hublot King Power “Diego Maradona” de 2012 com caixa original, camisa assinada da Argentina e certificado da casa. O que a casa transporta para o relógio é a grade: cada item é autenticado e classificado pela Timepiece Grading Specialists, serviço independente fundado por Fred Savage, com o relatório publicado abaixo da descrição.",
+    "contentParagraphs": [
+      "Há um objeto em circulação neste início de dezembro em que uma roda de roleta gira de verdade: um Jacob & Co. Casino Tourbillon de 2023 fundido em ouro rosa de 18 quilates, com a mesa de jogo miniaturizada funcionando sob o turbilhão. É por ele — e não por uma três-agulhas sóbria — que a Goldin resolveu empurrar a porta da alta relojoaria. O leiloeiro de Nova Jersey, casa feita de cartas de beisebol, memorabilia esportiva e itens de cultura pop, abriu sua primeira venda dedicada exclusivamente a relógios: 85 lotes, catálogo aberto online, lances até 9 de dezembro. Escolher uma roleta de cassino como entrada diz algo sobre a estratégia. A casa não pretende disputar com as antiquárias de Genebra o território da sobriedade demonstrada. Pretende levar para dentro da mecânica a linguagem documental que já usa em papel timbrado e cartão selado.",
+      "A peça que batizou a manchete é mais antiga que o apetite do mercado por ela: um Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, com o aro de vinte e quatro horas dividido em azul e vermelho e o ponteiro extra que lê um segundo fuso enquanto o principal cumpre seu horário. O Robb Report o lista ao lado de um IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021, de um Omega Seamaster “Commander’s Watch” ligado a James Bond, de um Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022 e de um Hublot King Power “Diego Maradona” de 2012 — este com o detalhe mais revelador do lote — a caixa original, uma camisa da seleção argentina assinada e o certificado de autenticidade da própria Hublot. Repare no que a casa escolheu juntar numa só arrematação. A assinatura e o papel entram como partes do objeto; o movimento, sozinho, não fecha a história.",
+      "O que a Goldin transporta para os relógios é a grade — e ela tem endereço. A casa firmou parceria com a Timepiece Grading Specialists (TGS), serviço independente de verificação e classificação de condição fundado por Fred Savage, e cada anúncio do catálogo traz os detalhes do relatório abaixo da descrição. Não é selo decorativo: é a decisão de que um terceiro sem interesse no martelo abra a caixa, leia o calibre e escreva o que encontrou, inclusive o que desagrada. Dave Amerman, responsável pela receita da Goldin, descreve a política como fundadora. Desde o primeiro leilão de Ken Goldin, em 2012, o lema interno é que toda peça vendida chegue ao comprador com certificado de terceira parte neutra. “Não queremos que ninguém compre algo e volte dizendo que não é real”, diz Amerman. “Você não exige respeito e confiança; tem de merecê-los.”",
+      "A origem da aposta é quase doméstica. Quando a Netflix estreou em 2023 a primeira das três temporadas de King of Collectibles, documentário sobre o negócio da casa, o telefone mudou de público. “Depois que o programa foi ao ar, praticamente qualquer pessoa com qualquer coisa colecionável nos procurou”, conta Amerman. “Não vendemos belas-artes, mas ao mesmo tempo estou numa reunião com um cara que tem uma pintura de 80 milhões de dólares. Tivemos todas essas oportunidades de acrescentar outros colecionáveis, mas precisávamos criar um lugar e um ambiente para vendê-los.” A relojoaria entrou por esse vão: não porque a casa descobriu subitamente as complicações suíças, mas porque precisou de um ambiente para o que lhe ofereciam. Savage diz que a aproximação é antiga — ligou a frio, anos atrás, para propor que a Goldin montasse um departamento de relógios com a mesma transparência e a mesma certificação independente que já aplicava a moedas, quadrinhos e cartas. “Empresas assim entendem o valor de um colecionável graduado.”",
+      "Resta o contraste que Savage aponta com um episódio próprio, mais útil que qualquer comunicado de imprensa. Há cerca de quatro anos, interessado em alguns lotes de uma venda importante, pediu quatro ou cinco relatórios de condição — e ouviu, ao entrar no preview em Los Angeles, um comentário sobre “o cara que queria saber tudo sobre tudo”. “Pensei: tem de haver um jeito melhor”, recorda. “Não se deveria ser julgado por querer saber sobre aquilo em que se vai gastar dinheiro.” Aí mora o que esta entrada vale para o ofício: um turbilhão de 2023 e um GMT-Master de 1982 dividem o mesmo catálogo porque nenhum dos dois depende de tela, firmware ou assinatura de serviço para continuar existindo. Dependem de um laudo, de uma proveniência e de um martelo. A mão que chanfrou a ponte já não está na sala — é por isso que o papel que descreve essa mão virou a mercadoria mais nova do leilão."
+    ],
+    "content_paragraphs": [
+      "Há um objeto em circulação neste início de dezembro em que uma roda de roleta gira de verdade: um Jacob & Co. Casino Tourbillon de 2023 fundido em ouro rosa de 18 quilates, com a mesa de jogo miniaturizada funcionando sob o turbilhão. É por ele — e não por uma três-agulhas sóbria — que a Goldin resolveu empurrar a porta da alta relojoaria. O leiloeiro de Nova Jersey, casa feita de cartas de beisebol, memorabilia esportiva e itens de cultura pop, abriu sua primeira venda dedicada exclusivamente a relógios: 85 lotes, catálogo aberto online, lances até 9 de dezembro. Escolher uma roleta de cassino como entrada diz algo sobre a estratégia. A casa não pretende disputar com as antiquárias de Genebra o território da sobriedade demonstrada. Pretende levar para dentro da mecânica a linguagem documental que já usa em papel timbrado e cartão selado.",
+      "A peça que batizou a manchete é mais antiga que o apetite do mercado por ela: um Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, com o aro de vinte e quatro horas dividido em azul e vermelho e o ponteiro extra que lê um segundo fuso enquanto o principal cumpre seu horário. O Robb Report o lista ao lado de um IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021, de um Omega Seamaster “Commander’s Watch” ligado a James Bond, de um Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022 e de um Hublot King Power “Diego Maradona” de 2012 — este com o detalhe mais revelador do lote — a caixa original, uma camisa da seleção argentina assinada e o certificado de autenticidade da própria Hublot. Repare no que a casa escolheu juntar numa só arrematação. A assinatura e o papel entram como partes do objeto; o movimento, sozinho, não fecha a história.",
+      "O que a Goldin transporta para os relógios é a grade — e ela tem endereço. A casa firmou parceria com a Timepiece Grading Specialists (TGS), serviço independente de verificação e classificação de condição fundado por Fred Savage, e cada anúncio do catálogo traz os detalhes do relatório abaixo da descrição. Não é selo decorativo: é a decisão de que um terceiro sem interesse no martelo abra a caixa, leia o calibre e escreva o que encontrou, inclusive o que desagrada. Dave Amerman, responsável pela receita da Goldin, descreve a política como fundadora. Desde o primeiro leilão de Ken Goldin, em 2012, o lema interno é que toda peça vendida chegue ao comprador com certificado de terceira parte neutra. “Não queremos que ninguém compre algo e volte dizendo que não é real”, diz Amerman. “Você não exige respeito e confiança; tem de merecê-los.”",
+      "A origem da aposta é quase doméstica. Quando a Netflix estreou em 2023 a primeira das três temporadas de King of Collectibles, documentário sobre o negócio da casa, o telefone mudou de público. “Depois que o programa foi ao ar, praticamente qualquer pessoa com qualquer coisa colecionável nos procurou”, conta Amerman. “Não vendemos belas-artes, mas ao mesmo tempo estou numa reunião com um cara que tem uma pintura de 80 milhões de dólares. Tivemos todas essas oportunidades de acrescentar outros colecionáveis, mas precisávamos criar um lugar e um ambiente para vendê-los.” A relojoaria entrou por esse vão: não porque a casa descobriu subitamente as complicações suíças, mas porque precisou de um ambiente para o que lhe ofereciam. Savage diz que a aproximação é antiga — ligou a frio, anos atrás, para propor que a Goldin montasse um departamento de relógios com a mesma transparência e a mesma certificação independente que já aplicava a moedas, quadrinhos e cartas. “Empresas assim entendem o valor de um colecionável graduado.”",
+      "Resta o contraste que Savage aponta com um episódio próprio, mais útil que qualquer comunicado de imprensa. Há cerca de quatro anos, interessado em alguns lotes de uma venda importante, pediu quatro ou cinco relatórios de condição — e ouviu, ao entrar no preview em Los Angeles, um comentário sobre “o cara que queria saber tudo sobre tudo”. “Pensei: tem de haver um jeito melhor”, recorda. “Não se deveria ser julgado por querer saber sobre aquilo em que se vai gastar dinheiro.” Aí mora o que esta entrada vale para o ofício: um turbilhão de 2023 e um GMT-Master de 1982 dividem o mesmo catálogo porque nenhum dos dois depende de tela, firmware ou assinatura de serviço para continuar existindo. Dependem de um laudo, de uma proveniência e de um martelo. A mão que chanfrou a ponte já não está na sala — é por isso que o papel que descreve essa mão virou a mercadoria mais nova do leilão."
+    ],
+    "specs": {
+      "Casa / Leilão": "Goldin, leiloeiro de colecionáveis sediado em Nova Jersey — primeira venda dedicada exclusivamente a relógios, 85 lotes",
+      "Peça-âncora / Objeto": "Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, com aro de 24 horas em azul e vermelho e ponteiro de segundo fuso",
+      "Outros Lotes / Loteamento": "Jacob & Co. Casino Tourbillon de 2023 em ouro rosa 18k com roleta funcional; IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021; Omega Seamaster “Commander’s Watch” de James Bond; Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022; Hublot King Power “Diego Maradona” de 2012 com caixa original, camisa assinada da Argentina e certificado da Hublot",
+      "Certificação / Laudo": "Timepiece Grading Specialists (TGS), serviço independente de verificação e classificação de condição fundado por Fred Savage; os detalhes do relatório aparecem abaixo da descrição de cada item",
+      "Procedência / Política": "lema da casa desde o primeiro leilão de Ken Goldin, em 2012 — toda peça vendida acompanha certificado de terceira parte neutra, declarado por Dave Amerman, head de receita",
+      "Janela / Encerramento": "lances abertos online até 9 de dezembro, com King of Collectibles (Netflix) como origem do fluxo de consignações desde 2023"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 88,
+    "ranking_score": 88,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-04T01:24:28.000Z",
+    "published_at": "2026-12-04T01:24:28.000Z",
+    "sourceUrl": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
+    "source_url": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/"
+  },
+  {
     "id": "art-bugatti-bad-man-copper-6182",
     "slug": "bugatti-bad-man-copper-w16-1500-ps-empresa-dubai-funcionaria-tates",
     "title": "Bugatti de US$ 5 Milhões em Bad Man Copper: o W16 de 1.500 PS e a Empresa de Dubai de Uma Funcionária dos Tates",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Registro / Sociedades": "Dynamic Enterprises FZCO (zona franca de Dubai Silicon Oasis, acionista declarada Ana Maria Tudor) responde pelo Bugatti e por um McLaren 765LT Spider cinza; Essential Consulting FZCO (de Marcell Mullings, já dissolvida) pelo restante da frota, exceto a Ferrari 812 Competizione, vendida"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1461,62 +1516,6 @@ export const ARTICLES = [
       "sourceUrl": "https://luxurylaunches.com/auctions/bugatti-bolide-under-the-hammer-in-louvre-11272026.php",
       "source_url": "https://luxurylaunches.com/auctions/bugatti-bolide-under-the-hammer-in-louvre-11272026.php"
   },
-  {
-      "id": "art-bold-853-metros-silveryachts-jersey-4193",
-      "slug": "bold-853-comprimento-1551-gt-eur-89-000-000-pedido-guido-krass-jersey",
-      "title": "Bold: 85,3 de Comprimento, 1.551 GT e € 89.000.000 de Pedido — o Iate de Quem Fundou o Próprio Estaleiro",
-      "category": "Destinos & Iates",
-      "categorySlug": "destinos",
-      "category_slug": "destinos",
-      "authorSlug": "gabriel-fontes",
-      "author_slug": "gabriel-fontes",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "26 de novembro de 2026",
-      "readTime": "5 min de leitura",
-      "read_time": "5 min de leitura",
-      "image": "https://jerseyeveningpost.com/wp-content/uploads/2026/11/yacht.jpeg",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "O Bold — 85,3 metros, 1.551 de arqueação bruta, 12 convidados — foi visto no Elizabeth Harbour, em Jersey, em 25 de novembro e soltou amarras pouco antes das 17h rumo a Gibraltar. Pertence a Guido Krass, empresário suíço fundador do Pari Group e cofundador da SilverYachts, o estaleiro que o construiu em 2019, com desenho exterior de Espen Øino. Está anunciado por € 89.000.000 — preço de pedido, não de escritura — e figura em 168º no ranking mundial de maiores superiates.",
-      "contentParagraphs": [
-        "O casco tem nome curto e três números que o definem antes de qualquer adjetivo: 85,3 metros de comprimento, 1.551 de arqueação bruta, 12 convidados por viagem. O Bold apareceu no Elizabeth Harbour, em Saint Helier, em 25 de novembro e deixou Jersey pouco antes das 17h, com Gibraltar como destino anunciado pela fonte. Junto com a foto vem um quarto número — € 89.000.000 de preço de venda pedido, que a própria matéria converte em cerca de £ 75.374.550. Não é valor de escritura fechada: é o número que se escreve numa ficha de corretagem, e a distância entre as duas coisas é o único dado que ninguém no cais publicou.",
-        "O que separa o Bold de um 85 metros de catálogo é a linha de comando da encomenda. Guido Krass, empresário suíço fundador do Pari Group, é também cofundador da SilverYachts — o estaleiro que construiu a embarcação, entregue para ele em 2019. Quando quem assina a ordem é sócio da mesa de desenho, a especificação deixa de ser escolha de comprador externo: o casco carrega a tolerância de alguém que tinha acesso ao próprio plantel de engenheiros e ao calendário de obra. O desenho exterior é de Espen Øino, autor de todos os superiates e catamarãs da SilverYachts.",
-        "A matemática do volume diz mais que a lista de conforto. Arqueação bruta mede volume fechado sob convés, e volume fechado é o que se paga em deslocamento, em potência instalada e em horas de arrasto contra a vaga. Distribuídos 1.551 GT ao longo de 85,3 metros, o resultado é cerca de 18,2 toneladas de arqueação por metro de casco — proporção contida para um barco desse porte, onde um projeto mais voltado ao croiseiro empilha salão acima da linha d'água. A fonte não publica potência, calado nem velocidade de cruzeiro; enquanto esses três números não aparecerem, o resto é leitura de costado.",
-        "O Bold figura em 168º lugar no ranking mundial dos maiores superiates, referência que a fonte atribui ao Super Yacht Times, e está hoje no mercado de usados — sete anos de água desde a entrega em 2019. É nessa janela de idade que um casco dessa escala tende a ser mais negociável: já absorveu a curva mais íngreme da depreciação de obra nova e ainda não entrou na faixa em que reengenharia e docagem pesada passam a fazer parte do custo real de aquisição. Um pedido de € 89.000.000 ali dentro não é avaliação do ativo; é posição de partida numa negociação.",
-        "O que sobra mensurável, separado do preço pedido: 85,3 metros, 1.551 GT, 12 convidados, 2019 de entrega, um dono suíço cofundador do estaleiro que o construiu, Espen Øino no desenho exterior, 168º posto na tabela de tamanho e uma saída do Elizabeth Harbour pouco antes das 17h de 25 de novembro rumo a Gibraltar. O que a fonte não diz é quanto o casco desloca, com que máquina e a que velocidade — e é exatamente ali que um iate deixa de ser fotografia de porto e volta a ser engenharia naval."
-      ],
-      "content_paragraphs": [
-        "O casco tem nome curto e três números que o definem antes de qualquer adjetivo: 85,3 metros de comprimento, 1.551 de arqueação bruta, 12 convidados por viagem. O Bold apareceu no Elizabeth Harbour, em Saint Helier, em 25 de novembro e deixou Jersey pouco antes das 17h, com Gibraltar como destino anunciado pela fonte. Junto com a foto vem um quarto número — € 89.000.000 de preço de venda pedido, que a própria matéria converte em cerca de £ 75.374.550. Não é valor de escritura fechada: é o número que se escreve numa ficha de corretagem, e a distância entre as duas coisas é o único dado que ninguém no cais publicou.",
-        "O que separa o Bold de um 85 metros de catálogo é a linha de comando da encomenda. Guido Krass, empresário suíço fundador do Pari Group, é também cofundador da SilverYachts — o estaleiro que construiu a embarcação, entregue para ele em 2019. Quando quem assina a ordem é sócio da mesa de desenho, a especificação deixa de ser escolha de comprador externo: o casco carrega a tolerância de alguém que tinha acesso ao próprio plantel de engenheiros e ao calendário de obra. O desenho exterior é de Espen Øino, autor de todos os superiates e catamarãs da SilverYachts.",
-        "A matemática do volume diz mais que a lista de conforto. Arqueação bruta mede volume fechado sob convés, e volume fechado é o que se paga em deslocamento, em potência instalada e em horas de arrasto contra a vaga. Distribuídos 1.551 GT ao longo de 85,3 metros, o resultado é cerca de 18,2 toneladas de arqueação por metro de casco — proporção contida para um barco desse porte, onde um projeto mais voltado ao croiseiro empilha salão acima da linha d'água. A fonte não publica potência, calado nem velocidade de cruzeiro; enquanto esses três números não aparecerem, o resto é leitura de costado.",
-        "O Bold figura em 168º lugar no ranking mundial dos maiores superiates, referência que a fonte atribui ao Super Yacht Times, e está hoje no mercado de usados — sete anos de água desde a entrega em 2019. É nessa janela de idade que um casco dessa escala tende a ser mais negociável: já absorveu a curva mais íngreme da depreciação de obra nova e ainda não entrou na faixa em que reengenharia e docagem pesada passam a fazer parte do custo real de aquisição. Um pedido de € 89.000.000 ali dentro não é avaliação do ativo; é posição de partida numa negociação.",
-        "O que sobra mensurável, separado do preço pedido: 85,3 metros, 1.551 GT, 12 convidados, 2019 de entrega, um dono suíço cofundador do estaleiro que o construiu, Espen Øino no desenho exterior, 168º posto na tabela de tamanho e uma saída do Elizabeth Harbour pouco antes das 17h de 25 de novembro rumo a Gibraltar. O que a fonte não diz é quanto o casco desloca, com que máquina e a que velocidade — e é exatamente ali que um iate deixa de ser fotografia de porto e volta a ser engenharia naval."
-      ],
-      "specs": {
-        "Casco / Comprimento": "85,3 metros, entregue em 2019",
-        "Arqueação / Volume": "1.551 GT — cerca de 18,2 toneladas de arqueação bruta por metro de comprimento",
-        "Acomodações": "12 convidados a bordo",
-        "Projeto / Estaleiro": "Exterior de Espen Øino; construído pela SilverYachts, da qual o proprietário é cofundador",
-        "Rota": "Elizabeth Harbour, Saint Helier (Jersey), em 25 de novembro; saída pouco antes das 17h rumo a Gibraltar",
-        "Preço anunciado": "€ 89.000.000 de pedido (≈ £ 75.374.550, conversão da fonte) — 168º no ranking mundial de tamanho"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 87,
-      "ranking_score": 87,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-11-27T01:27:01.000Z",
-      "published_at": "2026-11-27T01:27:01.000Z",
-      "sourceUrl": "https://jerseyeveningpost.com/news/2026/11/26/superyacht-worth-75-million-spotted-in-elizabeth-harbour/",
-      "source_url": "https://jerseyeveningpost.com/news/2026/11/26/superyacht-worth-75-million-spotted-in-elizabeth-harbour/"
-  },
-
 ];
 
 export const FILMSTRIP_ITEMS = [
