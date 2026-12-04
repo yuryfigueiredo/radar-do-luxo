@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+      "id": "art-wide-liberty-torgem-1992-aresta-6513",
+      "slug": "wide-liberty-torgem-28-metros-casco-aco-calado-235-abertura-100-mil",
+      "title": "Wide Liberty: o Torgem de 28 Metros com Casco de Aço e Calado de 2,35 m que Abre em € 100.000",
+      "image": "https://photos.superyachtapi.com/download/198720/extra_large",
+      "sourceUrl": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction",
+      "categorySlug": "destinos",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-04T15:26:30.000Z"
+  },
+  {
       "id": "art-l-observatoire-105000-6314",
       "slug": "l-observatoire-vagao-us-105-000-por-noite-334-pes-quadrados-jr-belmond",
       "title": "L'Observatoire: O Vagão de US$ 105.000 por Noite com 9.800 Elementos Festonados e um Trem de Bolso de Dois Anos",
