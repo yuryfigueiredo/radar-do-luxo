@@ -1990,5 +1990,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "destinos",
     "authorSlug": "gabriel-fontes",
     "publishedAt": "2026-12-04T11:25:45.000Z"
+  },
+  {
+    "id": "art-feadship-love-charter-4821",
+    "slug": "feadship-love-262-pes-220-milhoes-piscina-fundo-vidro-charter-2100000-camper-nicholsons",
+    "title": "Feadship Love: 262 Pés, US$ 220 Milhões e a Piscina de Fundo de Vidro que Vai a Charta por US$ 2,1 Milhões Semanais",
+    "image": "https://luxurylaunches.com/wp-content/uploads/2026/12/love-superyacht.jpg",
+    "sourceUrl": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-04T18:25:00.000Z"
   }
 ];

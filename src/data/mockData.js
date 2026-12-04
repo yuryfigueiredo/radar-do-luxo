@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-feadship-love-charter-4821",
+    "slug": "feadship-love-262-pes-220-milhoes-piscina-fundo-vidro-charter-2100000-camper-nicholsons",
+    "title": "Feadship Love: 262 Pés, US$ 220 Milhões e a Piscina de Fundo de Vidro que Vai a Charta por US$ 2,1 Milhões Semanais",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "4 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://luxurylaunches.com/wp-content/uploads/2026/12/love-superyacht.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Luxurylaunches registra a Feadship Love — 262 pés, 2.500 GT, cinco pavimentos, US$ 220 milhões — entregue na semana passada a um armador britânico que a matéria não nomeia, depois de quatro anos de construção, e já inscrita na frota de charta da Camper & Nicholsons por cerca de US$ 2,1 milhões por semana. São 12 suítes privadas para 12 hóspedes e 25 tripulantes, um convés exclusivo do armador com duas master suítes de tamanho igual (terraço, Jacuzzi e closet em cada uma), piscina com fundo de vidro no convés principal, beach club no convés inferior, proa que se converte em quadra com rede quando o iate está fundeado, interiores de Sinot Yacht Architecture & Design e garagem com um tender Falcon sob medida de 30 pés (9 metros), três jet tenders Castoldi, motos aquáticas Sea-Doo de 2026 e quatro Seabob F9S. Praça: Caribe no inverno 2026/2027, Mediterrâneo no verão de 2027.",
+    "contentParagraphs": [
+      "A Love foi entregue na semana passada a um armador britânico cujo nome a Luxurylaunches não publica, e entrou na lista de charta antes de qualquer travessia privada: os 262 pés do casco já figuram na frota da Camper & Nicholsons com tarifa na casa de US$ 2,1 milhões por semana. Quatro anos de construção, US$ 220 milhões de valor declarado, disponibilidade no Caribe durante o inverno 2026/2027 e transladação prevista para o Mediterrâneo no verão de 2027. A sequência temporal é o dado duro desta história. Não há folga mensurável entre o termo de entrega e a publicação da tarifa, e o intervalo entre os dois eventos se conta em dias — o que coloca uma estrutura operacional recém-saída de obra trabalhando no regime comercial, sem o período de amaciamento que um armador costuma exigir do próprio barco.",
+      "O layout descrito pela fonte explica por que a tarifa se sustenta em 12 hóspedes e não em 24. São doze suítes privadas para doze hóspedes — um convidado por camarote, sem beliche nem sofá conversível — atendidos por 25 tripulantes, o que dá 2,08 pessoas de serviço para cada pessoa hospedada. A Love é um cinco-pavimentos com um convés exclusivo do armador, e nesse convés existem duas suítes master de tamanho igual, cada uma com terraço próprio, Jacuzzi e closet. Duas master suítes simétricas são decisão de projeto, não de decoração: significam que o iate não tem um único dono de convés. Em charta, isso converte a área mais valiosa do barco em duas suítes negociáveis em vez de uma suíte reservada a um nome — e é essa flexibilidade, e não o mármore, que autoriza o preço semanal.",
+      "Com 2.500 GT de arqueação, a lista de comodidades da fonte inclui piscina com fundo de vidro no convés principal, beach club no convés inferior, Jacuzzi e bar no sun deck, home cinema, salão de beleza, academia, escritório particular e um convés de proa projetado para virar quadra esportiva com rede quando o iate está fundeado. Duas dessas linhas são esforço estrutural, não adjetivo. Uma piscina no convés principal coloca toneladas de água acima da linha de flutuação, a pouca distância do centro de gravidade do barco; o fundo de vidro interrompe a continuidade da chapa do convés e obriga reforço ao redor do vão para que a estrutura continue absorvendo o momento fletor que a chapa deixou de receber sozinho. A quadra de proa trabalha na direção oposta: ocupa a área que nenhuma suíte disputa e só funciona fundeada, o que é um número de uso real, não de catálogo.",
+      "A garagem de tenders e brinquedos é a peça que define quantos dos 12 hóspedes chegam a terra numa travessia só. A fonte lista quatro embarcações: um tender limousine Falcon sob medida de 30 pés (9 metros) e três jet tenders Castoldi, além de motos aquáticas Sea-Doo modelo 2026 e quatro propulsubaquáticos Seabob F9S. O Falcon de 9 metros é o dado que pesa — tender de 7 metros não embarca 12 convidados com roupa de jantar, e o estaleiro optou por carregar um barco de transporte principal em vez de dois menores, com o consequente espaço de garagem e guindaste. Os Seabob exigem plataforma submersa para entrar e sair da água, que é precisamente o beach club de convés inferior citado pela matéria: uma amenidade sustentando a operação da outra, sem área desperdiçada entre os dois conveses.",
+      "Resta a razão entre os dois números que a fonte coloca na mesma frase: US$ 220 milhões de ativo contra US$ 2,1 milhões por semana de charta. Uma semana preenchida equivale a 0,95% do valor declarado do iate, e seriam necessárias cerca de 105 semanas de ocupação bruta para equalizar esse valor — sem descontar combustível, folha de 25 tripulantes, bandeira, seguro e a manutenção de um casco que acabou de sair de quatro anos de obra. A Luxurylaunches não afirma se a agenda de charta nasceu de necessidade de caixa ou de conveniência de calendário; o verificável é o intervalo entre a entrega e a listagem. Interiores de Sinot Yacht Architecture & Design, cinco pavimentos, 25 tripulantes já a bordo: o que está em charta não é apenas o casco, é a estrutura operacional inteira que a entrega da semana passada pôs em movimento."
+    ],
+    "content_paragraphs": [
+      "A Love foi entregue na semana passada a um armador britânico cujo nome a Luxurylaunches não publica, e entrou na lista de charta antes de qualquer travessia privada: os 262 pés do casco já figuram na frota da Camper & Nicholsons com tarifa na casa de US$ 2,1 milhões por semana. Quatro anos de construção, US$ 220 milhões de valor declarado, disponibilidade no Caribe durante o inverno 2026/2027 e transladação prevista para o Mediterrâneo no verão de 2027. A sequência temporal é o dado duro desta história. Não há folga mensurável entre o termo de entrega e a publicação da tarifa, e o intervalo entre os dois eventos se conta em dias — o que coloca uma estrutura operacional recém-saída de obra trabalhando no regime comercial, sem o período de amaciamento que um armador costuma exigir do próprio barco.",
+      "O layout descrito pela fonte explica por que a tarifa se sustenta em 12 hóspedes e não em 24. São doze suítes privadas para doze hóspedes — um convidado por camarote, sem beliche nem sofá conversível — atendidos por 25 tripulantes, o que dá 2,08 pessoas de serviço para cada pessoa hospedada. A Love é um cinco-pavimentos com um convés exclusivo do armador, e nesse convés existem duas suítes master de tamanho igual, cada uma com terraço próprio, Jacuzzi e closet. Duas master suítes simétricas são decisão de projeto, não de decoração: significam que o iate não tem um único dono de convés. Em charta, isso converte a área mais valiosa do barco em duas suítes negociáveis em vez de uma suíte reservada a um nome — e é essa flexibilidade, e não o mármore, que autoriza o preço semanal.",
+      "Com 2.500 GT de arqueação, a lista de comodidades da fonte inclui piscina com fundo de vidro no convés principal, beach club no convés inferior, Jacuzzi e bar no sun deck, home cinema, salão de beleza, academia, escritório particular e um convés de proa projetado para virar quadra esportiva com rede quando o iate está fundeado. Duas dessas linhas são esforço estrutural, não adjetivo. Uma piscina no convés principal coloca toneladas de água acima da linha de flutuação, a pouca distância do centro de gravidade do barco; o fundo de vidro interrompe a continuidade da chapa do convés e obriga reforço ao redor do vão para que a estrutura continue absorvendo o momento fletor que a chapa deixou de receber sozinho. A quadra de proa trabalha na direção oposta: ocupa a área que nenhuma suíte disputa e só funciona fundeada, o que é um número de uso real, não de catálogo.",
+      "A garagem de tenders e brinquedos é a peça que define quantos dos 12 hóspedes chegam a terra numa travessia só. A fonte lista quatro embarcações: um tender limousine Falcon sob medida de 30 pés (9 metros) e três jet tenders Castoldi, além de motos aquáticas Sea-Doo modelo 2026 e quatro propulsubaquáticos Seabob F9S. O Falcon de 9 metros é o dado que pesa — tender de 7 metros não embarca 12 convidados com roupa de jantar, e o estaleiro optou por carregar um barco de transporte principal em vez de dois menores, com o consequente espaço de garagem e guindaste. Os Seabob exigem plataforma submersa para entrar e sair da água, que é precisamente o beach club de convés inferior citado pela matéria: uma amenidade sustentando a operação da outra, sem área desperdiçada entre os dois conveses.",
+      "Resta a razão entre os dois números que a fonte coloca na mesma frase: US$ 220 milhões de ativo contra US$ 2,1 milhões por semana de charta. Uma semana preenchida equivale a 0,95% do valor declarado do iate, e seriam necessárias cerca de 105 semanas de ocupação bruta para equalizar esse valor — sem descontar combustível, folha de 25 tripulantes, bandeira, seguro e a manutenção de um casco que acabou de sair de quatro anos de obra. A Luxurylaunches não afirma se a agenda de charta nasceu de necessidade de caixa ou de conveniência de calendário; o verificável é o intervalo entre a entrega e a listagem. Interiores de Sinot Yacht Architecture & Design, cinco pavimentos, 25 tripulantes já a bordo: o que está em charta não é apenas o casco, é a estrutura operacional inteira que a entrega da semana passada pôs em movimento."
+    ],
+    "specs": {
+      "Casco / Porte": "262 pés de comprimento, 2.500 GT de arqueação, cinco pavimentos",
+      "Estaleiro / Interiores": "Feadship, quatro anos de construção; interiores por Sinot Yacht Architecture & Design",
+      "Acomodação / Operação": "12 suítes privadas para 12 hóspedes + 25 tripulantes — razão de 2,08 tripulantes por hóspede",
+      "Cotação / Ativo": "US$ 220 milhões de valor declarado pela fonte",
+      "Charta / Tarifa": "≈ US$ 2,1 milhões por semana via Camper & Nicholsons — 0,95% do valor do iate por semana ocupada",
+      "Praça / Temporada": "Caribe no inverno 2026/2027, com transladação ao Mediterrâneo no verão de 2027"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-04T18:25:00.000Z",
+    "published_at": "2026-12-04T18:25:00.000Z",
+    "sourceUrl": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php",
+    "source_url": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php"
+  },
+  {
     "id": "art-wide-liberty-torgem-1992-aresta-6513",
     "slug": "wide-liberty-torgem-28-metros-casco-aco-calado-235-abertura-100-mil",
     "title": "Wide Liberty: o Torgem de 28 Metros com Casco de Aço e Calado de 2,35 m que Abre em € 100.000",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Inspeção / Retirada": "Nea Peramos (Grécia), 11/12/2026 e 30/01/2027, 11:00–14:00 locais; retirada em 15/02/2027, 10:00–16:00"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1459,63 +1514,6 @@ export const ARTICLES = [
     "sourceUrl": "https://www.24h-lemans.com/en/news/what-did-ford-learn-from-the-30-hour-hypercar-test-at-motorland-aragon-61202",
     "source_url": "https://www.24h-lemans.com/en/news/what-did-ford-learn-from-the-30-hour-hypercar-test-at-motorland-aragon-61202"
 },
-  {
-      "id": "art-laferrari-chassi-199743-abu-dhabi-5537",
-      "slug": "laferrari-199743-963-cv-v12-6-3-aspirado-2940-km-bateria-nova-rm-sothebys-abu-dhabi",
-      "title": "LaFerrari 199743: 963 cv de V12 6.3 Aspirado, 2.940 km e Bateria Nova na RM Sotheby's de Abu Dhabi",
-      "category": "Supercarros",
-      "categorySlug": "supercarros",
-      "category_slug": "supercarros",
-      "authorSlug": "gabriel-fontes",
-      "author_slug": "gabriel-fontes",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "27 de novembro de 2026",
-      "readTime": "6 min de leitura",
-      "read_time": "6 min de leitura",
-      "image": "https://sportscardigest.com/wp-content/uploads/2026/11/2014-Ferrari-LaFerrari_1551928-scaled.jpg",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "O chassi 199743 — um dos 499 coupés LaFerrari saídos de Maranello, com V12 6.3 de aspiração natural somado a um motor elétrico de 120 kW para 963 cv combinados — encabeça o RM Sotheby's Abu Dhabi Collectors' Week 2026 com estimativa de US$ 5 milhões a US$ 5,5 milhões. Matriculado na Alemanha em 14 de novembro de 2013, marca 2.940 km, veste Rosso Corsa com teto preto e interior de Alcantara, e vai ao martelo com a bateria de alta tensão substituída em novembro de 2026 pela Ferrari Emil Frey Sportivo de Munique, acompanhada de garantia estendida de dois anos sobre ela.",
-      "contentParagraphs": [
-      "O chassi 199743 lidera o RM Sotheby's Abu Dhabi Collectors' Week 2026 com estimativa de US$ 5 milhões a US$ 5,5 milhões. É um LaFerrari 2014 com 2.940 quilômetros rodados, uma das 499 unidades coupé fechadas em Maranello. O número que o martelo vai escrever importa menos do que a pergunta mecânica que o lote carrega: quanto vale, em 2026, um hipercarro híbrido cuja bateria de alta tensão já foi trocada de fábrica. A resposta está no que o carro é antes de qualquer lance.",
-      "A LaFerrari foi projetada como sucessora da Enzo e marcou a virada de Maranello para a performance eletrificada: V12 6.3 litros de aspiração natural acoplado a um motor elétrico de 120 kW, dando 963 cv — o Ferrari de série mais potente da sua época, posicionado ao lado do McLaren P1 e do Porsche 918 Spyder na tríade do período. O sistema HY-KERS bebeu diretamente da recuperação de energia da Fórmula 1 e injeta torque elétrico instantâneo para cobrir o intervalo entre o pedal e o enchimento do aspirado. São sete marchas em dupla embreagem na traseira, 0 a 100 km/h em 2,9 segundos e máxima declarada acima de 350 km/h. Uma tiragem de 499 coupés é consequência dessa arquitetura, não capricho de marketing.",
-      "O desenho saiu do time interno da Ferrari sob Flavio Manzoni e abandonou as proporções angulares da Enzo por um corpo escultórico cuja razão é aerodinâmica: elementos ativos integrados à carroceria e ao assoalho se ajustam continuamente para administrar carga aerodinâmica e eficiência. É aí que o argumento técnico do carro se sustenta sem anúncio — a carga não vem de um apêndice parafusado sobre a carroceria, e sim de uma geometria que muda de função conforme a velocidade. O assoalho trabalha como superfície ativa, e não como tampa de banho.",
-      "O exemplar está acabado em Rosso Corsa com teto contrastante em preto, rodas de cinco raios pretas e pinças vermelhas sobre freios carbonocerâmicos; película de proteção de pintura cobre a carroceria. A cabine foge do catálogo habitual: estofamento em Alcantara preta, costura vermelha e o Cavallino Rampante bordado. A película e o Alcantara são as duas pistas que explicam os 2.940 km — trata-se de um carro guardado, não de um carro percorrido, e essa distinção pesa na leitura do estado estrutural.",
-      "A procedência é alemã: entregue originalmente na Alemanha, com primeira matrícula em 14 de novembro de 2013, e mantido em instalações autorizadas da Ferrari, com revisão principal concluída em junho de 2026 aos 2.791 quilômetros. O fato que decide a compra, porém, é de novembro de 2026: a Ferrari Emil Frey Sportivo, de Munique, executou inspeção de 202 pontos, substituiu a bateria de alta tensão e emitiu garantia estendida de dois anos sobre ela. O carro acompanha chave reserva, manuais em alemão e livro de revisões.",
-      "Num híbrido de 2014, bateria nova com dois anos de garantia de fábrica assinados por um assistente autorizado vale mais do que qualquer quilômetro a menos na balança — é o componente que separa um hipercarro dirigível de um ativo dependente de assistência não contratada, e é também o único item do conjunto que envelhece por calendário enquanto o V12 espera na garagem. O que o lote de Abu Dhabi põe à venda é a combinação: 963 cv de arquitetura de Fórmula 1 aplicada à rua, 2.940 km registrados, papel alemão e o pacote elétrico recém-renovado. Estimatado entre US$ 5 milhões e US$ 5,5 milhões, o chassi 199743 é o raro caso em que a peça de desgaste já foi resolvida antes do lance."
-    ],
-      "content_paragraphs": [
-      "O chassi 199743 lidera o RM Sotheby's Abu Dhabi Collectors' Week 2026 com estimativa de US$ 5 milhões a US$ 5,5 milhões. É um LaFerrari 2014 com 2.940 quilômetros rodados, uma das 499 unidades coupé fechadas em Maranello. O número que o martelo vai escrever importa menos do que a pergunta mecânica que o lote carrega: quanto vale, em 2026, um hipercarro híbrido cuja bateria de alta tensão já foi trocada de fábrica. A resposta está no que o carro é antes de qualquer lance.",
-      "A LaFerrari foi projetada como sucessora da Enzo e marcou a virada de Maranello para a performance eletrificada: V12 6.3 litros de aspiração natural acoplado a um motor elétrico de 120 kW, dando 963 cv — o Ferrari de série mais potente da sua época, posicionado ao lado do McLaren P1 e do Porsche 918 Spyder na tríade do período. O sistema HY-KERS bebeu diretamente da recuperação de energia da Fórmula 1 e injeta torque elétrico instantâneo para cobrir o intervalo entre o pedal e o enchimento do aspirado. São sete marchas em dupla embreagem na traseira, 0 a 100 km/h em 2,9 segundos e máxima declarada acima de 350 km/h. Uma tiragem de 499 coupés é consequência dessa arquitetura, não capricho de marketing.",
-      "O desenho saiu do time interno da Ferrari sob Flavio Manzoni e abandonou as proporções angulares da Enzo por um corpo escultórico cuja razão é aerodinâmica: elementos ativos integrados à carroceria e ao assoalho se ajustam continuamente para administrar carga aerodinâmica e eficiência. É aí que o argumento técnico do carro se sustenta sem anúncio — a carga não vem de um apêndice parafusado sobre a carroceria, e sim de uma geometria que muda de função conforme a velocidade. O assoalho trabalha como superfície ativa, e não como tampa de banho.",
-      "O exemplar está acabado em Rosso Corsa com teto contrastante em preto, rodas de cinco raios pretas e pinças vermelhas sobre freios carbonocerâmicos; película de proteção de pintura cobre a carroceria. A cabine foge do catálogo habitual: estofamento em Alcantara preta, costura vermelha e o Cavallino Rampante bordado. A película e o Alcantara são as duas pistas que explicam os 2.940 km — trata-se de um carro guardado, não de um carro percorrido, e essa distinção pesa na leitura do estado estrutural.",
-      "A procedência é alemã: entregue originalmente na Alemanha, com primeira matrícula em 14 de novembro de 2013, e mantido em instalações autorizadas da Ferrari, com revisão principal concluída em junho de 2026 aos 2.791 quilômetros. O fato que decide a compra, porém, é de novembro de 2026: a Ferrari Emil Frey Sportivo, de Munique, executou inspeção de 202 pontos, substituiu a bateria de alta tensão e emitiu garantia estendida de dois anos sobre ela. O carro acompanha chave reserva, manuais em alemão e livro de revisões.",
-      "Num híbrido de 2014, bateria nova com dois anos de garantia de fábrica assinados por um assistente autorizado vale mais do que qualquer quilômetro a menos na balança — é o componente que separa um hipercarro dirigível de um ativo dependente de assistência não contratada, e é também o único item do conjunto que envelhece por calendário enquanto o V12 espera na garagem. O que o lote de Abu Dhabi põe à venda é a combinação: 963 cv de arquitetura de Fórmula 1 aplicada à rua, 2.940 km registrados, papel alemão e o pacote elétrico recém-renovado. Estimatado entre US$ 5 milhões e US$ 5,5 milhões, o chassi 199743 é o raro caso em que a peça de desgaste já foi resolvida antes do lance."
-    ],
-      "specs": {
-      "Propulsão / Calibre": "V12 6.3 litros de aspiração natural + motor elétrico de 120 kW — 963 cv combinados via sistema HY-KERS derivado da recuperação de energia da Fórmula 1",
-      "Transmissão / Tração": "Câmbio de dupla embreagem com 7 marchas, tração traseira",
-      "Desempenho declarado": "0–100 km/h em 2,9 s; velocidade máxima acima de 350 km/h",
-      "Chassi / Acabamento": "Chassi 199743 em Rosso Corsa com teto preto, rodas de cinco raios pretas, pinças vermelhas e freios carbonocerâmicos — uma das 499 unidades coupé",
-      "Procedência / Assistência": "Entregue na Alemanha, 1ª matrícula em 14 de novembro de 2013; inspeção de 202 pontos, bateria de alta tensão substituída e garantia de 2 anos emitidas pela Ferrari Emil Frey Sportivo (Munique) em novembro de 2026",
-      "Estimativa / Praça": "US$ 5.000.000 a US$ 5.500.000 — RM Sotheby's, Abu Dhabi Collectors' Week 2026, com 2.940 km"
-    },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 91,
-      "ranking_score": 91,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-11-28T01:20:00.000Z",
-      "published_at": "2026-11-28T01:20:00.000Z",
-      "sourceUrl": "https://sportscardigest.com/rare-2014-ferrari-laferrari-estimated-at-5-5-million/",
-      "source_url": "https://sportscardigest.com/rare-2014-ferrari-laferrari-estimated-at-5-5-million/"
-  },
 ];
 
 export const FILMSTRIP_ITEMS = [
