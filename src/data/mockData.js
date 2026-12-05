@@ -116,6 +116,60 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+      "id": "art-bugatti-la-voiture-noire-custodio-4821",
+      "slug": "bugatti-la-voiture-noire-um-so-exemplar-w16-1479-hp-troca-de-custodio-sem-preco-revelado",
+      "title": "Bugatti La Voiture Noire: Um Só Exemplar, W16 de 1.479 hp e a Troca de Custódio sem Preço Revelado",
+      "category": "Supercarros",
+      "categorySlug": "supercarros",
+      "category_slug": "supercarros",
+      "authorSlug": "gabriel-fontes",
+      "author_slug": "gabriel-fontes",
+      "type": "article",
+      "badge": "CURADORIA RADAR",
+      "date": "5 de dezembro de 2026",
+      "readTime": "6 min de leitura",
+      "read_time": "6 min de leitura",
+      "image": "https://news.dupontregistry.com/cdn/shop/articles/Bugatti_La_Voiture_Noire-17.jpg?v=1796302586",
+      "imageFocus": "center",
+      "image_focus": "center",
+      "excerpt": "A Bugatti confirmou que o La Voiture Noire, exemplar único concluído sobre a base do Chiron, tem custódio novo — e não divulgou nome, valor nem paradeiro. Sobram os números que a própria fábrica já havia posto em público: W16 de 8,0 litros com quatro turbocompressores e 1.479 hp, dois anos de montagem artesanal em Molsheim e € 16,7 milhões com impostos confirmados por Stephan Winkelmann no Salão de Genebra de 2019. A última cifra de oferta conhecida é outra: 23 milhões de francos suíços num processo confidencial, 4 milhões abaixo do anúncio público de 27 milhões feito em setembro de 2025 na SBX Cars.",
+      "contentParagraphs": [
+        "Uma fábrica que anuncia a troca de custódio e esconde nome, valor e endereço não está vendendo um automóvel: está transferindo uma cadeia documental. A Bugatti confirmou que o La Voiture Noire, exemplar único construído sobre a base do Chiron para os 110 anos da marca, passou a um novo dono. Os dados que a própria casa já havia colocado na mesa continuam de pé, e são eles que sustentam o objeto: um W16 de 8,0 litros com quatro turbocompressores entregando 1.479 hp, dois anos de montagem artesanal em Molsheim e € 16,7 milhões com impostos, valor que o então presidente Stephan Winkelmann admitiu em público no Salão de Genebra de 2019, quando o carro foi revelado ao lado do Divo e do Chiron Sport 110 Ans e virou o automóvel novo mais caro do mercado. O que se pagou ontem por ele não está em documento aberto.",
+        "A cadeia de posse é o único histórico auditável deste chassi, e ela foi publicada em pedaços. O jornal alemão Handelsblatt identificou o comprador original como Ferdinand Piëch, o presidente do Grupo Volkswagen que reativou a marca francesa; Piëch morreu em agosto de 2019, e o carro teria passado ao filho Anton Piëch em 2021. Em setembro de 2025, o La Voiture Noire apareceu na vitrine da SBX Cars com pedido de 27 milhões de francos suíços, cerca de US$ 34 milhões. Depois saiu do anúncio público e entrou em venda confidencial, com documento de oferta obtido pelo mesmo jornal pedindo 23 milhões de francos. A régua que esse par de números instala é desconfortável: o canal que promete discrição ao comprador foi o que abriu mão de 4 milhões de francos.",
+        "O argumento técnico do carro não é potência, é junta. O protótipo Aérolithe de 1935, de que descendem os Atlantics, era fechado com painéis de Elektron, uma liga de magnésio de origem aeronáutica que não respondia à soldagem convencional; as chapas se uniam por rebites externos, e a crina dorsal que resultou disso passou a ser a assinatura do Type 57SC Atlantic. No La Voiture Noire a mesma linha percorre o centro do carro, agora em carbono preto, acompanhada de silhueta alongada, ópticas trabalhadas uma a uma, grade esculpida, luz traseira contínua e seis saídas de escape. Étienne Salomé assinou o desenho sob a direção de Achim Anscheidt. É material e processo, não adjetivo: a peça continua legível porque alguém registrou como ela foi presa.",
+        "Da origem do tributo há quatro dados e um vazio. Quatro Type 57SC Atlantic foram construídos entre 1936 e 1938, e Jean Bugatti ficou com o segundo, preto — o carro nunca teve dono registrado em nome próprio, apareceu em salões em Lyon e em Nice e foi emprestado a pilotos de estrada como William Grover-Williams. Jean morreu ao volante num teste nos arredores de Molsheim em 11 de agosto de 1939, aos 30 anos. A posição oficial da marca é que o Atlantic desapareceu em 1940, durante o deslocamento de Molsheim para Bordeaux, e que o último registro documental dele é um inventário ligado a um trem que transportava bens de Ettore Bugatti. As hipóteses de venda privada e de apreensão seguida de desmonte por forças alemãs nunca foram comprovadas.",
+        "O que veio junto com a notícia não é uma folha de especificações, é uma cláusula de guarda. Nenhum dado novo de potência, peso ou velocidade acompanhou o anúncio, e o diretor comercial Hendrik Malinowski descreveu o carro como a resposta para aquilo que o Atlantic perdido de Jean poderia ter se tornado, com a Bugatti trabalhando ao lado do novo custódio para manter autenticidade e ofício. O desenho de negócio já tinha nome e mês: o F.K.P. Hommage, one-off entregue em janeiro de 2026 sob o Programme Solitaire e dedicado ao próprio Piëch. Numa praça em que produto elétrico se redefine a cada ciclo de baterias, o objeto mais disputado desta temporada segue sendo um trem de força de dezesseis cilindros de 2019 — agora com um dono que ninguém tem permissão para escrever."
+      ],
+      "content_paragraphs": [
+        "Uma fábrica que anuncia a troca de custódio e esconde nome, valor e endereço não está vendendo um automóvel: está transferindo uma cadeia documental. A Bugatti confirmou que o La Voiture Noire, exemplar único construído sobre a base do Chiron para os 110 anos da marca, passou a um novo dono. Os dados que a própria casa já havia colocado na mesa continuam de pé, e são eles que sustentam o objeto: um W16 de 8,0 litros com quatro turbocompressores entregando 1.479 hp, dois anos de montagem artesanal em Molsheim e € 16,7 milhões com impostos, valor que o então presidente Stephan Winkelmann admitiu em público no Salão de Genebra de 2019, quando o carro foi revelado ao lado do Divo e do Chiron Sport 110 Ans e virou o automóvel novo mais caro do mercado. O que se pagou ontem por ele não está em documento aberto.",
+        "A cadeia de posse é o único histórico auditável deste chassi, e ela foi publicada em pedaços. O jornal alemão Handelsblatt identificou o comprador original como Ferdinand Piëch, o presidente do Grupo Volkswagen que reativou a marca francesa; Piëch morreu em agosto de 2019, e o carro teria passado ao filho Anton Piëch em 2021. Em setembro de 2025, o La Voiture Noire apareceu na vitrine da SBX Cars com pedido de 27 milhões de francos suíços, cerca de US$ 34 milhões. Depois saiu do anúncio público e entrou em venda confidencial, com documento de oferta obtido pelo mesmo jornal pedindo 23 milhões de francos. A régua que esse par de números instala é desconfortável: o canal que promete discrição ao comprador foi o que abriu mão de 4 milhões de francos.",
+        "O argumento técnico do carro não é potência, é junta. O protótipo Aérolithe de 1935, de que descendem os Atlantics, era fechado com painéis de Elektron, uma liga de magnésio de origem aeronáutica que não respondia à soldagem convencional; as chapas se uniam por rebites externos, e a crina dorsal que resultou disso passou a ser a assinatura do Type 57SC Atlantic. No La Voiture Noire a mesma linha percorre o centro do carro, agora em carbono preto, acompanhada de silhueta alongada, ópticas trabalhadas uma a uma, grade esculpida, luz traseira contínua e seis saídas de escape. Étienne Salomé assinou o desenho sob a direção de Achim Anscheidt. É material e processo, não adjetivo: a peça continua legível porque alguém registrou como ela foi presa.",
+        "Da origem do tributo há quatro dados e um vazio. Quatro Type 57SC Atlantic foram construídos entre 1936 e 1938, e Jean Bugatti ficou com o segundo, preto — o carro nunca teve dono registrado em nome próprio, apareceu em salões em Lyon e em Nice e foi emprestado a pilotos de estrada como William Grover-Williams. Jean morreu ao volante num teste nos arredores de Molsheim em 11 de agosto de 1939, aos 30 anos. A posição oficial da marca é que o Atlantic desapareceu em 1940, durante o deslocamento de Molsheim para Bordeaux, e que o último registro documental dele é um inventário ligado a um trem que transportava bens de Ettore Bugatti. As hipóteses de venda privada e de apreensão seguida de desmonte por forças alemãs nunca foram comprovadas.",
+        "O que veio junto com a notícia não é uma folha de especificações, é uma cláusula de guarda. Nenhum dado novo de potência, peso ou velocidade acompanhou o anúncio, e o diretor comercial Hendrik Malinowski descreveu o carro como a resposta para aquilo que o Atlantic perdido de Jean poderia ter se tornado, com a Bugatti trabalhando ao lado do novo custódio para manter autenticidade e ofício. O desenho de negócio já tinha nome e mês: o F.K.P. Hommage, one-off entregue em janeiro de 2026 sob o Programme Solitaire e dedicado ao próprio Piëch. Numa praça em que produto elétrico se redefine a cada ciclo de baterias, o objeto mais disputado desta temporada segue sendo um trem de força de dezesseis cilindros de 2019 — agora com um dono que ninguém tem permissão para escrever."
+      ],
+      "specs": {
+        "Mecânica / Propulsão": "Bugatti W16 de 8,0 litros com quatro turbocompressores sobre a base do Chiron, 1.479 hp declarados — a arquitetura que Ferdinand Piëch impôs e que o Veyron usou para chegar a 253 mph",
+        "Estrutura / Materiais": "Carroceria em fibra de carbono preta no acabamento Black Carbon Glossy, com costura dorsal herdada dos painéis de Elektron rebitados do protótipo Aérolithe de 1935",
+        "Manufatura / Ateliê": "Molsheim, França — dois anos de montagem artesanal, desenho de Étienne Salomé sob direção de Achim Anscheidt, revelado no Salão de Genebra de 2019",
+        "Tiragem / Escassez": "1 de 1, vendido antes da apresentação pública; ao lado de Divo e Chiron Sport 110 Ans nas celebrações dos 110 anos da marca",
+        "Cotação / Transação": "€ 16,7 milhões com impostos confirmados por Stephan Winkelmann em 2019; pedidos de 27 e depois 23 milhões de francos suíços em 2025; valor da troca atual não divulgado"
+      },
+      "status": "published",
+      "isHero": true,
+      "is_hero": true,
+      "isHeroSecondary": false,
+      "is_hero_secondary": false,
+      "isPinnedHero": false,
+      "is_pinned_hero": false,
+      "rankingScore": 90,
+      "ranking_score": 90,
+      "engineSource": "qoder:agente-editorial",
+      "publishedAt": "2026-12-05T15:24:46.000Z",
+      "published_at": "2026-12-05T15:24:46.000Z",
+      "sourceUrl": "https://news.dupontregistry.com/blogs/bugatti-news/bugatti-confirms-a-new-custodian-for-1-of-1-la-voiture-noire",
+      "source_url": "https://news.dupontregistry.com/blogs/bugatti-news/bugatti-confirms-a-new-custodian-for-1-of-1-la-voiture-noire"
+    },
+{
       "id": "art-porsche-959-certidao-8341",
       "slug": "porsche-959-komfort-wp0zzz95zjs900209-38-anos-um-dono-certificado-classic-2800000-euro",
       "title": "Porsche 959 Komfort WP0ZZZ95ZJS900209: 38 Anos numa Só Garagem, 292 na Especificação e o Certificado que Sustenta € 2.800.000",
@@ -142,8 +196,8 @@ export const ARTICLES = [
       ],
       "specs": {"Motor / Propulsão": "Porsche seis-cilindros opostos de 2,85 litros nascido do programa do Grupo B, 444 cv a 6.500 rpm, com linhagem 935 'Moby Dick' / IndyCar / 956 e 962", "Tração / Estrutura": "Integral com diferencial PSK de até 80 por cento no eixo traseiro, duplos triângulos com dois amortecedores por roda, entre-eixos de 2.270 mm e arrasto de 0,31", "Materiais / Carroceria": "Piso e cabine central em aço, tampa dianteira e portas em alumínio, nariz moldado em poliuretano e restante da carroceria em Kevlar reforçado com fibra de vidro", "Números / Certidão": "Chassi WP0ZZZ95ZJS900209, motor 65H00158 e caixa 75H230 confirmados concordantes por Porsche Classic Technical Certificate emitido em abril de 2026", "Tiragem / Escassez": "292 exemplares especificados no acabamento Komfort até o fim da produção em 1988; pesquisa de Jürgen Barth aponta dois 959 em Ruby Red Metallic e apenas este com interior Burgundy Metallic", "Cotação / Praça": "Estimativa de € 2.300.000 a € 2.800.000 — The Paris Auction da RM Sotheby's, Salles du Carrousel, Paris, 3 de fevereiro de 2027"},
       "status": "published",
-      "isHero": true,
-      "is_hero": true,
+      "isHero": false,
+      "is_hero": false,
       "isHeroSecondary": false,
       "is_hero_secondary": false,
       "isPinnedHero": false,
@@ -155,9 +209,8 @@ export const ARTICLES = [
       "published_at": "2026-12-05T11:28:34.000Z",
       "sourceUrl": "https://rmsothebys.com/auctions/pa27/lots/r0010-1989-porsche-959-komfort/",
       "source_url": "https://rmsothebys.com/auctions/pa27/lots/r0010-1989-porsche-959-komfort/"
-    }
-,
-  {
+    },
+{
     "id": "art-bugatti-bolide-carrousel-7412",
     "slug": "bugatti-bolide-40-exemplares-115-quilometros-sur-mesure-rm-sothebys-paris-3-fevereiro-2027",
     "title": "Bugatti Bolide: 1 dos 40 com 115 Quilômetros e € 694 Mil em Opções, o Martelo de 3 de Fevereiro no Carrousel do Louvre",
@@ -212,7 +265,7 @@ export const ARTICLES = [
     "sourceUrl": "https://rmsothebys.com/media-center/press-releases/pa27_1/",
     "source_url": "https://rmsothebys.com/media-center/press-releases/pa27_1/"
   },
-  {
+{
     "id": "art-sri-italian-sea-group-4193",
     "slug": "sri-global-arremata-the-italian-sea-group-220-milhoes-florenca-leilao-sem-segundo-lance-perini-navi-picchiotti",
     "title": "SRI Global Arremata a The Italian Sea Group por € 220 Milhões em Florença: o Leilão que Fechou Sem Segundo Lance e Entrega Perini Navi e Picchiotti a Dois Sócios",
@@ -267,7 +320,7 @@ export const ARTICLES = [
     "sourceUrl": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/",
     "source_url": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/"
   },
-  {
+{
     "id": "art-feadship-love-charter-4821",
     "slug": "feadship-love-262-pes-220-milhoes-piscina-fundo-vidro-charter-2100000-camper-nicholsons",
     "title": "Feadship Love: 262 Pés, US$ 220 Milhões e a Piscina de Fundo de Vidro que Vai a Charta por US$ 2,1 Milhões Semanais",
@@ -322,7 +375,7 @@ export const ARTICLES = [
     "sourceUrl": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php",
     "source_url": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php"
   },
-  {
+{
     "id": "art-wide-liberty-torgem-1992-aresta-6513",
     "slug": "wide-liberty-torgem-28-metros-casco-aco-calado-235-abertura-100-mil",
     "title": "Wide Liberty: o Torgem de 28 Metros com Casco de Aço e Calado de 2,35 m que Abre em € 100.000",
@@ -377,7 +430,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction",
     "source_url": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction"
   },
-  {
+{
     "id": "art-laurentia-heesen-genova-166-nos-4517",
     "slug": "laurentia-heesen-55-metros-genova-fdhf-166-nos-4500-milhas-365-milhoes-euro",
     "title": "Laurentia em Gênova: o Heesen de 55 Metros que Marcou 16,6 Nós Acima do Contrato e Agora Pede € 36,5 Milhões",
@@ -432,7 +485,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/",
     "source_url": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/"
   },
-  {
+{
     "id": "art-goldin-85-lotes-5271",
     "slug": "goldin-estreia-alta-relojoaria-rolex-pepsi-1982-85-lotes-laudo-terceiro",
     "title": "Goldin Estreia na Alta Relojoaria com um Rolex “Pepsi” de circa 1982: os 85 Lotes de Nova Jersey que Chegam com Laudo de Terceiro",
@@ -487,7 +540,7 @@ export const ARTICLES = [
     "sourceUrl": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
     "source_url": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/"
   },
-  {
+{
     "id": "art-bugatti-bad-man-copper-6182",
     "slug": "bugatti-bad-man-copper-w16-1500-ps-empresa-dubai-funcionaria-tates",
     "title": "Bugatti de US$ 5 Milhões em Bad Man Copper: o W16 de 1.500 PS e a Empresa de Dubai de Uma Funcionária dos Tates",
@@ -542,7 +595,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars",
     "source_url": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars"
   },
-  {
+{
     "id": "art-vacheron-acanthus-836-4712",
     "slug": "vacheron-constantin-acanthus-leaves-47mm-duplo-836-pecas-tres-meses-de-gravura",
     "title": "Vacheron Constantin Acanthus Leaves: 836 Peças em 12,15 mm, 15 Complicações nos Dois Lados e Três Meses de Buril numa Caixa de Ouro de 47 mm",
@@ -597,7 +650,7 @@ export const ARTICLES = [
     "sourceUrl": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
     "source_url": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/"
   },
-  {
+{
     "id": "art-safe-harbor-marinamax-7264",
     "slug": "safe-harbor-marinamax-us-15-bilhao-53-por-acao-fechamento-1-dezembro-2026",
     "title": "Safe Harbor–MarineMax: US$ 1,5 Bilhão em Enterprise Value, US$ 53 por Ação em Dinheiro e as Corretoras Fraser e Northrop & Johnson no Pacote",
@@ -652,7 +705,7 @@ export const ARTICLES = [
     "sourceUrl": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/",
     "source_url": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/"
   },
-  {
+{
     "id": "art-icona-monza-sp2-tailor-made-1189",
     "slug": "icona-monza-sp2-tailor-made-chassi-zff94msb000271826-lote-118-abu-dhabi",
     "title": "Icona Monza SP2 'Tailor Made': Chassi ZFF94MSB000271826, 799 cv a 9.000 rpm e US$ 5 Milhões no Lote 118 de Abu Dhabi",
@@ -707,7 +760,7 @@ export const ARTICLES = [
     "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/",
     "source_url": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/"
   },
-  {
+{
     "id": "art-bugatti-mistral-le-diamant-noir-r803-5218",
     "slug": "bugatti-mistral-le-diamant-noir-unico-99-carbono-preto-exposto-1578-cv-28203-mph",
     "title": "Bugatti Mistral Le Diamant Noir: O Único dos 99 em Carbono Preto Exposto, com 1.578 cv do W-16 que Marcou 282,03 mph",
@@ -762,7 +815,7 @@ export const ARTICLES = [
     "sourceUrl": "https://moderncarcollector.com/2025-bugatti-mistral-le-diamant-noir-mecum-kissimmee-2027/",
     "source_url": "https://moderncarcollector.com/2025-bugatti-mistral-le-diamant-noir-mecum-kissimmee-2027/"
   },
-  {
+{
     "id": "art-ferrari-250-super-monza-0432m-6147",
     "slug": "ferrari-250-super-monza-0432m-catalogado-1959-construido-1954-colombo-v12-mecum-kissimmee",
     "title": "Ferrari 250 Super Monza 0432M: Catalogado como 1959, Construído em 1954, com Colombo V12 de 2.953 cc e 240 cv",
@@ -817,7 +870,7 @@ export const ARTICLES = [
     "sourceUrl": "https://sportscardigest.com/1959-ferrari-250-super-monza-rare-v12-racing-legend-heads-to-auction/",
     "source_url": "https://sportscardigest.com/1959-ferrari-250-super-monza-rare-v12-racing-legend-heads-to-auction/"
   },
-  {
+{
     "id": "art-benetti-fb297-262-pes-3318",
     "slug": "benetti-fb297-262-pes-terceiro-pedido-beach-club-aberto-2031",
     "title": "Benetti FB297: 262 Pés de Aço, Terceiro Pedido do Mesmo Armador e um Beach Club que Abre pelos Dois Bordos",
@@ -872,7 +925,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.pressmare.it/it/comunicazione/press-mare/2026-11-30/benetti-fb297-venduto-un-custom-yacht-di-80-metri-94422",
     "source_url": "https://www.pressmare.it/it/comunicazione/press-mare/2026-11-30/benetti-fb297-venduto-un-custom-yacht-di-80-metri-94422"
   },
-  {
+{
     "id": "art-breguet-3355pt-317500-7412",
     "slug": "breguet-ref-3355pt-chf-317500-teto-60000-phillips-genebra-turbilhoes-acima-do-estimado",
     "title": "Breguet Ref. 3355PT: CHF 317.500 contra um Teto de CHF 60.000 e a Sala da Phillips que Vendeu Cada Breguet Acima do Estimado",
@@ -927,7 +980,7 @@ export const ARTICLES = [
     "sourceUrl": "https://swisswatches-magazine.com/auction-season-watches-geneva-november-2026/",
     "source_url": "https://swisswatches-magazine.com/auction-season-watches-geneva-november-2026/"
   },
-  {
+{
     "id": "art-l-observatoire-105000-6314",
     "slug": "l-observatoire-vagao-us-105-000-por-noite-334-pes-quadrados-jr-belmond",
     "title": "L'Observatoire: O Vagão de US$ 105.000 por Noite com 9.800 Elementos Festonados e um Trem de Bolso de Dois Anos",
@@ -982,7 +1035,7 @@ export const ARTICLES = [
     "sourceUrl": "https://luxurylaunches.com/celebrities/katy-perry-and-justin-trudeu-on-orient-express-11292026.php",
     "source_url": "https://luxurylaunches.com/celebrities/katy-perry-and-justin-trudeu-on-orient-express-11292026.php"
   },
-  {
+{
     "id": "art-fp-journe-regence-8680500-4862",
     "slug": "fp-journe-regence-chf-8680500-genebra-217-lotes-usd-112-milhoes",
     "title": "F.P. Journe Chronomètre à Résonance “Régence”: CHF 8.680.500 pelo Quadrante Gravado à Mão na Venda de Genebra que Passou de US$ 112 Milhões",
@@ -1039,7 +1092,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.phillips.com/press/release/phillips-makes-auction-history-with-the-first-ever-live-watch-auction-to-surpass-us-100-million",
     "source_url": "https://www.phillips.com/press/release/phillips-makes-auction-history-with-the-first-ever-live-watch-auction-to-surpass-us-100-million"
   },
-  {
+{
     "id": "art-bugatti-chiron-1479-hp-2841",
     "slug": "bugatti-chiron-1479-hp-comprado-sem-ver-mega-charizard-x-garantia-abril-2027",
     "title": "Bugatti Chiron de 1.479 hp Comprado sem Ver: 1.800 km no Odômetro, Mega Charizard X nas Portas e Garantia até Abril de 2027",
@@ -1096,7 +1149,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.autoevolution.com/news/33-year-old-drives-around-in-a-bugatti-chiron-in-pokemon-inspired-livery-still-flies-economy-278448.html",
     "source_url": "https://www.autoevolution.com/news/33-year-old-drives-around-in-a-bugatti-chiron-in-pokemon-inspired-livery-still-flies-economy-278448.html"
   },
-  {
+{
     "id": "art-nausicaa-2511-candidatos-4173",
     "slug": "nausicaa-2511-candidatos-usd-10-10-hora-lurssen-375-pes-500-milhoes",
     "title": "Nausicaä: 2.511 Candidatos por US$ 10,10 a Hora a Bordo do Lürssen de 375 Pés Avaliado em US$ 500 Milhões",
@@ -1153,7 +1206,7 @@ export const ARTICLES = [
     "sourceUrl": "https://luxurylaunches.com/celebrities/yusaku-maezawa-assistant-job-11302026.php",
     "source_url": "https://luxurylaunches.com/celebrities/yusaku-maezawa-assistant-job-11302026.php"
   },
-  {
+{
     "id": "art-phi-585-metros-canary-wharf-4137",
     "slug": "phi-royal-huisman-585-metros-canary-wharf-cinco-estacoes-sem-docagem-seca",
     "title": "PHI: O Royal Huisman de 58,5 Metros Preso Há Cinco Estações em Canary Wharf Sem Nunca Entrar em Docagem Seca",
@@ -1210,7 +1263,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.autoevolution.com/news/abandoned-50m-superyacht-phi-is-a-ticking-time-bomb-279250.html",
     "source_url": "https://www.autoevolution.com/news/abandoned-50m-superyacht-phi-is-a-ticking-time-bomb-279250.html"
   },
-  {
+{
     "id": "art-812-competizione-942-milhas-dr-live-5821",
     "slug": "812-competizione-2940000-dolares-942-milhas-v12-819-hp-296-speciale-1264200-dupont-live",
     "title": "Ferrari 812 Competizione a US$ 2.940.000: 942 Milhas, 819 hp Aspirados e o 296 Speciale a US$ 1.264.200 no dR Live",
@@ -1267,7 +1320,7 @@ export const ARTICLES = [
     "sourceUrl": "https://news.dupontregistry.com/blogs/dr-live/dr-live-november-week-4-recap-1",
     "source_url": "https://news.dupontregistry.com/blogs/dr-live/dr-live-november-week-4-recap-1"
   },
-  {
+{
     "id": "art-bugatti-destrier-solitaire-w16-1600-4271",
     "slug": "bugatti-destrier-1-metro-altura-1600-ps-w16-sapphire-celeste-385-carros-wynn",
     "title": "Bugatti Destrier: 1 Metro de Altura, 1.600 PS de W16 e o Alumínio Batido à Mão no Meio de 385 Carros de US$ 1,3 Bilhão",
@@ -1324,7 +1377,7 @@ export const ARTICLES = [
     "sourceUrl": "https://autos.yahoo.com/auto-shows/articles/las-vegas-car-show-features-231626129.html",
     "source_url": "https://autos.yahoo.com/auto-shows/articles/las-vegas-car-show-features-231626129.html"
   },
-  {
+{
     "id": "art-f355-challenge-107994-6742",
     "slug": "f355-107994-108-fabrica-11351-km-bloco-nikasil-45000-walkersport",
     "title": "F355 107994: Um dos 108 de Fábrica, 11.351 km e o Bloco Nikasil Novo que Custou £ 45.000 na WalkerSport",
@@ -1381,7 +1434,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.broadarrowauctions.com/vehicles/pa27_r0002/release",
     "source_url": "https://www.broadarrowauctions.com/vehicles/pa27_r0002/release"
   },
-  {
+{
     "id": "art-f40-lm-92237-osaka-4183",
     "slug": "f40-lm-92237-osaka-1996-us-17-000-000-mr-miura-bingo-sports",
     "title": "F40 LM 92237: US$ 17.000.000 sobre a Mesa 30 Anos Depois dos US$ 400.000 Pagos em Osaka",
@@ -1437,65 +1490,7 @@ export const ARTICLES = [
     "published_at": "2026-11-29T15:28:27.000Z",
     "sourceUrl": "https://www.italpassion.fr/en/ferrari/at-age-75-he-is-selling-his-ferrari-which-he-has-owned-for-30-years-after-three-refusals-and-an-offer-of-17-million/",
     "source_url": "https://www.italpassion.fr/en/ferrari/at-age-75-he-is-selling-his-ferrari-which-he-has-owned-for-30-years-after-three-refusals-and-an-offer-of-17-million/"
-  },
-  {
-    "id": "art-daytona-sp3-paris-6318",
-    "slug": "daytona-sp3-paris-11-000-000-v12-6-5-supera-laferrari-963-ps-broad-arrow",
-    "title": "Daytona SP3 em Paris: € 11.000.000 de Teto para o V12 6,5 que Supera a LaFerrari de 963 PS na Folha da Broad Arrow",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "28 de novembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://cdn.dealeraccelerate.com/bagauction/marketing_assets/2400/PA27_r0006_2025_Ferrari_Daytona_SP3_001.webp",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Broad Arrow Auctions, a casa de leilões do grupo Hagerty (NYSE: HGTY), abre a temporada europeia de 2027 no Peninsula Paris com mais de 65 carros, e a folha de estimativas das duas Ferrari protagonistas inverte a tabela de potência: a Daytona SP3 2025, V12 6,5 aspirado de 840 PS e 356 km rodados, está avaliada entre € 9.000.000 e € 11.000.000; a LaFerrari 2014, com 963 PS combinados de V12 mais HY-KERS, entre € 5.000.000 e € 6.000.000.",
-    "contentParagraphs": [
-      "A Broad Arrow Auctions — a casa que o grupo Hagerty (NYSE: HGTY) põe em pé de martelo — marcou para quarta-feira 3 de fevereiro de 2027 a sua primeira venda europeia do ano: o inaugural Paris Auction, no Peninsula Paris, dentro da semana do Salão Rétromobile. São mais de 65 carros de coleção anunciados, com preview de segunda 1º até a própria quarta 3 e abertura do pregão às 11h30 CET. Duas Ferrari de produção recente ancoram a lista, uma Daytona SP3 2025 e uma LaFerrari 2014, e a folha de estimativas delas registra uma inversão que o comunicado não parece ter percebido.",
-      "O item mais caro anunciado é a Daytona SP3, estimada entre € 9.000.000 e € 11.000.000. É uma das 600 unidades da série Icona, de proprietário único, com 356 quilômetros no odômetro na data do catálogo e saída do programa Tailor Made: Rosso Storico em duas camadas de verniz por fora, Blu Super Elettrico em Alcântara por dentro com detalhes em couro Siam, cavalinhos rampantes bordados em azul nos encostos de cabeça, arneses de quatro pontos, o emblema dos 75 Anos no túnel central e a placa 'extracampionario' que atesta acabamento fora do catálogo de fábrica.",
-      "O que sustenta o número está abaixo da pintura. O bloco é um V12 6,5 litros aspirado, montado no meio, com 840 PS e 697 Nm e corte de giro em 9.500 rpm — a fonte o descreve como o motor mais potente que a Ferrari havia colocado em carro de rua quando o modelo estreou. Dá 2,85 segundos de 0 a 100 km/h e máxima acima de 340 km/h. E o pacote aerodinâmico dispensa atuador: enquanto rivais dependem de superfícies móveis, a SP3 resolve o fluxo por geometria de carroceria e dutos extratores sob o assoalho, as 'chimneys'. O para-brisa-visor e as portas borboleta descendem da 330 P3/4; o nome vem do 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967.",
-      "A LaFerrari 2014 vai ao martelo entre € 5.000.000 e € 6.000.000. São 499 unidades, um único proprietário italiano, pouco mais de 6.000 quilômetros rodados, Rosso Corsa bicolor com teto Nero DS, interior em couro Cuoio e Alcântara, rodas forjadas de 20 polegadas em pintura escura, arneses de corrida e frisos externos em fibra de carbono. A potência declarada é maior que a da SP3: o V12 6,3 entrega 800 PS com redline em 9.250 rpm e o motor elétrico HY-KERS de origem de fórmula 1 acrescenta 163 PS na faixa baixa e média — 963 PS somados. O teto de avaliação, porém, é pouco mais da metade do teto da aspirada.",
-      "O restante do catálogo conhecido fecha a régua com metal anterior à era do quilowatt-hora. Uma Ferrari 195 Inter Coupé by Ghia de 1950, estimada entre € 600.000 e € 800.000, é uma das oito carroçarias de dois lugares que a Carrozzeria Ghia fez sobre o 195 Inter: foi exibida no Salão de Turim no próprio ano, passou pelo Concorso d'Eleganza Villa d'Este em 2014 e por Pebble Beach em 2015 e recebeu o certificado Ferrari Classiche em 2023. Ao lado, uma F355 Challenge 1997 estimada entre € 275.000 e € 325.000 — chassis 107994, um dos 108 construídos de fábrica, com banco OMP, gaiola, rodas Speedline de magnésio aro 18, freios Brembo do F40 LM, histórico documentado em três continentes, título do campeonato nacional venezuelano e registro para circular no Reino Unido.",
-      "Joe Twyman, VP de Vendas da Broad Arrow para a região EMEA, lembra no comunicado que a F50 de 106 milhas vendida no pregão de Las Vegas por US$ 18.705.000 foi o marco de um 2026 forte para a marca, e Daniele Turrisi, consultor de consignação, promete anunciar mais modelos de Maranello. A conta que sobra da folha é menos retórica: 123 cavalos separam as duas, e o carro com menos cavalos leva € 5.000.000 a mais no teto. Entre 963 PS que dependem de um conjunto híbrido e 840 PS que são só virabrequim, biela e 9.500 giros, quem consignou escolheu o segundo — e escolheu antes de qualquer lance."
-    ],
-    "content_paragraphs": [
-      "A Broad Arrow Auctions — a casa que o grupo Hagerty (NYSE: HGTY) põe em pé de martelo — marcou para quarta-feira 3 de fevereiro de 2027 a sua primeira venda europeia do ano: o inaugural Paris Auction, no Peninsula Paris, dentro da semana do Salão Rétromobile. São mais de 65 carros de coleção anunciados, com preview de segunda 1º até a própria quarta 3 e abertura do pregão às 11h30 CET. Duas Ferrari de produção recente ancoram a lista, uma Daytona SP3 2025 e uma LaFerrari 2014, e a folha de estimativas delas registra uma inversão que o comunicado não parece ter percebido.",
-      "O item mais caro anunciado é a Daytona SP3, estimada entre € 9.000.000 e € 11.000.000. É uma das 600 unidades da série Icona, de proprietário único, com 356 quilômetros no odômetro na data do catálogo e saída do programa Tailor Made: Rosso Storico em duas camadas de verniz por fora, Blu Super Elettrico em Alcântara por dentro com detalhes em couro Siam, cavalinhos rampantes bordados em azul nos encostos de cabeça, arneses de quatro pontos, o emblema dos 75 Anos no túnel central e a placa 'extracampionario' que atesta acabamento fora do catálogo de fábrica.",
-      "O que sustenta o número está abaixo da pintura. O bloco é um V12 6,5 litros aspirado, montado no meio, com 840 PS e 697 Nm e corte de giro em 9.500 rpm — a fonte o descreve como o motor mais potente que a Ferrari havia colocado em carro de rua quando o modelo estreou. Dá 2,85 segundos de 0 a 100 km/h e máxima acima de 340 km/h. E o pacote aerodinâmico dispensa atuador: enquanto rivais dependem de superfícies móveis, a SP3 resolve o fluxo por geometria de carroceria e dutos extratores sob o assoalho, as 'chimneys'. O para-brisa-visor e as portas borboleta descendem da 330 P3/4; o nome vem do 1-2-3 da Ferrari nas 24 Horas de Daytona de 1967.",
-      "A LaFerrari 2014 vai ao martelo entre € 5.000.000 e € 6.000.000. São 499 unidades, um único proprietário italiano, pouco mais de 6.000 quilômetros rodados, Rosso Corsa bicolor com teto Nero DS, interior em couro Cuoio e Alcântara, rodas forjadas de 20 polegadas em pintura escura, arneses de corrida e frisos externos em fibra de carbono. A potência declarada é maior que a da SP3: o V12 6,3 entrega 800 PS com redline em 9.250 rpm e o motor elétrico HY-KERS de origem de fórmula 1 acrescenta 163 PS na faixa baixa e média — 963 PS somados. O teto de avaliação, porém, é pouco mais da metade do teto da aspirada.",
-      "O restante do catálogo conhecido fecha a régua com metal anterior à era do quilowatt-hora. Uma Ferrari 195 Inter Coupé by Ghia de 1950, estimada entre € 600.000 e € 800.000, é uma das oito carroçarias de dois lugares que a Carrozzeria Ghia fez sobre o 195 Inter: foi exibida no Salão de Turim no próprio ano, passou pelo Concorso d'Eleganza Villa d'Este em 2014 e por Pebble Beach em 2015 e recebeu o certificado Ferrari Classiche em 2023. Ao lado, uma F355 Challenge 1997 estimada entre € 275.000 e € 325.000 — chassis 107994, um dos 108 construídos de fábrica, com banco OMP, gaiola, rodas Speedline de magnésio aro 18, freios Brembo do F40 LM, histórico documentado em três continentes, título do campeonato nacional venezuelano e registro para circular no Reino Unido.",
-      "Joe Twyman, VP de Vendas da Broad Arrow para a região EMEA, lembra no comunicado que a F50 de 106 milhas vendida no pregão de Las Vegas por US$ 18.705.000 foi o marco de um 2026 forte para a marca, e Daniele Turrisi, consultor de consignação, promete anunciar mais modelos de Maranello. A conta que sobra da folha é menos retórica: 123 cavalos separam as duas, e o carro com menos cavalos leva € 5.000.000 a mais no teto. Entre 963 PS que dependem de um conjunto híbrido e 840 PS que são só virabrequim, biela e 9.500 giros, quem consignou escolheu o segundo — e escolheu antes de qualquer lance."
-    ],
-    "specs": {
-      "Propulsão / Mecânica": "Ferrari Daytona SP3: V12 6,5 litros aspirado montado no meio, 840 PS e 697 Nm, giro até 9.500 rpm — sem motor elétrico",
-      "Cronometragem / Limite": "0–100 km/h em 2,85 s e máxima acima de 340 km/h na SP3; LaFerrari com V12 6,3 de 800 PS a 9.250 rpm + HY-KERS de 163 PS = 963 PS combinados",
-      "Estrutura / Aerodinâmica": "Sem superfície ativa: carroceria moldada e dutos extratores ('chimneys') sob o assoalho; para-brisa-visor e portas borboleta herdados da 330 P3/4",
-      "Procedência / Ateliê": "Maranello, Itália — SP3 sob programa Tailor Made em Rosso Storico com Blu Super Elettrico em Alcântara, couro Siam e placa 'extracampionario'",
-      "Tiragem / Escassez": "600 unidades da Daytona SP3 (série Icona) e 499 da LaFerrari; no catálogo também uma 195 Inter Coupé by Ghia de 1950 e uma F355 Challenge 1997, chassis 107994 de 108",
-      "Cotação / Estimativa": "Daytona SP3 € 9.000.000 – € 11.000.000; LaFerrari € 5.000.000 – € 6.000.000; 195 Inter € 600.000 – € 800.000; F355 Challenge € 275.000 – € 325.000"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 91,
-    "ranking_score": 91,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-11-29T01:22:08.000Z",
-    "published_at": "2026-11-29T01:22:08.000Z",
-    "sourceUrl": "https://www.broadarrowauctions.com/news/Iconic-Models-Set-to-Continue-Ferrari-Fever-at-Broad-Arrows-Inaugural-Paris-Auction",
-    "source_url": "https://www.broadarrowauctions.com/news/Iconic-Models-Set-to-Continue-Ferrari-Fever-at-Broad-Arrows-Inaugural-Paris-Auction"
-  },
-];
+  }];
 
 export const FILMSTRIP_ITEMS = [
   {

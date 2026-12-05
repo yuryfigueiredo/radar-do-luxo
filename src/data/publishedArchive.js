@@ -2030,5 +2030,15 @@ export const PUBLISHED_ARCHIVE = [
       "categorySlug": "supercarros",
       "authorSlug": "henrique-vianna",
       "publishedAt": "2026-12-05T11:28:34.000Z"
+  },
+  {
+      "id": "art-bugatti-la-voiture-noire-custodio-4821",
+      "slug": "bugatti-la-voiture-noire-um-so-exemplar-w16-1479-hp-troca-de-custodio-sem-preco-revelado",
+      "title": "Bugatti La Voiture Noire: Um Só Exemplar, W16 de 1.479 hp e a Troca de Custódio sem Preço Revelado",
+      "image": "https://news.dupontregistry.com/cdn/shop/articles/Bugatti_La_Voiture_Noire-17.jpg?v=1796302586",
+      "sourceUrl": "https://news.dupontregistry.com/blogs/bugatti-news/bugatti-confirms-a-new-custodian-for-1-of-1-la-voiture-noire",
+      "categorySlug": "supercarros",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-05T15:24:46.000Z"
   }
 ];
