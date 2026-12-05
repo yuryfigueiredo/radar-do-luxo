@@ -2040,5 +2040,15 @@ export const PUBLISHED_ARCHIVE = [
       "categorySlug": "supercarros",
       "authorSlug": "gabriel-fontes",
       "publishedAt": "2026-12-05T15:24:46.000Z"
-  }
+  },
+  {
+      "id": "art-patek-5374-baguetas-2261",
+      "slug": "patek-philippe-5374-300p-228-baguetas-diamante-repetidor-minutos-sothebys-nova-york-dezembro",
+      "title": "Patek Philippe Ref. 5374/300P: as 228 Baguetas de Diamante no Platina do Repetidor de Minutos que a Sotheby's Estima em até US$ 5 Milhões em Nova York",
+      "image": "https://sothebys-md.brightspotcdn.com/dims4/default/6ac1c86/2147483647/strip/false/crop/3543x3543+0+0/resize/4096x4096!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Ff3%2F47%2F9cf5ead642d49e54a96ef9e0fa56%2Fn12370-dr2bh-01.jpg",
+      "sourceUrl": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001",
+      "categorySlug": "relogios",
+      "authorSlug": "clara-meirelles",
+      "publishedAt": "2026-12-05T18:26:32.000Z"
+  },
 ];

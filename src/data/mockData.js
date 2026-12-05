@@ -116,6 +116,60 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+      "id": "art-patek-5374-baguetas-2261",
+      "slug": "patek-philippe-5374-300p-228-baguetas-diamante-repetidor-minutos-sothebys-nova-york-dezembro",
+      "title": "Patek Philippe Ref. 5374/300P: as 228 Baguetas de Diamante no Platina do Repetidor de Minutos que a Sotheby's Estima em até US$ 5 Milhões em Nova York",
+      "category": "Alta Relojoaria",
+      "categorySlug": "relogios",
+      "category_slug": "relogios",
+      "authorSlug": "clara-meirelles",
+      "author_slug": "clara-meirelles",
+      "type": "article",
+      "badge": "CURADORIA RADAR",
+      "date": "5 de dezembro de 2026",
+      "readTime": "6 min de leitura",
+      "read_time": "6 min de leitura",
+      "image": "https://sothebys-md.brightspotcdn.com/dims4/default/6ac1c86/2147483647/strip/false/crop/3543x3543+0+0/resize/4096x4096!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Ff3%2F47%2F9cf5ead642d49e54a96ef9e0fa56%2Fn12370-dr2bh-01.jpg",
+      "imageFocus": "center",
+      "image_focus": "center",
+      "excerpt": "A página do lote 26 da Important Watches da Sotheby's, em Nova York, descreve um Patek Philippe Ref. 5374/300P-001 em platina cravada: repetição de minutos com calendário perpétuo, fases da lua, ano bissexto e indicação de 24 horas, circa 2026, estimado entre US$ 2.500.000 e US$ 5.000.000, com sessão abrindo em 7 de dezembro às 15h GMT. A cravação está planilhada em três zonas de diamante — 120 baguetes no bisel e na ala, 86 na faixa intermediária e na peça de deslize, 22 no fecho — que somam exatamente as 228 baguetes e os 11,62 quilates do catálogo, mais 13 baguetes de safira. O lote pertence à Original Owner Collection, 30 relógios quase todos comprados novos pelo mesmo colecionador e esperados em cerca de US$ 9 milhões.",
+      "contentParagraphs": [
+        "Um relógio construído para ser ouvido chegou ao catálogo descrito primeiro pela pedra. A Sotheby's abriu na sua página de lote a ficha de um Patek Philippe Ref. 5374/300P-001: platina cravada de diamantes, repetição de minutos, calendário perpétuo com fases da lua, ano bissexto e indicação de 24 horas, circa 2026, caixa de 42 mm, quadrante azul com gradiente preto e fundo de safira. A estimativa impressa vai de US$ 2.500.000 a US$ 5.000.000, e a sessão da Important Watches de Nova York começa em 7 de dezembro, às 15h GMT. Acima do lote, a casa escreveu a linha que vale tanto quanto o número: Property from the Original Owner Collection.",
+        "A cravação não é adjetivo neste catálogo, é planilha. O lote 26 declara 120 baguetes de diamante entre bisel e ala, pesando 7,1 quilates; 86 baguetes na faixa intermediária e na peça de deslize, com 3,5 quilates; 22 baguetes no fecho dobrável, com 1,02 quilate. As três somas fecham exatamente as 228 baguetes e os 11,62 quilates do total anunciado, e as 13 baguetes de safira (0,72 quilate) ficam na ala, contadas à parte. Distribuída a pedra, sobra a aritmética do assento: cinco centésimos de quilate por baguete, 228 pedras montadas numa caixa que o catálogo declara platina, num caso que a própria casa data de 2026 — o certificado de origem que acompanha o lote também está datado de 2026.",
+        "O detalhe que separa esta peça de um relógio joia comum está justamente onde o dedo pousa. No repetidor de minutos, é a peça de deslize que, empurrada contra a faixa intermediária da caixa, libera a sonnerie e manda o som sair; e é exatamente ali — faixa intermediária e deslize — que o catálogo concentrou as 86 baguetes de 3,5 quilates. O calibre por trás disso é o R 27 Q automático, de 39 rubis, e o lote inclui um fundo de platina maciço além do fundo de safira já montado no relógio: a casa entrega a peça com a opção de fechar o movimento e apagá-lo da vista. É uma máquina de fazer barulho vendida com a contabilidade de uma joia, e o catálogo sustenta os dois livros ao mesmo tempo — o do calibre, em rubis e complicações, e o da pedra, em quilates e unidades.",
+        "O lote não vem sozinho, e isso é o que o torna notícia de mercado. A Original Owner Collection reúne 30 relógios Patek Philippe, quase todos ainda com quem os comprou novos — o Robb Report, que percorreu a coleção antes do leilão, registra que dois deles não passaram pelo primeiro dono e que alguns exemplares nunca tinham ido a hasta. A casa espera cerca de US$ 9 milhões pelo conjunto, o que significa que a estimativa alta deste único 5374/300P já passa da metade do valor previsto para os 30 lotes. A coleção é co-liderada por um Aquanaut repetidor de minutos Ref. 5260/355R, igualmente em sua primeira aparição em leilão. Leigh Safar, chefe global de coleções de Important Watches da Sotheby's, descreveu a proveniência como uma cadeia ininterrupta desde a saída do varejo; Richard Lopez, especialista sênior para as Américas do Norte e Latina, anotou que encontrar um só relógio com o primeiro dono já é raro — uma coleção inteira é outra ordem de acontecimento.",
+        "Há ainda o parágrafo burocrático, e ele diz mais sobre o momento do que qualquer adjetivo. A página do lote traz a ressalva Restricted Species: a casa informa que o item contém espécie ameaçada e que a exportação exige permissão CITES, de modo que um relógio estimado em até US$ 5 milhões depende de um documento biológico para sair do país. O Robb Report situa a coleção num mercado em que muitas referências esportivas modernas da Patek operam abaixo dos picos de três a cinco anos atrás e os donos têm preferido segurar a peça a vendê-la — o que faz de 30 relógios de primeiro dono entrando de uma vez um evento de oferta, não de marketing. O que o dinheiro continua sem comprar é o tempo: no lote 26, a raridade auditável não é o quilate, são os anos em que uma só pessoa pôs o 5374 no pulso, empurrou o deslize e ouviu a platina cantar antes de decidir que era hora de outra pessoa ouvir."
+      ],
+      "content_paragraphs": [
+        "Um relógio construído para ser ouvido chegou ao catálogo descrito primeiro pela pedra. A Sotheby's abriu na sua página de lote a ficha de um Patek Philippe Ref. 5374/300P-001: platina cravada de diamantes, repetição de minutos, calendário perpétuo com fases da lua, ano bissexto e indicação de 24 horas, circa 2026, caixa de 42 mm, quadrante azul com gradiente preto e fundo de safira. A estimativa impressa vai de US$ 2.500.000 a US$ 5.000.000, e a sessão da Important Watches de Nova York começa em 7 de dezembro, às 15h GMT. Acima do lote, a casa escreveu a linha que vale tanto quanto o número: Property from the Original Owner Collection.",
+        "A cravação não é adjetivo neste catálogo, é planilha. O lote 26 declara 120 baguetes de diamante entre bisel e ala, pesando 7,1 quilates; 86 baguetes na faixa intermediária e na peça de deslize, com 3,5 quilates; 22 baguetes no fecho dobrável, com 1,02 quilate. As três somas fecham exatamente as 228 baguetes e os 11,62 quilates do total anunciado, e as 13 baguetes de safira (0,72 quilate) ficam na ala, contadas à parte. Distribuída a pedra, sobra a aritmética do assento: cinco centésimos de quilate por baguete, 228 pedras montadas numa caixa que o catálogo declara platina, num caso que a própria casa data de 2026 — o certificado de origem que acompanha o lote também está datado de 2026.",
+        "O detalhe que separa esta peça de um relógio joia comum está justamente onde o dedo pousa. No repetidor de minutos, é a peça de deslize que, empurrada contra a faixa intermediária da caixa, libera a sonnerie e manda o som sair; e é exatamente ali — faixa intermediária e deslize — que o catálogo concentrou as 86 baguetes de 3,5 quilates. O calibre por trás disso é o R 27 Q automático, de 39 rubis, e o lote inclui um fundo de platina maciço além do fundo de safira já montado no relógio: a casa entrega a peça com a opção de fechar o movimento e apagá-lo da vista. É uma máquina de fazer barulho vendida com a contabilidade de uma joia, e o catálogo sustenta os dois livros ao mesmo tempo — o do calibre, em rubis e complicações, e o da pedra, em quilates e unidades.",
+        "O lote não vem sozinho, e isso é o que o torna notícia de mercado. A Original Owner Collection reúne 30 relógios Patek Philippe, quase todos ainda com quem os comprou novos — o Robb Report, que percorreu a coleção antes do leilão, registra que dois deles não passaram pelo primeiro dono e que alguns exemplares nunca tinham ido a hasta. A casa espera cerca de US$ 9 milhões pelo conjunto, o que significa que a estimativa alta deste único 5374/300P já passa da metade do valor previsto para os 30 lotes. A coleção é co-liderada por um Aquanaut repetidor de minutos Ref. 5260/355R, igualmente em sua primeira aparição em leilão. Leigh Safar, chefe global de coleções de Important Watches da Sotheby's, descreveu a proveniência como uma cadeia ininterrupta desde a saída do varejo; Richard Lopez, especialista sênior para as Américas do Norte e Latina, anotou que encontrar um só relógio com o primeiro dono já é raro — uma coleção inteira é outra ordem de acontecimento.",
+        "Há ainda o parágrafo burocrático, e ele diz mais sobre o momento do que qualquer adjetivo. A página do lote traz a ressalva Restricted Species: a casa informa que o item contém espécie ameaçada e que a exportação exige permissão CITES, de modo que um relógio estimado em até US$ 5 milhões depende de um documento biológico para sair do país. O Robb Report situa a coleção num mercado em que muitas referências esportivas modernas da Patek operam abaixo dos picos de três a cinco anos atrás e os donos têm preferido segurar a peça a vendê-la — o que faz de 30 relógios de primeiro dono entrando de uma vez um evento de oferta, não de marketing. O que o dinheiro continua sem comprar é o tempo: no lote 26, a raridade auditável não é o quilate, são os anos em que uma só pessoa pôs o 5374 no pulso, empurrou o deslize e ouviu a platina cantar antes de decidir que era hora de outra pessoa ouvir."
+      ],
+      "specs": {
+        "Calibre / Complicações": "Automático R 27 Q, 39 rubis — repetição de minutos com calendário perpétuo, fases da lua, ano bissexto e indicação de 24 horas",
+        "Caixa / Materiais": "Platina cravada, 42 mm, quadrante azul com gradiente preto, fundo de safira, fecho dobrável em platina; fundo adicional de platina maciço incluso no lote",
+        "Gemologia / Cravação": "228 baguetes de diamante (11,62 ct): 120 no bisel e na ala (7,1 ct), 86 na faixa intermediária e na peça de deslize (3,5 ct), 22 no fecho (1,02 ct); mais 13 baguetes de safira (0,72 ct) na ala",
+        "Procedência / Documentação": "Lote 26 da Original Owner Collection, com Certificado de Origem datado de 2026, caixa Grand Complications, literature em portfólio de couro e papers",
+        "Cotação / Sessão": "Estimativa de US$ 2.500.000 a US$ 5.000.000; sessão Important Watches da Sotheby's, Nova York, abrindo em 7 de dezembro às 15h GMT; coleção de 30 lotes esperada em cerca de US$ 9 milhões"
+      },
+      "status": "published",
+      "isHero": true,
+      "is_hero": true,
+      "isHeroSecondary": false,
+      "is_hero_secondary": false,
+      "isPinnedHero": false,
+      "is_pinned_hero": false,
+      "rankingScore": 88,
+      "ranking_score": 88,
+      "engineSource": "qoder:agente-editorial",
+      "publishedAt": "2026-12-05T18:26:32.000Z",
+      "published_at": "2026-12-05T18:26:32.000Z",
+      "sourceUrl": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001",
+      "source_url": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001"
+    },
+  {
       "id": "art-bugatti-la-voiture-noire-custodio-4821",
       "slug": "bugatti-la-voiture-noire-um-so-exemplar-w16-1479-hp-troca-de-custodio-sem-preco-revelado",
       "title": "Bugatti La Voiture Noire: Um Só Exemplar, W16 de 1.479 hp e a Troca de Custódio sem Preço Revelado",
@@ -155,8 +209,8 @@ export const ARTICLES = [
         "Cotação / Transação": "€ 16,7 milhões com impostos confirmados por Stephan Winkelmann em 2019; pedidos de 27 e depois 23 milhões de francos suíços em 2025; valor da troca atual não divulgado"
       },
       "status": "published",
-      "isHero": true,
-      "is_hero": true,
+      "isHero": false,
+      "is_hero": false,
       "isHeroSecondary": false,
       "is_hero_secondary": false,
       "isPinnedHero": false,
@@ -1434,63 +1488,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.broadarrowauctions.com/vehicles/pa27_r0002/release",
     "source_url": "https://www.broadarrowauctions.com/vehicles/pa27_r0002/release"
   },
-{
-    "id": "art-f40-lm-92237-osaka-4183",
-    "slug": "f40-lm-92237-osaka-1996-us-17-000-000-mr-miura-bingo-sports",
-    "title": "F40 LM 92237: US$ 17.000.000 sobre a Mesa 30 Anos Depois dos US$ 400.000 Pagos em Osaka",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "29 de novembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://www.italpassion.fr/wp-content/uploads/2026/11/f40-00.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O F40 LM de chassi 92237 foi comprado por menos de US$ 400.000 na Art Sports de Osaka em 1996 e resistiu a três propostas em trinta anos de garagem japonesa. A de US$ 17 milhões chegou depois que Mr. Miura fez 75: o carro saiu andando da garagem, carregado por oito homens da Bingo Sports rumo aos Estados Unidos, por valor não divulgado.",
-    "contentParagraphs": [
-      "Há um número de chassi que passou trinta anos sem acumular volta rápida: o 92237. É um Ferrari F40 LM — a variante Le Mans, mais radical e mais leve que o F40 de estrada, feita para pista — e ele saiu no início de novembro de 2026 de uma garagem privada no Japão, filmado pelo próprio dono, que publicou as imagens da retirada em 10 de novembro. O homem atende por Mr. Miura, tem 75 anos e não divulgou nem o comprador nem o valor. Divulgou todo o resto.",
-      "A compra é de 1996, na Art Sports, em Osaka, por menos de US$ 400.000. Trinta anos depois, sobre o mesmo chassi, apareceu proposta acima de US$ 17 milhões — algo em torno de € 16 milhões — e a conta que a própria cobertura faz é de mais de quarenta vezes o capital inicial. Não é um número pequeno para um carro que nunca foi ativo financeiro nas mãos dele: Mr. Miura recusou três propostas multimilionárias nesse intervalo, e o motivo nunca foi esperar preço melhor.",
-      "Interessa o que sustenta a cotação. O LM é o F40 despido: peso reduzido, configuração de circuito, nenhuma concessão ao uso civil. É o perfil que esta editoria trata como patrimônio perpétuo — metal, comando mecânico e turbo que não pedem atualização de software nem dependem de loja de aplicativos para continuar existindo da forma como saíram de Maranello. Um carro enterrado vivo numa garagem japonesa por três décadas não envelhece no mesmo eixo de um carro de tela, e o mercado começou se a pagar a diferença.",
-      "A razão da venda, porém, não foi um lance melhor. Foi uma conta de vida: «eu nem sei quantos anos de vida me restam depois dos 75», escreveu ele na rede social. Meses antes, numa gravação com o Daily Driven Exotics, ele já havia deixado a frase que agora sustenta a decisão — «carros são maravilhosos, mas mais importantes que carros são uma boa esposa e uma boa família». As prioridades, diz, mudaram de lugar no peito.",
-      "A saída teve logística de desmonte de museu. Cerca de oito pessoas da Bingo Sports, a especializada japonesa que conduziu a operação, foram até o local no início de novembro para preparar o transporte. Nos vídeos, o F40 LM é tirado da garagem andando, movimentado com cuidado e carregado num caminhão de transporte de grande porte. O destino são os Estados Unidos, na mão de um colecionador americano, e o valor da transação não foi divulgado.",
-      "Resta a dimensão da garagem de onde ele sai: a mesma coleção que já abrigou um F40 de estrada, um F50, um Enzo, uma LaFerrari e Lamborghinis de raridade extrema, visitada pela imprensa especializada em maio. Mr. Miura diz não sentir tristeza — afirma estar «muito feliz em vê-lo partir», convencido de que o carro seguirá cuidado e admirado pelos próximos 50 ou 100 anos. É a única projeção desta história que ninguém contestou: num mercado que precifica procedência, trinta anos numa mão só é exatamente o dado que quase nenhum lote consegue oferecer."
-    ],
-    "content_paragraphs": [
-      "Há um número de chassi que passou trinta anos sem acumular volta rápida: o 92237. É um Ferrari F40 LM — a variante Le Mans, mais radical e mais leve que o F40 de estrada, feita para pista — e ele saiu no início de novembro de 2026 de uma garagem privada no Japão, filmado pelo próprio dono, que publicou as imagens da retirada em 10 de novembro. O homem atende por Mr. Miura, tem 75 anos e não divulgou nem o comprador nem o valor. Divulgou todo o resto.",
-      "A compra é de 1996, na Art Sports, em Osaka, por menos de US$ 400.000. Trinta anos depois, sobre o mesmo chassi, apareceu proposta acima de US$ 17 milhões — algo em torno de € 16 milhões — e a conta que a própria cobertura faz é de mais de quarenta vezes o capital inicial. Não é um número pequeno para um carro que nunca foi ativo financeiro nas mãos dele: Mr. Miura recusou três propostas multimilionárias nesse intervalo, e o motivo nunca foi esperar preço melhor.",
-      "Interessa o que sustenta a cotação. O LM é o F40 despido: peso reduzido, configuração de circuito, nenhuma concessão ao uso civil. É o perfil que esta editoria trata como patrimônio perpétuo — metal, comando mecânico e turbo que não pedem atualização de software nem dependem de loja de aplicativos para continuar existindo da forma como saíram de Maranello. Um carro enterrado vivo numa garagem japonesa por três décadas não envelhece no mesmo eixo de um carro de tela, e o mercado começou se a pagar a diferença.",
-      "A razão da venda, porém, não foi um lance melhor. Foi uma conta de vida: «eu nem sei quantos anos de vida me restam depois dos 75», escreveu ele na rede social. Meses antes, numa gravação com o Daily Driven Exotics, ele já havia deixado a frase que agora sustenta a decisão — «carros são maravilhosos, mas mais importantes que carros são uma boa esposa e uma boa família». As prioridades, diz, mudaram de lugar no peito.",
-      "A saída teve logística de desmonte de museu. Cerca de oito pessoas da Bingo Sports, a especializada japonesa que conduziu a operação, foram até o local no início de novembro para preparar o transporte. Nos vídeos, o F40 LM é tirado da garagem andando, movimentado com cuidado e carregado num caminhão de transporte de grande porte. O destino são os Estados Unidos, na mão de um colecionador americano, e o valor da transação não foi divulgado.",
-      "Resta a dimensão da garagem de onde ele sai: a mesma coleção que já abrigou um F40 de estrada, um F50, um Enzo, uma LaFerrari e Lamborghinis de raridade extrema, visitada pela imprensa especializada em maio. Mr. Miura diz não sentir tristeza — afirma estar «muito feliz em vê-lo partir», convencido de que o carro seguirá cuidado e admirado pelos próximos 50 ou 100 anos. É a única projeção desta história que ninguém contestou: num mercado que precifica procedência, trinta anos numa mão só é exatamente o dado que quase nenhum lote consegue oferecer."
-    ],
-    "specs": {
-      "Propulsão / Variante": "Ferrari F40 LM — a versão Le Mans do F40, descrita pela fonte como mais radical e mais leve que o F40 de estrada, concebida para pista",
-      "Chassi / Procedência": "Chassi 92237, adquirido em 1996 na Art Sports, em Osaka, Japão",
-      "Investimento / Retorno": "Menos de US$ 400.000 pagos em 1996; proposta superior a US$ 17 milhões (cerca de € 16 milhões) — mais de quarenta vezes o capital inicial",
-      "Posse / Recusas": "Trinta anos de guarda e três propostas multimilionárias recusadas antes da decisão, tomada depois dos 75 anos",
-      "Custódia / Coleção": "Garagem privada japonesa que já reuniu F40 de estrada, F50, Enzo, LaFerrari e Lamborghinis de raridade extrema",
-      "Transferência / Destino": "Retirada no início de novembro de 2026 por cerca de oito técnicos da Bingo Sports; comprador americano, valor não divulgado"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-11-29T15:28:27.000Z",
-    "published_at": "2026-11-29T15:28:27.000Z",
-    "sourceUrl": "https://www.italpassion.fr/en/ferrari/at-age-75-he-is-selling-his-ferrari-which-he-has-owned-for-30-years-after-three-refusals-and-an-offer-of-17-million/",
-    "source_url": "https://www.italpassion.fr/en/ferrari/at-age-75-he-is-selling-his-ferrari-which-he-has-owned-for-30-years-after-three-refusals-and-an-offer-of-17-million/"
-  }];
+];
 
 export const FILMSTRIP_ITEMS = [
   {
