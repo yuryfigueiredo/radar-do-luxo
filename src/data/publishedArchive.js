@@ -2010,5 +2010,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "destinos",
     "authorSlug": "henrique-vianna",
     "publishedAt": "2026-12-04T22:30:18.000Z"
+  },
+  {
+    "id": "art-bugatti-bolide-carrousel-7412",
+    "slug": "bugatti-bolide-40-exemplares-115-quilometros-sur-mesure-rm-sothebys-paris-3-fevereiro-2027",
+    "title": "Bugatti Bolide: 1 dos 40 com 115 Quilômetros e € 694 Mil em Opções, o Martelo de 3 de Fevereiro no Carrousel do Louvre",
+    "image": "https://cdn.rmsothebys.com/a/1/e/9/0/9/a1e909641dfd5e22a845ce7e3afa039942b1c089.jpg",
+    "sourceUrl": "https://rmsothebys.com/media-center/press-releases/pa27_1/",
+    "categorySlug": "supercarros",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-05T01:35:00.000Z"
   }
 ];
