@@ -19,7 +19,7 @@ import { calculateEditorialScore } from '../services/rankingEngine.js';
 
 export const INITIAL_HOT_PAUTAS = [
   {
-    "id": "pauta-live-supercarros-mx9qjj7d-0kt0",
+    "id": "pauta-live-supercarros-mxabmh5l-usw6",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Supercarros",
     "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
@@ -33,19 +33,19 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Rare Bugatti Bolide & ex-Saudi royalty Porsche 959 slated for RM Sotheby’s Paris Auction Old Cars Weekly",
     "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnlTdTRWeVJmSDZLWUpYWExrN2RxV3VpU2NuaWpQdVpDWnpXLXdsaWwxTENIbG15MWdJME40NmY0T1RxRngtd0p4dS1qZGQtRW4wR1Uxcmp2RWd6YVNxQlU4MmxFOUo3aVV5TTYxdFFjVUR1SFc2RjdDanU4cXp4YUhUUGc0MDBEbzJfNFZEcGRDT093eG9FUDN5ZlI?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.153Z",
+    "createdAt": "2026-12-05T11:20:13.401Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Hipercarro de Colecionismo",
       "telemetria": "Calibração de pista",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "published"
   },
   {
-    "id": "pauta-live-supercarros-mx9qjj54-e3u0",
+    "id": "pauta-live-supercarros-mxabmh1k-ju3j",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Supercarros",
     "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
@@ -59,19 +59,19 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Bugatti’s One-Off Hypercar Inspired by a Lost Legend Has a New Owner Autoblog",
     "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbGlTTEZSVEUtbUpkbGJWalItZG5mN3BzdTZISTZRYjVxdGVTYXoycURPbkFtQzdDUDA4c3JTbGx6bjFkQ1AwTTE4WlJabWxFNXV5U1RjYmFMdTE3OERoUk5DQXc3MDl5bTRuOUhIamJVNzFleVJpV1RUd3QyRW13elZDdU52OF9Qdk5xMS0zSjZzMjhtQkxjYkVlMm9Xdw?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.072Z",
+    "createdAt": "2026-12-05T11:20:13.256Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Hipercarro de Colecionismo",
       "telemetria": "Calibração de pista",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1660326040484-fc0cb33d0b23?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1650444684180-3f72abb15263?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-destinos-mx9qjjat-xksy",
+    "id": "pauta-live-destinos-mxabmh6f-xifq",
     "source": "Google News Superyachts",
     "sourceCategory": "Destinos & Iates",
     "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
@@ -85,19 +85,19 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "A mystery billionaire just took delivery of a $220 million superyacht after a four-year build and immediately put it up for charter: over $2 million a week buys 12 suites, a glass-bottomed pool and 25 crew Luxurylaunches",
     "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5djFVTU5lSVBWVGRPbXpxNkFGMWJvZGFGZkFMY3Axd1B0S3F0bzBoSm14anJaX0ZIWHg4N3JWdjFvRDFwelhWclRBNGNZUXU4YjJGeGxZTXBoVFoxSTd4RzFGUXBFYzZ1Tm5waTZTYVRsSXkwQ1AtX0xCSEQtUnM?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.277Z",
+    "createdAt": "2026-12-05T11:20:13.431Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Superiate Transoceânico",
       "engenharia": "Casco de aço naval e compósitos",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-supercarros-mx9qjj6v-w8sx",
+    "id": "pauta-live-supercarros-mxabmh49-ns2j",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Supercarros",
     "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
@@ -111,19 +111,19 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Award-Winning 1958 Ferrari 250 GT Cabriolet Series I Goes to Auction Sports Car Digest",
     "sourceUrl": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbXZvS3U2ZWJKOTNIN0JwWFhuaE9DdzROWW1DTS1IR3lyamFuYXVKRm8xM0trMFlhS25yOV95SU91Y1ltM1V4NUlDV3MxZ3hjczVsWk5IMVhHUmRCb3dVLW1JbGN4RWdiWk91S0tmNzY5dklOLTlzbzNQa2luWFZxMUtSOC1vWkVMN0lXanY1aVBlRkNyTWQtaFUyLTIzUQ?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.135Z",
+    "createdAt": "2026-12-05T11:20:13.353Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Hipercarro de Colecionismo",
       "telemetria": "Calibração de pista",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1577735138919-91b6848511c8?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-destinos-mx9qjjet-lmth",
+    "id": "pauta-live-destinos-mxabmhaw-wifk",
     "source": "Google News Superyachts",
     "sourceCategory": "Destinos & Iates",
     "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
@@ -137,19 +137,19 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Ferretti Group to invest more than 30 million euros to double superyacht capacity in Ancona Forbes Australia",
     "sourceUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObmdLV2tkZU5IY3dBY0xoSUgxNlROOGNUSU1lSW5NVWN3RFVkYnhFMkJfemZkRjRIa2FjWG5Qd25QMVhQRUZCbzF4OTM3bC1RSk1GbVZrS1JLaHNYRmtzejIteC1OOWJnNlAzQXlmemp4T2JYUnh5XzVLUzNpWXRQX1hzaC1UTHRMWlE1anpvbGQxNExDMDBN?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.421Z",
+    "createdAt": "2026-12-05T11:20:13.592Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Superiate Transoceânico",
       "engenharia": "Casco de aço naval e compósitos",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-arquitetura-mx9qjjc1-hflm",
+    "id": "pauta-live-arquitetura-mxabmh8i-5miq",
     "source": "Google News Superyachts",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -163,7 +163,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "SRI Global Wins Auction for The Italian Sea Group Megayacht News",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNc1JLSDVLdFRta1VGMnAySmNCQnRKZVAtcl9faGNUZjBNN0F5NENHbjN5WUV5TllMMnlocHM4amp6cHIwWEFqdThCcmZwYThaQ1VRNlE4UlJsOEsxel9iVU1pengxbjlfUXBOYkVDdDViVHc3amVIcDNwbTlJZHVvWm9B?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.321Z",
+    "createdAt": "2026-12-05T11:20:13.506Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -171,12 +171,12 @@ export const INITIAL_HOT_PAUTAS = [
       "perfil": "Family Offices & Colecionadores",
       "curadoria": "Henrique Vianna"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-arquitetura-mx9qjjm1-gfmz",
+    "id": "pauta-live-arquitetura-mxabmhjd-w0l2",
     "source": "Google News Superyachts",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -190,7 +190,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Graveyards of the superyachts: After a £38million Russian vessel was found languishing in a London dock, the Mail tracked down a whole fleet of oligarchs' gin palaces impounded all over Europe - and it's costing taxpayers a fortune to keep them afloat Daily Mail",
     "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaVJ2Qmd5RWR1QmJrSU82LTR1dFFNS2Qya1NjZW9sQ01uQmlXOHhVSmpzbnBDT2ktVEhoaHpxeEFlMm4yZXJ3MjBWX284cm14b2NPN05KSEtXdzFyLVd0Q3pOSE1lN3psaVVzRFJVdFI3Q2VManVOY1I0R3NFMm95dzFTWXM4am1yRFhfYjB1VTVzQkhYdDA2dGJ1a0pZTjhsRnUyczdEemxBMWZFdGVpTXg2WWTSAboBQVVfeXFMTmR6UjhUNG5FWEdSZExwRFlJNUdfRHFUUzJTRXViazNIZ3VGNjRxZnNSZDNXcnNtSFptbjYxLWlFMzV0SGxEM3V1a2JTd0tTLVJKXzBxRmFvc2FaVFJ4b3BFTEl0Y2Uza2pNNUNGN1A5VV92OFotUnpENWhYcFZDbVdZSk9OTktYMkU3MS14Z2NCYmt5ZFZGeVUxWWs4cGJ1ak9xa0lmSHpfSUU4REZoei1xUjVvbFpuOHd3?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.681Z",
+    "createdAt": "2026-12-05T11:20:13.897Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -198,12 +198,12 @@ export const INITIAL_HOT_PAUTAS = [
       "perfil": "Family Offices & Colecionadores",
       "curadoria": "Henrique Vianna"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mx9qjjne-65bu",
+    "id": "pauta-live-relogios-mxabmhlk-2qvz",
     "source": "Sotheby's & Christie's Auctions",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -217,7 +217,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Rare Cartier Watches Head to Sotheby’s Abu Dhabi Auction JCK",
     "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeWhqVUdDc0FnNVJBVnFQaTRTVFJodUVsWUl0N2hlX2FfQUR0RFZCaGRrc1g0ZFM2RGZlRDREVXprMUhXeWtyYTRhU3RUUTBwa3p4QWlTZmd0eFNzamQzNDJNbzA3SGFDTjh2bVIzNmx2WG5ydUFxME9wTlpnek5rRG1TMA?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.730Z",
+    "createdAt": "2026-12-05T11:20:13.976Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -230,7 +230,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-arquitetura-mx9qjjn7-l6y5",
+    "id": "pauta-live-arquitetura-mxabmhkg-160a",
     "source": "Sotheby's & Christie's Auctions",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -244,7 +244,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Christie’s Unveils a Star in the Making – The Botswana Star Christie's Press",
     "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ1VudWV5SWtLa0hWT09FaElLZE1LODk4UHFTODhuQnUxc3VmbGFyV1hZa3FvLW9vZFZaTjExdTJhTk1jU1BBQkpVQmp2eWYxSFBTcW4zTjhDVzBjZHc1b0ZEY1JjUjRidkNDVlU4NHk3bndjY19FdVBsNXhZVExIWF91RzFzNk9ObVpwd0xn?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.723Z",
+    "createdAt": "2026-12-05T11:20:13.936Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -257,7 +257,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mx9qjj2k-ym7c",
+    "id": "pauta-live-relogios-mxabmgyf-ep3y",
     "source": "Hodinkee",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -271,7 +271,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Movimento de manufatura independente e detalhes de acabamento artesanal examinados sob a ótica de Clara Meirelles.",
     "sourceUrl": "https://www.hodinkee.com/articles/hey-wait-theres-my-watch",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:03.980Z",
+    "createdAt": "2026-12-05T11:20:13.143Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -284,7 +284,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mx9qjj38-j635",
+    "id": "pauta-live-relogios-mxabmgzb-bwwy",
     "source": "Monochrome Watches",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -298,7 +298,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Earlier this year, A. Lange & Söhne introduced a new annual calendar. In itself, that’s interesting, but it’s not the sort of news that we, here at MONOCHROME, would call “breaking news”. However… The new annual calendar, introduced in the Saxonia line, comes in a 36mm case. A smaller diameter! Now that is getting",
     "sourceUrl": "https://monochrome-watches.com/a-lange-sohne-saxonia-annual-calendar-36mm-review-price/",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-05T01:30:04.004Z",
+    "createdAt": "2026-12-05T11:20:13.175Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
