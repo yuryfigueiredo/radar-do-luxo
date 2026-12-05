@@ -2020,5 +2020,15 @@ export const PUBLISHED_ARCHIVE = [
     "categorySlug": "supercarros",
     "authorSlug": "henrique-vianna",
     "publishedAt": "2026-12-05T01:35:00.000Z"
+  },
+  {
+      "id": "art-porsche-959-certidao-8341",
+      "slug": "porsche-959-komfort-wp0zzz95zjs900209-38-anos-um-dono-certificado-classic-2800000-euro",
+      "title": "Porsche 959 Komfort WP0ZZZ95ZJS900209: 38 Anos numa Só Garagem, 292 na Especificação e o Certificado que Sustenta € 2.800.000",
+      "image": "https://cdn.rmsothebys.com/a/5/d/b/e/d/a5dbed81e56bb1074038b37566cbc015d312d15b.jpg",
+      "sourceUrl": "https://rmsothebys.com/auctions/pa27/lots/r0010-1989-porsche-959-komfort/",
+      "categorySlug": "supercarros",
+      "authorSlug": "henrique-vianna",
+      "publishedAt": "2026-12-05T11:28:34.000Z"
   }
 ];
