@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+      "id": "art-christina-o-pelorus-214-metros-6182",
+      "slug": "christina-o-pelorus-214-metros-historia-2130-cortes-preco-1425-bilhao-mercado-iates",
+      "title": "Christina O e Pelorus: 214 Metros de História e os 2.130 Cortes de Preço que Tiraram US$ 1,425 Bilhão do Mercado de Iates",
+      "image": "https://cdn.northropandjohnson.com/uploads/EE3A6603RT.jpg?w=1200&h=628&fit=crop&auto=format",
+      "sourceUrl": "https://www.northropandjohnson.com/navigator-news/brokerage-new-build/eleven-months-in-numbers-the-global-brokerage-market-january-november-2026",
+      "categorySlug": "destinos",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-09T18:26:00.000Z"
+  },
+  {
       "id": "art-wide-liberty-torgem-1992-aresta-6513",
       "slug": "wide-liberty-torgem-28-metros-casco-aco-calado-235-abertura-100-mil",
       "title": "Wide Liberty: o Torgem de 28 Metros com Casco de Aço e Calado de 2,35 m que Abre em € 100.000",
