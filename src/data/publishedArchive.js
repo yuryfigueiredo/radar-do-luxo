@@ -2051,4 +2051,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "clara-meirelles",
       "publishedAt": "2026-12-05T18:26:32.000Z"
   },
+  {
+      "id": "art-greubel-nano-foudroyante-titanio-6142",
+      "slug": "greubel-forsey-nano-foudroyante-titanio-428-pecas-16-nanojoules-37-90mm",
+      "title": "Greubel Forsey Nano Foudroyante em Titânio: os 16 Nanojoules por Salto do Cronógrafo de 428 Peças que a Casa Fechou em 37,90 mm",
+      "image": "https://monochrome-watches.com/app/uploads/2026/12/Greubel-Forsey-Nano-Foudroyante-Titanium-Hand-Wound-Chronograph-review-1.jpg",
+      "sourceUrl": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/",
+      "categorySlug": "relogios",
+      "authorSlug": "clara-meirelles",
+      "publishedAt": "2026-12-09T01:22:08.000Z"
+  },
 ];
