@@ -2061,4 +2061,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "clara-meirelles",
       "publishedAt": "2026-12-09T01:22:08.000Z"
   },
+  {
+      "id": "art-aviva-dique-gibraltar-7158",
+      "slug": "aviva-dique-seco-gibraltar-4966-ar-joe-lewis-quadra-padel-mtu-refit",
+      "title": "Aviva no Dique Seco de Gibraltar: 4.966 AR, Dois MTU e o Iate de US$ 250 Milhões que Joe Lewis Construiu ao Redor de uma Quadra de Padel",
+      "image": "https://luxurylaunches.com/wp-content/uploads/2026/12/superyacht-aviva.jpeg",
+      "sourceUrl": "https://luxurylaunches.com/transport/aviva-superyacht-in-dock-12072026.php",
+      "categorySlug": "destinos",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-09T11:27:30.000Z"
+  },
 ];
