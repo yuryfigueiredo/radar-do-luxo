@@ -2091,4 +2091,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "gabriel-fontes",
       "publishedAt": "2026-12-09T15:25:59.000Z"
   },
+  {
+      "id": "art-asta-guru-choker-esmeralda-5173",
+      "slug": "asta-guru-choker-esmeralda-colombiana-32-06-quilates-509-pedras-ouro-18k-17388910-janeiro",
+      "title": "Choker de Esmeralda Colombiana da AstaGuru: 32,06 Quilates Certificados e 509 Pedras em Ouro 18k que Fecharam por ₹ 1.73.88.910 em Janeiro",
+      "image": "https://assets.astaguru.com/auctions/215/jsw26-4Al.jpg",
+      "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
+      "categorySlug": "arquitetura",
+      "authorSlug": "henrique-vianna",
+      "publishedAt": "2026-12-09T22:26:00.000Z"
+  },
 ];
