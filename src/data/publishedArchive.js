@@ -2071,4 +2071,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "gabriel-fontes",
       "publishedAt": "2026-12-09T11:27:30.000Z"
   },
+  {
+      "id": "art-st-barts-226-velas-8294",
+      "slug": "st-barts-226-velas-13-megaiates-contados-yachtbuyer-locacao-3000000-semana-100-mil-65-a-100pes",
+      "title": "St. Barts: A Baía que Recebe 226 Velas e 13 Megaiates no Ano Novo, com Locação de US$ 3.000.000 por Semana e US$ 100 Mil num Iate de 65 a 100 Pés",
+      "image": "https://images.highwise.com/stories/525754-1796793287927.jpg",
+      "sourceUrl": "https://wisevoter.com/world/2026/12/09/billionaires-superyacht-fleet-st-barts-new-years",
+      "categorySlug": "destinos",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-09T15:25:59.000Z"
+  },
 ];
