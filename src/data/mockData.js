@@ -116,6 +116,54 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+            "id": "art-rubi-pigeon-blood-1010-6318",
+            "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong",
+            "title": "Broche Cartier de Rubi Pigeon Blood: os 10,10 Quilates de Vermelho que Abrem a Praça de Hong Kong",
+            "category": "Alta Relojoaria",
+            "categorySlug": "relogios",
+            "category_slug": "relogios",
+            "authorSlug": "clara-meirelles",
+            "author_slug": "clara-meirelles",
+            "type": "article",
+            "badge": "CURADORIA RADAR",
+            "date": "10 de dezembro de 2026",
+            "readTime": "6 min de leitura",
+            "read_time": "6 min de leitura",
+            "image": "https://assets.astaguru.com/auctions/215/jsw26-10l.jpg",
+            "imageFocus": "center",
+            "image_focus": "center",
+            "excerpt": "A pesquisa de mercado da Outlook Luxe, publicada em 9 de dezembro de 2026, registra um broche Art Deco de rubi birmanês e diamante da Cartier com pedra central de 10,10 quilates — o vermelho classificado como 'pigeon blood' — no catálogo da Magnificent Jewels da Christie's em Hong Kong, estimada entre HK$ 40 e 60 milhões. A mesma folha de mercado cita a AstaGuru de Mumbai, onde um par de pulseiras birmanesas de século XIX em polki fechou por ₹ 20,45 lakh e um conjunto de rubi birmanês e diamante por ₹ 24,2 lakh nas vendas de 2026. O teto de preço não é a massa: é a cor e a procedência, como mostram a Sakura (15,81 ct, US$ 29,3 milhões) e a Pink Legacy (18,96 ct, US$ 50 milhões), ambas da Christie's.",
+            "contentParagraphs": [
+                  "Há um vermelho que a gemologia nomeia com um animal: 'pigeon blood', sangue de pombo. Não é elogio de vitrine, é classificação — só cabe numa pedra cujo vermelho chega saturado sem puxar para o roxo nem para a brasa, e a folha de mercado da Outlook Luxe, publicada em 9 de dezembro de 2026, usa a palavra para descrever o rubi birmanês de 10,10 quilates de um broche Art Deco da Cartier, com diamantes, posto na Magnificent Jewels da Christie's em Hong Kong com estimativa entre HK$ 40 e 60 milhões. A editoria repara na construção da frase: 10,10 quilates não é o maior rubi já levado a praça. É o quilate que a casa escolheu para sustentar um adjetivo — e um adjetivo, aqui, vale mais que gramas de pedra.",
+                  "Romil Dalal, diretor-associado de relações com clientes (joalheria) da AstaGuru, casa de leilões de Mumbai, explica o mecanismo sem poesia: a cor intensa do rubi birmanês cria contraste contra o diamante e contra a translucidez mais suave do polki, o diamante bruto não lapidado das ornamentações reais indianas. Traduzido em arrematações da própria casa em 2026, o efeito tem preço — um par de pulseiras vintage de rubi birmanês e polki, do século XIX, encontrou comprador por ₹ 20,45 lakh, e um conjunto elaborado de rubi birmanês e diamante fechou em ₹ 24,2 lakh. São pedras da mesma cor que a broche de Hong Kong, por uma fração dela. A distância não é de qualidade de vermelho; é de massa, de assinatura da maison e de praça.",
+                  "A foto que abre esta matéria é o objeto onde isso se vê por dentro: o lote 10 do Legacy Jewellery, Silver & Timepieces da AstaGuru, leiloado em 15 e 16 de janeiro de 2026. Um anel em ouro amarelo 18k montando um único rubi birmanês de 7,43 quilates, acompanhado por 0,58 quilte de diamante em duas pedras de cor G-H e pureza SI, peso bruto de 4,602 g, aro 14. O que faz desse anel uma peça de leilão e não uma joia de vitrine é o papel: relatório do Gemmological Institute of India número JEW-25103362-009, com origem Birma certificada. A estimativa ia de ₹ 19.785.000 a ₹ 28.000.000 e o martelo caiu em ₹ 19.785.000 — ₹ 23.939.850 com os 21% de prêmio da casa — numa única licitação registrada, sem remissão.",
+                  "O teto dessa lógica está na água ao lado, e ele é cor, não peso. A mesma pesquisa registra a Sakura, um anel de diamante roxo-rosa vivo de 15,81 quilates, internamente imaculado, tipo IIa, arrematado por US$ 29,3 milhões na Magnificent Jewels da Christie's em Hong Kong em maio de 2021; e a Pink Legacy, retangular de 18,96 quilates em rosa vivo fantasia, por US$ 50 milhões na mesma casa. Contra isso, a praça de outono de Hong Kong traz um anel de 8,41 quilates em rosa-púrpura vivo, também tipo IIa — quase metade da Sakura. Metade da massa, o mesmo pódio. É assim que se lê uma folha de leilão: o quilate é a unidade de medida, nunca a unidade de valor.",
+                  "Para esta editoria, a pedra só existe depois do documento. Romil Dalal descreve a procura por esmeraldas da Colômbia e do vale do Panjshir, no Afeganistão, e a AstaGuru tem no arquivo o exemplo mais caro da própria história: um choker de esmeralda colombiana e diamante vendido em 2024 por ₹ 2,52 crore, além de um colar de esmeraldas do Panjshir arrematado em ₹ 57,17 lakh. A diferença entre as duas esmeraldas não está na verdeza, está na mina que a folha nomeia. Um rubi sem relatório é uma pedra vermelha; um broche com 10,10 quilates assinado pela Cartier é um ativo com linhagem. O que muda de mão nessas salas é a certidão — e a mão que a escreveu, primeiro em Paris e depois no ouro, é a razão pela qual o vermelho ainda resiste ao tempo."
+            ],
+            "specs": {
+                  "Pedra / Classificação de cor": "Rubi birmanês de 10,10 quilates descrito como 'pigeon blood', vermelho intenso sem desvio para o roxo nem para a brasa",
+                  "Obra / Autoria": "Broche Art Deco Cartier em rubi e diamante, no catálogo da Magnificent Jewels da Christie's, Hong Kong",
+                  "Cotação / Praça": "Estimativa de HK$ 40.000.000 a HK$ 60.000.000, segundo a pesquisa de mercado da Outlook Luxe de 9 de dezembro de 2026",
+                  "Lote / Certidão": "Legacy Jewellery da AstaGuru, lotes 15 e 16 de janeiro de 2026: rubi birmanês único de 7,43 ct, 0,58 ct de diamante G-H/SI, peso bruto 4,602 g, relatório JEW-25103362-009 do Gemmological Institute of India",
+                  "Arrematação / Prêmio": "Martelo de ₹ 19.785.000 dentro da estimativa de ₹ 19.785.000 a ₹ 28.000.000; ₹ 23.939.850 com o prêmio de 21% da casa, em uma licitação, sem remissão",
+                  "Teto de referência": "Sakura: 15,81 ct roxo-rosa vivo IF tipo IIa por US$ 29,3 milhões (Christie's Hong Kong, maio de 2021); Pink Legacy: 18,96 ct rosa vivo fantasia por US$ 50 milhões"
+            },
+            "status": "published",
+            "isHero": true,
+            "is_hero": true,
+            "isHeroSecondary": false,
+            "is_hero_secondary": false,
+            "isPinnedHero": false,
+            "is_pinned_hero": false,
+            "rankingScore": 89,
+            "ranking_score": 89,
+            "engineSource": "qoder:agente-editorial",
+            "publishedAt": "2026-12-10T15:26:54.000Z",
+            "published_at": "2026-12-10T15:26:54.000Z",
+            "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
+            "source_url": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors"
+      },
+  {
       "id": "art-feadship-hive-colmeia-7341",
       "slug": "feadship-hive-114-9-metros-atrio-quatro-cubertas-colmeia-monaco-yacht-show",
       "title": "Feadship HIVE: 114,9 Metros de Eslora e o Atrio de Quatro Cubertas que Abriu o Yate como uma Colmeia",
@@ -156,8 +204,8 @@ export const ARTICLES = [
         "Colaboração / Finalistas": "Concurso Young Designer of the Year da Boat International: Aleksandra Orescanin, Dimitrios Timagenis, Fabio Peduzzi, Melisa Civlez, Lisandro Nicoletti e Oguzhan Akilli visitaram o Studio De Voogt"
       },
       "status": "published",
-      "isHero": true,
-      "is_hero": true,
+      "isHero": false,
+      "is_hero": false,
       "isHeroSecondary": false,
       "is_hero_secondary": false,
       "isPinnedHero": false,
@@ -1415,63 +1463,7 @@ export const ARTICLES = [
     "published_at": "2026-12-01T18:33:00.000Z",
     "sourceUrl": "https://swisswatches-magazine.com/auction-season-watches-geneva-november-2026/",
     "source_url": "https://swisswatches-magazine.com/auction-season-watches-geneva-november-2026/"
-  },
-{
-    "id": "art-l-observatoire-105000-6314",
-    "slug": "l-observatoire-vagao-us-105-000-por-noite-334-pes-quadrados-jr-belmond",
-    "title": "L'Observatoire: O Vagão de US$ 105.000 por Noite com 9.800 Elementos Festonados e um Trem de Bolso de Dois Anos",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "1º de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://luxurylaunches.com/wp-content/uploads/2026/11/venice-simplon-orient-express%EF%BB%BF-7.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O vagão privativo L'Observatoire — Sleeping Car 3553 do Venice Simplon-Orient-Express — foi anunciado a US$ 105.000 a noite na travessia noturna entre Paris e Veneza, ou US$ 4.400 por hora. São 334 pés quadrados desenhados por JR para a Belmond com 9.800 elementos festonados, biblioteca de 1.000 livros, salon de chá oculto, banheira de latão diante dos vitrais de Michael Mayer e um trem em miniatura levado dois anos entre Suíça, Itália e Coreia. Foi nele que Katy Perry e Justin Trudeau passaram uma noite.",
-    "contentParagraphs": [
-      "Primeiro a unidade de venda: a hora, não a noite. O vagão L'Observatoire — registrado como Sleeping Car 3553 no Venice Simplon-Orient-Express — sai a US$ 4.400 por hora, com diária noturna anunciada de US$ 105.000 no trajeto Paris–Veneza. Foi o que pagaram Katy Perry, a cantora de “Roar” que já foi ao espaço e já velejou no megaiate Koru, de US$ 500 milhões de Jeff Bezos, e Justin Trudeau, 54 anos, ex-primeiro-ministro canadense: uma travessia inteira com serviço de 24 horas e mordomo privado. O que esse dinheiro compra não é deslocamento — é a operação exclusiva, por período fixo, de um sistema completo montado sobre um chassi ferroviário.",
-      "O sistema tem lista de materiais. São 334 pés quadrados de área, 9.800 elementos decorativos festonados, uma biblioteca de 1.000 livros e um salon de chá oculto — tudo assinado por JR, o artista francês que foi de colar fotografias dentro do Métro de Paris a desenhar um dos vagões privativos mais caros e ornados da Belmond, revelado numa barge durante a Bienal de Veneza de 2024. Do lado dos materiais: banheira autônoma em latão com esmalte branco posicionada diante da janela, vitrais projetados por Michael Mayer, banheiro adjacente em mármore com chuveiro e oculi — claraboias circulares — no teto do quarto e do salon de chá, para que o céu deixe de ser paisagem e vire forro.",
-      "O item mais interessante do inventário não é visto: é operado. Dentro do salon de chá oculto existe uma instalação de película dentro de um trem em miniatura, com janelas minúsculas que entregam pistas de uma caça ao tesouro embutida no vagão inteiro. A peça levou dois anos para ser construída e passou por três países — Coreia do Sul, Suíça e Itália —, e JR a descreve como sua instalação favorita do projeto: “It took two years of work to build and design every single piece.” Não há tela nenhuma na lista de distrações do vagão; há a primeira câmera Leica do artista, um par de binóculos e uma bola de espelhos com configuração de luz própria para dança de madrugada. É a régua desta editoria em estado puro: o entretenimento montado à mão, com folgas e foco ajustados por gente, não obedece ao ciclo de descarte de cinco anos que rege qualquer gadget digital.",
-      "A logística a bordo vem escrita como manual de planta: jantar de quatro tempos com vieiras, foie gras, lagosta e caviar Petrossian harmonizado com vinhos escolhidos por sommelier, café da manhã francês e almoço de três tempos. O quarto dispõe de cama de casal, guarda-roupa espaçoso, daybed reclinável e uma área de lounge que se converte em sala de jantar privativa — conversão como função mecânica, não como adjetivo: um piso de 334 pés quadrados precisa entregar dois salões em duas velocidades. O vestuário da noite fecha a escala: Perry em vestido champanhe De La Vali de US$ 850 de varejo, Trudeau de smoking branco, calça preta e lacinho. A aritmética é a única frase de luxo que esta matéria precisa — o guarda-roupa do casal inteiro custa menos de 1% da diária anunciada do vagão.",
-      "Resta a conta por área, que é como se precifica qualquer cabine séria: US$ 4.400 por hora sobre 334 pés quadrados dão US$ 13,17 por pé quadrado por hora, ou US$ 314 por pé quadrado na noite anunciada. O que a lista de materiais entrega por esse preço não tem firmware: tem marchetaria, vitral, película correndo num mecanismo de dois anos e 9.800 peças festonadas que uma mão encaixou uma a uma, com a paisagem mudando a cada segundo atrás do vidro. Chamar isso de velho mundo glamouroso é frase de legenda; a medição chama de tolerância: um vagão que mantém 1.000 livros em estantes iluminadas e uma banheira de esmalte pronta para uso enquanto corre entre Paris e Veneza é um conjunto de sistemas que funcionam — e a única auditoria possível é a poltrona."
-    ],
-    "content_paragraphs": [
-      "Primeiro a unidade de venda: a hora, não a noite. O vagão L'Observatoire — registrado como Sleeping Car 3553 no Venice Simplon-Orient-Express — sai a US$ 4.400 por hora, com diária noturna anunciada de US$ 105.000 no trajeto Paris–Veneza. Foi o que pagaram Katy Perry, a cantora de “Roar” que já foi ao espaço e já velejou no megaiate Koru, de US$ 500 milhões de Jeff Bezos, e Justin Trudeau, 54 anos, ex-primeiro-ministro canadense: uma travessia inteira com serviço de 24 horas e mordomo privado. O que esse dinheiro compra não é deslocamento — é a operação exclusiva, por período fixo, de um sistema completo montado sobre um chassi ferroviário.",
-      "O sistema tem lista de materiais. São 334 pés quadrados de área, 9.800 elementos decorativos festonados, uma biblioteca de 1.000 livros e um salon de chá oculto — tudo assinado por JR, o artista francês que foi de colar fotografias dentro do Métro de Paris a desenhar um dos vagões privativos mais caros e ornados da Belmond, revelado numa barge durante a Bienal de Veneza de 2024. Do lado dos materiais: banheira autônoma em latão com esmalte branco posicionada diante da janela, vitrais projetados por Michael Mayer, banheiro adjacente em mármore com chuveiro e oculi — claraboias circulares — no teto do quarto e do salon de chá, para que o céu deixe de ser paisagem e vire forro.",
-      "O item mais interessante do inventário não é visto: é operado. Dentro do salon de chá oculto existe uma instalação de película dentro de um trem em miniatura, com janelas minúsculas que entregam pistas de uma caça ao tesouro embutida no vagão inteiro. A peça levou dois anos para ser construída e passou por três países — Coreia do Sul, Suíça e Itália —, e JR a descreve como sua instalação favorita do projeto: “It took two years of work to build and design every single piece.” Não há tela nenhuma na lista de distrações do vagão; há a primeira câmera Leica do artista, um par de binóculos e uma bola de espelhos com configuração de luz própria para dança de madrugada. É a régua desta editoria em estado puro: o entretenimento montado à mão, com folgas e foco ajustados por gente, não obedece ao ciclo de descarte de cinco anos que rege qualquer gadget digital.",
-      "A logística a bordo vem escrita como manual de planta: jantar de quatro tempos com vieiras, foie gras, lagosta e caviar Petrossian harmonizado com vinhos escolhidos por sommelier, café da manhã francês e almoço de três tempos. O quarto dispõe de cama de casal, guarda-roupa espaçoso, daybed reclinável e uma área de lounge que se converte em sala de jantar privativa — conversão como função mecânica, não como adjetivo: um piso de 334 pés quadrados precisa entregar dois salões em duas velocidades. O vestuário da noite fecha a escala: Perry em vestido champanhe De La Vali de US$ 850 de varejo, Trudeau de smoking branco, calça preta e lacinho. A aritmética é a única frase de luxo que esta matéria precisa — o guarda-roupa do casal inteiro custa menos de 1% da diária anunciada do vagão.",
-      "Resta a conta por área, que é como se precifica qualquer cabine séria: US$ 4.400 por hora sobre 334 pés quadrados dão US$ 13,17 por pé quadrado por hora, ou US$ 314 por pé quadrado na noite anunciada. O que a lista de materiais entrega por esse preço não tem firmware: tem marchetaria, vitral, película correndo num mecanismo de dois anos e 9.800 peças festonadas que uma mão encaixou uma a uma, com a paisagem mudando a cada segundo atrás do vidro. Chamar isso de velho mundo glamouroso é frase de legenda; a medição chama de tolerância: um vagão que mantém 1.000 livros em estantes iluminadas e uma banheira de esmalte pronta para uso enquanto corre entre Paris e Veneza é um conjunto de sistemas que funcionam — e a única auditoria possível é a poltrona."
-    ],
-    "specs": {
-      "Vagão / Chassi": "L'Observatoire — Sleeping Car 3553, Venice Simplon-Orient-Express (Belmond)",
-      "Cotação / Diária": "US$ 105.000 por noite anunciada na travessia Paris–Veneza; US$ 4.400 por hora, com serviço de 24 horas",
-      "Estrutura / Materiais": "334 pés quadrados; 9.800 elementos festonados; biblioteca de 1.000 livros; banheira de latão com esmalte branco; vitrais de Michael Mayer; banheiro em mármore com chuveiro",
-      "Procedência / Ateliê": "Desenho de JR para a Belmond, revelado numa barge na Bienal de Veneza de 2024",
-      "Instalação / Escassez": "Trem em miniatura com instalação de película no salon de chá oculto — dois anos de construção entre Coreia do Sul, Suíça e Itália",
-      "Rota / Cardápio": "Paris–Veneza noturno; jantar de 4 tempos (vieiras, foie gras, lagosta, caviar Petrossian), almoço de 3 tempos, café da manhã francês"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-01T15:31:00.000Z",
-    "published_at": "2026-12-01T15:31:00.000Z",
-    "sourceUrl": "https://luxurylaunches.com/celebrities/katy-perry-and-justin-trudeu-on-orient-express-11292026.php",
-    "source_url": "https://luxurylaunches.com/celebrities/katy-perry-and-justin-trudeu-on-orient-express-11292026.php"
-  },
-
+  }
 ];
 
 export const FILMSTRIP_ITEMS = [

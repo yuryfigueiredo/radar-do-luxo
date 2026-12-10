@@ -2121,4 +2121,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "gabriel-fontes",
       "publishedAt": "2026-12-10T01:27:30.000Z"
   },
+  {
+      "id": "art-rubi-pigeon-blood-1010-6318",
+      "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong",
+      "title": "Broche Cartier de Rubi Pigeon Blood: os 10,10 Quilates de Vermelho que Abrem a Praça de Hong Kong",
+      "image": "https://assets.astaguru.com/auctions/215/jsw26-10l.jpg",
+      "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
+      "categorySlug": "relogios",
+      "authorSlug": "clara-meirelles",
+      "publishedAt": "2026-12-10T15:26:54.000Z"
+  },
 ];
