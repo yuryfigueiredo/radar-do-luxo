@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+      "id": "art-mansory-vincero-8842",
+      "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami",
+      "title": "Mansory Vincerò: os US$ 14.999.980 do W-16 de 1.578 hp que Ganhou Asa Fixa e Cabine Laranja Sem Tocar no Motor",
+      "category": "Supercarros",
+      "categorySlug": "supercarros",
+      "category_slug": "supercarros",
+      "authorSlug": "gabriel-fontes",
+      "author_slug": "gabriel-fontes",
+      "type": "article",
+      "badge": "CURADORIA RADAR",
+      "date": "10 de dezembro de 2026",
+      "readTime": "6 min de leitura",
+      "read_time": "6 min de leitura",
+      "image": "https://cdn.motor1.com/images/mgl/L36nXm/s1/bugatti-mistral-vincero-by-mansory-for-sale.jpg",
+      "imageFocus": "center",
+      "image_focus": "center",
+      "excerpt": "A Mansory converteu um dos 99 Mistral descapotáveis do ano-modelo 2025 num exemplar único de fibra de carbono exposta esverdeada, asa traseira fixa e cabine em couro laranja com costura verde, anunciado por US$ 14.999.980 pela Limited Spec de Miami, concessionária oficial da marca na América do Norte. Brian Potter registrou para o Motor1 em 8 de dezembro de 2026: o W-16 8.0 litros quad-turbo segue entregando 1.578 hp e 1.180 lb-ft, os mesmos números que a Bugatti declara para cada Mistral — as mudanças são aerodinâmicas e estéticas, não mecânicas.",
+      "contentParagraphs": [
+        "US$ 15 milhões é um preço raro mesmo para os padrões da Bugatti, e o carro à venda não é um Bugatti padrão. A Mansory transformou um dos 99 descapotáveis que a marca francesa construiu num exemplar único e irrepetível, envolto em fibra de carbono exposta de tonalidade verde: o Mistral Vincerò, anunciado por US$ 14.999.980 — número específico até os últimos vinte dólares — pela Limited Spec de Miami, a concessionária oficial da Mansory na América do Norte. Antes da conversa sobre cor, fibra e asa, está o dado que manda em todo o resto: o que empurra o carro não mudou uma linha.",
+        "O Vincerò conserva o W-16 8.0 litros quad-turbo de 1.578 hp e 1.180 lb-ft de torque, os mesmos números que a Bugatti declara para cada Mistral produzido, com um câmbio de sete marchas de dupla embreagem e tração integral permanente levando essa potência ao asfalto exatamente como nos outros 98 exemplares. O anúncio registra 0 a 60 mph em cerca de 2,3 segundos e máxima de 261 mph, e a matéria é explícita quanto ao limite da operação: as mudanças da Mansory são cosméticas e aerodinâmicas, não mecânicas. Não há um cavalo a mais neste carro. Há um W-16 que, segundo o registro, é o último motor de sua espécie que a Bugatti pretende colocar num carro de rua — e foi em cima dele, não em volta dele, que a conversão aconteceu.",
+        "Onde o carro muda é a pele e o ar. A fibra de carbono exposta esverdeada reveste a carroceria, e o pacote acrescenta canards, louvres, tomadas de teto e uma grande asa traseira fixa que o Mistral de série não carrega; a Mansory ainda reformulou os divisores dianteiros e estendeu as saias laterais, empurrando o pacote aerodinâmico além do desenho de fábrica. Nenhum painel desse conjunto é compartilhado com outro carro em qualquer lugar, porque se trata de uma conversão one-of-one, e não de uma série limitada. Meça-se o que isso significa num conversível declarado para 261 mph: a asa fixa é apoio aerodinâmico acrescentado a um carro cuja própria fábrica optou por outro compromisso. O anúncio não cobra um cv a mais — cobra a certidão de unicidade.",
+        "Por dentro, o tema troca de sinal por completo: couro laranja com costura de contraste verde e bordados sob medida domina o habitáculo, montado sobre couro preto e Alcântara — combinação que a matéria descreve sem nenhuma semelhança com o interior de um Mistral de produção. As fotografias são atribuídas ao duPont REGISTRY, e o que elas mostram é a assinatura usual de um preparador: legível a 50 metros, inconfundível numa sala de exposição, inteiramente superfície. O quad-turbo por baixo da roupa nova é o mesmo de sempre, e é essa a posição estranha deste exemplar — o objeto mais visível de um programa mecânico que a própria fábrica encerrou.",
+        "O Vincerò apareceu em agosto de 2026, no Pebble Beach, e a conta que circulava então era outra: perto de US$ 11 milhões somando duas conversões one-off distintas da Mansory, sem que a casa tivesse anexado preço oficial a este carro. Os quase US$ 15 milhões de agora são o primeiro pedido formal ligado especificamente a este exemplar. Entre os dois números não há nenhuma modificação mecânica — há o relógio correndo sobre um programa de 99 unidades encerrado. A Mansory já construiu outras criações extremas one-off sobre chassis de Bugatti, e poderia repetir a roupa verde sobre outro Mistral; o W-16 de rua, não."
+      ],
+      "content_paragraphs": [
+        "US$ 15 milhões é um preço raro mesmo para os padrões da Bugatti, e o carro à venda não é um Bugatti padrão. A Mansory transformou um dos 99 descapotáveis que a marca francesa construiu num exemplar único e irrepetível, envolto em fibra de carbono exposta de tonalidade verde: o Mistral Vincerò, anunciado por US$ 14.999.980 — número específico até os últimos vinte dólares — pela Limited Spec de Miami, a concessionária oficial da Mansory na América do Norte. Antes da conversa sobre cor, fibra e asa, está o dado que manda em todo o resto: o que empurra o carro não mudou uma linha.",
+        "O Vincerò conserva o W-16 8.0 litros quad-turbo de 1.578 hp e 1.180 lb-ft de torque, os mesmos números que a Bugatti declara para cada Mistral produzido, com um câmbio de sete marchas de dupla embreagem e tração integral permanente levando essa potência ao asfalto exatamente como nos outros 98 exemplares. O anúncio registra 0 a 60 mph em cerca de 2,3 segundos e máxima de 261 mph, e a matéria é explícita quanto ao limite da operação: as mudanças da Mansory são cosméticas e aerodinâmicas, não mecânicas. Não há um cavalo a mais neste carro. Há um W-16 que, segundo o registro, é o último motor de sua espécie que a Bugatti pretende colocar num carro de rua — e foi em cima dele, não em volta dele, que a conversão aconteceu.",
+        "Onde o carro muda é a pele e o ar. A fibra de carbono exposta esverdeada reveste a carroceria, e o pacote acrescenta canards, louvres, tomadas de teto e uma grande asa traseira fixa que o Mistral de série não carrega; a Mansory ainda reformulou os divisores dianteiros e estendeu as saias laterais, empurrando o pacote aerodinâmico além do desenho de fábrica. Nenhum painel desse conjunto é compartilhado com outro carro em qualquer lugar, porque se trata de uma conversão one-of-one, e não de uma série limitada. Meça-se o que isso significa num conversível declarado para 261 mph: a asa fixa é apoio aerodinâmico acrescentado a um carro cuja própria fábrica optou por outro compromisso. O anúncio não cobra um cv a mais — cobra a certidão de unicidade.",
+        "Por dentro, o tema troca de sinal por completo: couro laranja com costura de contraste verde e bordados sob medida domina o habitáculo, montado sobre couro preto e Alcântara — combinação que a matéria descreve sem nenhuma semelhança com o interior de um Mistral de produção. As fotografias são atribuídas ao duPont REGISTRY, e o que elas mostram é a assinatura usual de um preparador: legível a 50 metros, inconfundível numa sala de exposição, inteiramente superfície. O quad-turbo por baixo da roupa nova é o mesmo de sempre, e é essa a posição estranha deste exemplar — o objeto mais visível de um programa mecânico que a própria fábrica encerrou.",
+        "O Vincerò apareceu em agosto de 2026, no Pebble Beach, e a conta que circulava então era outra: perto de US$ 11 milhões somando duas conversões one-off distintas da Mansory, sem que a casa tivesse anexado preço oficial a este carro. Os quase US$ 15 milhões de agora são o primeiro pedido formal ligado especificamente a este exemplar. Entre os dois números não há nenhuma modificação mecânica — há o relógio correndo sobre um programa de 99 unidades encerrado. A Mansory já construiu outras criações extremas one-off sobre chassis de Bugatti, e poderia repetir a roupa verde sobre outro Mistral; o W-16 de rua, não."
+      ],
+      "specs": {
+        "Motor / Potência": "W-16 8,0 litros quad-turbo inalterado: 1.578 hp e 1.180 lb-ft de torque — os mesmos números que a Bugatti declara para cada Mistral",
+        "Transmissão / Tração": "Câmbio de sete marchas de dupla embreagem e tração integral permanente, exatamente como nos outros 98 exemplares",
+        "Desempenho Declarado": "0 a 60 mph em cerca de 2,3 segundos e máxima de 261 mph, conforme o que a Bugatti afirma sobre o Mistral",
+        "Carroceria / Aerodinâmica": "Fibra de carbono exposta esverdeada, canards, louvres, tomadas de teto, grande asa traseira fixa, divisores dianteiros reformulados e saias laterais estendidas",
+        "Habitáculo / Materiais": "Couro laranja com costura de contraste verde e bordados sob medida sobre couro preto e Alcântara",
+        "Tiragem / Anúncio": "1 dos 99 Mistral do ano-modelo 2025, conversão one-of-one revelada no Pebble Beach em agosto de 2026; US$ 14.999.980 pela Limited Spec de Miami"
+      },
+      "status": "published",
+      "isHero": true,
+      "is_hero": true,
+      "isHeroSecondary": false,
+      "is_hero_secondary": false,
+      "isPinnedHero": false,
+      "is_pinned_hero": false,
+      "rankingScore": 88,
+      "ranking_score": 88,
+      "engineSource": "qoder:agente-editorial",
+      "publishedAt": "2026-12-10T18:26:00.000Z",
+      "published_at": "2026-12-10T18:26:00.000Z",
+      "sourceUrl": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/",
+      "source_url": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/"
+    },
+  {
             "id": "art-rubi-pigeon-blood-1010-6318",
             "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong",
             "title": "Broche Cartier de Rubi Pigeon Blood: os 10,10 Quilates de Vermelho que Abrem a Praça de Hong Kong",
@@ -149,8 +204,8 @@ export const ARTICLES = [
                   "Teto de referência": "Sakura: 15,81 ct roxo-rosa vivo IF tipo IIa por US$ 29,3 milhões (Christie's Hong Kong, maio de 2021); Pink Legacy: 18,96 ct rosa vivo fantasia por US$ 50 milhões"
             },
             "status": "published",
-            "isHero": true,
-            "is_hero": true,
+            "isHero": false,
+            "is_hero": false,
             "isHeroSecondary": false,
             "is_hero_secondary": false,
             "isPinnedHero": false,
@@ -1409,61 +1464,6 @@ export const ARTICLES = [
     "sourceUrl": "https://www.pressmare.it/it/comunicazione/press-mare/2026-11-30/benetti-fb297-venduto-un-custom-yacht-di-80-metri-94422",
     "source_url": "https://www.pressmare.it/it/comunicazione/press-mare/2026-11-30/benetti-fb297-venduto-un-custom-yacht-di-80-metri-94422"
   },
-{
-    "id": "art-breguet-3355pt-317500-7412",
-    "slug": "breguet-ref-3355pt-chf-317500-teto-60000-phillips-genebra-turbilhoes-acima-do-estimado",
-    "title": "Breguet Ref. 3355PT: CHF 317.500 contra um Teto de CHF 60.000 e a Sala da Phillips que Vendeu Cada Breguet Acima do Estimado",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "1º de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://swisswatches-magazine.com/uploads/2026/11/breguet-classique-complications-tourbillon-ref-3355pt-in-platinum-on-its-wellendorff-bracelet.webp",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O Breguet Classique Complications Tourbillon Ref. 3355PT em platina, sobre a sua bracelete Wellendorff, foi arrematado por CHF 317.500 na The Geneva Watch Auction: XXIV da Phillips, em 7 e 8 de novembro de 2026, contra uma estimativa de CHF 30.000 a 60.000 — 5,3 vezes o teto. Nenhuma Breguet daquela sala fechou abaixo do teto, e o mesmo dinheiro que reprecificou Daniel Roth, Franck Genève e Urban Jürgensen devolve aos anos 1980 a única coisa que eles nunca receberam: a conta das horas feitas à mão.",
-    "contentParagraphs": [
-      "Primeiro o metal, depois o número. A mesa da Phillips em Genebra tinha um Breguet Classique Complications Tourbillon Ref. 3355PT em platina, montado sobre a sua bracelete Wellendorff, e a estimativa publicada pedia entre CHF 30.000 e CHF 60.000. O martelo caiu em CHF 317.500 — 5,3 vezes o teto — na The Geneva Watch Auction: XXIV, a venda de 7 e 8 de novembro de 2026 conduzida pela Phillips in Association with Bacs & Russo. Quem já teve nos dedos um Classique daqueles anos entende o que a etiqueta não escreve: a caixa godron que trava o polegar em vez de escorregar, o guilloché que sai de um torno movido a mão, os ponteiros pomme parando no meio do índice. Aquilo não é ornamento aplicado a uma peça; são horas de gente depositadas dentro dela.",
-      "O Ref. 3355PT não foi sorte de sala, e é no padrão que a coisa vira mercado. Tim Vaux, que percorreu as quatro casas daquela semana para a Swiss Watches Magazine, registra que todo Breguet da venda Phillips passou do teto da estimativa — vários, por margem larga. As outras praças repetiram o desenho com outra régua: na Antiquorum, um Ref. 3356 esqueletizado e crivado de diamantes fez CHF 176.400 contra uma estimativa de CHF 80.000 a 130.000; na Sotheby’s, um Classique Tourbillon acompanhado da caixa de apresentação de George Daniels e de correspondência com David Roscoe fechou em cerca de US$ 116.000. A caixa assinada por Daniels não é embalagem: é custódia documental, a prova de que o objeto saiu de uma bancada com nome e chegou inteira até ali.",
-      "O que voltou à mesa com esses martelos não é uma marca — são mãos. O próprio Daniel Roth está por trás da gramática que a Breguet reconstruiu entre os anos 1980 e 1990, e um Daniel Roth Ref. 2187 esqueletizado com turbilhão, de corda manual pelo calibre DR307, fez CHF 431.800 sobre uma estimativa de CHF 120.000 a 240.000, perto de 1,8 vez o teto; um Ref. C147 inicial chegou a CHF 177.800, cerca de três vezes e meia o teto. Havia também um Franck Muller assinado apenas “Franck Genève”, de por volta de 1992: calendário perpétuo com repetição de minutos em ouro amarelo, gravado N°1, tido como único, montado numa caixa de três degraus torneada por J.P. Hagmann. CHF 381.000, quase o dobro do que a casa esperava. Antes de o nome virar marca, o nome era o homem — e a repetição de minutos de 1992 continua sendo o que era no dia em que saiu do bancada: liga, geometria e o ouvido de quem a afinou.",
-      "A régua mais honesta da temporada, porém, vem de um Urban Jürgensen. Na Sotheby’s, um Reference 2 em ouro rosa com calendário perpétuo, peça da retomada da marca nos anos 1980, fez CHF 358.400 e saiu como o sexto maior preço daquela venda. Onze anos antes, em 2015, a Phillips tinha arrematado um Reference 2 em ouro rosa por CHF 26.250 — treze vezes e meia menos. O fundo do quadro mede o tamanho do salto: 217 lotes oferecidos pela Phillips e 217 vendidos, CHF 92 milhões, o primeiro leilão de relógios ao vivo da história a passar de US$ 100 milhões; CHF 47,8 milhões na Christie’s, a melhor venda de relógios da sua história; CHF 26,3 milhões na Sotheby’s; CHF 9,4 milhões na Antiquorum, vindos de pouco mais de 600 lotes.",
-      "Resta o que essa aritmética devolve sobre uma bancada. Um turbilhão montado e ajustado sob lupa, um quadrante aberto no torno de guilloché, uma caixa triplo-degrau torneada por um terceirizado como Hagmann: nenhuma dessas horas se compra por lote, e nenhuma linha automatizada entrega o erro certo que faz a luz correr pelo chanfro. Pagar CHF 317.500 por um Breguet estimado em CHF 60.000 — e não deixar nenhum Breguet daquela sala abaixo do teto — é a conversão, em francos, do tempo de homem que ainda mora dentro de uma peça de quase quarenta anos. Manon Hagie, diretora especialista de relógios da Sotheby’s, descreveu a demanda que sustenta isso: se as gerações antigas perguntavam qual era o relógio certo a comprar, as novas perguntam qual é o relógio que ninguém mais compraria. É a mesma pergunta, só que feita do outro lado do balcão, com o paddle já levantado."
-    ],
-    "content_paragraphs": [
-      "Primeiro o metal, depois o número. A mesa da Phillips em Genebra tinha um Breguet Classique Complications Tourbillon Ref. 3355PT em platina, montado sobre a sua bracelete Wellendorff, e a estimativa publicada pedia entre CHF 30.000 e CHF 60.000. O martelo caiu em CHF 317.500 — 5,3 vezes o teto — na The Geneva Watch Auction: XXIV, a venda de 7 e 8 de novembro de 2026 conduzida pela Phillips in Association with Bacs & Russo. Quem já teve nos dedos um Classique daqueles anos entende o que a etiqueta não escreve: a caixa godron que trava o polegar em vez de escorregar, o guilloché que sai de um torno movido a mão, os ponteiros pomme parando no meio do índice. Aquilo não é ornamento aplicado a uma peça; são horas de gente depositadas dentro dela.",
-      "O Ref. 3355PT não foi sorte de sala, e é no padrão que a coisa vira mercado. Tim Vaux, que percorreu as quatro casas daquela semana para a Swiss Watches Magazine, registra que todo Breguet da venda Phillips passou do teto da estimativa — vários, por margem larga. As outras praças repetiram o desenho com outra régua: na Antiquorum, um Ref. 3356 esqueletizado e crivado de diamantes fez CHF 176.400 contra uma estimativa de CHF 80.000 a 130.000; na Sotheby’s, um Classique Tourbillon acompanhado da caixa de apresentação de George Daniels e de correspondência com David Roscoe fechou em cerca de US$ 116.000. A caixa assinada por Daniels não é embalagem: é custódia documental, a prova de que o objeto saiu de uma bancada com nome e chegou inteira até ali.",
-      "O que voltou à mesa com esses martelos não é uma marca — são mãos. O próprio Daniel Roth está por trás da gramática que a Breguet reconstruiu entre os anos 1980 e 1990, e um Daniel Roth Ref. 2187 esqueletizado com turbilhão, de corda manual pelo calibre DR307, fez CHF 431.800 sobre uma estimativa de CHF 120.000 a 240.000, perto de 1,8 vez o teto; um Ref. C147 inicial chegou a CHF 177.800, cerca de três vezes e meia o teto. Havia também um Franck Muller assinado apenas “Franck Genève”, de por volta de 1992: calendário perpétuo com repetição de minutos em ouro amarelo, gravado N°1, tido como único, montado numa caixa de três degraus torneada por J.P. Hagmann. CHF 381.000, quase o dobro do que a casa esperava. Antes de o nome virar marca, o nome era o homem — e a repetição de minutos de 1992 continua sendo o que era no dia em que saiu do bancada: liga, geometria e o ouvido de quem a afinou.",
-      "A régua mais honesta da temporada, porém, vem de um Urban Jürgensen. Na Sotheby’s, um Reference 2 em ouro rosa com calendário perpétuo, peça da retomada da marca nos anos 1980, fez CHF 358.400 e saiu como o sexto maior preço daquela venda. Onze anos antes, em 2015, a Phillips tinha arrematado um Reference 2 em ouro rosa por CHF 26.250 — treze vezes e meia menos. O fundo do quadro mede o tamanho do salto: 217 lotes oferecidos pela Phillips e 217 vendidos, CHF 92 milhões, o primeiro leilão de relógios ao vivo da história a passar de US$ 100 milhões; CHF 47,8 milhões na Christie’s, a melhor venda de relógios da sua história; CHF 26,3 milhões na Sotheby’s; CHF 9,4 milhões na Antiquorum, vindos de pouco mais de 600 lotes.",
-      "Resta o que essa aritmética devolve sobre uma bancada. Um turbilhão montado e ajustado sob lupa, um quadrante aberto no torno de guilloché, uma caixa triplo-degrau torneada por um terceirizado como Hagmann: nenhuma dessas horas se compra por lote, e nenhuma linha automatizada entrega o erro certo que faz a luz correr pelo chanfro. Pagar CHF 317.500 por um Breguet estimado em CHF 60.000 — e não deixar nenhum Breguet daquela sala abaixo do teto — é a conversão, em francos, do tempo de homem que ainda mora dentro de uma peça de quase quarenta anos. Manon Hagie, diretora especialista de relógios da Sotheby’s, descreveu a demanda que sustenta isso: se as gerações antigas perguntavam qual era o relógio certo a comprar, as novas perguntam qual é o relógio que ninguém mais compraria. É a mesma pergunta, só que feita do outro lado do balcão, com o paddle já levantado."
-    ],
-    "specs": {
-      "Calibre / Complicação": "Breguet Classique Complications Tourbillon Ref. 3355PT — platina, turbilhão, bracelete Wellendorff",
-      "Estimativa / Martelo": "CHF 30.000 a 60.000 pedidos; CHF 317.500 adjudicados na Phillips de Genebra — 5,3 vezes o teto",
-      "Outra praça": "Breguet Ref. 3356 esqueletizado com diamantes: CHF 176.400 na Antiquorum contra teto de CHF 130.000",
-      "Documento": "Classique Tourbillon na Sotheby’s com caixa de apresentação de George Daniels e correspondência com David Roscoe — cerca de US$ 116.000",
-      "Contemporâneos da semana": "Daniel Roth Ref. 2187 (calibre DR307, corda manual) CHF 431.800; Ref. C147 CHF 177.800; Franck Genève N°1 com caixa de J.P. Hagmann CHF 381.000",
-      "Salto de onze anos": "Urban Jürgensen Reference 2 em ouro rosa: CHF 358.400 na Sotheby’s em 2026 contra CHF 26.250 na Phillips em 2015"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-01T18:33:00.000Z",
-    "published_at": "2026-12-01T18:33:00.000Z",
-    "sourceUrl": "https://swisswatches-magazine.com/auction-season-watches-geneva-november-2026/",
-    "source_url": "https://swisswatches-magazine.com/auction-season-watches-geneva-november-2026/"
-  }
 ];
 
 export const FILMSTRIP_ITEMS = [

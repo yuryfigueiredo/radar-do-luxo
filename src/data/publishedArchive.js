@@ -2131,4 +2131,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "clara-meirelles",
       "publishedAt": "2026-12-10T15:26:54.000Z"
   },
+  {
+      "id": "art-mansory-vincero-8842",
+      "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami",
+      "title": "Mansory Vincerò: os US$ 14.999.980 do W-16 de 1.578 hp que Ganhou Asa Fixa e Cabine Laranja Sem Tocar no Motor",
+      "image": "https://cdn.motor1.com/images/mgl/L36nXm/s1/bugatti-mistral-vincero-by-mansory-for-sale.jpg",
+      "sourceUrl": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/",
+      "categorySlug": "supercarros",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-10T18:26:00.000Z"
+  },
 ];
