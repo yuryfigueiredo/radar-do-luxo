@@ -2141,4 +2141,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "gabriel-fontes",
       "publishedAt": "2026-12-10T18:26:00.000Z"
   },
+  {
+      "id": "art-ferrari-365-gt-13555-4712",
+      "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace",
+      "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC de 320 cv do chassi 13555, em Azzurro Hyperion, já marcado em US$ 88.000 na Hagerty Marketplace",
+      "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
+      "sourceUrl": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/",
+      "categorySlug": "supercarros",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-10T22:24:00.000Z"
+  },
 ];

@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+      "id": "art-ferrari-365-gt-13555-4712",
+      "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace",
+      "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC de 320 cv do chassi 13555, em Azzurro Hyperion, já marcado em US$ 88.000 na Hagerty Marketplace",
+      "category": "Supercarros",
+      "categorySlug": "supercarros",
+      "category_slug": "supercarros",
+      "authorSlug": "gabriel-fontes",
+      "author_slug": "gabriel-fontes",
+      "type": "article",
+      "badge": "CURADORIA RADAR",
+      "date": "10 de dezembro de 2026",
+      "readTime": "6 min de leitura",
+      "read_time": "6 min de leitura",
+      "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
+      "imageFocus": "center",
+      "image_focus": "center",
+      "excerpt": "O chassi 13555 é um dos 801 Ferrari 365 GT 2+2 construídos entre 1967 e 1971, entregue novo em 1970 pelo concessionário G. Crepaldi, de Milão, e tem especificação de fábrica confirmada pelo historiador Marcel Massini e pelo Maranello Concessionaires Archive: Azzurro Hyperion, código de pintura 2.443.648, sobre couro Nero VM 8500, com número de motor igual ao do chassi. O Colombo V12 SOHC de 4,4 litros com três Weber de duplo corpo entrega 320 cv por um câmbio manual de cinco marchas e diferencial autoblocante. A Hagerty Marketplace marca US$ 88.000 em dois lances, com leilão encerrando em 21 de dezembro às 19h UTC e um especialista da Broad Arrow Auctions operando a venda em nome do proprietário.",
+      "contentParagraphs": [
+        "US$ 88.000 não compra um hipercarro de nenhuma geração recente; compra um Ferrari 365 GT 2+2 de 1970, chassi 13555, que a Hagerty Marketplace marca hoje em dois lances, com o leilão encerrando em 21 de dezembro às 19h UTC. O número importa menos do que o que ele representa: este é o grand tourer de quatro lugares que Maranello construía para andar rápido sem excluir o banco de trás, e o exemplar à venda carrega uma papelada que a maioria dos carros desse ano não tem — especificação de fábrica confirmada documentalmente, número de motor igual ao do chassi e mais de £ 41.000 em faturas de um restabelecimento feito por um especialista. O carro está em Gladwyne, na Pensilvânia, e um especialista da Broad Arrow Auctions, subsidiária integral da Hagerty, opera a venda em nome do proprietário.",
+        "Sob o capô longo está o Colombo V12 SOHC de 4,4 litros alimentado por três Weber de duplo corpo, avaliado de fábrica em 320 cv, que entrega força por um câmbio manual de cinco marchas e um diferencial autoblocante. São 320 cv movendo uma carroceria fastback da Pininfarina que é uma das mais compridas já feitas em um Ferrari de produção, e o comando é inteiramente mecânico: alavanca, pedais e nenhuma tela entre o pé direito e o virabrequim. O chassi tubular Tipo 591 suporta freios a disco ventilados com pinças de três pistões nas quatro rodas, e a suspensão traseira independente com nivelamento hidroneumático foi a primeira deste tipo num 2+2 de Maranello, com direção assistida e ar-condicionado já de série.",
+        "A papelada é onde este exemplar se separa dos outros. O chassi 13555 é um dos 801 365 GT 2+2 construídos entre 1967 e 1971 e saiu de fábrica em 1970 pelo concessionário G. Crepaldi, de Milão. A pesquisa do historiador Marcel Massini, somada ao Maranello Concessionaires Archive, confirma a especificação original: Azzurro Hyperion — código de pintura 2.443.648 — sobre couro Nero VM 8500, com o número de motor carimbado 13555 e os números dos componentes do trem de força documentados. O vendedor afirma que apenas 18 carros saíram da fábrica nessa cor; trate esse número como afirmação do vendedor, porque a certidão que existe é a da cor correta para o carro, não a da tiragem.",
+        "O carro viveu depois no Reino Unido como VDA 57H, foi repintado no Azzurro Hyperion original em 2013 e passou por um restabelecimento extenso na M.D.S. Services, de Staffordshire, entre 2014 e 2016, com mais de £ 41.000 em faturas anexadas. Os carburadores foram desmontados, limpos por ultrassom e remontados; os dois distribuidores foram reconstruídos; os roladores do comando e os parafusos de tucho foram substituídos; os freios foram revisados e a caixa foi remontada com embreagem nova em 2016. O interior em couro foi restaurado em 2015. Uma venda na Rardley Motors se seguiu em fevereiro de 2017, e o proprietário atual importou o carro para os Estados Unidos em 2025; o odômetro marca 64.100 quilômetros.",
+        "O anúncio não esconde o que foi tocado. Módulos de ignição eletrônica foram instalados nos dois distribuidores em 2014; o ar-condicionado foi convertido para R134a em 2015; as unidades de nivelamento traseiro receberam molas e amortecedores novos com espaçadores de alumínio usinados de 20 mm para ajustar a altura em 2015; um sistema de escapamento em aço inoxidável foi montado em 2016; e há uma chave de partida que escova a bomba de combustível. O vendedor declara ainda desgaste e vincos no couro dos bancos, desgaste na borda do volante e oxidação com riscos de meio-fio nas rodas. Ninguém está vendendo um carro de vitrine, e é essa honestidade que dá crédito ao resto da lista.",
+        "O dossiê que acompanha o carro é o que fecharia a conta: manuais do proprietário e de peças, as faturas da M.D.S. Services e da Furniture Clinic, a correspondência de Marcel Massini, o registro original de Milão de 1970, uma matéria de época da Road & Track — a mesma que cunhou o apelido 'Queen Mother' — e um rolo de ferramentas em couro. A Pininfarina desenhou o fastback apresentado no Salão de Paris de 1967, e o carro chegou ao leilão com título limpo de Montana no nome da LLC do proprietário atual. Para um Colombo V12 aspirado com cinco marchas e banco traseiro, o mercado já deu o veredito dele: US$ 88.000 em dois lances."
+      ],
+      "content_paragraphs": [
+        "US$ 88.000 não compra um hipercarro de nenhuma geração recente; compra um Ferrari 365 GT 2+2 de 1970, chassi 13555, que a Hagerty Marketplace marca hoje em dois lances, com o leilão encerrando em 21 de dezembro às 19h UTC. O número importa menos do que o que ele representa: este é o grand tourer de quatro lugares que Maranello construía para andar rápido sem excluir o banco de trás, e o exemplar à venda carrega uma papelada que a maioria dos carros desse ano não tem — especificação de fábrica confirmada documentalmente, número de motor igual ao do chassi e mais de £ 41.000 em faturas de um restabelecimento feito por um especialista. O carro está em Gladwyne, na Pensilvânia, e um especialista da Broad Arrow Auctions, subsidiária integral da Hagerty, opera a venda em nome do proprietário.",
+        "Sob o capô longo está o Colombo V12 SOHC de 4,4 litros alimentado por três Weber de duplo corpo, avaliado de fábrica em 320 cv, que entrega força por um câmbio manual de cinco marchas e um diferencial autoblocante. São 320 cv movendo uma carroceria fastback da Pininfarina que é uma das mais compridas já feitas em um Ferrari de produção, e o comando é inteiramente mecânico: alavanca, pedais e nenhuma tela entre o pé direito e o virabrequim. O chassi tubular Tipo 591 suporta freios a disco ventilados com pinças de três pistões nas quatro rodas, e a suspensão traseira independente com nivelamento hidroneumático foi a primeira deste tipo num 2+2 de Maranello, com direção assistida e ar-condicionado já de série.",
+        "A papelada é onde este exemplar se separa dos outros. O chassi 13555 é um dos 801 365 GT 2+2 construídos entre 1967 e 1971 e saiu de fábrica em 1970 pelo concessionário G. Crepaldi, de Milão. A pesquisa do historiador Marcel Massini, somada ao Maranello Concessionaires Archive, confirma a especificação original: Azzurro Hyperion — código de pintura 2.443.648 — sobre couro Nero VM 8500, com o número de motor carimbado 13555 e os números dos componentes do trem de força documentados. O vendedor afirma que apenas 18 carros saíram da fábrica nessa cor; trate esse número como afirmação do vendedor, porque a certidão que existe é a da cor correta para o carro, não a da tiragem.",
+        "O carro viveu depois no Reino Unido como VDA 57H, foi repintado no Azzurro Hyperion original em 2013 e passou por um restabelecimento extenso na M.D.S. Services, de Staffordshire, entre 2014 e 2016, com mais de £ 41.000 em faturas anexadas. Os carburadores foram desmontados, limpos por ultrassom e remontados; os dois distribuidores foram reconstruídos; os roladores do comando e os parafusos de tucho foram substituídos; os freios foram revisados e a caixa foi remontada com embreagem nova em 2016. O interior em couro foi restaurado em 2015. Uma venda na Rardley Motors se seguiu em fevereiro de 2017, e o proprietário atual importou o carro para os Estados Unidos em 2025; o odômetro marca 64.100 quilômetros.",
+        "O anúncio não esconde o que foi tocado. Módulos de ignição eletrônica foram instalados nos dois distribuidores em 2014; o ar-condicionado foi convertido para R134a em 2015; as unidades de nivelamento traseiro receberam molas e amortecedores novos com espaçadores de alumínio usinados de 20 mm para ajustar a altura em 2015; um sistema de escapamento em aço inoxidável foi montado em 2016; e há uma chave de partida que escova a bomba de combustível. O vendedor declara ainda desgaste e vincos no couro dos bancos, desgaste na borda do volante e oxidação com riscos de meio-fio nas rodas. Ninguém está vendendo um carro de vitrine, e é essa honestidade que dá crédito ao resto da lista.",
+        "O dossiê que acompanha o carro é o que fecharia a conta: manuais do proprietário e de peças, as faturas da M.D.S. Services e da Furniture Clinic, a correspondência de Marcel Massini, o registro original de Milão de 1970, uma matéria de época da Road & Track — a mesma que cunhou o apelido 'Queen Mother' — e um rolo de ferramentas em couro. A Pininfarina desenhou o fastback apresentado no Salão de Paris de 1967, e o carro chegou ao leilão com título limpo de Montana no nome da LLC do proprietário atual. Para um Colombo V12 aspirado com cinco marchas e banco traseiro, o mercado já deu o veredito dele: US$ 88.000 em dois lances."
+      ],
+      "specs": {
+        "Motor / Potência": "Colombo V12 SOHC de 4,4 litros com três Weber de duplo corpo, avaliado de fábrica em 320 cv",
+        "Transmissão / Tração": "Câmbio manual de cinco marchas com diferencial autoblocante e tração traseira",
+        "Estrutura / Freios": "Chassi tubular Tipo 591, freios a disco ventilados com pinças de três pistões nas quatro rodas",
+        "Proveniência": "Um dos 801 construídos entre 1967 e 1971; entregue novo em 1970 pelo concessionário G. Crepaldi, Milão; número de motor 13555",
+        "Acabamento": "Azzurro Hyperion (código de pintura 2.443.648) sobre couro Nero VM 8500; rodas Cromodora de cinco raios com pneus Michelin XWX 215/70VR15",
+        "Leilão": "US$ 88.000 em dois lances na Hagerty Marketplace; encerra 21 de dezembro às 19h UTC, com especialista da Broad Arrow Auctions como agente do proprietário"
+      },
+      "status": "published",
+      "isHero": true,
+      "is_hero": true,
+      "isHeroSecondary": false,
+      "is_hero_secondary": false,
+      "isPinnedHero": false,
+      "is_pinned_hero": false,
+      "rankingScore": 88,
+      "ranking_score": 88,
+      "engineSource": "qoder:agente-editorial",
+      "publishedAt": "2026-12-10T22:24:00.000Z",
+      "published_at": "2026-12-10T22:24:00.000Z",
+      "sourceUrl": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/",
+      "source_url": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/"
+    },
+  {
       "id": "art-mansory-vincero-8842",
       "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami",
       "title": "Mansory Vincerò: os US$ 14.999.980 do W-16 de 1.578 hp que Ganhou Asa Fixa e Cabine Laranja Sem Tocar no Motor",
@@ -156,8 +213,8 @@ export const ARTICLES = [
         "Tiragem / Anúncio": "1 dos 99 Mistral do ano-modelo 2025, conversão one-of-one revelada no Pebble Beach em agosto de 2026; US$ 14.999.980 pela Limited Spec de Miami"
       },
       "status": "published",
-      "isHero": true,
-      "is_hero": true,
+      "isHero": false,
+      "is_hero": false,
       "isHeroSecondary": false,
       "is_hero_secondary": false,
       "isPinnedHero": false,
@@ -1408,62 +1465,7 @@ export const ARTICLES = [
     "published_at": "2026-12-02T22:24:35.000Z",
     "sourceUrl": "https://sportscardigest.com/1959-ferrari-250-super-monza-rare-v12-racing-legend-heads-to-auction/",
     "source_url": "https://sportscardigest.com/1959-ferrari-250-super-monza-rare-v12-racing-legend-heads-to-auction/"
-  },
-{
-    "id": "art-benetti-fb297-262-pes-3318",
-    "slug": "benetti-fb297-262-pes-terceiro-pedido-beach-club-aberto-2031",
-    "title": "Benetti FB297: 262 Pés de Aço, Terceiro Pedido do Mesmo Armador e um Beach Club que Abre pelos Dois Bordos",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "1º de dezembro de 2026",
-    "readTime": "7 min de leitura",
-    "read_time": "7 min de leitura",
-    "image": "https://www.pressmare.it/storage/app/uploads/public/6b0/d57/d3c/6b0d57d3c3177251947414.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Benetti anunciou em 30 de novembro de 2026 a venda do FB297, um custom de 80 metros (262 pés e 5 polegadas) em aço com cerca de 2.150 GT para um armador que fecha pela terceira vez com o cantiere viareggino. Cassetta Yacht Designers assina as linhas externas, Valentina Zannier os interiores, a arquitetura naval fica na casa, e a propulsão escolhida foi diesel-elétrica com pod drive. O beach club do convés inferior ganha muratas abbattibili — as bordas que dobram para fora e abrem a popa sobre o mar nos dois costados. Entrega: primeiros meses de 2031.",
-    "contentParagraphs": [
-      "O contrato saiu em 30 de novembro de 2026, e o número que abre a nota é uma sigla de casco: FB297. A Benetti confirmou a venda de um custom em aço de 80 metros — 262 pés e 5 polegadas de comprimento fora a fora — para um armador que senta pela terceira vez à mesma mesa de projeto. A tonelagem de arqueação prevista é de aproximadamente 2.150 GT, uma conta de volume fechado pelas regras da convenção, não uma medição de deslocamento: o iate não pesa 2.150 toneladas, ele carrega 2.150 toneladas de espaço. As linhas externas são de Cassetta Yacht Designers, os interiores de Valentina Zannier, e a arquitetura naval ficou dentro do próprio estaleiro. Boca, calado, número de hóspedes e nome do comprador seguem sem uma linha publicada.",
-      "No papel, um comprimento desses é uma sentença estrutural, e as decisões realmente comprometidas estão agrupadas na popa do convés inferior. O anúncio descreve murate abbattibili: as paredes do costado que dobram para fora e empurram o beach club na direção da água. Não é uma porta que se abre para o mar — é o próprio bordo virando plataforma, de um lado e do outro, e o espaço de estar deixando de terminar na amurada. O custo aparece em chapa e hidráulica: vão contínuo de costado, reforço de verga, dobradiça e atuador dimensionados para sustentar gente molhada alguns metros acima da linha de flutuação, com estanqueidade de compartimento por trás. Cada metro quadrado ganho ali é metro cúbico que o estaleiro teve de devolver em resistência, e é por isso que a arquitetura naval morar dentro da Benetti pesa tanto quanto a assinatura do designer externo.",
-      "A propulsão foi escolhida antes do conforto, e o motivo está escrito: o armador quer manter as emissões baixas. Entraram diesel-elétrico com pod drive, arranjo que elimina a linha de eixo atravessando o casco — os motores geram, os pods recebem, e o que era passagem mecânica vira cabo. O pod libera a popa do eixo, da bucha de escora e da estrutura de alinhamento, ganha ângulo de manobra e empurra a vibração para longe dos dois conveses que ficam acima dele. O estaleiro vende a conta como eficiência operacional e energética com alto nível de conforto a bordo; o que ninguém publicou é fornecedor, potência instalada, capacidade de armazenamento de energia ou consumo em cruzeiro. Isso autoriza a palavra diesel-elétrico e não autoriza a palavra zero. É um arranjo que desloca a perda termodinâmica de dentro da estrutura para fora do ouvido — e a prova de que quem assina um terceiro 80 metros manda especificar a conta de combustível com a mesma caneta da marcenaria.",
-      "Os números do FB297 não existem sozinhos. No mesmo anúncio, a direção do estaleiro descreve uma carteira de doze custom entre 57 e 80 metros, com entregas programadas até o começo da próxima década, e Megayacht News conta o FB297 como o décimo terceiro fully custom dessa fila e o maior dela em comprimento fora a fora, contra um piso de 187 pés (57 metros). Essa é a régua que os dados permitem: do menor ao maior do mesmo caderno, 25 metros de diferença para pouco mais de 600 toneladas de arqueação a menos no menor. Toda frase sobre velocidade, alcance ou deslocamento seria inventada sobre um casco que ainda não tem chapa cortada, e é aí que a disciplina de quem cobre estaleiro se separa do release. A própria nota registra as ausências: preço não publicado, armador não identificado, contagem de suítes não divulgada.",
-      "Falta a geometria humana, quase sempre a mais lenta de ajustar. Cassetta trabalha com a Benetti desde 2011, uma das parcerias mais longas do estaleiro, atravessando projetos em fibra e em metal; Valentina Zannier entrou em 2023, e os dois estúdios já tinham cruzado com o cantiere viareggino no conceito Project Oro, de 85 metros, naquele mesmo ano. O CEO Massimiliano Casoni resumiu a terceira assinatura numa frase que vale como contrato: a responsabilidade não é entregar apenas um iate à altura das expectativas do armador, mas construir junto com ele uma relação destinada a durar. Entre 30 de novembro de 2026 e os primeiros meses de 2031 há cerca de quatro anos e três meses de desenho, aprovação, compra de longo prazo de fornecedor e integração de sistemas. O FB297 é hoje exatamente isso: 262 pés de aço com a popa dobrável sobre o mar, um armador que já passou por aquele balcão duas vezes e um calendário que ninguém pode adiantar."
-    ],
-    "content_paragraphs": [
-      "O contrato saiu em 30 de novembro de 2026, e o número que abre a nota é uma sigla de casco: FB297. A Benetti confirmou a venda de um custom em aço de 80 metros — 262 pés e 5 polegadas de comprimento fora a fora — para um armador que senta pela terceira vez à mesma mesa de projeto. A tonelagem de arqueação prevista é de aproximadamente 2.150 GT, uma conta de volume fechado pelas regras da convenção, não uma medição de deslocamento: o iate não pesa 2.150 toneladas, ele carrega 2.150 toneladas de espaço. As linhas externas são de Cassetta Yacht Designers, os interiores de Valentina Zannier, e a arquitetura naval ficou dentro do próprio estaleiro. Boca, calado, número de hóspedes e nome do comprador seguem sem uma linha publicada.",
-      "No papel, um comprimento desses é uma sentença estrutural, e as decisões realmente comprometidas estão agrupadas na popa do convés inferior. O anúncio descreve murate abbattibili: as paredes do costado que dobram para fora e empurram o beach club na direção da água. Não é uma porta que se abre para o mar — é o próprio bordo virando plataforma, de um lado e do outro, e o espaço de estar deixando de terminar na amurada. O custo aparece em chapa e hidráulica: vão contínuo de costado, reforço de verga, dobradiça e atuador dimensionados para sustentar gente molhada alguns metros acima da linha de flutuação, com estanqueidade de compartimento por trás. Cada metro quadrado ganho ali é metro cúbico que o estaleiro teve de devolver em resistência, e é por isso que a arquitetura naval morar dentro da Benetti pesa tanto quanto a assinatura do designer externo.",
-      "A propulsão foi escolhida antes do conforto, e o motivo está escrito: o armador quer manter as emissões baixas. Entraram diesel-elétrico com pod drive, arranjo que elimina a linha de eixo atravessando o casco — os motores geram, os pods recebem, e o que era passagem mecânica vira cabo. O pod libera a popa do eixo, da bucha de escora e da estrutura de alinhamento, ganha ângulo de manobra e empurra a vibração para longe dos dois conveses que ficam acima dele. O estaleiro vende a conta como eficiência operacional e energética com alto nível de conforto a bordo; o que ninguém publicou é fornecedor, potência instalada, capacidade de armazenamento de energia ou consumo em cruzeiro. Isso autoriza a palavra diesel-elétrico e não autoriza a palavra zero. É um arranjo que desloca a perda termodinâmica de dentro da estrutura para fora do ouvido — e a prova de que quem assina um terceiro 80 metros manda especificar a conta de combustível com a mesma caneta da marcenaria.",
-      "Os números do FB297 não existem sozinhos. No mesmo anúncio, a direção do estaleiro descreve uma carteira de doze custom entre 57 e 80 metros, com entregas programadas até o começo da próxima década, e Megayacht News conta o FB297 como o décimo terceiro fully custom dessa fila e o maior dela em comprimento fora a fora, contra um piso de 187 pés (57 metros). Essa é a régua que os dados permitem: do menor ao maior do mesmo caderno, 25 metros de diferença para pouco mais de 600 toneladas de arqueação a menos no menor. Toda frase sobre velocidade, alcance ou deslocamento seria inventada sobre um casco que ainda não tem chapa cortada, e é aí que a disciplina de quem cobre estaleiro se separa do release. A própria nota registra as ausências: preço não publicado, armador não identificado, contagem de suítes não divulgada.",
-      "Falta a geometria humana, quase sempre a mais lenta de ajustar. Cassetta trabalha com a Benetti desde 2011, uma das parcerias mais longas do estaleiro, atravessando projetos em fibra e em metal; Valentina Zannier entrou em 2023, e os dois estúdios já tinham cruzado com o cantiere viareggino no conceito Project Oro, de 85 metros, naquele mesmo ano. O CEO Massimiliano Casoni resumiu a terceira assinatura numa frase que vale como contrato: a responsabilidade não é entregar apenas um iate à altura das expectativas do armador, mas construir junto com ele uma relação destinada a durar. Entre 30 de novembro de 2026 e os primeiros meses de 2031 há cerca de quatro anos e três meses de desenho, aprovação, compra de longo prazo de fornecedor e integração de sistemas. O FB297 é hoje exatamente isso: 262 pés de aço com a popa dobrável sobre o mar, um armador que já passou por aquele balcão duas vezes e um calendário que ninguém pode adiantar."
-    ],
-    "specs": {
-      "Comprimento fora a fora": "80 metros — 262 pés e 5 polegadas (LOA), o maior fully custom da carteira atual da Benetti",
-      "Arqueação / casco": "cerca de 2.150 GT de volume fechado, casco em aço com arquitetura naval desenvolvida dentro do estaleiro",
-      "Propulsão": "diesel-elétrica com pod drive, escolhida pelo armador para manter as emissões baixas; fornecedor e potências não divulgados",
-      "Popa": "beach club no convés inferior com murate abbattibili, as bordas que dobram para fora nos dois costados",
-      "Carteira de custom": "doze iates entre 57 e 80 metros (187 a 262 pés) anunciados pela direção; FB297 entra como décimo terceiro fully custom",
-      "Procedência / contrato": "anúncio de 30 de novembro de 2026, estaleiro italiano sediado em Livorno com origem em Viareggio; preço e nome do armador não publicados"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-01T22:26:00.000Z",
-    "published_at": "2026-12-01T22:26:00.000Z",
-    "sourceUrl": "https://www.pressmare.it/it/comunicazione/press-mare/2026-11-30/benetti-fb297-venduto-un-custom-yacht-di-80-metri-94422",
-    "source_url": "https://www.pressmare.it/it/comunicazione/press-mare/2026-11-30/benetti-fb297-venduto-un-custom-yacht-di-80-metri-94422"
-  },
+  }
 ];
 
 export const FILMSTRIP_ITEMS = [
