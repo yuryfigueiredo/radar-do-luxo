@@ -2101,4 +2101,14 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "henrique-vianna",
       "publishedAt": "2026-12-09T22:26:00.000Z"
   },
+  {
+      "id": "art-ferrari-luce-comandos-usinados-4172",
+      "slug": "ferrari-luce-volante-aluminio-usinado-milao-8-por-cento-560800-us-lovefrom",
+      "title": "Ferrari Luce: os 8% que Milão Cobrou no Dia Seguinte e os Comandos de Alumínio que Nenhuma Tinta Explica",
+      "image": "https://electrek.co/wp-content/uploads/sites/3/2026/05/Ferrari-Luce-electric-car-hero.jpeg",
+      "sourceUrl": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
+      "categorySlug": "supercarros",
+      "authorSlug": "gabriel-fontes",
+      "publishedAt": "2026-12-10T01:27:30.000Z"
+  },
 ];
