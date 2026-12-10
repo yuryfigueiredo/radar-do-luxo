@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-feadship-hive-colmeia-7341",
+    "slug": "feadship-hive-114-9-metros-atrio-quatro-cubertas-colmeia-monaco-yacht-show",
+    "title": "Feadship HIVE: 114,9 Metros de Eslora e o Atrio de Quatro Cubertas que Abriu o Yate como uma Colmeia",
+    "image": "https://forbes.es/wp-content/uploads/2026/12/Feadship.jpg",
+    "sourceUrl": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-10T11:26:00.000Z"
+  },
+  {
       "id": "art-christina-o-pelorus-214-metros-6182",
       "slug": "christina-o-pelorus-214-metros-historia-2130-cortes-preco-1425-bilhao-mercado-iates",
       "title": "Christina O e Pelorus: 214 Metros de História e os 2.130 Cortes de Preço que Tiraram US$ 1,425 Bilhão do Mercado de Iates",

@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+      "id": "art-feadship-hive-colmeia-7341",
+      "slug": "feadship-hive-114-9-metros-atrio-quatro-cubertas-colmeia-monaco-yacht-show",
+      "title": "Feadship HIVE: 114,9 Metros de Eslora e o Atrio de Quatro Cubertas que Abriu o Yate como uma Colmeia",
+      "category": "Arquitetura",
+      "categorySlug": "arquitetura",
+      "category_slug": "arquitetura",
+      "authorSlug": "henrique-vianna",
+      "author_slug": "henrique-vianna",
+      "type": "article",
+      "badge": "CURADORIA RADAR",
+      "date": "10 de dezembro de 2026",
+      "readTime": "6 min de leitura",
+      "read_time": "6 min de leitura",
+      "image": "https://forbes.es/wp-content/uploads/2026/12/Feadship.jpg",
+      "imageFocus": "center",
+      "image_focus": "center",
+      "excerpt": "A Feadship mostrou o HIVE no Monaco Yacht Show: 377 pés (114,9 metros) de eslora, um espaço aberto ao longo de quatro cubertas no lugar do convés convencional e um centro de comando virtual — câmeras, sensores e asas acristaladas retráteis — que devolve a proa ao armador, com piscina de 65 pés (19,8 metros) de fundo de vidro, salão subaquático, mirador de teto retrátil e biblioteca circular aberta a um jardim reservado. Bill Springer registrou a apresentação para a Forbes España em 9 de dezembro de 2026; a casa afirma que o conceptual está pronto para ser construído para um cliente pioneiro.",
+      "contentParagraphs": [
+        "Há conceptuais que se apresentam como promessa e há os que se apresentam como planta. O HIVE, o design conceptual mais recente da Feadship mostrado no Monaco Yacht Show, é do segundo tipo: 377 pés (114,9 metros) de eslora, perfil longo e baixo, criado pelos designers do Studio De Voogt sob direção do designer sênior Jan Schaffers, junto com os arquitetos navais e os especialistas em engenharia da Feadship — e, segundo a própria casa, pronto para ser construído para um cliente pioneiro. Bill Springer registrou a apresentação para a Forbes España em 9 de dezembro de 2026, e o que ele descreve não é um render de vitrine: é uma organização de espaço com medidas e um estúdio assinando cada decisão.",
+        "O princípio organizador é literal: uma colmeia. No coração do HIVE abre-se um espaço vasto que se estende ao longo de quatro cubertas; na cuberta principal ele se converte em salão amplo, palco ou auditório, com terraços abrindo-se nos dois lados do yate. Jan Schaffers afirma que o conceptual foi desenhado em torno da ideia de que as experiências podem mudar as pessoas, e que a pergunta de partida não foi o que um yate sempre foi, mas como as pessoas poderiam querer viver a bordo em um futuro próximo. Lido de perto, o argumento é arquitetônico antes de naval: um átrio público dentro de um ativo privado, com terraços que abrem o convés para fora em vez de fechá-lo.",
+        "A consequência naval é a mudança mais silenciosa de todas. Um centro de comando virtual, situado no interior do yate, substitui a ponte convencional: câmeras e sensores fornecem a informação necessária à navegação, enquanto asas acristaladas retráteis oferecem visão direta do exterior durante as manobras em espaços reduzidos. Com a ponte deslocada, o espaço privilegiado da proa devolve-se ao alojamento do armador e a um mirador — desdobramento que a casa registra nos conceptuais Pure e C, em que replanejar a disposição convencional da ponte já abria novas possibilidades para a arquitetura do yate e para a distribuição dos alojamentos. O silêncio, aqui, é literal: quem comanda o HIVE não depende de uma janela para ver o mar.",
+        "No convés do armador, a matéria registra uma piscina de 65 pés (19,8 metros) de comprimento que se prolonga para dentro como piscina infinita suspensa de fundo de vidro; ao lado, um salão subaquático com ampla vista sob a superfície e, acima, um mirador com teto de vidro retrátil para contemplar o céu noturno sem obstáculos. A popa, de dois níveis, vai além de um beach club simples: um salão de praia de dois níveis conduz a um comedor a nível da água para 24 comensais ou mais. Na proa, uma biblioteca circular acristalada abre-se para um jardim reservado — o recanto de silêncio dentro de um desenho que, no resto, é todo social.",
+        "A autoria, porém, não é só do estúdio. Segundo a Feadship, muitas das ideias que deram forma ao HIVE surgiram da colaboração com o concurso Young Designer of the Year, da Boat International: os finalistas Aleksandra Orescanin, Dimitrios Timagenis, Fabio Peduzzi, Melisa Civlez, Lisandro Nicoletti e Oguzhan Akilli foram convidados a visitar os designers do Studio De Voogt e aportaram suas próprias perspectivas sobre a transformação das expectativas da vida a bordo. O conceptual foi desenvolvido com design, arquitetura naval e engenharia trabalhando juntos desde o início, com tecnologias que já existem ou estão em desenvolvimento ativo. É essa a única certidão de que um conceptual dispõe: a de estar pronto para ser construído. O átrio de quatro cubertas, a ponte que desceu e a piscina de fundo de vidro são hipótese escrita antes do leilão; só a quilha será o martelo."
+      ],
+      "content_paragraphs": [
+        "Há conceptuais que se apresentam como promessa e há os que se apresentam como planta. O HIVE, o design conceptual mais recente da Feadship mostrado no Monaco Yacht Show, é do segundo tipo: 377 pés (114,9 metros) de eslora, perfil longo e baixo, criado pelos designers do Studio De Voogt sob direção do designer sênior Jan Schaffers, junto com os arquitetos navais e os especialistas em engenharia da Feadship — e, segundo a própria casa, pronto para ser construído para um cliente pioneiro. Bill Springer registrou a apresentação para a Forbes España em 9 de dezembro de 2026, e o que ele descreve não é um render de vitrine: é uma organização de espaço com medidas e um estúdio assinando cada decisão.",
+        "O princípio organizador é literal: uma colmeia. No coração do HIVE abre-se um espaço vasto que se estende ao longo de quatro cubertas; na cuberta principal ele se converte em salão amplo, palco ou auditório, com terraços abrindo-se nos dois lados do yate. Jan Schaffers afirma que o conceptual foi desenhado em torno da ideia de que as experiências podem mudar as pessoas, e que a pergunta de partida não foi o que um yate sempre foi, mas como as pessoas poderiam querer viver a bordo em um futuro próximo. Lido de perto, o argumento é arquitetônico antes de naval: um átrio público dentro de um ativo privado, com terraços que abrem o convés para fora em vez de fechá-lo.",
+        "A consequência naval é a mudança mais silenciosa de todas. Um centro de comando virtual, situado no interior do yate, substitui a ponte convencional: câmeras e sensores fornecem a informação necessária à navegação, enquanto asas acristaladas retráteis oferecem visão direta do exterior durante as manobras em espaços reduzidos. Com a ponte deslocada, o espaço privilegiado da proa devolve-se ao alojamento do armador e a um mirador — desdobramento que a casa registra nos conceptuais Pure e C, em que replanejar a disposição convencional da ponte já abria novas possibilidades para a arquitetura do yate e para a distribuição dos alojamentos. O silêncio, aqui, é literal: quem comanda o HIVE não depende de uma janela para ver o mar.",
+        "No convés do armador, a matéria registra uma piscina de 65 pés (19,8 metros) de comprimento que se prolonga para dentro como piscina infinita suspensa de fundo de vidro; ao lado, um salão subaquático com ampla vista sob a superfície e, acima, um mirador com teto de vidro retrátil para contemplar o céu noturno sem obstáculos. A popa, de dois níveis, vai além de um beach club simples: um salão de praia de dois níveis conduz a um comedor a nível da água para 24 comensais ou mais. Na proa, uma biblioteca circular acristalada abre-se para um jardim reservado — o recanto de silêncio dentro de um desenho que, no resto, é todo social.",
+        "A autoria, porém, não é só do estúdio. Segundo a Feadship, muitas das ideias que deram forma ao HIVE surgiram da colaboração com o concurso Young Designer of the Year, da Boat International: os finalistas Aleksandra Orescanin, Dimitrios Timagenis, Fabio Peduzzi, Melisa Civlez, Lisandro Nicoletti e Oguzhan Akilli foram convidados a visitar os designers do Studio De Voogt e aportaram suas próprias perspectivas sobre a transformação das expectativas da vida a bordo. O conceptual foi desenvolvido com design, arquitetura naval e engenharia trabalhando juntos desde o início, com tecnologias que já existem ou estão em desenvolvimento ativo. É essa a única certidão de que um conceptual dispõe: a de estar pronto para ser construído. O átrio de quatro cubertas, a ponte que desceu e a piscina de fundo de vidro são hipótese escrita antes do leilão; só a quilha será o martelo."
+      ],
+      "specs": {
+        "Eslora / Plataforma": "377 pés (114,9 metros) de eslora e perfil longo e baixo, desdobrando ideias dos conceptuais Pure e C; apresentado no Monaco Yacht Show",
+        "Atelier / Autoria": "Studio De Voogt, sob direção do designer sênior Jan Schaffers, com arquitetos navais e especialistas em engenharia da Feadship",
+        "Organização / Atrio": "Espaço aberto ao longo de quatro cubertas; na cuberta principal converte-se em salão amplo, palco ou auditório, com terraços nos dois lados",
+        "Comando / Navegação": "Centro de comando virtual no interior substitui a ponte convencional; câmeras e sensores dão a informação de navegação e asas acristaladas retráteis dão visão direta em manobras em espaços reduzidos",
+        "Convés do Armador": "Piscina de 65 pés (19,8 metros) prolongando-se para dentro como piscina infinita suspensa de fundo de vidro; salão subaquático e mirador com teto de vidro retrátil",
+        "Colaboração / Finalistas": "Concurso Young Designer of the Year da Boat International: Aleksandra Orescanin, Dimitrios Timagenis, Fabio Peduzzi, Melisa Civlez, Lisandro Nicoletti e Oguzhan Akilli visitaram o Studio De Voogt"
+      },
+      "status": "published",
+      "isHero": true,
+      "is_hero": true,
+      "isHeroSecondary": false,
+      "is_hero_secondary": false,
+      "isPinnedHero": false,
+      "is_pinned_hero": false,
+      "rankingScore": 89,
+      "ranking_score": 89,
+      "engineSource": "qoder:agente-editorial",
+      "publishedAt": "2026-12-10T11:26:00.000Z",
+      "published_at": "2026-12-10T11:26:00.000Z",
+      "sourceUrl": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/",
+      "source_url": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/"
+    },
+  {
       "id": "art-ferrari-luce-comandos-usinados-4172",
       "slug": "ferrari-luce-volante-aluminio-usinado-milao-8-por-cento-560800-us-lovefrom",
       "title": "Ferrari Luce: os 8% que Milão Cobrou no Dia Seguinte e os Comandos de Alumínio que Nenhuma Tinta Explica",
@@ -156,8 +211,8 @@ export const ARTICLES = [
         "Leilão / Proveniência": "Primeira unidade de produção arrematada por US$ 40 milhões com renda à Ferrari Foundation, registro da MotorBiscuit de 9 de dezembro de 2026"
       },
       "status": "published",
-      "isHero": true,
-      "is_hero": true,
+      "isHero": false,
+      "is_hero": false,
       "isHeroSecondary": false,
       "is_hero_secondary": false,
       "isPinnedHero": false,
@@ -1416,63 +1471,7 @@ export const ARTICLES = [
     "sourceUrl": "https://luxurylaunches.com/celebrities/katy-perry-and-justin-trudeu-on-orient-express-11292026.php",
     "source_url": "https://luxurylaunches.com/celebrities/katy-perry-and-justin-trudeu-on-orient-express-11292026.php"
   },
-{
-    "id": "art-fp-journe-regence-8680500-4862",
-    "slug": "fp-journe-regence-chf-8680500-genebra-217-lotes-usd-112-milhoes",
-    "title": "F.P. Journe Chronomètre à Résonance “Régence”: CHF 8.680.500 pelo Quadrante Gravado à Mão na Venda de Genebra que Passou de US$ 112 Milhões",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "1º de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://dist.phillips.com/content/web/press/images/image_19f39a90-c4c9-43c0-a4fa-cc2f20f2e38c.png",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O lote 7 de The Geneva Watch Auction: XXIV era o único Chronomètre à Résonance com quadrante em ouro rosa gravado à mão, estimado em mais de CHF 1.000.000 e arrematado por CHF 8.680.500 (US$ 10.588.474) em 8 de novembro, no Hotel President de Genebra. A sala da Phillips in Association with Bacs & Russo vendeu 217 de 217 lotes por CHF 92.045.568 — o primeiro leilão de relógios ao vivo a passar de US$ 100 milhões, com 24 recordes mundiais, 17 adjudicações acima de CHF 1 milhão e 2.121 licitantes registrados de 69 países.",
-    "contentParagraphs": [
-      "Primeiro o objeto, depois o número. No lote 7 havia um Chronomètre à Résonance em platina, e a ficha publicada pela Phillips não descreve um exemplar entre muitos: é o único com quadrante em ouro rosa gravado à mão. A estimativa dizia apenas isso — em excesso de CHF 1.000.000. O martelo desceu em CHF 8.680.500, ou US$ 10.588.474 e € 9.504.279 na taxa que a própria casa adotou para 7 e 8 de novembro (CHF 1 = US$ 1,2198), depois de disputa na sala, ao telefone e on-line, e virou recorde mundial da referência. Existe uma razão física para tanto dinheiro sobre dois mostradores: a résonance põe dois volantes em comunicação até que eles se acertam e oscilam juntos. O que se compra não é a exibição de dois fusos, é a concordância de dois corpos que dependeram de mão humana para chegar ali.",
-      "A cena tem endereço: Hotel President, Genebra, 7 e 8 de novembro de 2026, e o nome da venda é The Geneva Watch Auction: XXIV, conduzida pela Phillips in Association with Bacs & Russo. O total anunciado é CHF 92.045.568 — US$ 112.277.184, € 100.780.693. Foram 217 lotes oferecidos e 217 vendidos, 100% por lote e 100% por valor, com média acima de US$ 500.000 por peça, 24 recordes mundiais e 17 adjudicações acima de CHF 1 milhão, diante de 2.121 licitantes registrados de 69 países. A casa descreve o resultado como o primeiro leilão de relógios ao vivo a ultrapassar US$ 100 milhões e como a maior arrecadação da história para a categoria — número que bate contra o recorde que a própria Phillips havia estabelecido seis meses antes.",
-      "A concentração tem assinatura. Treze F.P. Journe passaram por aquele mesmo prego e somaram CHF 31.807.850 (US$ 38,8 milhões), pouco mais de um terço da venda inteira. A lista é um inventário de critérios: o Chronomètre à Résonance “Tokyo Boutique” em titânio, lote 161, estimado em CHF 400.000–800.000 e vendido a CHF 6.146.000; o Vagabondage III cravejado de diamantes em platina a CHF 5.057.000; o Chronomètre à Résonance “Pre-Production” No. 022/99R a CHF 4.936.000; o Tourbillon Souverain com movimento de latão a CHF 2.092.500; o Tokyo Boutique Anniversary Chronographe FB a CHF 1.270.000; o Octa Calendrier “Sincere” em ouro rosa a CHF 1.174.750; e o Harry Winston Opus One Tourbillon, criado com François-Paul Journe, a CHF 1.397.000, recorde para qualquer relógio da série Opus. O Régence, ainda, marca o quinto leilão ao vivo consecutivo da Phillips com uma peça acima de US$ 10 milhões. A explicação de Alexandre Ghotbi, deputy chairman e head of watches para Europa e Oriente Médio, é de escala e não de moda: em 26 anos Journe produziu talvez 15.000 a 20.000 relógios — o bastante para formar mercado secundário, pouco demais para banalizar um exemplar.",
-      "O que a mesa procurava está dito sem rodeios: condição, procedência e raridade, na definição de Tom Heap, especialista de relógios da Christie's. Na sala da Phillips isso teve endereço. O Patek Philippe Ref. 1436, cronógrafo de rattrapante em aço, um de apenas dois exemplares conhecidos que conservam caixa e mostrador originais em aço, foi a CHF 6.267.000, recorde mundial para qualquer rattrapante. O Simplicity em platina de Philippe Dufour alcançou CHF 1.968.500; o Vingt-8 Inversé em tântalo de Voutilainen, CHF 1.524.000; o Origine No. 2, de Sylvain Pinaud, CHF 609.600 pagos por um licitante on-line, mais de cinco vezes a estimativa alta. É a mesma régua em toda parte: um buril leva horas onde uma máquina leva minutos, e são essas horas que aparecem no martelo. Por esse mesmo critério o Rolex Ref. 6062 “Stelline” em ouro amarelo, recém-descoberto e comprado do primeiro dono no Japão, fez CHF 2.334.500.",
-      "Depois, o bolso. A Phillips registra que o apetite por relógios de bolso segue crescendo e mostra de onde vem: o de Richard Miklosch, turbilhão voador em prata com escape de detente, foi a CHF 762.000; o relógio-escola de turbilhão voador de Jürgen Kuhls, por volta de 1935, a CHF 431.800; e o Patek Philippe Ref. 605 “North America”, relógio de mundo com quadrante em esmalte cloisonné, também a CHF 762.000. O balanço da WatchPro sobre as duas semanas genebrinas mede a mesma virada pelas outras casas: numa sala da Christie's, uma caixa de apresentação de Journe — com duas lupas, chaves de pino, um pano de polimento e a embalagem externa — alcançou CHF 15.360, só a caixa; um Patek Philippe de bolso de circa 1895 saiu por CHF 2.772 na Antiquorum; e um Urban Jürgensen Reference 2 de 1992 fez CHF 358.000 na Sotheby's, cujo total de CHF 26.317.216 (US$ 32.145.128) foi descrito como o melhor resultado da casa em leilão ao vivo na cidade em mais de dez anos. No primeiro Concours d’Élégance Horlogère da Vacheron Constantin, realizado com a Phillips, vários relógios de bolso levaram os primeiros lugares.",
-      "Resta a peça que não depende de pulso nenhum. O Cartier Portico Mystery Clock No. 4, criado em 1924, um dos seis Porticos existentes e o único com mostrador hexagonal em cristal de rocha, foi arrematado a CHF 4.815.000 (US$ 5.873.337) — recorde mundial para qualquer relógio da Cartier, na primeira aparição em leilão desde 1996. É uma máquina de gravidade: o ponteiro atravessa o cristal sem nada que o empurre por fora, e não há circuito em lugar nenhum dela. Aurel Bacs, senior consultant da Phillips, lembrou que aos doze anos descobria relógios antigos sem imaginar que se passaria de alguns francos a milhões, e fechou com a tese que esta editoria assina: sempre acreditou que os relógios mereciam lugar no Olimpo do colecionismo. A temporada mediu a frase — 217 martelos, nenhum lote devolvido, e CHF 8.680.500 pagos por um quadrante que um buril escreveu."
-    ],
-    "content_paragraphs": [
-      "Primeiro o objeto, depois o número. No lote 7 havia um Chronomètre à Résonance em platina, e a ficha publicada pela Phillips não descreve um exemplar entre muitos: é o único com quadrante em ouro rosa gravado à mão. A estimativa dizia apenas isso — em excesso de CHF 1.000.000. O martelo desceu em CHF 8.680.500, ou US$ 10.588.474 e € 9.504.279 na taxa que a própria casa adotou para 7 e 8 de novembro (CHF 1 = US$ 1,2198), depois de disputa na sala, ao telefone e on-line, e virou recorde mundial da referência. Existe uma razão física para tanto dinheiro sobre dois mostradores: a résonance põe dois volantes em comunicação até que eles se acertam e oscilam juntos. O que se compra não é a exibição de dois fusos, é a concordância de dois corpos que dependeram de mão humana para chegar ali.",
-      "A cena tem endereço: Hotel President, Genebra, 7 e 8 de novembro de 2026, e o nome da venda é The Geneva Watch Auction: XXIV, conduzida pela Phillips in Association with Bacs & Russo. O total anunciado é CHF 92.045.568 — US$ 112.277.184, € 100.780.693. Foram 217 lotes oferecidos e 217 vendidos, 100% por lote e 100% por valor, com média acima de US$ 500.000 por peça, 24 recordes mundiais e 17 adjudicações acima de CHF 1 milhão, diante de 2.121 licitantes registrados de 69 países. A casa descreve o resultado como o primeiro leilão de relógios ao vivo a ultrapassar US$ 100 milhões e como a maior arrecadação da história para a categoria — número que bate contra o recorde que a própria Phillips havia estabelecido seis meses antes.",
-      "A concentração tem assinatura. Treze F.P. Journe passaram por aquele mesmo prego e somaram CHF 31.807.850 (US$ 38,8 milhões), pouco mais de um terço da venda inteira. A lista é um inventário de critérios: o Chronomètre à Résonance “Tokyo Boutique” em titânio, lote 161, estimado em CHF 400.000–800.000 e vendido a CHF 6.146.000; o Vagabondage III cravejado de diamantes em platina a CHF 5.057.000; o Chronomètre à Résonance “Pre-Production” No. 022/99R a CHF 4.936.000; o Tourbillon Souverain com movimento de latão a CHF 2.092.500; o Tokyo Boutique Anniversary Chronographe FB a CHF 1.270.000; o Octa Calendrier “Sincere” em ouro rosa a CHF 1.174.750; e o Harry Winston Opus One Tourbillon, criado com François-Paul Journe, a CHF 1.397.000, recorde para qualquer relógio da série Opus. O Régence, ainda, marca o quinto leilão ao vivo consecutivo da Phillips com uma peça acima de US$ 10 milhões. A explicação de Alexandre Ghotbi, deputy chairman e head of watches para Europa e Oriente Médio, é de escala e não de moda: em 26 anos Journe produziu talvez 15.000 a 20.000 relógios — o bastante para formar mercado secundário, pouco demais para banalizar um exemplar.",
-      "O que a mesa procurava está dito sem rodeios: condição, procedência e raridade, na definição de Tom Heap, especialista de relógios da Christie's. Na sala da Phillips isso teve endereço. O Patek Philippe Ref. 1436, cronógrafo de rattrapante em aço, um de apenas dois exemplares conhecidos que conservam caixa e mostrador originais em aço, foi a CHF 6.267.000, recorde mundial para qualquer rattrapante. O Simplicity em platina de Philippe Dufour alcançou CHF 1.968.500; o Vingt-8 Inversé em tântalo de Voutilainen, CHF 1.524.000; o Origine No. 2, de Sylvain Pinaud, CHF 609.600 pagos por um licitante on-line, mais de cinco vezes a estimativa alta. É a mesma régua em toda parte: um buril leva horas onde uma máquina leva minutos, e são essas horas que aparecem no martelo. Por esse mesmo critério o Rolex Ref. 6062 “Stelline” em ouro amarelo, recém-descoberto e comprado do primeiro dono no Japão, fez CHF 2.334.500.",
-      "Depois, o bolso. A Phillips registra que o apetite por relógios de bolso segue crescendo e mostra de onde vem: o de Richard Miklosch, turbilhão voador em prata com escape de detente, foi a CHF 762.000; o relógio-escola de turbilhão voador de Jürgen Kuhls, por volta de 1935, a CHF 431.800; e o Patek Philippe Ref. 605 “North America”, relógio de mundo com quadrante em esmalte cloisonné, também a CHF 762.000. O balanço da WatchPro sobre as duas semanas genebrinas mede a mesma virada pelas outras casas: numa sala da Christie's, uma caixa de apresentação de Journe — com duas lupas, chaves de pino, um pano de polimento e a embalagem externa — alcançou CHF 15.360, só a caixa; um Patek Philippe de bolso de circa 1895 saiu por CHF 2.772 na Antiquorum; e um Urban Jürgensen Reference 2 de 1992 fez CHF 358.000 na Sotheby's, cujo total de CHF 26.317.216 (US$ 32.145.128) foi descrito como o melhor resultado da casa em leilão ao vivo na cidade em mais de dez anos. No primeiro Concours d’Élégance Horlogère da Vacheron Constantin, realizado com a Phillips, vários relógios de bolso levaram os primeiros lugares.",
-      "Resta a peça que não depende de pulso nenhum. O Cartier Portico Mystery Clock No. 4, criado em 1924, um dos seis Porticos existentes e o único com mostrador hexagonal em cristal de rocha, foi arrematado a CHF 4.815.000 (US$ 5.873.337) — recorde mundial para qualquer relógio da Cartier, na primeira aparição em leilão desde 1996. É uma máquina de gravidade: o ponteiro atravessa o cristal sem nada que o empurre por fora, e não há circuito em lugar nenhum dela. Aurel Bacs, senior consultant da Phillips, lembrou que aos doze anos descobria relógios antigos sem imaginar que se passaria de alguns francos a milhões, e fechou com a tese que esta editoria assina: sempre acreditou que os relógios mereciam lugar no Olimpo do colecionismo. A temporada mediu a frase — 217 martelos, nenhum lote devolvido, e CHF 8.680.500 pagos por um quadrante que um buril escreveu."
-    ],
-    "specs": {
-      "Peça / Lote": "F.P. Journe Chronomètre à Résonance “Régence” em platina — lote 7, o único exemplar com quadrante em ouro rosa gravado à mão",
-      "Arrematação / Conversão": "CHF 8.680.500 (US$ 10.588.474 / € 9.504.279), recorde mundial da referência, sobre estimativa em excesso de CHF 1.000.000",
-      "Mecânica / Princípio": "Dois volantes que se acertam por ressonância dentro de caixa de platina; a concordância depende de regulagem manual",
-      "Procedência / Sala": "The Geneva Watch Auction: XXIV, Phillips in Association with Bacs & Russo, Hotel President, Genebra, 7 e 8 de novembro de 2026",
-      "Resultado da Venda": "CHF 92.045.568 (US$ 112.277.184 / € 100.780.693), 217 de 217 lotes, 24 recordes mundiais, 17 lotes acima de CHF 1 milhão, 2.121 licitantes de 69 países",
-      "Escassez / Tiragem": "13 F.P. Journe no mesmo prego por CHF 31.807.850; produção da marca estimada por Alexandre Ghotbi em 15.000 a 20.000 relógios em 26 anos"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-01T11:28:00.000Z",
-    "published_at": "2026-12-01T11:28:00.000Z",
-    "sourceUrl": "https://www.phillips.com/press/release/phillips-makes-auction-history-with-the-first-ever-live-watch-auction-to-surpass-us-100-million",
-    "source_url": "https://www.phillips.com/press/release/phillips-makes-auction-history-with-the-first-ever-live-watch-auction-to-surpass-us-100-million"
-  },
+
 ];
 
 export const FILMSTRIP_ITEMS = [
