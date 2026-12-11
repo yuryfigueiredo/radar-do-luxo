@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-de-tomaso-p72-007-2841",
+    "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush",
+    "title": "De Tomaso P72 \"007\": o Segundo dos 72 Exemplares entregue no México sete anos após o pedido com o V8 sobrealimentado de 5,0 litros e 700 cv da Roush",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "11 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O segundo De Tomaso P72 de série trocou de dono: um colecionador mexicano recebeu o exemplar batizado \"007\" no Pastejé Automotive Invitational, no México, no fim de outubro de 2026, sete anos depois de ter feito o pedido — e com Norman Choi, fundador do OIO Group, dono da De Tomaso e da Apollo Automobil, presente na entrega. A série é limitada a 72 unidades. Sob a carroceria e o monocoque de fibra de carbono está um V8 Ford de 5,0 litros sobrealimentado, modificado pela Roush Performance, com cerca de 700 cv e mais de 590 lb-ft de torque, enviados às rodas traseiras por um câmbio manual de seis marchas; a suspensão usa barra pushrod e amortecedores de três vias de ajuste manual.",
+    "contentParagraphs": [
+      "<p>O segundo De Tomaso P72 de série trocou de dono em outubro. O colecionador mexicano recebeu o carro no Pastejé Automotive Invitational, encontro automotivo realizado no México no fim daquele mês, e o exemplar carrega a assinatura \"007\", sete anos depois de o pedido ter sido feito. Norman Choi, fundador do OIO Group, empresa que é dona tanto da De Tomaso quanto da Apollo Automobil, esteve presente na cerimônia. É o segundo exemplar de uma série limitada a 72 unidades a chegar ao comprador, e o dado que importa não é a data da festa: é que este pedido virou metal entregue sete anos depois.</p>",
+      "<p>A linha do tempo explica a raridade melhor do que qualquer comunicado. O P72 apareceu primeiro como conceito no Goodwood Festival of Speed de 2019; as especificações de produção foram reveladas em maio de 2025; e os primeiros carros de clientes só começaram a chegar em 2026. Entre o primeiro anúncio e esta entrega passaram-se sete anos, e o próprio ritmo de montagem é lento o bastante para que o segundo exemplar da série seja notícia. Outro carro da linha, batizado \"Aurelian Night\", foi visto em Dubai no fim de novembro, ao lado de um segundo exemplar vermelho registrado localmente — ou seja, a tiragem anda, mas em passos de meses.</p>",
+      "<p>Sob a carroceria de fibra de carbono, apoiada em monocoque também de carbono, está um V8 Ford de 5,0 litros sobrealimentado, modificado a fundo pela Roush Performance. A casa prepara o conjunto em torno de 700 cv e mais de 590 lb-ft de torque, e envia essa força às rodas traseiras por um câmbio manual de seis marchas. Não há caixa automática no caminho, nem conversão de torque intermediando o pé e o virabrequim: o que o motorista pede é o que o motor faz, no eixo do pedal. É a combinação que se recusa a trocar a resposta imediata por um intervalo de cálculo, e que mantém o estalo de uma engrenagem no lugar de um som sintético reproduzido em cabine.</p>",
+      "<p>A suspensão é a parte que denuncia a intenção do projeto. São barras pushrod com amortecedores de três vias de ajuste manual — arquitetura associada aos esportivos de tração central mais sérios do mercado, onde a geometria se acerta com chave e macaco, não com um menu. A escolha é consistente com um monocoque de carbono construído para ser rígido: sem servo e sem malha eletrônica entre o comando e a roda, a janela de ajuste depende do mecânico e do asfalto, não de um mapa gravado. O carro se apresenta como interlocutor dos hipercarros de referência, inclusive do futuro topo de linha da Porsche previsto acima do 911, cujos detalhes de geometria e acerto de chassi a marca ainda não divulgou.</p>",
+      "<p>O exemplar \"007\" tem carroceria preta com acentos em ouro rosé nas rodas, nos retrovisores e em vários elementos aerodinâmicos. O interior sai em couro de cor clara, visível através do para-brisa panorâmico, e as portas abrem verticalmente — gesto que transforma a entrada no carro em parte da experiência, não em formalidade. Ouro rosé sobre preto é a assinatura visual deste exemplar numerado: o metal claro corta a carroceria escura nas peças que o olho encontra primeiro, e o conjunto lê-se como marcador de série, e não como opção de catálogo.</p>",
+      "<p>Com tiragem de 72 unidades e um V8 sobrealimentado de comando mecânico, o P72 se alinha aos raros hipercarros que tratam a entrega como evento — como o mais recente Huayra da Pagani, com V12 manual e detalhamento com pó de diamante. O preço publicado coloca o carro na faixa dos US$ 2 milhões, e a escassez é o que sustenta esse número: 72 exemplares em sete anos de espera não é lista de espera, é fila medida em capítulos. Para quem compra, o que se adquire não é um objeto de tela e atualizações, e sim um monocoque de carbono, um Ford V8 reescrito pela Roush e três vias de ajuste na suspensão — peças de um carro que continua sendo lido com as mãos.</p>"
+    ],
+    "content_paragraphs": [
+      "<p>O segundo De Tomaso P72 de série trocou de dono em outubro. O colecionador mexicano recebeu o carro no Pastejé Automotive Invitational, encontro automotivo realizado no México no fim daquele mês, e o exemplar carrega a assinatura \"007\", sete anos depois de o pedido ter sido feito. Norman Choi, fundador do OIO Group, empresa que é dona tanto da De Tomaso quanto da Apollo Automobil, esteve presente na cerimônia. É o segundo exemplar de uma série limitada a 72 unidades a chegar ao comprador, e o dado que importa não é a data da festa: é que este pedido virou metal entregue sete anos depois.</p>",
+      "<p>A linha do tempo explica a raridade melhor do que qualquer comunicado. O P72 apareceu primeiro como conceito no Goodwood Festival of Speed de 2019; as especificações de produção foram reveladas em maio de 2025; e os primeiros carros de clientes só começaram a chegar em 2026. Entre o primeiro anúncio e esta entrega passaram-se sete anos, e o próprio ritmo de montagem é lento o bastante para que o segundo exemplar da série seja notícia. Outro carro da linha, batizado \"Aurelian Night\", foi visto em Dubai no fim de novembro, ao lado de um segundo exemplar vermelho registrado localmente — ou seja, a tiragem anda, mas em passos de meses.</p>",
+      "<p>Sob a carroceria de fibra de carbono, apoiada em monocoque também de carbono, está um V8 Ford de 5,0 litros sobrealimentado, modificado a fundo pela Roush Performance. A casa prepara o conjunto em torno de 700 cv e mais de 590 lb-ft de torque, e envia essa força às rodas traseiras por um câmbio manual de seis marchas. Não há caixa automática no caminho, nem conversão de torque intermediando o pé e o virabrequim: o que o motorista pede é o que o motor faz, no eixo do pedal. É a combinação que se recusa a trocar a resposta imediata por um intervalo de cálculo, e que mantém o estalo de uma engrenagem no lugar de um som sintético reproduzido em cabine.</p>",
+      "<p>A suspensão é a parte que denuncia a intenção do projeto. São barras pushrod com amortecedores de três vias de ajuste manual — arquitetura associada aos esportivos de tração central mais sérios do mercado, onde a geometria se acerta com chave e macaco, não com um menu. A escolha é consistente com um monocoque de carbono construído para ser rígido: sem servo e sem malha eletrônica entre o comando e a roda, a janela de ajuste depende do mecânico e do asfalto, não de um mapa gravado. O carro se apresenta como interlocutor dos hipercarros de referência, inclusive do futuro topo de linha da Porsche previsto acima do 911, cujos detalhes de geometria e acerto de chassi a marca ainda não divulgou.</p>",
+      "<p>O exemplar \"007\" tem carroceria preta com acentos em ouro rosé nas rodas, nos retrovisores e em vários elementos aerodinâmicos. O interior sai em couro de cor clara, visível através do para-brisa panorâmico, e as portas abrem verticalmente — gesto que transforma a entrada no carro em parte da experiência, não em formalidade. Ouro rosé sobre preto é a assinatura visual deste exemplar numerado: o metal claro corta a carroceria escura nas peças que o olho encontra primeiro, e o conjunto lê-se como marcador de série, e não como opção de catálogo.</p>",
+      "<p>Com tiragem de 72 unidades e um V8 sobrealimentado de comando mecânico, o P72 se alinha aos raros hipercarros que tratam a entrega como evento — como o mais recente Huayra da Pagani, com V12 manual e detalhamento com pó de diamante. O preço publicado coloca o carro na faixa dos US$ 2 milhões, e a escassez é o que sustenta esse número: 72 exemplares em sete anos de espera não é lista de espera, é fila medida em capítulos. Para quem compra, o que se adquire não é um objeto de tela e atualizações, e sim um monocoque de carbono, um Ford V8 reescrito pela Roush e três vias de ajuste na suspensão — peças de um carro que continua sendo lido com as mãos.</p>"
+    ],
+    "specs": {
+      "Propulsão": "V8 Ford de 5,0 litros sobrealimentado, modificado a fundo pela Roush Performance, com cerca de 700 cv e mais de 590 lb-ft de torque",
+      "Transmissão": "Câmbio manual de seis marchas enviando a força às rodas traseiras, sem conversor intermediando o comando",
+      "Estrutura / Materiais": "Carroceria e monocoque em fibra de carbono; portas com abertura vertical e para-brisa panorâmico",
+      "Suspensão": "Barras pushrod com amortecedores de três vias de ajuste manual",
+      "Tiragem / Procedência": "Série limitada a 72 exemplares; conceito debutado no Goodwood Festival of Speed de 2019, especificações de produção reveladas em maio de 2025",
+      "Entrega / Acabamento": "Segundo exemplar de série, batizado \"007\", entregue no México no fim de outubro de 2026; carroceria preta com acentos em ouro rosé e interior em couro claro"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-11T22:22:30.000Z",
+    "published_at": "2026-12-11T22:22:30.000Z",
+    "sourceUrl": "https://www.motor1.com/news/818349/de-tomaso-p72-mexico-delivery/",
+    "source_url": "https://www.motor1.com/news/818349/de-tomaso-p72-mexico-delivery/"
+  },
+  {
     "id": "art-bugatti-tourbillon-pur-sang-7318",
     "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador",
     "title": "Bugatti Tourbillon Équipe Pur Sang: o Protótipo Final de Validação em Cobre com Rodas de 20 e 21 Polegadas que Dão 8% Mais Ar ao Radiador",
@@ -158,8 +215,8 @@ export const ARTICLES = [
       "Programa / Validação": "Calor alto no sul da Espanha, frio ártico e neve com Mate Rimac ao volante; o protótipo mostrado em 8 de dezembro de 2026 não está à venda"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1433,62 +1490,6 @@ export const ARTICLES = [
     "published_at": "2026-12-03T18:23:37.000Z",
     "sourceUrl": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
     "source_url": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/"
-  },
-
-{
-    "id": "art-safe-harbor-marinamax-7264",
-    "slug": "safe-harbor-marinamax-us-15-bilhao-53-por-acao-fechamento-1-dezembro-2026",
-    "title": "Safe Harbor–MarineMax: US$ 1,5 Bilhão em Enterprise Value, US$ 53 por Ação em Dinheiro e as Corretoras Fraser e Northrop & Johnson no Pacote",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "3 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://superyachtguide.com/media/original_images/syg-20261202-news-b01-safe-hero.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Safe Harbor Marinas concluiu em 1º de dezembro de 2026 a aquisição da MarineMax por enterprise value próximo de US$ 1,5 bilhão, conforme anúncio conjunto protocolado na SEC americana como Exhibit 99.1 do Form 8-K da MarineMax. Os termos do take-private pagam US$ 53 em dinheiro por ação elegível — aprovados em assembleia especial de acionistas em 11 de novembro — e o ticker saiu do NYSE. No pacote entram mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento, as corretoras Fraser e Northrop & Johnson e a rede IGY Marinas, sob uma controladora que declara mais de 200 destinos aquáticos.",
-    "contentParagraphs": [
-      "A notícia tem data de fechamento: 1º de dezembro de 2026. A Safe Harbor Marinas concluiu a compra da MarineMax por um enterprise value próximo de US$ 1,5 bilhão, segundo o anúncio conjunto protocolado na Securities and Exchange Commission como Exhibit 99.1 do Form 8-K da MarineMax. O que era acordo anunciado em agosto passou pela assembleia especial de acionistas de 11 de novembro e virou ato consumado: cada ação comum elegível detida imediatamente antes da fusão dá direito a US$ 53 em dinheiro, o ticker deixou o pregão da New York Stock Exchange e a MarineMax passa a existir como subsidiária indireta da holding compradora. Há uma coluna que a manchete esconde: enterprise value embute dívida e componentes financeiros, e não se confunde com preço de equity nem com receita — quem lê US$ 1,5 bilhão como cheque entregue aos acionistas está medindo a grandeza errada.",
-      "O motivo pelo qual o comunicado importa acima da linha d'água é o inventário físico. A Safe Harbor se descreve como a maior proprietária e operadora de marinas e estaleiros do mundo, com mais de 200 destinos aquáticos sob gestão no ato do anúncio; a MarineMax soma à coluna mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento. Mas carteira de marina não é planilha: dentro da mesma contagem existem vagas para lanchas de recreio, berthas de iate de grande porte, armazenamento seco e bases de serviço com profundidade, equipamento de içamento e efetivo próprios. Um iate de 70 metros exige calado, folga de boca, condições de aproximação, energia de cais e serviços especializados — e nenhuma transação corporativa cria direito automático de berthamento. A propriedade da rede muda numa canetada; cada vaga continua sendo um contrato físico com o mar.",
-      "Dentro da adquirida trabalham duas casas que negociam o mercado internacional de iates usados e novos: Fraser e Northrop & Johnson. A presença dessas corretoras — e da IGY Marinas, cujo portfólio toca destinos conhecidos do cruzeiro superyacht — é o que explica o interesse da indústria acima do varejo náutico: intermediação de alto valor vive de mandados exclusivos de venda, representação de charter, consultoria de construção e relações construídas em anos, não de volume de mostrário. O anúncio de conclusão não declara fusão das duas marcas em uma única empresa de fachada nem mudança automática de mandados ou de estruturas de comissão. A escala corporativa ampara o estaleiro de negócios; a obrigação com o cliente continua escrita no termo de cada corretagem.",
-      "Os executivos-chaves das duas pontas — Baxter Underwood, CEO da Safe Harbor, e Brett McGill, CEO da MarineMax — falaram no fechamento em rede mais forte para membros e parceiros e em melhorar a oferta dentro da organização ampliada. Entre a intenção e o cais está a integração, difícil mesmo quando os negócios são complementares: sistemas de informação, contratos, equipes e regulações locais não se uniformizam por decreto de propriedade, e o anúncio não publicou cronograma detalhado de plataforma unificada de reserva, tarifas comuns ou benefícios entre marcas. A operação também se dá sob apetite de grupos de investimento por ativos de waterfront: a Safe Harbor é associada à Blackstone Infrastructure, e o negócio é uma peça da consolidação de infraestrutura marina — patrimônio que não se duplica em novo terreno.",
-      "Para quem conduz um refit programado ou um calendário de charter, a pergunta útil é local: quem responde pelo pórtico rolante, quem autoriza o trabalho, se o contato da marina ainda atende no mesmo escritório. Nenhum aplicativo substitui equipamento de içamento certificado, e nenhuma plataforma corporativa cria a vaga que a baía não tem. O que sobrevive a ciclos — financeiros ou tecnológicos — é a infraestrutura que encosta na água: cais de concreto, profundidade protegida, bólas de amarração e estaleiro de serviço. Foi essa matéria-prima que os US$ 1,5 bilhão acabam de trocar de dono. Se a rede ampliada serve ao iate de verdade, a medição acontece berth a berth, nó por nó, nos próximos meses."
-    ],
-    "content_paragraphs": [
-      "A notícia tem data de fechamento: 1º de dezembro de 2026. A Safe Harbor Marinas concluiu a compra da MarineMax por um enterprise value próximo de US$ 1,5 bilhão, segundo o anúncio conjunto protocolado na Securities and Exchange Commission como Exhibit 99.1 do Form 8-K da MarineMax. O que era acordo anunciado em agosto passou pela assembleia especial de acionistas de 11 de novembro e virou ato consumado: cada ação comum elegível detida imediatamente antes da fusão dá direito a US$ 53 em dinheiro, o ticker deixou o pregão da New York Stock Exchange e a MarineMax passa a existir como subsidiária indireta da holding compradora. Há uma coluna que a manchete esconde: enterprise value embute dívida e componentes financeiros, e não se confunde com preço de equity nem com receita — quem lê US$ 1,5 bilhão como cheque entregue aos acionistas está medindo a grandeza errada.",
-      "O motivo pelo qual o comunicado importa acima da linha d'água é o inventário físico. A Safe Harbor se descreve como a maior proprietária e operadora de marinas e estaleiros do mundo, com mais de 200 destinos aquáticos sob gestão no ato do anúncio; a MarineMax soma à coluna mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento. Mas carteira de marina não é planilha: dentro da mesma contagem existem vagas para lanchas de recreio, berthas de iate de grande porte, armazenamento seco e bases de serviço com profundidade, equipamento de içamento e efetivo próprios. Um iate de 70 metros exige calado, folga de boca, condições de aproximação, energia de cais e serviços especializados — e nenhuma transação corporativa cria direito automático de berthamento. A propriedade da rede muda numa canetada; cada vaga continua sendo um contrato físico com o mar.",
-      "Dentro da adquirida trabalham duas casas que negociam o mercado internacional de iates usados e novos: Fraser e Northrop & Johnson. A presença dessas corretoras — e da IGY Marinas, cujo portfólio toca destinos conhecidos do cruzeiro superyacht — é o que explica o interesse da indústria acima do varejo náutico: intermediação de alto valor vive de mandados exclusivos de venda, representação de charter, consultoria de construção e relações construídas em anos, não de volume de mostrário. O anúncio de conclusão não declara fusão das duas marcas em uma única empresa de fachada nem mudança automática de mandados ou de estruturas de comissão. A escala corporativa ampara o estaleiro de negócios; a obrigação com o cliente continua escrita no termo de cada corretagem.",
-      "Os executivos-chaves das duas pontas — Baxter Underwood, CEO da Safe Harbor, e Brett McGill, CEO da MarineMax — falaram no fechamento em rede mais forte para membros e parceiros e em melhorar a oferta dentro da organização ampliada. Entre a intenção e o cais está a integração, difícil mesmo quando os negócios são complementares: sistemas de informação, contratos, equipes e regulações locais não se uniformizam por decreto de propriedade, e o anúncio não publicou cronograma detalhado de plataforma unificada de reserva, tarifas comuns ou benefícios entre marcas. A operação também se dá sob apetite de grupos de investimento por ativos de waterfront: a Safe Harbor é associada à Blackstone Infrastructure, e o negócio é uma peça da consolidação de infraestrutura marina — patrimônio que não se duplica em novo terreno.",
-      "Para quem conduz um refit programado ou um calendário de charter, a pergunta útil é local: quem responde pelo pórtico rolante, quem autoriza o trabalho, se o contato da marina ainda atende no mesmo escritório. Nenhum aplicativo substitui equipamento de içamento certificado, e nenhuma plataforma corporativa cria a vaga que a baía não tem. O que sobrevive a ciclos — financeiros ou tecnológicos — é a infraestrutura que encosta na água: cais de concreto, profundidade protegida, bólas de amarração e estaleiro de serviço. Foi essa matéria-prima que os US$ 1,5 bilhão acabam de trocar de dono. Se a rede ampliada serve ao iate de verdade, a medição acontece berth a berth, nó por nó, nos próximos meses."
-    ],
-    "specs": {
-      "Transação / Fechamento": "conclusão em 1º de dezembro de 2026, acordo anunciado em agosto de 2026, aprovação dos acionistas em 11 de novembro e comunicado conjunto na SEC como Exhibit 99.1 do Form 8-K",
-      "Consideração / Preço": "US$ 53 em dinheiro por ação comum elegível da MarineMax; os US$ 1,5 bilhão são enterprise value — incluem dívida e componentes financeiros, não são preço de equity nem receita",
-      "Rede / Infraestrutura": "mais de 200 destinos aquáticos sob gestão da Safe Harbor no ato do anúncio, mais de 70 concessionárias e mais de 65 instalações de marina e armazenamento da MarineMax",
-      "Corretoras / Marcas": "Fraser e Northrop & Johnson no mercado internacional de iates, rede IGY Marinas nos destinos de cruzeiro e MarineMax Yachts na venda de unidades novas",
-      "Procedência / Capital": "take-private: delistagem da NYSE e continuação da MarineMax como subsidiária indireta da holding compradora, associada à Blackstone Infrastructure",
-      "Gestão / Palavras": "Baxter Underwood (Safe Harbor) e Brett McGill (MarineMax) falam em rede mais forte e oferta ampliada; sem cronograma publicado de reserva unificada, tarifas comuns ou benefícios entre marcas"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-03T15:23:00.000Z",
-    "published_at": "2026-12-03T15:23:00.000Z",
-    "sourceUrl": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/",
-    "source_url": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/"
   },
 
 

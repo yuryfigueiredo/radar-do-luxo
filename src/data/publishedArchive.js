@@ -2180,4 +2180,14 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "supercarros",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-11T18:38:40.000Z"
+      },
+      {
+            "id": "art-de-tomaso-p72-007-2841",
+            "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush",
+            "title": "De Tomaso P72 \"007\": o Segundo dos 72 Exemplares entregue no México sete anos após o pedido com o V8 sobrealimentado de 5,0 litros e 700 cv da Roush",
+            "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
+            "sourceUrl": "https://www.motor1.com/news/818349/de-tomaso-p72-mexico-delivery/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-11T22:22:30.000Z"
       }];
