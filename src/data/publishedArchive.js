@@ -2160,4 +2160,14 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "relogios",
             "authorSlug": "clara-meirelles",
             "publishedAt": "2026-12-11T01:32:37.000Z"
+      },
+      {
+            "id": "art-ferrari-scuderia-16m-9054",
+            "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat",
+            "title": "Ferrari Scuderia 16M: 499 Exemplos de V-8 Sem Turbo, 80 Quilos Abaixo da F430, Arrematados por US$ 905.000 em Saadiyat",
+            "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
+            "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0007-2009-ferrari-scuderia-spider-16m/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-11T11:27:37.000Z"
       }];

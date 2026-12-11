@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-scuderia-16m-9054",
+    "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat",
+    "title": "Ferrari Scuderia 16M: 499 Exemplos de V-8 Sem Turbo, 80 Quilos Abaixo da F430, Arrematados por US$ 905.000 em Saadiyat",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "11 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A RM Sotheby's vendeu uma Ferrari Scuderia Spider 16M de 2009, chassi ZFFKW66A090166916, por US$ 905.000 como lote 115 da Abu Dhabi Collectors' Week 2026, realizada em 9 de dezembro em Saadiyat. A série teve 499 exemplares, criados para marcar o 16º título mundial de construtores da Ferrari; este tinha 3.260 milhas no odômetro no momento da catalogação, Rosso Corsa com faixa Tricolore sobre Alcantara preta de costura vermelha e certificação Ferrari Classiche de 2018 com Red Book. O V-8 de 4,3 litros sem sobrealimentação declara 503 hp, sai do lugar em 3,8 segundos até 100 km/h, chega a 315 km/h e o carro pesa 80 quilos menos que a F430 Spider — apesar do reforço estrutural exigido pela ausência de teto.",
+    "contentParagraphs": [
+      "O número que abre a ficha é um peso: 80 quilos abaixo da F430 Spider, retirados de um carro que precisou de reforço estrutural para existir sem teto. A RM Sotheby's fechou a venda de uma 2009 Ferrari Scuderia Spider 16M de chassi ZFFKW66A090166916 em US$ 905.000, lote 115 da Abu Dhabi Collectors' Week 2026, praça aberta em 9 de dezembro em Saadiyat, no segundo ano da semana de colecionadores que a casa montou em Abu Dhabi. O odômetro marcava 3.260 milhas no momento da catalogação — 5.246 quilômetros percorridos desde a entrega, ao longo de quatro proprietários documentados.",
+      "A mecânica é a razão de o modelo existir. É um V-8 de 4,3 litros herdado do 430 Scuderia, com pistões redesenhados e taxa de compressão mais alta, declarado pela Ferrari em 503 hp e entregue ao asfalto por um câmbio F1-SuperFast2 de seis marchas; a marca mede 3,8 segundos de 0 a 100 km/h e 315 km/h de máxima. Não há turbina no caminho: o enchimento dos cilindros vem do ar que o pistão recebe, e a resposta chega junto com o pé, sem o intervalo de carga de um compressor. O 16M foi construído para honrar o décimo sexto título mundial de construtores da Scuderia, conquistado em 2008, e limitado a 499 exemplares — o nome vem daí, não de um código de marketing.",
+      "A dieta é item por item, e a catalogação lista onde ela foi buscada: para-choques dianteiro e traseiro aligeirados, suspensão e direção dianteiras revistas, jantes forjadas exclusivas do modelo, barra de proteção em fibra de carbono e parafusos de roda em titânio. Cada um desses pontos incide sobre a massa não-suspensa, que cobra juro na resposta do volante antes de cobrar na balança; o conjunto devolve os 80 quilos sem que o conversível perca a rigidez que o teto ausente exige. O que sobra é o 430 Scuderia traduzido para céu aberto, com a mesma arquitetura de propulsão e o comando ainda mecânico na mão.",
+      "A custódia é rastreável em papel, não em memória. O carro foi vendido novo pela The Collection, em Coral Gables, Flórida — informação da window sticker arquivada pela sala —, e teve serviços registrados nas instalações dessa concessionária até passar a um proprietário em Pacifica, Califórnia, em agosto de 2014. Esse dono mandou detalhar o carro e instalar um protetor sob o para-choque dianteiro na Ferrari of Silicon Valley; no início de 2016 outro particular o adquiriu e levou a manutenção anual à Continental AutoSports; em 2017 houve nova venda, seguida de importação para os Emirados Árabes Unidos, onde o carro permaneceu desde então. A Ferrari Classiche certificou-o em 2018, e o lote foi oferecido com o Red Book, a window sticker, notas fiscais e um relatório de inspeção da marca.",
+      "A especificação foi montada para espelhar as fotografias de imprensa da estreia de 2008: Rosso Corsa com a faixa Tricolore italiana descendo a linha central, interior em Alcantara preta com costura vermelha opcional e pinças de freio vermelhas. A pintura em três faixas sobre um casco aberto é a única concessão decorativa de uma ficha medida em gramas e décimos de segundo. O dado que fecha a leitura é o preço contra a tiragem: 499 exemplares existem, este acumula 3.260 milhas e tem certificação Classiche, e US$ 905.000 foi o valor que a praça aceitou pagar por um V-8 aspirado de 503 hp — metal que não depende de ciclo químico de bateria para continuar valendo."
+    ],
+    "content_paragraphs": [
+      "O número que abre a ficha é um peso: 80 quilos abaixo da F430 Spider, retirados de um carro que precisou de reforço estrutural para existir sem teto. A RM Sotheby's fechou a venda de uma 2009 Ferrari Scuderia Spider 16M de chassi ZFFKW66A090166916 em US$ 905.000, lote 115 da Abu Dhabi Collectors' Week 2026, praça aberta em 9 de dezembro em Saadiyat, no segundo ano da semana de colecionadores que a casa montou em Abu Dhabi. O odômetro marcava 3.260 milhas no momento da catalogação — 5.246 quilômetros percorridos desde a entrega, ao longo de quatro proprietários documentados.",
+      "A mecânica é a razão de o modelo existir. É um V-8 de 4,3 litros herdado do 430 Scuderia, com pistões redesenhados e taxa de compressão mais alta, declarado pela Ferrari em 503 hp e entregue ao asfalto por um câmbio F1-SuperFast2 de seis marchas; a marca mede 3,8 segundos de 0 a 100 km/h e 315 km/h de máxima. Não há turbina no caminho: o enchimento dos cilindros vem do ar que o pistão recebe, e a resposta chega junto com o pé, sem o intervalo de carga de um compressor. O 16M foi construído para honrar o décimo sexto título mundial de construtores da Scuderia, conquistado em 2008, e limitado a 499 exemplares — o nome vem daí, não de um código de marketing.",
+      "A dieta é item por item, e a catalogação lista onde ela foi buscada: para-choques dianteiro e traseiro aligeirados, suspensão e direção dianteiras revistas, jantes forjadas exclusivas do modelo, barra de proteção em fibra de carbono e parafusos de roda em titânio. Cada um desses pontos incide sobre a massa não-suspensa, que cobra juro na resposta do volante antes de cobrar na balança; o conjunto devolve os 80 quilos sem que o conversível perca a rigidez que o teto ausente exige. O que sobra é o 430 Scuderia traduzido para céu aberto, com a mesma arquitetura de propulsão e o comando ainda mecânico na mão.",
+      "A custódia é rastreável em papel, não em memória. O carro foi vendido novo pela The Collection, em Coral Gables, Flórida — informação da window sticker arquivada pela sala —, e teve serviços registrados nas instalações dessa concessionária até passar a um proprietário em Pacifica, Califórnia, em agosto de 2014. Esse dono mandou detalhar o carro e instalar um protetor sob o para-choque dianteiro na Ferrari of Silicon Valley; no início de 2016 outro particular o adquiriu e levou a manutenção anual à Continental AutoSports; em 2017 houve nova venda, seguida de importação para os Emirados Árabes Unidos, onde o carro permaneceu desde então. A Ferrari Classiche certificou-o em 2018, e o lote foi oferecido com o Red Book, a window sticker, notas fiscais e um relatório de inspeção da marca.",
+      "A especificação foi montada para espelhar as fotografias de imprensa da estreia de 2008: Rosso Corsa com a faixa Tricolore italiana descendo a linha central, interior em Alcantara preta com costura vermelha opcional e pinças de freio vermelhas. A pintura em três faixas sobre um casco aberto é a única concessão decorativa de uma ficha medida em gramas e décimos de segundo. O dado que fecha a leitura é o preço contra a tiragem: 499 exemplares existem, este acumula 3.260 milhas e tem certificação Classiche, e US$ 905.000 foi o valor que a praça aceitou pagar por um V-8 aspirado de 503 hp — metal que não depende de ciclo químico de bateria para continuar valendo."
+    ],
+    "specs": {
+      "Motor / Aspiração": "V-8 de 4,3 litros herdado do 430 Scuderia, pistões redesenhados e taxa de compressão mais alta, 503 hp declarados pela Ferrari, sem sobrealimentação",
+      "Câmbio / Performance": "F1-SuperFast2 de seis marchas; 0 a 100 km/h em 3,8 segundos e máxima de 315 km/h",
+      "Massa / Redução": "80 kg abaixo da F430 Spider, com para-choques aligeirados, suspensão e direção dianteiras revistas, jantes forjadas do modelo, barra de carbono e parafusos de roda em titânio",
+      "Chassi / Odômetro": "ZFFKW66A090166916 com 3.260 milhas (5.246 km) no registro da catalogação",
+      "Tiragem / Origem": "499 exemplares, série criada para marcar o 16º título mundial de construtores da Scuderia, conquistado em 2008",
+      "Venda / Praça": "Lote 115 da Abu Dhabi Collectors' Week 2026, vendida em 9 de dezembro em Saadiyat por US$ 905.000, com certificação Ferrari Classiche de 2018 e Red Book"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 88,
+    "ranking_score": 88,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-11T11:27:37.000Z",
+    "published_at": "2026-12-11T11:27:37.000Z",
+    "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0007-2009-ferrari-scuderia-spider-16m/",
+    "source_url": "https://rmsothebys.com/auctions/ad26/lots/r0007-2009-ferrari-scuderia-spider-16m/"
+  },
+  {
     "id": "art-la-pierrette-rubis-4127",
     "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes",
     "title": "La Pierrette: os 60 Milhões de Rubis Sintéticos por Ano em Le Brassus, a Menos de Um Dólar a Peça",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Preço / Margem": "Peça final vendida por bem menos de US$ 1; encomendas de milhares de unidades até menos de 100 pedras para independentes, com a energia pressionando a margem"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1435,61 +1490,7 @@ export const ARTICLES = [
     "source_url": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/"
   },
 
-{
-    "id": "art-bugatti-mistral-le-diamant-noir-r803-5218",
-    "slug": "bugatti-mistral-le-diamant-noir-unico-99-carbono-preto-exposto-1578-cv-28203-mph",
-    "title": "Bugatti Mistral Le Diamant Noir: O Único dos 99 em Carbono Preto Exposto, com 1.578 cv do W-16 que Marcou 282,03 mph",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "2 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://moderncarcollector.com/wp-content/uploads/2026/12/2025-bugatti-mistral-mecum-kissimmee-2027-1.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Modern Car Collector informa que a Mecum Auctions leva ao Kissimmee 2027 um Bugatti Mistral 2025 apelidado Le Diamant Noir — lote R803, no bloco em sábado 16 de janeiro —, único entre os 99 exemplares do modelo acabado inteiramente em Black Carbon Fiber exposto. A mecânica é o W-16 de 8,0 litros com quatro turbocompressores: 1.578 cv e 1.180 lb-ft, câmbio de dupla embreagem de sete marchas e tração integral permanente, dentro de monocoque e carroceria dedicados em fibra de carbono. É o último Bugatti de produção com esse motor. A matéria não publica estimativa.",
-    "contentParagraphs": [
-      "O número que define o lote não é o preço: é 99. A Bugatti encerrou o Mistral em noventa e nove unidades, e a Modern Car Collector relata que a Mecum Auctions põe no pódio de Kissimmee 2027 a única delas acabada inteiramente em Black Carbon Fiber exposto — item de catálogo R803, marcado para passar pelo bloco no sábado 16 de janeiro. Essa é a régua que separa o carro de seus irmãos: não é a tiragem que o torna raro, é a especificação escolhida dentro dela, porque noventa e oito exemplares nasceram com outra pele. O salão-assinatura da casa abre em 5 de janeiro e fecha em 17, com mais de 4.500 veículos listados.",
-      "Entre os bancos e a tampa traseira está o motivo pelo qual o carro fecha uma era: um W-16 de 8,0 litros com quatro turbocompressores declarando 1.578 cv e 1.180 lb-ft, mandados às quatro rodas por um câmbio de dupla embreagem e sete marchas com tração integral permanente. A matéria descreve monocoque e carroceria dedicados em fibra de carbono, escolhidos por rigidez e estabilidade numa faixa de velocidade que não existe em roadster de série, e registra o Mistral como o último Bugatti de produção a carregar esse motor. Dezesseis cilindros servidos por quatro turbinas é uma decisão de arquitetura térmica: vazão e calor divididos em estágios em vez de um bloco menor obrigado a girar no limite para entregar a mesma potência. Nada nessa cadeia depende de tela, de perfil selecionável ou de som sintetizado — depende de pressão de sobrealimentação, de tempo de resposta e de uma relação engatada.",
-      "O modelo apareceu ao público na Monterey Car Week de agosto de 2022, anunciado como despedida da era W-16, e não saiu de cena devagar: em novembro de 2024 o piloto de desenvolvimento-chefe da Bugatti e vencedor de Le Mans Andy Wallace levou um Mistral a 282,03 mph no circuito de provas ATP Papenberg, na Alemanha, marca que a matéria credencia como a maior já alcançada por um hipercarro aberto. A física ali é menos confortável do que o número. Sem teto, o carro perde a superfície que organiza o escoamento atrás das cabeças e ganha exatamente onde arrasto e pressão tendem a nascer; sustentar aquela velocidade a céu aberto é geometria de casco e controle de fluxo, não um cavalo a mais somado por assistência elétrica. O lote de Kissimmee é o capítulo final dessa linhagem de dezesseis cilindros.",
-      "O que distingue este exemplar dos outros noventa e oito está na laminação e na lista de acabamento, e a matéria descreve os dois. A carroceria em carbono feito à mão recebe verniz profundo, três tons de destaque em branco, acentos Blanc e ferragem Nocturne, com uma Tricolore francesa na saia lateral como referência declarada à origem da marca. Na traseira, a tampa do motor em carbono integralmente exposto combina trim Matte Blanc, inscrição do motor em Nocturne e surrounds de admissão Blanc inspirados no Veyron Grand Sport Vitesse. Fecham o conjunto as rodas forjadas Mistral em Nocturne com aro externo Gun Powder, cubos Blanc, pinças pretas e defletor de escapamento revestido em preto. Carbono laminado à mão é trabalho de mesa, vácuo e peça por peça, e a trama nunca sai idêntica entre duas peças — é aí que um acabamento deixa de ser opção de tabela e vira assinatura de chassi.",
-      "Por dentro a mesma lógica continua: couro Beluga Black com o opcional Carbon Plus Package, que deixa a trama exposta no painel, no console central, nos painéis de porta, na prateleira traseira, no volante, nas soleiras e nas conchas dos bancos Comfort, com costura preta e Ivoire, detalhes Ivoire no console e nos controles de clima e o bordado do Elefante Dançante nos encostos. A peça que condensa a discussão é a alavanca de câmbio em vidro com o Elefante Dançante de Rembrandt Bugatti suspenso no cristal: comando na mão e escultura dentro do comando, no mesmo gesto. O carro traz placa de dedicação de fábrica correspondente ao apelido, além de livros, acessórios e jogo de bagagens Beluga Black com costura e bordado Ivoire. Falta o dado que a sala costuma publicar primeiro — a matéria não divulga estimativa nem reserva, e qualquer cifra seria invenção sobre um objeto que existe. O que a ficha autoriza afirmar é a sequência: noventa e nove carros, um único em carbono preto integral, e o fim de linha de um W-16 que se despediu a 282,03 mph."
-    ],
-    "content_paragraphs": [
-      "O número que define o lote não é o preço: é 99. A Bugatti encerrou o Mistral em noventa e nove unidades, e a Modern Car Collector relata que a Mecum Auctions põe no pódio de Kissimmee 2027 a única delas acabada inteiramente em Black Carbon Fiber exposto — item de catálogo R803, marcado para passar pelo bloco no sábado 16 de janeiro. Essa é a régua que separa o carro de seus irmãos: não é a tiragem que o torna raro, é a especificação escolhida dentro dela, porque noventa e oito exemplares nasceram com outra pele. O salão-assinatura da casa abre em 5 de janeiro e fecha em 17, com mais de 4.500 veículos listados.",
-      "Entre os bancos e a tampa traseira está o motivo pelo qual o carro fecha uma era: um W-16 de 8,0 litros com quatro turbocompressores declarando 1.578 cv e 1.180 lb-ft, mandados às quatro rodas por um câmbio de dupla embreagem e sete marchas com tração integral permanente. A matéria descreve monocoque e carroceria dedicados em fibra de carbono, escolhidos por rigidez e estabilidade numa faixa de velocidade que não existe em roadster de série, e registra o Mistral como o último Bugatti de produção a carregar esse motor. Dezesseis cilindros servidos por quatro turbinas é uma decisão de arquitetura térmica: vazão e calor divididos em estágios em vez de um bloco menor obrigado a girar no limite para entregar a mesma potência. Nada nessa cadeia depende de tela, de perfil selecionável ou de som sintetizado — depende de pressão de sobrealimentação, de tempo de resposta e de uma relação engatada.",
-      "O modelo apareceu ao público na Monterey Car Week de agosto de 2022, anunciado como despedida da era W-16, e não saiu de cena devagar: em novembro de 2024 o piloto de desenvolvimento-chefe da Bugatti e vencedor de Le Mans Andy Wallace levou um Mistral a 282,03 mph no circuito de provas ATP Papenberg, na Alemanha, marca que a matéria credencia como a maior já alcançada por um hipercarro aberto. A física ali é menos confortável do que o número. Sem teto, o carro perde a superfície que organiza o escoamento atrás das cabeças e ganha exatamente onde arrasto e pressão tendem a nascer; sustentar aquela velocidade a céu aberto é geometria de casco e controle de fluxo, não um cavalo a mais somado por assistência elétrica. O lote de Kissimmee é o capítulo final dessa linhagem de dezesseis cilindros.",
-      "O que distingue este exemplar dos outros noventa e oito está na laminação e na lista de acabamento, e a matéria descreve os dois. A carroceria em carbono feito à mão recebe verniz profundo, três tons de destaque em branco, acentos Blanc e ferragem Nocturne, com uma Tricolore francesa na saia lateral como referência declarada à origem da marca. Na traseira, a tampa do motor em carbono integralmente exposto combina trim Matte Blanc, inscrição do motor em Nocturne e surrounds de admissão Blanc inspirados no Veyron Grand Sport Vitesse. Fecham o conjunto as rodas forjadas Mistral em Nocturne com aro externo Gun Powder, cubos Blanc, pinças pretas e defletor de escapamento revestido em preto. Carbono laminado à mão é trabalho de mesa, vácuo e peça por peça, e a trama nunca sai idêntica entre duas peças — é aí que um acabamento deixa de ser opção de tabela e vira assinatura de chassi.",
-      "Por dentro a mesma lógica continua: couro Beluga Black com o opcional Carbon Plus Package, que deixa a trama exposta no painel, no console central, nos painéis de porta, na prateleira traseira, no volante, nas soleiras e nas conchas dos bancos Comfort, com costura preta e Ivoire, detalhes Ivoire no console e nos controles de clima e o bordado do Elefante Dançante nos encostos. A peça que condensa a discussão é a alavanca de câmbio em vidro com o Elefante Dançante de Rembrandt Bugatti suspenso no cristal: comando na mão e escultura dentro do comando, no mesmo gesto. O carro traz placa de dedicação de fábrica correspondente ao apelido, além de livros, acessórios e jogo de bagagens Beluga Black com costura e bordado Ivoire. Falta o dado que a sala costuma publicar primeiro — a matéria não divulga estimativa nem reserva, e qualquer cifra seria invenção sobre um objeto que existe. O que a ficha autoriza afirmar é a sequência: noventa e nove carros, um único em carbono preto integral, e o fim de linha de um W-16 que se despediu a 282,03 mph."
-    ],
-    "specs": {
-      "Mecânica / Propulsão": "W-16 de 8,0 litros com quatro turbocompressores — o motor do último Bugatti de produção a carregá-lo",
-      "Potência / Transmissão": "1.578 cv e 1.180 lb-ft, câmbio de dupla embreagem de sete marchas, tração integral permanente",
-      "Estrutura / Materiais": "monocoque e carroceria dedicados em fibra de carbono, com laminação manual sob verniz de alto brilho",
-      "Procedência / Registro": "282,03 mph marcados por Andy Wallace em novembro de 2024 no circuito de provas ATP Papenberg, na Alemanha",
-      "Tiragem / Escassez": "99 exemplares do Mistral; este é o único em Black Carbon Fiber exposto, com placa de dedicação de fábrica correspondente",
-      "Cotação / Leilão": "Mecum Kissimmee 2027, lote R803, sábado 16 de janeiro — a matéria não publica estimativa"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 92,
-    "ranking_score": 92,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-03T01:27:44.000Z",
-    "published_at": "2026-12-03T01:27:44.000Z",
-    "sourceUrl": "https://moderncarcollector.com/2025-bugatti-mistral-le-diamant-noir-mecum-kissimmee-2027/",
-    "source_url": "https://moderncarcollector.com/2025-bugatti-mistral-le-diamant-noir-mecum-kissimmee-2027/"
-  }];
+];
 
 export const FILMSTRIP_ITEMS = [
   {
