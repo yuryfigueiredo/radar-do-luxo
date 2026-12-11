@@ -2151,4 +2151,13 @@ export const PUBLISHED_ARCHIVE = [
       "authorSlug": "gabriel-fontes",
       "publishedAt": "2026-12-10T22:24:00.000Z"
   },
-];
+      {
+            "id": "art-la-pierrette-rubis-4127",
+            "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes",
+            "title": "La Pierrette: os 60 Milhões de Rubis Sintéticos por Ano em Le Brassus, a Menos de Um Dólar a Peça",
+            "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
+            "sourceUrl": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand",
+            "categorySlug": "relogios",
+            "authorSlug": "clara-meirelles",
+            "publishedAt": "2026-12-11T01:32:37.000Z"
+      }];

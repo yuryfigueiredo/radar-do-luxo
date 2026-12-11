@@ -116,6 +116,62 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-la-pierrette-rubis-4127",
+    "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes",
+    "title": "La Pierrette: os 60 Milhões de Rubis Sintéticos por Ano em Le Brassus, a Menos de Um Dólar a Peça",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "10 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A La Pierrette produz cerca de 60 milhões de componentes por ano numa planta de 8.000 metros quadrados em Le Brassus, e a Hodinkee registrou em 9 de dezembro de 2026 que a produção anual inteira caberia numa caixa de mão. São rubis sintéticos — joias, pedras, les pierres — feitos desde 1914 pelo método Verneuil, anunciado em 1902: pó de óxido de alumínio atravessa uma chama acima de 2.000 graus Celsius e a boule cresce no ar, com óxido de cromo dando o vermelho. Cada pedra leva entre 35 e 60 operações, é cortada a poucos mícrons e polida com pasta de diamante. Cerca de 250 pessoas, uns 100 clientes, 90% da produção para Suíça e Alemanha, e um produto final que tende a vender por bem menos de um dólar.",
+    "contentParagraphs": [
+      "Há uma fábrica em Le Brassus cujo produto de um ano inteiro cabe numa caixa que se leva sob um braço. A La Pierrette entrega cerca de 60 milhões de componentes de alta precisão por ano às indústrias da relojoaria, da joalheria e do dispositivo médico e, apesar do volume e do tamanho mínimo da peça, Andy Hoffman registrou na Hodinkee em 9 de dezembro de 2026 que a produção anual inteira caberia num volume que se segura com as duas mãos. A casa ocupa 8.000 metros quadrados — cerca de 90.000 pés quadrados — a um passo das manufaturas de marca mais celebradas da região, no mesmo solo onde o ofício aprendeu a medir-se em mícrons.",
+      "O que ela faz são rubis sintéticos: joias, pedras, les pierres em francês. A casa está nisso desde 1914, num ofício que já teve dezenas de fabricantes e hoje conta poucos produtores europeus ainda de pé. São cerca de 100 clientes, e cada pedra exige entre 35 e 60 operações separadas para existir. O material é duríssimo, logo abaixo do diamante na escala de dureza, e de composição quase idêntica à da safira que cobre o mostrador: o que muda é a cor e a forma, não a natureza da pedra.",
+      "Tudo começa num método mais antigo que a própria fábrica. Auguste Verneuil anunciou o seu em 1902: pó de óxido de alumínio atravessa uma chama mais quente que 2.000 graus Celsius, uns 3.600 Fahrenheit, derrete em pleno ar, e as gotas caem e se acumulam num único cristal sintético, a boule. Uma porção pequena de óxido de cromo misturado ao pó é o que traz o vermelho. Daí em diante a La Pierrette assume: o cristal bruto sai cortado a laser em meias-luas, fileiras que lembram unhas postiças em material muito mais pesado, e é dessa mesma meia-lua que nascem os rubis redondos de centro côncavo, as elipses e a forma levée das âncoras e dos escapamentos, cortada a poucos mícrons e polida com pasta de diamante.",
+      "A automatização é franqueza nesta fábrica, mas a mão também é. São cerca de 250 pessoas, e Hoffman anotou que, embora máquinas saibam colocar as pedras nas bandejas redondas com um alojamento para cada joia, os seres humanos costumam ser mais rápidos e melhores para perceber e corrigir inconsistências ou peças faltando; cada pedra passa por controle de qualidade. Os pedidos vão de milhares de unidades do mesmo tamanho, para movimento de série, a encomendas de menos de 100 peças de um independente. Bastien Droz, diretor-geral, é seco sobre o vermelho que virou assinatura da profissão: é puramente estético, porque os óleos pesados de antes não denunciavam a cor; hoje é tradição. E sobre a forma, diz que não é questão só de beleza: é função, conforme o ponto do movimento em que a pedra trabalha.",
+      "Resta o que a casa não discute: quem manda nela. Registros societários suíços mostram que um consórcio de relojoeiros comprou a La Pierrette de um proprietário familiar em 2000, arranque semelhante ao da Incabloc, que em 2024 saiu de dono familiar para um consórcio do qual participam Rolex, Patek Philippe e Richemont. Clientes nominalmente não são declarados, mas a matéria registra Rolex, Patek Philippe e A. Lange & Söhne entre eles, com cerca de 90% da produção seguindo para Suíça e Alemanha. Quanto ao preço, Hoffman escreve que o produto final tende a vender por bem menos de um dólar por unidade, num setor em que os custos de energia subiram forte e os volumes encolhem. Numa platina de três quartos gravada com 29 rubis, são 29 vezes que uma pedra crescida a mais de 2.000 graus evita metal contra metal: peças minúsculas feitas para sobreviver ao dono."
+    ],
+    "content_paragraphs": [
+      "Há uma fábrica em Le Brassus cujo produto de um ano inteiro cabe numa caixa que se leva sob um braço. A La Pierrette entrega cerca de 60 milhões de componentes de alta precisão por ano às indústrias da relojoaria, da joalheria e do dispositivo médico e, apesar do volume e do tamanho mínimo da peça, Andy Hoffman registrou na Hodinkee em 9 de dezembro de 2026 que a produção anual inteira caberia num volume que se segura com as duas mãos. A casa ocupa 8.000 metros quadrados — cerca de 90.000 pés quadrados — a um passo das manufaturas de marca mais celebradas da região, no mesmo solo onde o ofício aprendeu a medir-se em mícrons.",
+      "O que ela faz são rubis sintéticos: joias, pedras, les pierres em francês. A casa está nisso desde 1914, num ofício que já teve dezenas de fabricantes e hoje conta poucos produtores europeus ainda de pé. São cerca de 100 clientes, e cada pedra exige entre 35 e 60 operações separadas para existir. O material é duríssimo, logo abaixo do diamante na escala de dureza, e de composição quase idêntica à da safira que cobre o mostrador: o que muda é a cor e a forma, não a natureza da pedra.",
+      "Tudo começa num método mais antigo que a própria fábrica. Auguste Verneuil anunciou o seu em 1902: pó de óxido de alumínio atravessa uma chama mais quente que 2.000 graus Celsius, uns 3.600 Fahrenheit, derrete em pleno ar, e as gotas caem e se acumulam num único cristal sintético, a boule. Uma porção pequena de óxido de cromo misturado ao pó é o que traz o vermelho. Daí em diante a La Pierrette assume: o cristal bruto sai cortado a laser em meias-luas, fileiras que lembram unhas postiças em material muito mais pesado, e é dessa mesma meia-lua que nascem os rubis redondos de centro côncavo, as elipses e a forma levée das âncoras e dos escapamentos, cortada a poucos mícrons e polida com pasta de diamante.",
+      "A automatização é franqueza nesta fábrica, mas a mão também é. São cerca de 250 pessoas, e Hoffman anotou que, embora máquinas saibam colocar as pedras nas bandejas redondas com um alojamento para cada joia, os seres humanos costumam ser mais rápidos e melhores para perceber e corrigir inconsistências ou peças faltando; cada pedra passa por controle de qualidade. Os pedidos vão de milhares de unidades do mesmo tamanho, para movimento de série, a encomendas de menos de 100 peças de um independente. Bastien Droz, diretor-geral, é seco sobre o vermelho que virou assinatura da profissão: é puramente estético, porque os óleos pesados de antes não denunciavam a cor; hoje é tradição. E sobre a forma, diz que não é questão só de beleza: é função, conforme o ponto do movimento em que a pedra trabalha.",
+      "Resta o que a casa não discute: quem manda nela. Registros societários suíços mostram que um consórcio de relojoeiros comprou a La Pierrette de um proprietário familiar em 2000, arranque semelhante ao da Incabloc, que em 2024 saiu de dono familiar para um consórcio do qual participam Rolex, Patek Philippe e Richemont. Clientes nominalmente não são declarados, mas a matéria registra Rolex, Patek Philippe e A. Lange & Söhne entre eles, com cerca de 90% da produção seguindo para Suíça e Alemanha. Quanto ao preço, Hoffman escreve que o produto final tende a vender por bem menos de um dólar por unidade, num setor em que os custos de energia subiram forte e os volumes encolhem. Numa platina de três quartos gravada com 29 rubis, são 29 vezes que uma pedra crescida a mais de 2.000 graus evita metal contra metal: peças minúsculas feitas para sobreviver ao dono."
+    ],
+    "specs": {
+      "Pedra / Dureza": "Rubi sintético (coríndom), abaixo apenas do diamante na escala de dureza e de composição quase idêntica à da safira do vidro do mostrador",
+      "Cada pedra / Operações": "Entre 35 e 60 operações separadas; depois do primeiro corte, até sessenta processos adicionais de corte, polimento e acabamento",
+      "Crescimento / Método": "Verneuil, anunciado por Auguste Verneuil em 1902: óxido de alumínio acima de 2.000 °C (3.600 °F) até formar a boule, com óxido de cromo para o vermelho",
+      "Manufactura / Planta": "Le Brassus, Suíça — 8.000 m², três andares com oficinas próprias, em atividade desde 1914, com cerca de 250 funcionários",
+      "Volume / Praça": "Cerca de 60 milhões de componentes por ano para uns 100 clientes; 90% da produção segue para Suíça e Alemanha",
+      "Preço / Margem": "Peça final vendida por bem menos de US$ 1; encomendas de milhares de unidades até menos de 100 pedras para independentes, com a energia pressionando a margem"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 88,
+    "ranking_score": 88,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-11T01:32:37.000Z",
+    "published_at": "2026-12-11T01:32:37.000Z",
+    "sourceUrl": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand",
+    "source_url": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand"
+  },
+
+  {
       "id": "art-ferrari-365-gt-13555-4712",
       "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace",
       "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC de 320 cv do chassi 13555, em Azzurro Hyperion, já marcado em US$ 88.000 na Hagerty Marketplace",
@@ -158,8 +214,8 @@ export const ARTICLES = [
         "Leilão": "US$ 88.000 em dois lances na Hagerty Marketplace; encerra 21 de dezembro às 19h UTC, com especialista da Broad Arrow Auctions como agente do proprietário"
       },
       "status": "published",
-      "isHero": true,
-      "is_hero": true,
+      "isHero": false,
+      "is_hero": false,
       "isHeroSecondary": false,
       "is_hero_secondary": false,
       "isPinnedHero": false,
@@ -172,6 +228,7 @@ export const ARTICLES = [
       "sourceUrl": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/",
       "source_url": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/"
     },
+
   {
       "id": "art-mansory-vincero-8842",
       "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami",
@@ -227,6 +284,7 @@ export const ARTICLES = [
       "sourceUrl": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/",
       "source_url": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/"
     },
+
   {
             "id": "art-rubi-pigeon-blood-1010-6318",
             "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong",
@@ -275,6 +333,7 @@ export const ARTICLES = [
             "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
             "source_url": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors"
       },
+
   {
       "id": "art-feadship-hive-colmeia-7341",
       "slug": "feadship-hive-114-9-metros-atrio-quatro-cubertas-colmeia-monaco-yacht-show",
@@ -330,6 +389,7 @@ export const ARTICLES = [
       "sourceUrl": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/",
       "source_url": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/"
     },
+
   {
       "id": "art-ferrari-luce-comandos-usinados-4172",
       "slug": "ferrari-luce-volante-aluminio-usinado-milao-8-por-cento-560800-us-lovefrom",
@@ -385,6 +445,7 @@ export const ARTICLES = [
       "sourceUrl": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
       "source_url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/"
     },
+
   {
       "id": "art-asta-guru-choker-esmeralda-5173",
       "slug": "asta-guru-choker-esmeralda-colombiana-32-06-quilates-509-pedras-ouro-18k-17388910-janeiro",
@@ -440,6 +501,7 @@ export const ARTICLES = [
       "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
       "source_url": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors"
     },
+
   {
       "id": "art-christina-o-pelorus-214-metros-6182",
       "slug": "christina-o-pelorus-214-metros-historia-2130-cortes-preco-1425-bilhao-mercado-iates",
@@ -495,6 +557,7 @@ export const ARTICLES = [
       "sourceUrl": "https://www.northropandjohnson.com/navigator-news/brokerage-new-build/eleven-months-in-numbers-the-global-brokerage-market-january-november-2026",
       "source_url": "https://www.northropandjohnson.com/navigator-news/brokerage-new-build/eleven-months-in-numbers-the-global-brokerage-market-january-november-2026"
     },
+
   {
       "id": "art-st-barts-226-velas-8294",
       "slug": "st-barts-226-velas-13-megaiates-contados-yachtbuyer-locacao-3000000-semana-100-mil-65-a-100pes",
@@ -549,6 +612,7 @@ export const ARTICLES = [
       "sourceUrl": "https://wisevoter.com/world/2026/12/09/billionaires-superyacht-fleet-st-barts-new-years",
       "source_url": "https://wisevoter.com/world/2026/12/09/billionaires-superyacht-fleet-st-barts-new-years"
     },
+
   {
       "id": "art-aviva-dique-gibraltar-7158",
       "slug": "aviva-dique-seco-gibraltar-4966-ar-joe-lewis-quadra-padel-mtu-refit",
@@ -603,6 +667,7 @@ export const ARTICLES = [
       "sourceUrl": "https://luxurylaunches.com/transport/aviva-superyacht-in-dock-12072026.php",
       "source_url": "https://luxurylaunches.com/transport/aviva-superyacht-in-dock-12072026.php"
     },
+
   {
       "id": "art-greubel-nano-foudroyante-titanio-6142",
       "slug": "greubel-forsey-nano-foudroyante-titanio-428-pecas-16-nanojoules-37-90mm",
@@ -657,6 +722,7 @@ export const ARTICLES = [
       "sourceUrl": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/",
       "source_url": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/"
     },
+
   {
       "id": "art-patek-5374-baguetas-2261",
       "slug": "patek-philippe-5374-300p-228-baguetas-diamante-repetidor-minutos-sothebys-nova-york-dezembro",
@@ -711,6 +777,7 @@ export const ARTICLES = [
       "sourceUrl": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001",
       "source_url": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001"
     },
+
   {
       "id": "art-bugatti-la-voiture-noire-custodio-4821",
       "slug": "bugatti-la-voiture-noire-um-so-exemplar-w16-1479-hp-troca-de-custodio-sem-preco-revelado",
@@ -765,6 +832,7 @@ export const ARTICLES = [
       "sourceUrl": "https://news.dupontregistry.com/blogs/bugatti-news/bugatti-confirms-a-new-custodian-for-1-of-1-la-voiture-noire",
       "source_url": "https://news.dupontregistry.com/blogs/bugatti-news/bugatti-confirms-a-new-custodian-for-1-of-1-la-voiture-noire"
     },
+
 {
       "id": "art-porsche-959-certidao-8341",
       "slug": "porsche-959-komfort-wp0zzz95zjs900209-38-anos-um-dono-certificado-classic-2800000-euro",
@@ -806,6 +874,7 @@ export const ARTICLES = [
       "sourceUrl": "https://rmsothebys.com/auctions/pa27/lots/r0010-1989-porsche-959-komfort/",
       "source_url": "https://rmsothebys.com/auctions/pa27/lots/r0010-1989-porsche-959-komfort/"
     },
+
 {
     "id": "art-bugatti-bolide-carrousel-7412",
     "slug": "bugatti-bolide-40-exemplares-115-quilometros-sur-mesure-rm-sothebys-paris-3-fevereiro-2027",
@@ -861,6 +930,7 @@ export const ARTICLES = [
     "sourceUrl": "https://rmsothebys.com/media-center/press-releases/pa27_1/",
     "source_url": "https://rmsothebys.com/media-center/press-releases/pa27_1/"
   },
+
 {
     "id": "art-sri-italian-sea-group-4193",
     "slug": "sri-global-arremata-the-italian-sea-group-220-milhoes-florenca-leilao-sem-segundo-lance-perini-navi-picchiotti",
@@ -916,6 +986,7 @@ export const ARTICLES = [
     "sourceUrl": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/",
     "source_url": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/"
   },
+
 {
     "id": "art-feadship-love-charter-4821",
     "slug": "feadship-love-262-pes-220-milhoes-piscina-fundo-vidro-charter-2100000-camper-nicholsons",
@@ -971,6 +1042,7 @@ export const ARTICLES = [
     "sourceUrl": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php",
     "source_url": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php"
   },
+
 {
     "id": "art-wide-liberty-torgem-1992-aresta-6513",
     "slug": "wide-liberty-torgem-28-metros-casco-aco-calado-235-abertura-100-mil",
@@ -1026,6 +1098,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction",
     "source_url": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction"
   },
+
 {
     "id": "art-laurentia-heesen-genova-166-nos-4517",
     "slug": "laurentia-heesen-55-metros-genova-fdhf-166-nos-4500-milhas-365-milhoes-euro",
@@ -1081,6 +1154,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/",
     "source_url": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/"
   },
+
 {
     "id": "art-goldin-85-lotes-5271",
     "slug": "goldin-estreia-alta-relojoaria-rolex-pepsi-1982-85-lotes-laudo-terceiro",
@@ -1136,6 +1210,7 @@ export const ARTICLES = [
     "sourceUrl": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
     "source_url": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/"
   },
+
 {
     "id": "art-bugatti-bad-man-copper-6182",
     "slug": "bugatti-bad-man-copper-w16-1500-ps-empresa-dubai-funcionaria-tates",
@@ -1191,6 +1266,7 @@ export const ARTICLES = [
     "sourceUrl": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars",
     "source_url": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars"
   },
+
 {
     "id": "art-vacheron-acanthus-836-4712",
     "slug": "vacheron-constantin-acanthus-leaves-47mm-duplo-836-pecas-tres-meses-de-gravura",
@@ -1246,6 +1322,7 @@ export const ARTICLES = [
     "sourceUrl": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
     "source_url": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/"
   },
+
 {
     "id": "art-safe-harbor-marinamax-7264",
     "slug": "safe-harbor-marinamax-us-15-bilhao-53-por-acao-fechamento-1-dezembro-2026",
@@ -1301,6 +1378,7 @@ export const ARTICLES = [
     "sourceUrl": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/",
     "source_url": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/"
   },
+
 {
     "id": "art-icona-monza-sp2-tailor-made-1189",
     "slug": "icona-monza-sp2-tailor-made-chassi-zff94msb000271826-lote-118-abu-dhabi",
@@ -1356,6 +1434,7 @@ export const ARTICLES = [
     "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/",
     "source_url": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/"
   },
+
 {
     "id": "art-bugatti-mistral-le-diamant-noir-r803-5218",
     "slug": "bugatti-mistral-le-diamant-noir-unico-99-carbono-preto-exposto-1578-cv-28203-mph",
@@ -1410,63 +1489,7 @@ export const ARTICLES = [
     "published_at": "2026-12-03T01:27:44.000Z",
     "sourceUrl": "https://moderncarcollector.com/2025-bugatti-mistral-le-diamant-noir-mecum-kissimmee-2027/",
     "source_url": "https://moderncarcollector.com/2025-bugatti-mistral-le-diamant-noir-mecum-kissimmee-2027/"
-  },
-{
-    "id": "art-ferrari-250-super-monza-0432m-6147",
-    "slug": "ferrari-250-super-monza-0432m-catalogado-1959-construido-1954-colombo-v12-mecum-kissimmee",
-    "title": "Ferrari 250 Super Monza 0432M: Catalogado como 1959, Construído em 1954, com Colombo V12 de 2.953 cc e 240 cv",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "2 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://sportscardigest.com/wp-content/uploads/2026/12/1959-Ferrari-250-Super-Monza-12.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Sports Car Digest informa que a Mecum Auctions leva ao Kissimmee 2027 uma Ferrari 250 Super Monza de chassi 0432M — catalogada como 1959, mas construída pela fábrica em 1954 como uma 250 Monza Spider. O conjunto é um Colombo V12 aspirado Tipo 117 de 2.953 cm³ com cerca de 240 cv declarados, câmbio manual de quatro marchas, tração traseira e chassi tubular Tipo 504. A carroceria pontoon é da Carrozzeria Scaglietti, aplicada quando o chassi voltou à Ferrari em meados dos anos 1950, no mesmo período em que a oficina desenvolvia os primeiros desenhos da 250 Testa Rossa. Em 1954 venceu as 12 Horas de Hyères sob bandeira de fábrica; em 1955 correu a Mille Miglia. A casa não publicou estimativa.",
-    "contentParagraphs": [
-      "O número que manda nesta história não é o ano do catálogo: é 0432M. A Ferrari que a Mecum Auctions põe no pódio de Kissimmee 2027 está listada como uma 250 Super Monza de 1959, mas o chassi nasceu em 1954, quando a fábrica o construiu como uma 250 Monza Spider. Cinco anos de diferença não são erro de digitação de leiloeiro: são a marca de um objeto que foi desmontado e remontado numa época em que isso se fazia sem pedir licença a arquivo nenhum. Da 250 Monza original teriam saído quatro exemplares, e a fronteira dentro da própria família é de cilindro — onde a 750 Monza usava quatro, a 250 Monza montou o Colombo de 3.0 litros. Quatro carros, um doze-cilindros e um chassi que durou o bastante para hoje carregar dois anos de nascimento na mesma etiqueta.",
-      "Tipo 117: 2.953 cm³, doze cilindros em V, aspiração natural e cerca de 240 cv declarados para esta especificação. Não há turbina entre a borboleta e a câmara, nem motor elétrico somando cavalo no papel — o ar entra porque o pistão desce e a mistura detona porque a faísca chegou no ponto. A força vai às rodas traseiras por um manual de quatro marchas, assentado num chassi tubular Tipo 504, e a carroceria fecha o conjunto exatamente onde a mão do piloto encontra o comando. É difícil ler essa ficha em 2026 sem notar o que ela acusa: uma indústria que precisa justificar o estalo metálico de uma engrenagem com argumentos de eficiência já perdeu a discussão sobre o que é dirigir. Aqui a defesa não existe porque a engrenagem não precisa dela — precisa de óleo e de um homem que engate.",
-      "A carroceria é a parte que a etiqueta não conta. O chassi 0432M recebeu primeiro as linhas de Pinin Farina e voltou à Ferrari em meados dos anos 1950, quando a Carrozzeria Scaglietti o recarrozou com os para-lamas pontoon — as aletas dianteiras salientes e volumosas, já pertencentes à gramática da década anterior. O que dá peso histórico à virada é a data: a transformação ocorreu no mesmo período em que a Scaglietti desenvolvia os primeiros desenhos da 250 Testa Rossa. A semelhança que a matéria estabelece entre as duas linhas não é capricho de historiador — é uma oficina atravessando dois estilos com o mesmo ferramental, e um carro que ficou do lado de cá da curva.",
-      "Onde a régua é cronômetro, o 0432M tem entrada documentada: em 1954 correu sob a bandeira de fábrica e venceu as 12 Horas de Hyères, na França; em 1955 esteve na Mille Miglia. Depois de atravessar para os Estados Unidos, o mesmo chassi passou a ser medido por outro instrumento — primeiro prêmio de classe no New York Auto Show de 1960, segundo de classe no Pebble Beach Concours d'Elegance de 2014, Platinum Award e Best of Show na Cavallino Classic de 2016, e um Cavallino Award no Moda Miami de 2025. Resistir a doze horas de direção e posar para juízes com ficha de papel são duas métricas diferentes do mesmo objeto, e a segunda não apaga a primeira: uma prova de endurance de 1954 não se recria em oficina. A sequência conta, sobretudo, que a documentação acompanhou o carro por sete décadas.",
-      "Falta o número que a sala de leilão costuma publicar primeiro, e ele não está na matéria: a Mecum não divulgou estimativa para este lote, e o martelo de Kissimmee ainda não tem régua. Sem esse dado, qualquer frase sobre valor seria invenção sobre um carro que existe. O que a ficha autoriza afirmar é outra coisa. Um Colombo V12 aspirado de 1954, ainda preso a quatro marchas manuais e a um feixe de tubos de aço, atravessou cada ciclo de bateria química que veio depois dele — não por nostalgia, mas porque metal usinado e geometria de engrenagem não têm data de obsolescência programada. 0432M carrega chassi, corrida e custódia documental, que é o trio que sustenta preço naquele pódio. Kissimmee vai dizer em dinheiro o que a folha de 1954 já disse."
-    ],
-    "content_paragraphs": [
-      "O número que manda nesta história não é o ano do catálogo: é 0432M. A Ferrari que a Mecum Auctions põe no pódio de Kissimmee 2027 está listada como uma 250 Super Monza de 1959, mas o chassi nasceu em 1954, quando a fábrica o construiu como uma 250 Monza Spider. Cinco anos de diferença não são erro de digitação de leiloeiro: são a marca de um objeto que foi desmontado e remontado numa época em que isso se fazia sem pedir licença a arquivo nenhum. Da 250 Monza original teriam saído quatro exemplares, e a fronteira dentro da própria família é de cilindro — onde a 750 Monza usava quatro, a 250 Monza montou o Colombo de 3.0 litros. Quatro carros, um doze-cilindros e um chassi que durou o bastante para hoje carregar dois anos de nascimento na mesma etiqueta.",
-      "Tipo 117: 2.953 cm³, doze cilindros em V, aspiração natural e cerca de 240 cv declarados para esta especificação. Não há turbina entre a borboleta e a câmara, nem motor elétrico somando cavalo no papel — o ar entra porque o pistão desce e a mistura detona porque a faísca chegou no ponto. A força vai às rodas traseiras por um manual de quatro marchas, assentado num chassi tubular Tipo 504, e a carroceria fecha o conjunto exatamente onde a mão do piloto encontra o comando. É difícil ler essa ficha em 2026 sem notar o que ela acusa: uma indústria que precisa justificar o estalo metálico de uma engrenagem com argumentos de eficiência já perdeu a discussão sobre o que é dirigir. Aqui a defesa não existe porque a engrenagem não precisa dela — precisa de óleo e de um homem que engate.",
-      "A carroceria é a parte que a etiqueta não conta. O chassi 0432M recebeu primeiro as linhas de Pinin Farina e voltou à Ferrari em meados dos anos 1950, quando a Carrozzeria Scaglietti o recarrozou com os para-lamas pontoon — as aletas dianteiras salientes e volumosas, já pertencentes à gramática da década anterior. O que dá peso histórico à virada é a data: a transformação ocorreu no mesmo período em que a Scaglietti desenvolvia os primeiros desenhos da 250 Testa Rossa. A semelhança que a matéria estabelece entre as duas linhas não é capricho de historiador — é uma oficina atravessando dois estilos com o mesmo ferramental, e um carro que ficou do lado de cá da curva.",
-      "Onde a régua é cronômetro, o 0432M tem entrada documentada: em 1954 correu sob a bandeira de fábrica e venceu as 12 Horas de Hyères, na França; em 1955 esteve na Mille Miglia. Depois de atravessar para os Estados Unidos, o mesmo chassi passou a ser medido por outro instrumento — primeiro prêmio de classe no New York Auto Show de 1960, segundo de classe no Pebble Beach Concours d'Elegance de 2014, Platinum Award e Best of Show na Cavallino Classic de 2016, e um Cavallino Award no Moda Miami de 2025. Resistir a doze horas de direção e posar para juízes com ficha de papel são duas métricas diferentes do mesmo objeto, e a segunda não apaga a primeira: uma prova de endurance de 1954 não se recria em oficina. A sequência conta, sobretudo, que a documentação acompanhou o carro por sete décadas.",
-      "Falta o número que a sala de leilão costuma publicar primeiro, e ele não está na matéria: a Mecum não divulgou estimativa para este lote, e o martelo de Kissimmee ainda não tem régua. Sem esse dado, qualquer frase sobre valor seria invenção sobre um carro que existe. O que a ficha autoriza afirmar é outra coisa. Um Colombo V12 aspirado de 1954, ainda preso a quatro marchas manuais e a um feixe de tubos de aço, atravessou cada ciclo de bateria química que veio depois dele — não por nostalgia, mas porque metal usinado e geometria de engrenagem não têm data de obsolescência programada. 0432M carrega chassi, corrida e custódia documental, que é o trio que sustenta preço naquele pódio. Kissimmee vai dizer em dinheiro o que a folha de 1954 já disse."
-    ],
-    "specs": {
-      "Mecânica / Calibre": "Colombo V12 aspirado Tipo 117 — 2.953 cm³, doze cilindros, sem turbo nem assistência elétrica",
-      "Potência / Transmissão": "cerca de 240 cv declarados para esta especificação, câmbio manual de quatro marchas, tração traseira",
-      "Estrutura / Carroceria": "chassi tubular Tipo 504; Scaglietti pontoon sobre o 0432M, que chegou com linhas de Pinin Farina",
-      "Procedência / Corrida": "vitória nas 12 Horas de Hyères em 1954 sob bandeira de fábrica e participação na Mille Miglia de 1955",
-      "Tiragem / Escassez": "família 250 Monza com quatro exemplares reportados, separada da 750 Monza pelo V12 de 3.0 litros",
-      "Cotação / Leilão": "Mecum Kissimmee 2027; a casa não publicou estimativa para o lote"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 95,
-    "ranking_score": 95,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-02T22:24:35.000Z",
-    "published_at": "2026-12-02T22:24:35.000Z",
-    "sourceUrl": "https://sportscardigest.com/1959-ferrari-250-super-monza-rare-v12-racing-legend-heads-to-auction/",
-    "source_url": "https://sportscardigest.com/1959-ferrari-250-super-monza-rare-v12-racing-legend-heads-to-auction/"
-  }
-];
+  }];
 
 export const FILMSTRIP_ITEMS = [
   {
