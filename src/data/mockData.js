@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-bugatti-tourbillon-pur-sang-7318",
+    "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador",
+    "title": "Bugatti Tourbillon Équipe Pur Sang: o Protótipo Final de Validação em Cobre com Rodas de 20 e 21 Polegadas que Dão 8% Mais Ar ao Radiador",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "11 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Bugatti revelou em 8 de dezembro de 2026 o Tourbillon Final Validation Prototype em Glossy Copper, montado com o pacote Équipe Pur Sang: rodas direcionais de 20 polegadas na frente e 21 atrás, que a própria casa mede entregando até 8% mais ar ao radiador traseiro, além de splitter dedicado, asa com endplates, difusor específico e escapamento de oito ponteiras. O V16 8,3 litros aspirado declara 1.000 cv a 9.000 rpm, os três motores elétricos somam 800 cv, e a série tem 250 exemplares a partir de € 3.800.000. O protótipo de validação não está à venda.",
+    "contentParagraphs": [
+      "<p>A Bugatti mostrou em 8 de dezembro de 2026, pelos próprios canais, o Tourbillon Final Validation Prototype acabado em Glossy Copper. É o último carro do programa de validação antes da série, e a demonstração mais franca que a casa já fez do pacote Équipe Pur Sang: dianteira em cobre metálico, terço traseiro em carbono exposto com tinta marrom, teto de vidro e oito ponteiras de escape. O exemplar não está à venda — existe para que os 250 compradores vejam o pacote montado sobre um chassi que ainda roda teste.</p>",
+      "<p>O dado mais duro do pacote está na roda. São aros direcionais de 20 polegadas na frente e 21 atrás, de raios longos e finos, construídos de maneira distinta para o lado esquerdo e o direito. A geometria existe para mexer no fluxo: a Bugatti mede até 8% de ar adicional no radiador traseiro. Num V16 de 8,3 litros que precisa girar a 9.000 rpm para entregar os 1.000 cv declarados, refrigeração não é detalhe de catálogo — é a janela de operação do motor.</p>",
+      "<p>O resto do Équipe Pur Sang é aerodinâmica declarada peça por peça: splitter dianteiro dedicado, asa traseira sob medida com pequenas endplates, inserções de fibra de carbono na tampa do motor, difusor traseiro específico e o escapamento de oito ponteiras. A casa descreve o conjunto como ganho de eficiência aerodinâmica e de força descendente. O nome vem da divisão histórica de competição da marca, e a assinatura aparece bordada na face inferior da asa, sobre o letreiro BUGATTI iluminado da lanterna que atravessa a traseira inteira.</p>",
+      "<p>A plataforma é a mesma anunciada em 20 de março de 2025, quando as configurações começaram no Château Saint Jean, em Molsheim: 8,3 litros de V16 aspirado entregando 1.000 cv, três motores elétricos somando 800 cv, 1.800 cv combinados. A tiragem é de 250 exemplares, cada um a partir de € 3.800.000. A imprensa especializada calcula o pacote em cerca de US$ 240.000 — número que a Bugatti nunca publicou, e que por isso vale como ordem de grandeza, não como tabela.</p>",
+      "<p>Dentro, o cobre desce para o couro cognac com acentos Terre d'Or e inserções marrom-chocolate nos bancos Performance, incluídos no pacote em Alcantara integral, com costura branca Équipe Pur Sang nos encostos de cabeça. O painel segue sendo o gesto mais teimoso do projeto: um conjunto de inspiração relojoeira suíça fixo à estrutura, que não gira com o volante — é o aro que gira em torno dele. Console, miolo e aro ficam em carbono exposto, com comandos em metal polido.</p>",
+      "<p>O programa que este carro encerra foi desenhado em extremos: pista sob calor alto no sul da Espanha, frio ártico e neve, com Mate Rimac ao volante de um protótipo em estrada gelada. O Tourbillon foi revelado em junho de 2024 como sucessor do Chiron, o primeiro Bugatti sem o W16. O cobre deste exemplar é a última vez que a casa abre o capô do teste diante do público — e a vez em que admite, em milímetros de aro, que o gargalo de um aspirado de 9.000 rpm é arrefecimento.</p>"
+    ],
+    "content_paragraphs": [
+      "<p>A Bugatti mostrou em 8 de dezembro de 2026, pelos próprios canais, o Tourbillon Final Validation Prototype acabado em Glossy Copper. É o último carro do programa de validação antes da série, e a demonstração mais franca que a casa já fez do pacote Équipe Pur Sang: dianteira em cobre metálico, terço traseiro em carbono exposto com tinta marrom, teto de vidro e oito ponteiras de escape. O exemplar não está à venda — existe para que os 250 compradores vejam o pacote montado sobre um chassi que ainda roda teste.</p>",
+      "<p>O dado mais duro do pacote está na roda. São aros direcionais de 20 polegadas na frente e 21 atrás, de raios longos e finos, construídos de maneira distinta para o lado esquerdo e o direito. A geometria existe para mexer no fluxo: a Bugatti mede até 8% de ar adicional no radiador traseiro. Num V16 de 8,3 litros que precisa girar a 9.000 rpm para entregar os 1.000 cv declarados, refrigeração não é detalhe de catálogo — é a janela de operação do motor.</p>",
+      "<p>O resto do Équipe Pur Sang é aerodinâmica declarada peça por peça: splitter dianteiro dedicado, asa traseira sob medida com pequenas endplates, inserções de fibra de carbono na tampa do motor, difusor traseiro específico e o escapamento de oito ponteiras. A casa descreve o conjunto como ganho de eficiência aerodinâmica e de força descendente. O nome vem da divisão histórica de competição da marca, e a assinatura aparece bordada na face inferior da asa, sobre o letreiro BUGATTI iluminado da lanterna que atravessa a traseira inteira.</p>",
+      "<p>A plataforma é a mesma anunciada em 20 de março de 2025, quando as configurações começaram no Château Saint Jean, em Molsheim: 8,3 litros de V16 aspirado entregando 1.000 cv, três motores elétricos somando 800 cv, 1.800 cv combinados. A tiragem é de 250 exemplares, cada um a partir de € 3.800.000. A imprensa especializada calcula o pacote em cerca de US$ 240.000 — número que a Bugatti nunca publicou, e que por isso vale como ordem de grandeza, não como tabela.</p>",
+      "<p>Dentro, o cobre desce para o couro cognac com acentos Terre d'Or e inserções marrom-chocolate nos bancos Performance, incluídos no pacote em Alcantara integral, com costura branca Équipe Pur Sang nos encostos de cabeça. O painel segue sendo o gesto mais teimoso do projeto: um conjunto de inspiração relojoeira suíça fixo à estrutura, que não gira com o volante — é o aro que gira em torno dele. Console, miolo e aro ficam em carbono exposto, com comandos em metal polido.</p>",
+      "<p>O programa que este carro encerra foi desenhado em extremos: pista sob calor alto no sul da Espanha, frio ártico e neve, com Mate Rimac ao volante de um protótipo em estrada gelada. O Tourbillon foi revelado em junho de 2024 como sucessor do Chiron, o primeiro Bugatti sem o W16. O cobre deste exemplar é a última vez que a casa abre o capô do teste diante do público — e a vez em que admite, em milímetros de aro, que o gargalo de um aspirado de 9.000 rpm é arrefecimento.</p>"
+    ],
+    "specs": {
+      "Propulsão / Calibre": "V16 aspirado de 8,3 litros com 1.000 cv a 9.000 rpm, mais três motores elétricos de 800 cv — 1.800 cv combinados",
+      "Rodas / Fluxo de arrefecimento": "Aros direcionais de 20 polegadas na frente e 21 atrás, raios longos e construção distinta por lado; até 8% mais ar no radiador traseiro",
+      "Aerodinâmica / Pacote": "Splitter dianteiro dedicado, asa traseira sob medida com endplates, difusor específico, inserções de carbono na tampa do motor e escapamento de oito ponteiras",
+      "Acabamento / Procedência": "Glossy Copper na dianteira e carbono exposto com tinta marrom na traseira, teto de vidro; interior em couro cognac com acentos Terre d'Or",
+      "Tiragem / Cotação": "250 exemplares a partir de € 3.800.000; o Équipe Pur Sang é calculado pela imprensa em cerca de US$ 240.000, valor não publicado pela casa",
+      "Programa / Validação": "Calor alto no sul da Espanha, frio ártico e neve com Mate Rimac ao volante; o protótipo mostrado em 8 de dezembro de 2026 não está à venda"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-11T18:38:40.000Z",
+    "published_at": "2026-12-11T18:38:40.000Z",
+    "sourceUrl": "https://www.thesupercarblog.com/bugatti-shows-off-final-tourbillon-validation-prototype-in-glossy-copper/",
+    "source_url": "https://www.thesupercarblog.com/bugatti-shows-off-final-tourbillon-validation-prototype-in-glossy-copper/"
+  },
+  {
     "id": "art-ferrari-scuderia-16m-9054",
     "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat",
     "title": "Ferrari Scuderia 16M: 499 Exemplos de V-8 Sem Turbo, 80 Quilos Abaixo da F430, Arrematados por US$ 905.000 em Saadiyat",
@@ -156,8 +213,8 @@ export const ARTICLES = [
       "Venda / Praça": "Lote 115 da Abu Dhabi Collectors' Week 2026, vendida em 9 de dezembro em Saadiyat por US$ 905.000, com certificação Ferrari Classiche de 2018 e Red Book"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1434,61 +1491,6 @@ export const ARTICLES = [
     "source_url": "https://superyachtguide.com/news/safe-harbor-closes-marinemax-acquisition-superyacht-brokerage-marinas-december-2026/"
   },
 
-{
-    "id": "art-icona-monza-sp2-tailor-made-1189",
-    "slug": "icona-monza-sp2-tailor-made-chassi-zff94msb000271826-lote-118-abu-dhabi",
-    "title": "Icona Monza SP2 'Tailor Made': Chassi ZFF94MSB000271826, 799 cv a 9.000 rpm e US$ 5 Milhões no Lote 118 de Abu Dhabi",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "3 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://cdn.rmsothebys.com/3/9/7/1/3/3/397133d3a5c4a032811db3c89d99ed394e4df592.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A RM Sotheby's cataloga o lote 118 do Abu Dhabi Collectors' Week 2026 como uma Ferrari Monza SP2 2021 'Tailor Made' de chassi ZFF94MSB000271826, estimada em US$ 4.000.000 a US$ 5.000.000 e chamada ao bloco na quarta-feira 9 de dezembro. A mecânica é o V12 atmosférico Tipo F140 de 6,5 litros com dutos de admissão revisados e ECU remapeada: 799 cv, 530 lb-ft e corte em 9.000 rpm, entregues por um transaxle de dupla embreagem de sete marchas. O odômetro marcava 1.761 quilômetros no ato da catalogação, e a pintura Tailor Made graduou Blu Vietri metálico a um Nero Daytona de quatro camadas sobre o cockpit aberto.",
-    "contentParagraphs": [
-      "O número que a RM Sotheby's escreveu no alto da folha do lote 118 não é uma opinião sobre o carro: é uma faixa de US$ 4.000.000 a US$ 5.000.000, com equivalência de € 3.700.000 a € 4.600.000, e bloco marcado para a quarta-feira 9 de dezembro de 2026, em Abu Dhabi. O objeto que recebe essa régua é uma Ferrari Monza SP2 de ano-modelo 2021, chassi ZFF94MSB000271826, catalogada com 1.761 quilômetros de rodagem desde nova no momento da catalogação. A outra coluna é escassez, e ela tem asterisco: a Ferrari declarou no máximo 499 unidades da série Icona Monza somando o SP1 de um assento e o SP2 de dois, e nunca publicou a divisão exata entre as duas versões. Quatrocentos e noventa e nove é, portanto, o teto de uma família — não a tiragem deste speedster. A página do lote está aberta desde 4 de novembro de 2026 e o martelo ainda não formou preço: falta ao número a única coisa que ele mede de verdade, que é o consentimento de dois compradores na mesma sala.",
-      "Entre as soleiras de carbono e a traseira trabalha um V12 atmosférico Tipo F140 de 6,5 litros, a mesma linhagem que a Ferrari atravessou no Enzo, na 599 GTO e na LaFerrari, aqui aparentada ao 812 Superfast e revista em dois pontos concretos: dutos de admissão redesenhados e ECU remapeada. O resultado declarado é de 799 cavalos e 530 libras-pé de torque, com corte em 9.000 rpm — cifra que a casa registra como tendo feito desse motor, por um período, o mais potente de estrada que Maranello já construíra. A força passa por um transaxle de dupla embreagem e sete marchas, com 0 a 100 km/h em 2,9 segundos e velocidade máxima acima de 300 km/h. Não há máquina elétrica somando cavalo nessa planilha nem alto-falante injetando grunhido na cabine: o casco é aberto, e a própria catalogação anota que, sem para-brisa nem pilares, a configuração entrega o ruído do motor e a nota do escapamento direto ao ouvido de quem dirige. Um doze-cilindros aspirado que precisa girar a nove mil rotações para entregar o que promete é uma decisão de arquitetura, não de marketing — e é o tipo de decisão que sobrevive a qualquer ciclo de bateria química porque depende de pressão de admissão e de ponto de ignição, não de perfil selecionável em tela.",
-      "O que coloca este exemplar acima dos irmãos está na espessura da tinta, e a folha descreve o processo em contagem. Comissionado por um cliente VIP da marca e configurado pelo programa Tailor Made, o carro começa em Blu Vietri metálico no lábio do spoiler dianteiro, escurece sobre os arcos das rodas dianteiras e ao redor do cockpit aberto até um Nero Daytona de quatro camadas, e clareja de volta ao Blu Vietri nos dois contrafortes traseiros e nas ancas. Quatro camadas é passes de aplicação sobre o mesmo painel, e é isso que faz a transição ler como degradê contínuo em vez de corte de dois tons — a peça de metal se torna o desenho, e não a cartela de opção. Completam a especificação externa as jantes de cinco raios em aro 21 da Speedline em preto brilho, pinças amarelas dos freios carbonocerâmicos Brembo, os escudos da Scuderia aerografados no topo dos paralamas dianteiros e o difusor traseiro, as entradas de ar frontais, o splitter e as soleiras em composto exposto.",
-      "A cabine é onde a máquina declara o problema que resolveu. Sem para-brisa, a Ferrari tratou o escoamento com um dispositivo que a própria marca chama de Virtual Windscreen: um fluxo de ar dirigido que desvia o ar em movimento do rosto dos ocupantes, em lugar de uma superfície de vidro que joga o vento para cima e para os lados. O ganho declarado é um campo de visão sem pilares nem moldura, e o custo é real: a pressão ao redor das cabeças passa a ser administrada por geometria de casco e trajetória de fluxo, porque não existe mais a placa que organiza o escoamento atrás dos bancos. O mesmo raciocínio sustenta as conchas estruturais de fibra de carbono de peça única, revestidas em couro Blu Iris, com cintos de corrida e costura de contorno em amarelo, tarja amarela no volante, conta-giros no mesmo tom e as três cores da bandeira italiana nas bordas dos paddles de carbono. A carroceria escultural em carbono, assinada pelo Centro Stile com portas tesoura, declara ascendência direta das máquinas sem teto do fim dos anos 1940 e dos anos 1950 — a 166 MM vencedora da Mille Miglia, a 250 Testarossa de Le Mans e a 750 Monza. O projeto já foi medido por júri: o SP1 recebeu o Gold Award do iF Design Awards em 2019 e, no ano seguinte, o Compasso d'Oro, do qual a folha registra que apenas onze automóveis na história participaram.",
-      "Falta ao lote o papel que o mercado cobra mais caro. A catalogação lista 'Bill of Sale Only' como documento de posse; o carro foi entregue novo pela concessionária Al Tayer Motors, permanece registrado em Dubai e voltou à Europa em 2022 para o Ferrari Cavalcade Icona, em Milão, e o Ferrari Cavalcade Riviera, em Mônaco. Em novembro de 2026 a Al Tayer Motors montou pneus novos e fez alinhamento — os 1.761 quilômetros são de fábrica até hoje, e a custódia cabe numa página. O inventário também é catalogado: dois capacetes pintados no mesmo par Blu Vietri e Nero Daytona, dois macacões de corrida, duas bolsas de fim de semana trazendo cada uma uma blusa de gola alta, cachecol, gorro plano, luvas de couro, macacão e óculos, além do estojo de manuais do proprietário, kit de ferramentas, condicionador de bateria e capas. É esse conjunto, e não a estimativa, o que um conservador lê primeiro: um hipercarro aberto de 799 cavalos vale enquanto chassi, quilometragem e documento se encaixam sem história inventada no meio. Nos 499 carros do teto Icona, este é o único com o azul escurecendo ao redor do próprio cockpit — e em 9 de dezembro a RM Sotheby's traduz isso em cifra, numa sala onde o carro ainda vale o que o próximo lance disser."
-    ],
-    "content_paragraphs": [
-      "O número que a RM Sotheby's escreveu no alto da folha do lote 118 não é uma opinião sobre o carro: é uma faixa de US$ 4.000.000 a US$ 5.000.000, com equivalência de € 3.700.000 a € 4.600.000, e bloco marcado para a quarta-feira 9 de dezembro de 2026, em Abu Dhabi. O objeto que recebe essa régua é uma Ferrari Monza SP2 de ano-modelo 2021, chassi ZFF94MSB000271826, catalogada com 1.761 quilômetros de rodagem desde nova no momento da catalogação. A outra coluna é escassez, e ela tem asterisco: a Ferrari declarou no máximo 499 unidades da série Icona Monza somando o SP1 de um assento e o SP2 de dois, e nunca publicou a divisão exata entre as duas versões. Quatrocentos e noventa e nove é, portanto, o teto de uma família — não a tiragem deste speedster. A página do lote está aberta desde 4 de novembro de 2026 e o martelo ainda não formou preço: falta ao número a única coisa que ele mede de verdade, que é o consentimento de dois compradores na mesma sala.",
-      "Entre as soleiras de carbono e a traseira trabalha um V12 atmosférico Tipo F140 de 6,5 litros, a mesma linhagem que a Ferrari atravessou no Enzo, na 599 GTO e na LaFerrari, aqui aparentada ao 812 Superfast e revista em dois pontos concretos: dutos de admissão redesenhados e ECU remapeada. O resultado declarado é de 799 cavalos e 530 libras-pé de torque, com corte em 9.000 rpm — cifra que a casa registra como tendo feito desse motor, por um período, o mais potente de estrada que Maranello já construíra. A força passa por um transaxle de dupla embreagem e sete marchas, com 0 a 100 km/h em 2,9 segundos e velocidade máxima acima de 300 km/h. Não há máquina elétrica somando cavalo nessa planilha nem alto-falante injetando grunhido na cabine: o casco é aberto, e a própria catalogação anota que, sem para-brisa nem pilares, a configuração entrega o ruído do motor e a nota do escapamento direto ao ouvido de quem dirige. Um doze-cilindros aspirado que precisa girar a nove mil rotações para entregar o que promete é uma decisão de arquitetura, não de marketing — e é o tipo de decisão que sobrevive a qualquer ciclo de bateria química porque depende de pressão de admissão e de ponto de ignição, não de perfil selecionável em tela.",
-      "O que coloca este exemplar acima dos irmãos está na espessura da tinta, e a folha descreve o processo em contagem. Comissionado por um cliente VIP da marca e configurado pelo programa Tailor Made, o carro começa em Blu Vietri metálico no lábio do spoiler dianteiro, escurece sobre os arcos das rodas dianteiras e ao redor do cockpit aberto até um Nero Daytona de quatro camadas, e clareja de volta ao Blu Vietri nos dois contrafortes traseiros e nas ancas. Quatro camadas é passes de aplicação sobre o mesmo painel, e é isso que faz a transição ler como degradê contínuo em vez de corte de dois tons — a peça de metal se torna o desenho, e não a cartela de opção. Completam a especificação externa as jantes de cinco raios em aro 21 da Speedline em preto brilho, pinças amarelas dos freios carbonocerâmicos Brembo, os escudos da Scuderia aerografados no topo dos paralamas dianteiros e o difusor traseiro, as entradas de ar frontais, o splitter e as soleiras em composto exposto.",
-      "A cabine é onde a máquina declara o problema que resolveu. Sem para-brisa, a Ferrari tratou o escoamento com um dispositivo que a própria marca chama de Virtual Windscreen: um fluxo de ar dirigido que desvia o ar em movimento do rosto dos ocupantes, em lugar de uma superfície de vidro que joga o vento para cima e para os lados. O ganho declarado é um campo de visão sem pilares nem moldura, e o custo é real: a pressão ao redor das cabeças passa a ser administrada por geometria de casco e trajetória de fluxo, porque não existe mais a placa que organiza o escoamento atrás dos bancos. O mesmo raciocínio sustenta as conchas estruturais de fibra de carbono de peça única, revestidas em couro Blu Iris, com cintos de corrida e costura de contorno em amarelo, tarja amarela no volante, conta-giros no mesmo tom e as três cores da bandeira italiana nas bordas dos paddles de carbono. A carroceria escultural em carbono, assinada pelo Centro Stile com portas tesoura, declara ascendência direta das máquinas sem teto do fim dos anos 1940 e dos anos 1950 — a 166 MM vencedora da Mille Miglia, a 250 Testarossa de Le Mans e a 750 Monza. O projeto já foi medido por júri: o SP1 recebeu o Gold Award do iF Design Awards em 2019 e, no ano seguinte, o Compasso d'Oro, do qual a folha registra que apenas onze automóveis na história participaram.",
-      "Falta ao lote o papel que o mercado cobra mais caro. A catalogação lista 'Bill of Sale Only' como documento de posse; o carro foi entregue novo pela concessionária Al Tayer Motors, permanece registrado em Dubai e voltou à Europa em 2022 para o Ferrari Cavalcade Icona, em Milão, e o Ferrari Cavalcade Riviera, em Mônaco. Em novembro de 2026 a Al Tayer Motors montou pneus novos e fez alinhamento — os 1.761 quilômetros são de fábrica até hoje, e a custódia cabe numa página. O inventário também é catalogado: dois capacetes pintados no mesmo par Blu Vietri e Nero Daytona, dois macacões de corrida, duas bolsas de fim de semana trazendo cada uma uma blusa de gola alta, cachecol, gorro plano, luvas de couro, macacão e óculos, além do estojo de manuais do proprietário, kit de ferramentas, condicionador de bateria e capas. É esse conjunto, e não a estimativa, o que um conservador lê primeiro: um hipercarro aberto de 799 cavalos vale enquanto chassi, quilometragem e documento se encaixam sem história inventada no meio. Nos 499 carros do teto Icona, este é o único com o azul escurecendo ao redor do próprio cockpit — e em 9 de dezembro a RM Sotheby's traduz isso em cifra, numa sala onde o carro ainda vale o que o próximo lance disser."
-    ],
-    "specs": {
-      "Mecânica / Calibre": "V12 atmosférico Tipo F140 de 6,5 litros, com dutos de admissão revisados e ECU remapeada sobre a linhagem Enzo / 599 GTO / LaFerrari",
-      "Potência / Transmissão": "799 cv e 530 lb-ft com corte em 9.000 rpm, transaxle de dupla embreagem de sete marchas, 0-100 km/h em 2,9 s e máxima acima de 300 km/h",
-      "Estrutura / Materiais": "carroceria escultural em fibra de carbono do Centro Stile com portas tesoura, conchas de carbono de peça única e difusor, splitter, entradas de ar e soleiras em composto exposto",
-      "Procedência / Ateliê": "Maranello, Itália, configurado pelo ateliê Tailor Made; entregue novo pela Al Tayer Motors, em Dubai, e oferecido em Abu Dhabi, Emirados Árabes Unidos",
-      "Tiragem / Escassez": "teto declarado de 499 unidades da série Icona Monza entre SP1 e SP2, sem divisão oficial por versão; chassi único ZFF94MSB000271826",
-      "Cotação / Leilão": "RM Sotheby's Abu Dhabi Collectors' Week 2026, lote 118, quarta-feira 9 de dezembro de 2026 — estimativa de US$ 4.000.000 a US$ 5.000.000"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 92,
-    "ranking_score": 92,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-03T11:26:00.000Z",
-    "published_at": "2026-12-03T11:26:00.000Z",
-    "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/",
-    "source_url": "https://rmsothebys.com/auctions/ad26/lots/r0013-2021-ferrari-monza-sp2-tailor-made/"
-  },
 
 ];
 

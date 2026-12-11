@@ -2170,4 +2170,14 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "supercarros",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-11T11:27:37.000Z"
+      },
+      {
+            "id": "art-bugatti-tourbillon-pur-sang-7318",
+            "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador",
+            "title": "Bugatti Tourbillon Équipe Pur Sang: o Protótipo Final de Validação em Cobre com Rodas de 20 e 21 Polegadas que Dão 8% Mais Ar ao Radiador",
+            "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
+            "sourceUrl": "https://www.thesupercarblog.com/bugatti-shows-off-final-tourbillon-validation-prototype-in-glossy-copper/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-11T18:38:40.000Z"
       }];
