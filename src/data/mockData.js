@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-330-gtc-weber-4517",
+    "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil",
+    "title": "Ferrari 330 GTC de 1966: o Colombo V12 de triplo Weber que caiu de US$ 426.000 a US$ 100.000 em cinco meses sobre o mesmo número 08963",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "12 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O Ferrari 330 GTC de 1966 de chassi 08963 voltou à Bring a Trailer em consignação de dealer em Berkeley, California: lance atual de US$ 100.000, três lances e arremate marcado para 22 de dezembro de 2026 às 10h10 (horário do Pacífico). Em 23 de julho daquele mesmo ano o mesmo carro abriu 34 lances e parou em US$ 426.000 com reserva não atingida. Sob a carroceria Pininfarina está o Colombo Tipo 209, V12 de 4,0 litros com comando no cabeçote, três Webers e duas velas Marelli, enviado às rodas traseiras por torque tube até um câmbio manual de cinco marchas montado atrás.",
+    "contentParagraphs": [
+      "<p>O número 08963 voltou à praça. O Ferrari 330 GTC de 1966 está oferecido em consignação de dealer em Berkeley, California, com lance atual de US$ 100.000 e arremate marcado para 22 de dezembro de 2026 às 10h10 no horário do Pacífico, na Bring a Trailer. Cinco meses antes, em 23 de julho de 2026, o mesmo carro abriu 34 lances e parou em US$ 426.000 com reserva não atingida, somando 21.386 visualizações e 1.748 observadores. Agora são três lances e 4.400 visualizações. A distância entre os dois números não é oscilação de mercado: é o mesmo metal, com o mesmo número estampado no bloco do motor.</p>",
+      "<p>Sob o capô dianteiro mora o Colombo Tipo 209: 4,0 litros, comando de válvulas no cabeçote, três Webers, duas velas de ignição Marelli e dois radiadores de óleo. A força sai por um torque tube até um câmbio manual de cinco marchas montado atrás do eixo — sem conversor de torque, sem dupla embreagem, sem nada entre o pé direito e o virabrequim. A frenagem é a disco assistido nas quatro rodas, com pinças de três pistões em cada canto, e a suspensão é independente com braços dublados, molas helicoidais e amortecedores tubulares. Rodas Campagnolo de 14 polegadas com fixação central e porcas de três orelhas, calçadas em Michelin XWX de 205 de largura. É um conjunto que se lê inteiro com as mãos, e nada nele depende de um mapa gravado.</p>",
+      "<p>A genealogia do modelo foi registrada em Genebra. O 330 GTC foi apresentado no Salón de 1966 com carroceria Pininfarina, que pegou a dianteira do 500 Superfast e a traseira arredondada do 275 GTS, sobre a entre-eixos de 2.400 mm do 275 GTB. Os detalhes de leitura são os de sempre daquela escola: para-choques dianteiro e traseiro divididos, saídas de ar nas abas, respiradouros circulares nas colunas e quatro pontas de escape. Foram construídos cerca de 600 exemplares. Este 08963 saiu de fábrica na cor Grigio Fumo e foi entregue novo ao dealer milanês M. Gaston Crepaldi Automobili em 14 de outubro de 1966, sendo vendido em 2 de novembro de 1966 ao primeiro proprietário, em Como.</p>",
+      "<p>A vida americana é datável linha por linha. O carro entrou nos Estados Unidos em 1973, passou por Virgínia e chegou à California nos anos 1980, quando trocou o cinza-fumaça pelo vermelho em que aparece hoje. No fim dos anos 2000 o trabalho mecânico ficou a cargo da Gran Touring Classics, de Long Beach, com Norbert Hofer à frente; o proprietário atual o comprou em 2010 e o levou ao Copperstate 1000 em 2011. A revisão de junho de 2024, executada pela Bill Attaway Restorations, de La Mesa, reconstruiu carburadores, linkage do acelerador e bomba mecânica de combustível, limpou tanques e distribuidores, trocou bomba elétrica, mangueiras e cilindro-mestre da embreagem, purgou o fluido de freio e montou os Michelin novos. O odômetro marca 53 mil milhas, cerca de 3 mil delas percorridas sob o dono atual.</p>",
+      "<p>O que o primeiro leilão provou é que a reserva estava acima do apetite do mercado em julho; o que o segundo mostra é que esse apetite não voltou. Entre as duas telas corre um ônus declarado: há lien sobre o carro, e o credor do proprietário precisa ser pago antes de o título mudar de mão, enquanto o registro venceu em 30 de junho de 2026 e descreve o veículo como modelo 1967. Acompanham o lote um relatório Marcel Massini, com cores originais, números de componentes e datas de montagem, e documentação do Automobile Club d'Italia. Para quem compra, o argumento não é a economia sobre os US$ 426.000 de julho: é que o Colombo de triplo Weber, a alavanca presa no gate metálico e as Campagnolo de fixação central seguem intactos — e a papelada que os acompanha é a mesma.</p>"
+    ],
+    "content_paragraphs": [
+      "<p>O número 08963 voltou à praça. O Ferrari 330 GTC de 1966 está oferecido em consignação de dealer em Berkeley, California, com lance atual de US$ 100.000 e arremate marcado para 22 de dezembro de 2026 às 10h10 no horário do Pacífico, na Bring a Trailer. Cinco meses antes, em 23 de julho de 2026, o mesmo carro abriu 34 lances e parou em US$ 426.000 com reserva não atingida, somando 21.386 visualizações e 1.748 observadores. Agora são três lances e 4.400 visualizações. A distância entre os dois números não é oscilação de mercado: é o mesmo metal, com o mesmo número estampado no bloco do motor.</p>",
+      "<p>Sob o capô dianteiro mora o Colombo Tipo 209: 4,0 litros, comando de válvulas no cabeçote, três Webers, duas velas de ignição Marelli e dois radiadores de óleo. A força sai por um torque tube até um câmbio manual de cinco marchas montado atrás do eixo — sem conversor de torque, sem dupla embreagem, sem nada entre o pé direito e o virabrequim. A frenagem é a disco assistido nas quatro rodas, com pinças de três pistões em cada canto, e a suspensão é independente com braços dublados, molas helicoidais e amortecedores tubulares. Rodas Campagnolo de 14 polegadas com fixação central e porcas de três orelhas, calçadas em Michelin XWX de 205 de largura. É um conjunto que se lê inteiro com as mãos, e nada nele depende de um mapa gravado.</p>",
+      "<p>A genealogia do modelo foi registrada em Genebra. O 330 GTC foi apresentado no Salón de 1966 com carroceria Pininfarina, que pegou a dianteira do 500 Superfast e a traseira arredondada do 275 GTS, sobre a entre-eixos de 2.400 mm do 275 GTB. Os detalhes de leitura são os de sempre daquela escola: para-choques dianteiro e traseiro divididos, saídas de ar nas abas, respiradouros circulares nas colunas e quatro pontas de escape. Foram construídos cerca de 600 exemplares. Este 08963 saiu de fábrica na cor Grigio Fumo e foi entregue novo ao dealer milanês M. Gaston Crepaldi Automobili em 14 de outubro de 1966, sendo vendido em 2 de novembro de 1966 ao primeiro proprietário, em Como.</p>",
+      "<p>A vida americana é datável linha por linha. O carro entrou nos Estados Unidos em 1973, passou por Virgínia e chegou à California nos anos 1980, quando trocou o cinza-fumaça pelo vermelho em que aparece hoje. No fim dos anos 2000 o trabalho mecânico ficou a cargo da Gran Touring Classics, de Long Beach, com Norbert Hofer à frente; o proprietário atual o comprou em 2010 e o levou ao Copperstate 1000 em 2011. A revisão de junho de 2024, executada pela Bill Attaway Restorations, de La Mesa, reconstruiu carburadores, linkage do acelerador e bomba mecânica de combustível, limpou tanques e distribuidores, trocou bomba elétrica, mangueiras e cilindro-mestre da embreagem, purgou o fluido de freio e montou os Michelin novos. O odômetro marca 53 mil milhas, cerca de 3 mil delas percorridas sob o dono atual.</p>",
+      "<p>O que o primeiro leilão provou é que a reserva estava acima do apetite do mercado em julho; o que o segundo mostra é que esse apetite não voltou. Entre as duas telas corre um ônus declarado: há lien sobre o carro, e o credor do proprietário precisa ser pago antes de o título mudar de mão, enquanto o registro venceu em 30 de junho de 2026 e descreve o veículo como modelo 1967. Acompanham o lote um relatório Marcel Massini, com cores originais, números de componentes e datas de montagem, e documentação do Automobile Club d'Italia. Para quem compra, o argumento não é a economia sobre os US$ 426.000 de julho: é que o Colombo de triplo Weber, a alavanca presa no gate metálico e as Campagnolo de fixação central seguem intactos — e a papelada que os acompanha é a mesma.</p>"
+    ],
+    "specs": {
+      "Propulsão": "Colombo Tipo 209, V12 de 4,0 litros com comando de válvulas no cabeçote, três Weber, duas velas Marelli e dois radiadores de óleo",
+      "Transmissão": "Câmbio manual de cinco marchas montado atrás, acionado por torque tube, com alavanca presa a um gate metálico",
+      "Estrutura / Materiais": "Carroceria Pininfarina sobre entre-eixos de 2.400 mm; para-choques divididos, respiradouros circulares nas colunas e quatro pontas de escape; interior em couro preto para dois lugares",
+      "Chassi / Rodagem": "Suspensão independente com braços dublados e amortecedores tubulares nas quatro rodas; disco assistido com pinças de três pistões; rodas Campagnolo de 14 polegadas com fixação central",
+      "Procedência / História": "Entregue novo ao dealer M. Gaston Crepaldi Automobili, Milão, em 14 de outubro de 1966; nos Estados Unidos desde 1973; revisão de junho de 2024 pela Bill Attaway Restorations, de La Mesa",
+      "Leilão / Documentação": "Bring a Trailer, consignação de dealer em Berkeley, California; lance atual de US$ 100.000 e arremate em 22 de dezembro de 2026 às 10h10 PT; relatório Marcel Massini e documentação ACI"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 88,
+    "ranking_score": 88,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-12T11:23:51.000Z",
+    "published_at": "2026-12-12T11:23:51.000Z",
+    "sourceUrl": "https://bringatrailer.com/listing/1966-ferrari-330-17-2/",
+    "source_url": "https://bringatrailer.com/listing/1966-ferrari-330-17-2/"
+  },
+  {
     "id": "art-de-tomaso-p72-007-2841",
     "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush",
     "title": "De Tomaso P72 \"007\": o Segundo dos 72 Exemplares entregue no México sete anos após o pedido com o V8 sobrealimentado de 5,0 litros e 700 cv da Roush",
@@ -158,8 +213,8 @@ export const ARTICLES = [
       "Entrega / Acabamento": "Segundo exemplar de série, batizado \"007\", entregue no México no fim de outubro de 2026; carroceria preta com acentos em ouro rosé e interior em couro claro"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1435,64 +1490,6 @@ export const ARTICLES = [
     "sourceUrl": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars",
     "source_url": "https://www.occrp.org/en/scoop/dubai-documents-raise-questions-over-tates-claims-in-court-about-ownership-of-luxury-hypercars"
   },
-
-{
-    "id": "art-vacheron-acanthus-836-4712",
-    "slug": "vacheron-constantin-acanthus-leaves-47mm-duplo-836-pecas-tres-meses-de-gravura",
-    "title": "Vacheron Constantin Acanthus Leaves: 836 Peças em 12,15 mm, 15 Complicações nos Dois Lados e Três Meses de Buril numa Caixa de Ouro de 47 mm",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "3 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Vacheron-Constantin-Les-Cabinotiers-Grand-Complication-Acanthus-Leaves-1.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Vacheron Constantin revelou o Les Cabinotiers Grand Complication Acanthus Leaves, peça única de 47 mm por 19,1 mm de espessura em ouro branco 18k com caixa dupla: um dos gravadores-mestres do ateliê levou quase três meses de microescultura para abrir as folhas de acanto a 0,3 e 0,4 mm de profundidade, cobrindo alças, coroa, botão e fecho dobrável. Dentro trabalha o calibre 2755 GC15 — 836 componentes, 42 rubis, 33,9 mm x 12,15 mm, 18.000 aph, 58 horas de reserva e 15 complicações divididas entre hora civil e fenômenos solares de um lado e astronomia do outro, mais uma repetição de minutos de dois gongos com regulador centrípeto silencioso. Referência 9700C/000G-204C, preço sob consulta.",
-    "contentParagraphs": [
-      "O ouro branco não perdoa pressa. A Vacheron Constantin apresentou o Les Cabinotiers Grand Complication Acanthus Leaves como exemplar único: uma caixa dupla de 47 mm de diâmetro por 19,1 mm de espessura, em ouro branco 18 quilates, cujas folhas de acanto descem a 0,3 e 0,4 mm de profundidade na própria matéria. Relevo aplicado não é: um dos gravadores-mestres do ateliê Les Cabinotiers trabalhou quase três meses com técnica de microescultura para que o acanto cobrisse tudo, e as alças, a coroa, o botão e o fecho dobrável saem do mesmo desenho contínuo. Quem já prendeu o polegar numa caixa godron sabe o preço dessa decisão em horas de gente. O buril é a ferramenta mais honesta que existe dentro de uma manufatura — não esconde o tremor, e o acanto exige que ele não exista.",
-      "Debaixo das duas faces trabalha o calibre 2755 GC15, e a régua dele é de volume, não de discurso: 33,9 mm de diâmetro por 12,15 mm de altura, 836 componentes, 42 rubis, corda manual, 18.000 alternâncias por hora (2,5 Hz) e 58 horas de reserva de corda. A linhagem é documental — o 2755 GC15 evolui do calibre 2750, desenvolvido em 2005 para o Tour de l'Île, a peça do 250º aniversário da casa. E a casa escreve o parentesco em algarismos: o Bacchus, outro duplo-face de Les Cabinotiers, carregava uma complicação a mais e 839 peças contra estas 836, e as duas planilhas se fecham em pouco mais de doze milímetros. Cada componente é decorado e acabado à mão, inclusive o que nenhuma lupa de cliente vai alcançar, e o conjunto recebe o Poinçon de Genève. Miniaturizar não é encolher: é resolver atrito, altura de corda e folga de agulha num espaço onde não sobra milímetro para erro.",
-      "A leitura se divide em dois mundos, e o critério é temático. Na frente, sobre um quadrante opalina azul com ponteiros e índices aplicados em ouro branco, ficam a hora civil e os fenômenos solares: o turbilhão às 6 horas com os pequenos segundos montados na própria gaiola, o calendário perpétuo na metade superior com dia da semana, data, mês e indicação de ano bissexto, o indicador de reserva, a equação do tempo e as horas de nascer e pôr do sol. Atrás, um disco celeste giratório traz o mapa das estrelas do hemisfério norte, as horas e os minutos siderais, a idade e as fases da Lua, as estações com solstícios e equinócios e os signos do zodíaco. Entre os dois existe um terceiro idioma, esse acústico: a repetição de minutos de dois gongos armada pelo cursor na lateral esquerda da caixa, com regulador centrípeto silencioso. Regulador centrípeto é o que o nome anuncia — a frenagem do trem vai para dentro do mecanismo, e o que sobra entre dois toques é o silêncio limpo que a liga dos gongos decide conservar.",
-      "O Acanthus Leaves não corre atrás de recorde, e a apresentação deixa isso explícito. A mesa de comparação está montada pelos vizinhos de ateliê: o Berkley Grand Complication, relógio de bolso de 63 complicações lançado em 2024 e hoje o mais complicado do mundo, e o Solaria Ultra Grand Complication, revelado em 2025 com 41 complicações e o título de relógio de pulso mais complicado já construído. Quinze complicações — astronômicas, de calendário e de sonaria — não disputam nenhuma das duas coroas; a filiação declarada é de espírito com os duplos Phoenix e Bacchus. Por isso o número que importa aqui é de outra ordem: referência 9700C/000G-204C, tiragem de um exemplar, correia de couro de jacaré azul costurada à mão, fecho dobrável em ouro branco 18 quilates gravado à mão, preço sob consulta. Escassez verdadeira não é uma lista de espera com mil nomes na porta — é a impossibilidade aritmética de fabricar dois.",
-      "Resta o que esses quase três meses de gravura dizem sobre o tempo que o orçamento não compra. Se o relevo de uma caixa exige um trimestre de mão, nenhum valor acelera o trimestre: o movimento estava pronto, a caixa estava pronta, e ainda assim o acanto levou noventa dias de buril antes de existir uma peça entregável. Numa época em que o luxo se oferece cada vez mais como atualização de software — tela, pareamento, ciclo de descarte em três anos —, o Acanthus Leaves é resistência escrita em ouro: 836 componentes que dependem de gravidade e de mola, nenhuma linha automatizada repetindo o relevo daquele ateliê de Genebra, e uma folha de acanto que existe uma única vez no mundo. Quem a recebe no pulso não leva um instrumento de medir tempo. Leva o tempo de homem que já foi gasto dentro dele — e que ninguém consegue gastar outra vez."
-    ],
-    "content_paragraphs": [
-      "O ouro branco não perdoa pressa. A Vacheron Constantin apresentou o Les Cabinotiers Grand Complication Acanthus Leaves como exemplar único: uma caixa dupla de 47 mm de diâmetro por 19,1 mm de espessura, em ouro branco 18 quilates, cujas folhas de acanto descem a 0,3 e 0,4 mm de profundidade na própria matéria. Relevo aplicado não é: um dos gravadores-mestres do ateliê Les Cabinotiers trabalhou quase três meses com técnica de microescultura para que o acanto cobrisse tudo, e as alças, a coroa, o botão e o fecho dobrável saem do mesmo desenho contínuo. Quem já prendeu o polegar numa caixa godron sabe o preço dessa decisão em horas de gente. O buril é a ferramenta mais honesta que existe dentro de uma manufatura — não esconde o tremor, e o acanto exige que ele não exista.",
-      "Debaixo das duas faces trabalha o calibre 2755 GC15, e a régua dele é de volume, não de discurso: 33,9 mm de diâmetro por 12,15 mm de altura, 836 componentes, 42 rubis, corda manual, 18.000 alternâncias por hora (2,5 Hz) e 58 horas de reserva de corda. A linhagem é documental — o 2755 GC15 evolui do calibre 2750, desenvolvido em 2005 para o Tour de l'Île, a peça do 250º aniversário da casa. E a casa escreve o parentesco em algarismos: o Bacchus, outro duplo-face de Les Cabinotiers, carregava uma complicação a mais e 839 peças contra estas 836, e as duas planilhas se fecham em pouco mais de doze milímetros. Cada componente é decorado e acabado à mão, inclusive o que nenhuma lupa de cliente vai alcançar, e o conjunto recebe o Poinçon de Genève. Miniaturizar não é encolher: é resolver atrito, altura de corda e folga de agulha num espaço onde não sobra milímetro para erro.",
-      "A leitura se divide em dois mundos, e o critério é temático. Na frente, sobre um quadrante opalina azul com ponteiros e índices aplicados em ouro branco, ficam a hora civil e os fenômenos solares: o turbilhão às 6 horas com os pequenos segundos montados na própria gaiola, o calendário perpétuo na metade superior com dia da semana, data, mês e indicação de ano bissexto, o indicador de reserva, a equação do tempo e as horas de nascer e pôr do sol. Atrás, um disco celeste giratório traz o mapa das estrelas do hemisfério norte, as horas e os minutos siderais, a idade e as fases da Lua, as estações com solstícios e equinócios e os signos do zodíaco. Entre os dois existe um terceiro idioma, esse acústico: a repetição de minutos de dois gongos armada pelo cursor na lateral esquerda da caixa, com regulador centrípeto silencioso. Regulador centrípeto é o que o nome anuncia — a frenagem do trem vai para dentro do mecanismo, e o que sobra entre dois toques é o silêncio limpo que a liga dos gongos decide conservar.",
-      "O Acanthus Leaves não corre atrás de recorde, e a apresentação deixa isso explícito. A mesa de comparação está montada pelos vizinhos de ateliê: o Berkley Grand Complication, relógio de bolso de 63 complicações lançado em 2024 e hoje o mais complicado do mundo, e o Solaria Ultra Grand Complication, revelado em 2025 com 41 complicações e o título de relógio de pulso mais complicado já construído. Quinze complicações — astronômicas, de calendário e de sonaria — não disputam nenhuma das duas coroas; a filiação declarada é de espírito com os duplos Phoenix e Bacchus. Por isso o número que importa aqui é de outra ordem: referência 9700C/000G-204C, tiragem de um exemplar, correia de couro de jacaré azul costurada à mão, fecho dobrável em ouro branco 18 quilates gravado à mão, preço sob consulta. Escassez verdadeira não é uma lista de espera com mil nomes na porta — é a impossibilidade aritmética de fabricar dois.",
-      "Resta o que esses quase três meses de gravura dizem sobre o tempo que o orçamento não compra. Se o relevo de uma caixa exige um trimestre de mão, nenhum valor acelera o trimestre: o movimento estava pronto, a caixa estava pronta, e ainda assim o acanto levou noventa dias de buril antes de existir uma peça entregável. Numa época em que o luxo se oferece cada vez mais como atualização de software — tela, pareamento, ciclo de descarte em três anos —, o Acanthus Leaves é resistência escrita em ouro: 836 componentes que dependem de gravidade e de mola, nenhuma linha automatizada repetindo o relevo daquele ateliê de Genebra, e uma folha de acanto que existe uma única vez no mundo. Quem a recebe no pulso não leva um instrumento de medir tempo. Leva o tempo de homem que já foi gasto dentro dele — e que ninguém consegue gastar outra vez."
-    ],
-    "specs": {
-      "Calibre / Complicações": "calibre 2755 GC15 de corda manual, desenvolvido e fabricado pela Vacheron Constantin — 836 componentes, 42 rubis, 15 complicações astronômicas, de calendário e de sonaria, Poinçon de Genève",
-      "Dimensões / Frequência": "movimento de 33,9 mm x 12,15 mm de espessura, 18.000 aph (2,5 Hz) e 58 horas de reserva; caixa dupla de 47 mm de diâmetro por 19,1 mm de altura em ouro branco 18k",
-      "Gravura / Ateliê": "caixa, alças, coroa, botão e fecho dobrável gravados à mão em microescultura por um dos gravadores-mestres de Les Cabinotiers — quase três meses de trabalho, acanto aberto a 0,3 e 0,4 mm de profundidade",
-      "Duas faces / Sonaria": "opalina azul com turbilhão e pequenos segundos às 6h, calendário perpétuo, reserva, equação do tempo, nascer e pôr do sol; verso com disco celeste, mapa do hemisfério norte, horas e minutos siderais, idade e fases da Lua, estações e zodíaco; repetição de minutos de dois gongos com regulador centrípeto silencioso, cursor na lateral esquerda",
-      "Linhagem / Vizinhos": "evolução do calibre 2750 de 2005, feito para o Tour de l'Île do 250º aniversário; aparentado ao Bacchus (839 peças, uma complicação a mais); espírito dos duplos Phoenix e Bacchus, fora da disputa dos 63 do Berkley e dos 41 do Solaria",
-      "Referência / Escassez": "9700C/000G-204C — exemplar único, correia de jacaré azul costurada à mão, fecho dobrável em ouro branco 18k gravado à mão, preço sob consulta"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-03T18:23:37.000Z",
-    "published_at": "2026-12-03T18:23:37.000Z",
-    "sourceUrl": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/",
-    "source_url": "https://monochrome-watches.com/a-double-sided-masterpiece-vacheron-constantin-unveils-the-unique-acanthus-leaves/"
-  },
-
-
 ];
 
 export const FILMSTRIP_ITEMS = [

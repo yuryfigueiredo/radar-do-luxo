@@ -2190,4 +2190,14 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "supercarros",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-11T22:22:30.000Z"
+      },
+      {
+            "id": "art-ferrari-330-gtc-weber-4517",
+            "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil",
+            "title": "Ferrari 330 GTC de 1966: o Colombo V12 de triplo Weber que caiu de US$ 426.000 a US$ 100.000 em cinco meses sobre o mesmo número 08963",
+            "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
+            "sourceUrl": "https://bringatrailer.com/listing/1966-ferrari-330-17-2/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-12T11:23:51.000Z"
       }];
