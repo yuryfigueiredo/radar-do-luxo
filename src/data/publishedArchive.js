@@ -2200,4 +2200,14 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "supercarros",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-12T11:23:51.000Z"
+      },
+      {
+            "id": "art-breaking-ground-abu-dhabi-7142",
+            "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo",
+            "title": "Breaking Ground em Abu Dhabi: US$ 10,67 Milhões na Primeira Praça de Belas-Artes do Emirado e o Picasso de 1964 Arrematado em Silêncio",
+            "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
+            "sourceUrl": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/",
+            "categorySlug": "arquitetura",
+            "authorSlug": "henrique-vianna",
+            "publishedAt": "2026-12-12T15:29:00.000Z"
       }];
