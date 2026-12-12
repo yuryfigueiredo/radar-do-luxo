@@ -19,86 +19,7 @@ import { calculateEditorialScore } from '../services/rankingEngine.js';
 
 export const INITIAL_HOT_PAUTAS = [
   {
-    "id": "pauta-live-destinos-mxkbpfr4-wrhh",
-    "source": "Google News Superyachts",
-    "sourceCategory": "Destinos & Iates",
-    "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "rankingScore": 89,
-    "rankingTier": "A",
-    "originalTitle": "Feadship Unveils A New Concept Superyacht Design - Forbes España",
-    "suggestedHook": "Náutica de Elite: Feadship Unveils A New Concept Superiate Design - Forbes España",
-    "summary": "Feadship Unveils A New Concept Superyacht Design Forbes España",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaTFJcGtLRFcxbUVMeVF0RGlJX1JveE0ydmpsZEw5dEg2NTJ4LWh3WTBFcHl5M0xBQ2pRQVlXZzJ6OGhMMGpTNXNiVF85V1VLSkw1V3pkZEZZeC1oblVZckVCcUY0bXBnTjhUMTdOd05BMzQ0RUZ3blVMOEVUUGtUTWlDVHVOYVFheGRiMDJDMmVhNWpjM0I4ZXl3?oc=5",
-    "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:13.312Z",
-    "validityHours": 24,
-    "specsPreview": {
-      "categoria": "Superiate Transoceânico",
-      "engenharia": "Casco de aço naval e compósitos",
-      "curadoria": "Gabriel Fontes"
-    },
-    "suggestedImage": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=crop&q=80&w=1400",
-    "imageIsFallback": true,
-    "status": "duplicada"
-  },
-  {
-    "id": "pauta-live-arquitetura-mxkbpg21-l4q0",
-    "source": "Sotheby's & Christie's Auctions",
-    "sourceCategory": "Arquitetura",
-    "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "rankingScore": 89,
-    "rankingTier": "A",
-    "originalTitle": "Prized Baubles: The Rare Jewels Captivating Global Auction Collectors - Outlook Luxe",
-    "suggestedHook": "Prized Baubles: The Rare Jewels Captivating Global Auction Collectors",
-    "summary": "Prized Baubles: The Rare Jewels Captivating Global Auction Collectors Outlook Luxe",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeFktS3VzMXE5Z3d2NEtjX2ZRS3ZOSlcySEN2UU1rX25MN0pRb1NocUdUNmVVMUlYMzQ3d0JMU2wzeWwzcWVReWJteldLVnZuUi1HNmtZZk8tcDE5NmRVcW5BaUFkR1FDZWxONkFHakxXeTRJMklTbzRVNzlfYUU0SFRGd09GdFNZZ1E2RzlkLTRLY2xWRUZWRnRDTm5iWUNVQlVVeWtlU2dyTzJDeVBpMnNfTE1IWXludVh6UXB5M0h2MDJSTkhpX1JMbkExbWwxREHSAdIBQVVfeXFMT3hZLUt1czFxOWd3djRLY19mUUt2TkpXMkhDdlFNa19uTDdKUW9TaHFHVDZlVTFJWDM0N3dCTFNsM3lsM3FlUXlibXpXS1Z2blItRzZrWWZPLXAxOTZkVXFuQWlBZEdRQ2VsTjZBR2pMV3k0STJJU280VTc5X2FFNEhURndPRnRTWWdRNkc5ZC00S2NsVkVGVkZ0Q05uYllDVUJVVXlrZVNnck8yQ3lQaTJzX0xNSFl5bnVYelFweTNIdjAyUk5IaV9STG5BMW1sMURB?oc=5",
-    "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:13.705Z",
-    "validityHours": 24,
-    "specsPreview": {
-      "mercado": "Grandes Leilões Internacionais",
-      "custodia": "Refúgio de Liquidez Soberana",
-      "perfil": "Family Offices & Colecionadores",
-      "curadoria": "Henrique Vianna"
-    },
-    "suggestedImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1400",
-    "imageIsFallback": true,
-    "status": "duplicada"
-  },
-  {
-    "id": "pauta-live-supercarros-mxkbpfjy-re72",
-    "source": "Google News Motors (Ferrari/Bugatti)",
-    "sourceCategory": "Supercarros",
-    "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "rankingScore": 88,
-    "rankingTier": "A",
-    "originalTitle": "1966 Ferrari 330 GTC Chassis 8963 Returns to Auction Ending December 22 - stupidDOPE",
-    "suggestedHook": "Hipercarros: 1966 Ferrari 330 GTC Chassis 8963 Returns to Auction Ending December 22",
-    "summary": "1966 Ferrari 330 GTC Chassis 8963 Returns to Auction Ending December 22 stupidDOPE",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNVFQVzNSVVlMSzdvYlRBcWNqRFpZOU9BbUJYb3FYOS1SeWtab2M3ZWhFcU1kcjk1VkZaUW13VVB1N21EaERTY0NuN3dVQmNoYnE4SFEzUUJEdUNCSVdkWlNkT2lPOThUTEZRcS03Q2VGWHJob2tqYzFQSzBGUVZSRlF5RDBpYi14cDBReWhRUnVYLTM1YUg4NjNGUFJyREV1a1dzNzZR?oc=5",
-    "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:13.054Z",
-    "validityHours": 24,
-    "specsPreview": {
-      "categoria": "Hipercarro de Colecionismo",
-      "telemetria": "Calibração de pista",
-      "curadoria": "Gabriel Fontes"
-    },
-    "suggestedImage": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=1400",
-    "imageIsFallback": true,
-    "status": "published"
-  },
-  {
-    "id": "pauta-live-estilo-mxkbpg45-rnaf",
+    "id": "pauta-live-estilo-mxkqpm6i-wotu",
     "source": "Sotheby's & Christie's Auctions",
     "sourceCategory": "Alta-Costura",
     "badgeColor": "border-rose-500/40 text-rose-400 bg-rose-500/10",
@@ -112,20 +33,45 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Hermès Himalaya Diamond Birkin 30 Closes Tomorrow at Christie’s New York stupidDOPE",
     "sourceUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRXE1clBjQVJEVHZjS0FKekJ0al9CYkZ3Y2ctdnJxejM2OFI5WkY2d2NoX2FIRExxZldtRllHeEhuZnRWa05SUW1acENkVEEycE5ZaFFoM1V5a2RTeGpPdG1VaVhwSXVrQWZ2QVh1dVBVcXY3UXozRnk4aXU2b3JIYVhucjVyc2VCZkw1SjIyZFBBQlRubk1hSWlIS0FTR0p5elJmS2Fn?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:13.781Z",
+    "createdAt": "2026-12-12T18:20:15.882Z",
     "validityHours": 24,
-    "statusMotivo": "stupidDOPE bloqueia fetch não-navegador (Sucuri) e a única foto deitada >=1000px do lote 172 mora em www.christies.com/img/LotImages/, que expira o orçamento da auditoria (medido 2026-12-12); lote já fechou sem lances",
     "specsPreview": {
       "atelie": "Savoir-faire artesanal europeu",
       "materia_prima": "Couros e tecidos nobres de curtume tradicional",
       "curadoria": "Clara Meirelles"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "queimada"
+    "status": "burned"
   },
   {
-    "id": "pauta-live-supercarros-mxkbpfnd-a8fe",
+    "id": "pauta-live-supercarros-mxkqplkx-6ui1",
+    "source": "Google News Motors (Ferrari/Bugatti)",
+    "sourceCategory": "Supercarros",
+    "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "rankingScore": 87,
+    "rankingTier": "B",
+    "originalTitle": "This Hypercar Holds A World Record For Hitting 171 MPH In Reverse - Motor1.com",
+    "suggestedHook": "Hipercarros: This Hypercar Holds A World Record For Hitting 171 MPH In Reverse",
+    "summary": "This Hypercar Holds A World Record For Hitting 171 MPH In Reverse Motor1.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPY2FWYnVsMkRYaURkczlhTU5OaGNtN3daQVdHSWhYbDh3dnFxd2wtUmx3NUxsSUVmSEJPVkZtRlByZk8zR2JUSE1Eai1JY3ZQdWdlajRmS2ZvY1U4ZmhXcTNIZnZ1ZDFhQmZlNG1MWVVWYUFaY2dZbkc2bldhLU5zaFA3Q2xOZ2NoOXNmYTJXUGk?oc=5",
+    "publishedTime": "Detectado ao vivo nas últimas 24h",
+    "createdAt": "2026-12-12T18:20:15.105Z",
+    "validityHours": 24,
+    "specsPreview": {
+      "categoria": "Hipercarro de Colecionismo",
+      "telemetria": "Calibração de pista",
+      "curadoria": "Gabriel Fontes"
+    },
+    "suggestedImage": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=1400",
+    "imageIsFallback": true,
+    "status": "published"
+  },
+  {
+    "id": "pauta-live-supercarros-mxkqplos-vj7r",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Supercarros",
     "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
@@ -139,7 +85,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "A lenda de Molsheim substitui o mítico bloco W16 por um V16 aspirado de 8.3L associado a três motores elétricos e instrumentação mecânica de titânio puro.",
     "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2tEbGxpU2kzQi16bUQxTWVUUWphaEhyWm04NVF5VWlYMHQzN2Fhdk10cmZrSENjMnpzNFhubW9jT1A5c21nM2FqUnFSbGRKaVhiUlUxTU5oQWhnTmFldnZQMjkxcVhjYktvaGxCMm5TZ2VTeVgyUWl0dXcwWUhETmJVc1NvbV9rRks1MXpNemc2Sk9jbWc?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:13.177Z",
+    "createdAt": "2026-12-12T18:20:15.244Z",
     "validityHours": 24,
     "specsPreview": {
       "propulsao": "V16 8.3L Nat. Aspirado + 3 Motores Elétricos",
@@ -147,13 +93,64 @@ export const INITIAL_HOT_PAUTAS = [
       "painel": "Instrumentação esqueletizada em titânio e safira",
       "aceleracao": "0-100 km/h em 2,0s (V-Max 445 km/h)"
     },
-    "statusMotivo": "janela ao vivo já carrega o Tourbillon sob três ângulos (lançamento V16 8.3L, 1.800 cv, Équipe Pur Sang) e o dedupe reprova título com 'bugatti'+'tourbillon'; apuração seria boato de relatório, sem fato novo verificável",
-    "suggestedImage": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "duplicada"
+    "status": "available"
   },
   {
-    "id": "pauta-live-arquitetura-mxkbpg37-lmm4",
+    "id": "pauta-live-destinos-mxkqpls9-ho76",
+    "source": "Google News Superyachts",
+    "sourceCategory": "Destinos & Iates",
+    "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "rankingScore": 87,
+    "rankingTier": "B",
+    "originalTitle": "Royal Group seeks 49% stake in German superyacht builder Lürssen - Yachting Pages",
+    "suggestedHook": "Náutica de Elite: Royal Group seeks 49% stake in German Superiate builder Lürssen",
+    "summary": "Royal Group seeks 49% stake in German superyacht builder Lürssen Yachting Pages",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOajhycVoyNExhZHRsWnZwUVFqLVRCZDRwT0hHUU8tazJ6eDhYMnlJckJ3NnFjY2ZjUFhsdnZTX0djQ1JSNkFxcjRwajJOamhzNjlLYWVQZi14R2NBNV9pVjFQMkJYMjZFYlZndk1EeU1VTS1GQzNBUUE4M2c4NXF4LTNWY3BPN1U2dmRLWUFkdEwzTG5JMFNKc05CSWtmZklKNG12RkgyUXBySkhrbGNuM3V0SQ?oc=5",
+    "publishedTime": "Detectado ao vivo nas últimas 24h",
+    "createdAt": "2026-12-12T18:20:15.369Z",
+    "validityHours": 24,
+    "specsPreview": {
+      "categoria": "Superiate Transoceânico",
+      "engenharia": "Casco de aço naval e compósitos",
+      "curadoria": "Gabriel Fontes"
+    },
+    "suggestedImage": "https://images.unsplash.com/photo-1604737637145-48cc31d160eb?auto=format&fit=crop&q=80&w=1400",
+    "imageIsFallback": true,
+    "status": "available"
+  },
+  {
+    "id": "pauta-live-supercarros-mxkqplo8-0x4v",
+    "source": "Google News Motors (Ferrari/Bugatti)",
+    "sourceCategory": "Supercarros",
+    "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "rankingScore": 86,
+    "rankingTier": "B",
+    "originalTitle": "Ferrari Hypersail takes Hypercar aero to the water - Live Sail Die",
+    "suggestedHook": "Hipercarros: Ferrari Hypersail takes Hypercar aero to the water",
+    "summary": "Ferrari Hypersail takes Hypercar aero to the water Live Sail Die",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONUhTUE9fZUdQR1RkS0JsTjNLM3hTTy1GTVd0Q0syRHhKNmttbzJNbU5UUWl2ZEFWYnRrMy1YbEJ5MmIyTk1wdVRxRlI3WmZhbXM0V3JsanR3RDBxTk5VaVl4ejNvOVROd2c0aUZVc094OVdkclJlOXRIaGtkZlh6NUNGUWN0MDBlb0lhQlNTQkRIYmlzN1E?oc=5",
+    "publishedTime": "Detectado ao vivo nas últimas 24h",
+    "createdAt": "2026-12-12T18:20:15.224Z",
+    "validityHours": 24,
+    "specsPreview": {
+      "categoria": "Hipercarro de Colecionismo",
+      "telemetria": "Calibração de pista",
+      "curadoria": "Gabriel Fontes"
+    },
+    "suggestedImage": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=crop&q=80&w=1400",
+    "imageIsFallback": true,
+    "status": "available"
+  },
+  {
+    "id": "pauta-live-arquitetura-mxkqpm5l-3kq1",
     "source": "Sotheby's & Christie's Auctions",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -167,7 +164,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m The Art Newspaper",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXl5Y3Y5Mi1fS0ttcDdQWUJjMTNaSTQyY3pPX0F4bzIwdHdmQUJlRmxQYmdQcnhnS1NfX2hONVhTdURxZ0R0U19yZDI0Wkh4aUFfTVIzbWhScWVWNnZBM25ha1cwZUVVVlQzcmpPLXB1RTBrSEkyUThJUEN5bjF4eTRRXzllM0JuSWxMNkpCVzQ4OTlySmc3Q0VGUThJNnFlZzZET3pUQzU5NGgwaExqZ1RjX09yRFFNZEV3bHoyei1SdUVLWmNZWFlZVQ?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:13.747Z",
+    "createdAt": "2026-12-12T18:20:15.849Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -175,12 +172,12 @@ export const INITIAL_HOT_PAUTAS = [
       "perfil": "Family Offices & Colecionadores",
       "curadoria": "Henrique Vianna"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "published"
+    "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mxkbpfcb-er4a",
+    "id": "pauta-live-relogios-mxkqpld8-a5oa",
     "source": "Hodinkee",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -194,7 +191,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "A. Lange & Söhne chronographs balance the extremes of what is possible and what is perfect. The result is mechanical harmony.",
     "sourceUrl": "https://www.hodinkee.com/articles/all-roads-lead-to-lange",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:12.779Z",
+    "createdAt": "2026-12-12T18:20:14.828Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -207,7 +204,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mxkbpfew-9spx",
+    "id": "pauta-live-relogios-mxkqplgb-bhbr",
     "source": "Monochrome Watches",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -221,7 +218,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Unveiled in May 2020, Czapek’s integrated luxury sports watch, the Antarctique, was the answer to requests from shareholders and brand friends for an elegant sports watch with a distinct Czapek personality. Four years later, and again prompted by friends, Czapek expanded the collection with the Mount Erebus sub-line,",
     "sourceUrl": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:12.872Z",
+    "createdAt": "2026-12-12T18:20:14.939Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -234,7 +231,59 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-arquitetura-mxkbpfbh-lno8",
+    "id": "pauta-live-destinos-mxkqplij-j22z",
+    "source": "Google News Motors (Ferrari/Bugatti)",
+    "sourceCategory": "Destinos & Iates",
+    "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "rankingScore": 85,
+    "rankingTier": "B",
+    "originalTitle": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner - DailyVoice.com",
+    "suggestedHook": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner",
+    "summary": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner DailyVoice.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEJETERpVUdiaFljcm9TVHNOR3hKRHFsOHlPV3llWXdzOUIycDVVbTVhVUw3YS0ycTRyeERUZUxZMlJ6dlhnblVrbG1vNTBaR0ZsR19PWHEtaGpESUFucUJOaWd2eEZCSXVEeWdFcjBidGV6R3RZYXpOTXVYSzFVOVI1dFdseV8wZFQ2RjEwZ0lLaXZVNWNkVXlOaVRIdzdhTlBSZU1WZm81TlFBNHc?oc=5",
+    "publishedTime": "Detectado ao vivo nas últimas 24h",
+    "createdAt": "2026-12-12T18:20:15.019Z",
+    "validityHours": 24,
+    "specsPreview": {
+      "categoria": "Superiate Transoceânico",
+      "engenharia": "Casco de aço naval e compósitos",
+      "curadoria": "Gabriel Fontes"
+    },
+    "suggestedImage": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=1400",
+    "imageIsFallback": true,
+    "status": "available"
+  },
+  {
+    "id": "pauta-live-destinos-mxkqplqv-e6rc",
+    "source": "Google News Superyachts",
+    "sourceCategory": "Destinos & Iates",
+    "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "rankingScore": 85,
+    "rankingTier": "B",
+    "originalTitle": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed - Luxurylaunches",
+    "suggestedHook": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed",
+    "summary": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed Luxurylaunches",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl9RQmdnVDVlRGNZNW5UQndGcUVZd0lGYUQ0NE5IWXRpVzRSenhpRW1DX1BkMmpmOGttS0NEOVRNOG5rVDd4Rkpqel9Vc1VjUlhjYTRZWkFzSVJuMjZjOEpOY1AwX0VxZUxhT1hXTk1DUENkYnRISllsQWxyVWwyRQ?oc=5",
+    "publishedTime": "Detectado ao vivo nas últimas 24h",
+    "createdAt": "2026-12-12T18:20:15.319Z",
+    "validityHours": 24,
+    "specsPreview": {
+      "categoria": "Superiate Transoceânico",
+      "engenharia": "Casco de aço naval e compósitos",
+      "curadoria": "Gabriel Fontes"
+    },
+    "suggestedImage": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1400",
+    "imageIsFallback": true,
+    "status": "available"
+  },
+  {
+    "id": "pauta-live-arquitetura-mxkqplcv-g06t",
     "source": "Robb Report Global",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -248,7 +297,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "The auction house recorded its highest annual sales total in dollar terms, with growth across every department, geographic region, and price bracket.",
     "sourceUrl": "https://robbreport.com/shelter/art-collectibles/christies-2026-year-end-sales-results-1238904711/",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:12.749Z",
+    "createdAt": "2026-12-12T18:20:14.815Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -261,7 +310,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mxkbpff8-1fc1",
+    "id": "pauta-live-relogios-mxkqplgn-bolv",
     "source": "Monochrome Watches",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -275,7 +324,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Keeping track of the Tissot PRX could be a hobby of its own. There are three-hand automatics in 40mm, 38mm, 35mm, titanium and forged-carbon editions, special editions with sports and pop-culture tie-ins, and a chronograph family that keeps growing, because they are all so good. Recent additions include a",
     "sourceUrl": "https://monochrome-watches.com/first-look-tissot-prx-powermatic-80-blue-gradient-us-only-dial-value-proposition-specs-price-review/",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T11:20:12.884Z",
+    "createdAt": "2026-12-12T18:20:14.951Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -288,31 +337,31 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-supercarros-mxjq9uoa-6xj0",
-    "source": "Google News Motors (Ferrari/Bugatti)",
-    "sourceCategory": "Supercarros",
-    "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "rankingScore": 87,
+    "id": "pauta-live-arquitetura-mxkqplcd-41hb",
+    "source": "Robb Report Global",
+    "sourceCategory": "Arquitetura",
+    "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "rankingScore": 83,
     "rankingTier": "B",
-    "originalTitle": "De Tomaso $2-Million Hypercar Is Finally Reaching Customers - Motor1.com",
-    "suggestedHook": "Hipercarros: De Tomaso $2-Million Hypercar Is Finally Reaching Customers",
-    "summary": "De Tomaso $2-Million Hypercar Is Finally Reaching Customers Motor1.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fQlNSMWIwLURDRUhMM2VmX21SLTBqN3FoMHBmaVZYcnpXS01lazlBNnQyZTRUYVZZWTJyOGw1cHdUUFpYRnFtZXpkMHpPTmVuZHhEWjhIZkdNREJVbHFnSUdia1dMdExnWXlFZWtQM1VlQk0?oc=5",
+    "originalTitle": "Mark Wahlberg Linked to the Record-Breaking $59.5 Million Sale of a James Bond–Inspired Florida Estate",
+    "suggestedHook": "Mark Wahlberg Linked to the Record-Breaking $59.5 Million Sale of a James Bond–Inspired Florida Estate",
+    "summary": "The rapper-turned-actor is allegedly behind the record-setting deal for Villa Skyfall, an over-the-top spread designed by the developer Aldo Stark.",
+    "sourceUrl": "https://robbreport.com/shelter/celebrity-homes/mark-wahlberg-villa-skyfall-james-bond-1238904773/",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-12T01:20:14.218Z",
+    "createdAt": "2026-12-12T18:20:14.797Z",
     "validityHours": 24,
     "specsPreview": {
-      "categoria": "Hipercarro de Colecionismo",
-      "telemetria": "Calibração de pista",
-      "curadoria": "Gabriel Fontes"
+      "mercado": "Grandes Leilões Internacionais",
+      "custodia": "Refúgio de Liquidez Soberana",
+      "perfil": "Family Offices & Colecionadores",
+      "curadoria": "Henrique Vianna"
     },
-    "statusMotivo": "o mesmo fato (entrega do P72 nº 007 no México) já está ao vivo em duas matérias publicadas na rodada de 11/12; registro duplicado do mesmo evento",
-    "suggestedImage": "https://images.unsplash.com/photo-1661311928884-7e36f478109f?auto=format&fit=crop&q=80&w=1400",
-    "imageIsFallback": true,
-    "status": "duplicada"
+    "suggestedImage": "https://robbreport.com/wp-content/uploads/2026/12/Villa-Skyfall_Lead.jpg",
+    "imageIsFallback": false,
+    "status": "available"
   },
   {
     "id": "pauta-live-supercarros-mxjba11f-z34l",
@@ -365,33 +414,6 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://hodinkee.imgix.net/uploads/articles/42777464-38b3-4278-829f-1cc29d4aed0b/20261029_ChopardUSLimitedEdition_002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
     "imageIsFallback": false,
-    "status": "available"
-  },
-  {
-    "id": "pauta-live-arquitetura-mxiw9ljb-zdzi",
-    "source": "Sotheby's & Christie's Auctions",
-    "sourceCategory": "Arquitetura",
-    "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "rankingScore": 83,
-    "rankingTier": "B",
-    "originalTitle": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim sets auction record - The National",
-    "suggestedHook": "Patrimônio & Leilões: Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim sets auction record",
-    "summary": "Sotheby’s Abu Dhabi sales exceed $58 million as Mohamed Ahmed Ibrahim sets auction record The National",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNU3FuUHR4dk1FNWtsdl9HbnFDUTAwY24tSnJSeThDRlptcl9NZjBmMHA1ZGl6V1EycmcwdzQ2RGxzSWxLN2pGSUhHMWpiSUduSERJQ09XaUw2Q003b0MxUXNEbHJvUm9JbGUtdW1BclFtNFUteS12ZVZueUxaOXdqLUhlZGRfdUNpT01xYjJFZ2RUZDZmc2lEanlOTTZLeTdJU1Q3WG80YTRRMXN5VU5GTHRsWjBrZ2pJRE5BeGY3eTFndVlCVVduZFlqMHFLYUIwS2NacE5ERFFOSkRk?oc=5",
-    "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-11T11:20:13.895Z",
-    "validityHours": 24,
-    "specsPreview": {
-      "mercado": "Grandes Leilões Internacionais",
-      "custodia": "Refúgio de Liquidez Soberana",
-      "perfil": "Family Offices & Colecionadores",
-      "curadoria": "Henrique Vianna"
-    },
-    "suggestedImage": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=1400",
-    "imageIsFallback": true,
     "status": "available"
   }
 ];
