@@ -2202,6 +2202,16 @@ export const PUBLISHED_ARCHIVE = [
             "publishedAt": "2026-12-12T11:23:51.000Z"
       },
       {
+            "id": "art-rimac-nevera-re-4417",
+            "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras",
+            "title": "Rimac Nevera: os 275,74 km/h em Ré de Goran Drndak em Papenburg e os Quatro Motores que Giram nos Dois Sentidos",
+            "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
+            "sourceUrl": "https://www.motor1.com/features/818462/fastest-car-ever-driven-in-reverse-rimac-nevera/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-12T22:21:42.000Z"
+      },
+      {
             "id": "art-breaking-ground-abu-dhabi-7142",
             "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo",
             "title": "Breaking Ground em Abu Dhabi: US$ 10,67 Milhões na Primeira Praça de Belas-Artes do Emirado e o Picasso de 1964 Arrematado em Silêncio",

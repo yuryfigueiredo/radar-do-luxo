@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-rimac-nevera-re-4417",
+    "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras",
+    "title": "Rimac Nevera: os 275,74 km/h em Ré de Goran Drndak em Papenburg e os Quatro Motores que Giram nos Dois Sentidos",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "12 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Em 7 de outubro de 2023, na ATP Automotive Testing de Papenburg, na Alemanha, o piloto de testes Goran Drndak levou o Rimac Nevera a 275,74 km/h (171,34 mph) marcha à ré — recorde Guinness World Records para a maior velocidade já feita em ré. A marca anterior era de Darren Manning, 102,58 mph com uma Caterham 7 Fireblade em 2001, e durou 22 anos. Não há marcha-atrás no Nevera: quatro motores elétricos independentes, um por roda, 1.914 cv e 1.740 lb-ft de torque, com caixa de velocidade única em cada eixo, invertem o sentido de rotação em vez de engrenar uma roda dentada de ré.",
+    "contentParagraphs": [
+      "<p>Em 7 de outubro de 2023, no complexo de ensaios da ATP Automotive Testing em Papenburg, na Alemanha, Goran Drndak — piloto de testes da Rimac — levou o Nevera a 275,74 km/h, ou 171,34 mph, marcha à ré. O Guinness World Records registrou os dois números juntos: o carro mais rápido já visto em ré e o piloto mais rápido já visto em ré. A referência que caiu era de Darren Manning, que em 2001 alcançou 102,58 mph com uma Caterham 7 Fireblade e segurou o título por 22 anos. A diferença não é margem, é multiplicação: 68,76 mph a mais num gesto que a engenharia trata como manobra de estacionamento. Vale ler o número ao contrário também — 171 mph é velocidade de reta rápida mesmo olhando para frente; feito de costas, com a paisagem correndo na direção do piloto, é outra coisa.</p>",
+      "<p>O que permitiu a manobra não é uma peça de ré. O Nevera não tem marcha-atrás dedicada: seus quatro motores elétricos são independentes, um por roda, e entregam 1.914 cv combinados e 1.740 lb-ft de torque, com uma caixa de velocidade única no eixo dianteiro e outra no traseiro. Num carro de combustão, a ré passa por uma engrenagem de ré no câmbio — um par de dentes que inverte o sentido e impõe uma relação fixa, com o custo de ruído e tolerância que todo treinador de transmissão conhece. Aqui a inversão é de sentido de rotação do próprio motor: o software comanda o sentido, e cada roda recebe o seu torque separadamente. Não há folga de engrenagem, não há sincro a procurar, não há o estalo metálico de um dente batendo — há comando elétrico de sentido, roda a roda.</p>",
+      "<p>O gargalo do recorde não foi potência, foi estabilidade. As simulações da Rimac indicavam aptidão acima de 150 mph em ré, e isso bastou para valer a pena investigar — mas aerodinâmica, arrefecimento e comportamento de estabilização nunca foram desenvolvidos para rodar a 275 km/h de ré. Drndak descreveu a sensação como algo não natural: a paisagem parecendo correr em sua direção e o corpo registrando o que parece uma freada pesada. A direção em ré a alta velocidade exige outro conjunto de reações, e a correção mínima de esterço numa superfície de ensaio a essa velocidade tem consequência direta no curso do carro. O Nevera completou a corrida, mas o feito foi feito em ambiente controlado, com piloto profissional e equipe dedicada — não é demonstração de uso.</p>",
+      "<p>O livro de records do carro já era cheio antes da ré. No mesmo complexo de Papenburg, o Nevera estabeleceu mais de vinte marcas de aceleração e frenagem ao longo de 2023, e a soma de records de aceleração, frenagem e desempenho de carro elétrico de produção passa de duas dúzias. A casa cita 0 a 60 mph em 1,74 segundo e velocidade máxima de 256 mph para frente. O contraste com a record anterior é a lição de engenharia: a Caterham 7 Fireblade era uma versão descarnada da fórmula Lotus Seven, leve e sem eletrônica de torque, boa de pilotar e sem qualquer semelhança com 1.914 cv de tração individual por roda. Duas décadas separam as duas marcas porque uma delas media o prazer de pilotar um carro leve e a outra media a capacidade de um trem de força elétrico fazer o que uma transmissão nunca foi desenhada para fazer.</p>",
+      "<p>A ré agora entra no arquivo num momento em que o próprio carro sai de linha: a Rimac está encerrando a produção do Nevera no fim de 2026, e o recorde fica como a linha mais estranha de um programa fechado. O que não se encerra com a produção é a física que o feito registrou — quatro motores comandados individualmente, um par de caixas de velocidade única e a capacidade de inverter o sentido da rotação sem tocar em nenhuma engrenagem. Quem medir o Nevera pelo 1,74 segundo vai ver um carro rápido. Quem medir pela ré vai ver o mesmo trem de força fazendo algo para que nenhuma transmissão foi projetada. É essa a diferença entre um número de catálogo e um número de livro de records.</p>"
+    ],
+    "content_paragraphs": [
+      "<p>Em 7 de outubro de 2023, no complexo de ensaios da ATP Automotive Testing em Papenburg, na Alemanha, Goran Drndak — piloto de testes da Rimac — levou o Nevera a 275,74 km/h, ou 171,34 mph, marcha à ré. O Guinness World Records registrou os dois números juntos: o carro mais rápido já visto em ré e o piloto mais rápido já visto em ré. A referência que caiu era de Darren Manning, que em 2001 alcançou 102,58 mph com uma Caterham 7 Fireblade e segurou o título por 22 anos. A diferença não é margem, é multiplicação: 68,76 mph a mais num gesto que a engenharia trata como manobra de estacionamento. Vale ler o número ao contrário também — 171 mph é velocidade de reta rápida mesmo olhando para frente; feito de costas, com a paisagem correndo na direção do piloto, é outra coisa.</p>",
+      "<p>O que permitiu a manobra não é uma peça de ré. O Nevera não tem marcha-atrás dedicada: seus quatro motores elétricos são independentes, um por roda, e entregam 1.914 cv combinados e 1.740 lb-ft de torque, com uma caixa de velocidade única no eixo dianteiro e outra no traseiro. Num carro de combustão, a ré passa por uma engrenagem de ré no câmbio — um par de dentes que inverte o sentido e impõe uma relação fixa, com o custo de ruído e tolerância que todo treinador de transmissão conhece. Aqui a inversão é de sentido de rotação do próprio motor: o software comanda o sentido, e cada roda recebe o seu torque separadamente. Não há folga de engrenagem, não há sincro a procurar, não há o estalo metálico de um dente batendo — há comando elétrico de sentido, roda a roda.</p>",
+      "<p>O gargalo do recorde não foi potência, foi estabilidade. As simulações da Rimac indicavam aptidão acima de 150 mph em ré, e isso bastou para valer a pena investigar — mas aerodinâmica, arrefecimento e comportamento de estabilização nunca foram desenvolvidos para rodar a 275 km/h de ré. Drndak descreveu a sensação como algo não natural: a paisagem parecendo correr em sua direção e o corpo registrando o que parece uma freada pesada. A direção em ré a alta velocidade exige outro conjunto de reações, e a correção mínima de esterço numa superfície de ensaio a essa velocidade tem consequência direta no curso do carro. O Nevera completou a corrida, mas o feito foi feito em ambiente controlado, com piloto profissional e equipe dedicada — não é demonstração de uso.</p>",
+      "<p>O livro de records do carro já era cheio antes da ré. No mesmo complexo de Papenburg, o Nevera estabeleceu mais de vinte marcas de aceleração e frenagem ao longo de 2023, e a soma de records de aceleração, frenagem e desempenho de carro elétrico de produção passa de duas dúzias. A casa cita 0 a 60 mph em 1,74 segundo e velocidade máxima de 256 mph para frente. O contraste com a record anterior é a lição de engenharia: a Caterham 7 Fireblade era uma versão descarnada da fórmula Lotus Seven, leve e sem eletrônica de torque, boa de pilotar e sem qualquer semelhança com 1.914 cv de tração individual por roda. Duas décadas separam as duas marcas porque uma delas media o prazer de pilotar um carro leve e a outra media a capacidade de um trem de força elétrico fazer o que uma transmissão nunca foi desenhada para fazer.</p>",
+      "<p>A ré agora entra no arquivo num momento em que o próprio carro sai de linha: a Rimac está encerrando a produção do Nevera no fim de 2026, e o recorde fica como a linha mais estranha de um programa fechado. O que não se encerra com a produção é a física que o feito registrou — quatro motores comandados individualmente, um par de caixas de velocidade única e a capacidade de inverter o sentido da rotação sem tocar em nenhuma engrenagem. Quem medir o Nevera pelo 1,74 segundo vai ver um carro rápido. Quem medir pela ré vai ver o mesmo trem de força fazendo algo para que nenhuma transmissão foi projetada. É essa a diferença entre um número de catálogo e um número de livro de records.</p>"
+    ],
+    "specs": {
+      "Propulsão": "Quatro motores elétricos independentes, um por roda, sem marcha-atrás dedicada: a ré vem da inversão do sentido de rotação, com caixa de velocidade única no eixo dianteiro e no traseiro",
+      "Potência / Torque": "1.914 cv combinados e 1.740 lb-ft de torque; a casa cita 0 a 60 mph em 1,74 segundo e 256 mph de velocidade máxima para frente",
+      "Recorde em Ré": "275,74 km/h (171,34 mph), Guinness World Records, alcançados em 7 de outubro de 2023 no complexo ATP Automotive Testing, em Papenburg, Alemanha",
+      "Marca Anterior": "102,58 mph de Darren Manning com uma Caterham 7 Fireblade em 2001 — 22 anos de vigência e 68,76 mph abaixo da nova marca",
+      "Condução": "Goran Drndak (Croácia), piloto de testes da Rimac; as simulações anteriores à tentativa indicavam aptidão acima de 150 mph em ré",
+      "Procedência / Situação": "Engenharia e fabricação da Rimac na Croácia; mais de vinte marcas de aceleração e frenagem estabelecidas no mesmo complexo em 2023, com a produção do modelo encerrada no fim de 2026"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-12T22:21:42.000Z",
+    "published_at": "2026-12-12T22:21:42.000Z",
+    "sourceUrl": "https://www.motor1.com/features/818462/fastest-car-ever-driven-in-reverse-rimac-nevera/",
+    "source_url": "https://www.motor1.com/features/818462/fastest-car-ever-driven-in-reverse-rimac-nevera/"
+  },
+  {
     "id": "art-breaking-ground-abu-dhabi-7142",
     "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo",
     "title": "Breaking Ground em Abu Dhabi: US$ 10,67 Milhões na Primeira Praça de Belas-Artes do Emirado e o Picasso de 1964 Arrematado em Silêncio",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Instituição / Contexto": "Semana encerrada em 11 de dezembro de 2026 no distrito cultural de Saadiyat, na mesma semana da abertura do Guggenheim Abu Dhabi; perto de US$ 85 milhões da casa no Oriente Médio em 2026"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1432,62 +1487,6 @@ export const ARTICLES = [
     "published_at": "2026-12-04T11:25:45.000Z",
     "sourceUrl": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/",
     "source_url": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/"
-  },
-
-{
-    "id": "art-goldin-85-lotes-5271",
-    "slug": "goldin-estreia-alta-relojoaria-rolex-pepsi-1982-85-lotes-laudo-terceiro",
-    "title": "Goldin Estreia na Alta Relojoaria com um Rolex “Pepsi” de circa 1982: os 85 Lotes de Nova Jersey que Chegam com Laudo de Terceiro",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "3 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://robbreport.com/wp-content/uploads/2026/12/goldin-gmt-rolex-pepsi.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Goldin, leiloeiro de colecionáveis de Nova Jersey conhecido por cartas de beisbol, memorabilia esportiva e itens de cultura pop, abriu sua primeira venda dedicada só a relógios: 85 lotes com lances encerrando em 9 de dezembro, reportou Victoria Gomelsky ao Robb Report. A peça que dá nome à manchete é um Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, ao lado de um Jacob & Co. Casino Tourbillon de 2023 em ouro rosa de 18 quilates com roleta funcional, um IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021, um Omega Seamaster “Commander’s Watch” de James Bond, um Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022 e um Hublot King Power “Diego Maradona” de 2012 com caixa original, camisa assinada da Argentina e certificado da casa. O que a casa transporta para o relógio é a grade: cada item é autenticado e classificado pela Timepiece Grading Specialists, serviço independente fundado por Fred Savage, com o relatório publicado abaixo da descrição.",
-    "contentParagraphs": [
-      "Há um objeto em circulação neste início de dezembro em que uma roda de roleta gira de verdade: um Jacob & Co. Casino Tourbillon de 2023 fundido em ouro rosa de 18 quilates, com a mesa de jogo miniaturizada funcionando sob o turbilhão. É por ele — e não por uma três-agulhas sóbria — que a Goldin resolveu empurrar a porta da alta relojoaria. O leiloeiro de Nova Jersey, casa feita de cartas de beisebol, memorabilia esportiva e itens de cultura pop, abriu sua primeira venda dedicada exclusivamente a relógios: 85 lotes, catálogo aberto online, lances até 9 de dezembro. Escolher uma roleta de cassino como entrada diz algo sobre a estratégia. A casa não pretende disputar com as antiquárias de Genebra o território da sobriedade demonstrada. Pretende levar para dentro da mecânica a linguagem documental que já usa em papel timbrado e cartão selado.",
-      "A peça que batizou a manchete é mais antiga que o apetite do mercado por ela: um Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, com o aro de vinte e quatro horas dividido em azul e vermelho e o ponteiro extra que lê um segundo fuso enquanto o principal cumpre seu horário. O Robb Report o lista ao lado de um IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021, de um Omega Seamaster “Commander’s Watch” ligado a James Bond, de um Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022 e de um Hublot King Power “Diego Maradona” de 2012 — este com o detalhe mais revelador do lote — a caixa original, uma camisa da seleção argentina assinada e o certificado de autenticidade da própria Hublot. Repare no que a casa escolheu juntar numa só arrematação. A assinatura e o papel entram como partes do objeto; o movimento, sozinho, não fecha a história.",
-      "O que a Goldin transporta para os relógios é a grade — e ela tem endereço. A casa firmou parceria com a Timepiece Grading Specialists (TGS), serviço independente de verificação e classificação de condição fundado por Fred Savage, e cada anúncio do catálogo traz os detalhes do relatório abaixo da descrição. Não é selo decorativo: é a decisão de que um terceiro sem interesse no martelo abra a caixa, leia o calibre e escreva o que encontrou, inclusive o que desagrada. Dave Amerman, responsável pela receita da Goldin, descreve a política como fundadora. Desde o primeiro leilão de Ken Goldin, em 2012, o lema interno é que toda peça vendida chegue ao comprador com certificado de terceira parte neutra. “Não queremos que ninguém compre algo e volte dizendo que não é real”, diz Amerman. “Você não exige respeito e confiança; tem de merecê-los.”",
-      "A origem da aposta é quase doméstica. Quando a Netflix estreou em 2023 a primeira das três temporadas de King of Collectibles, documentário sobre o negócio da casa, o telefone mudou de público. “Depois que o programa foi ao ar, praticamente qualquer pessoa com qualquer coisa colecionável nos procurou”, conta Amerman. “Não vendemos belas-artes, mas ao mesmo tempo estou numa reunião com um cara que tem uma pintura de 80 milhões de dólares. Tivemos todas essas oportunidades de acrescentar outros colecionáveis, mas precisávamos criar um lugar e um ambiente para vendê-los.” A relojoaria entrou por esse vão: não porque a casa descobriu subitamente as complicações suíças, mas porque precisou de um ambiente para o que lhe ofereciam. Savage diz que a aproximação é antiga — ligou a frio, anos atrás, para propor que a Goldin montasse um departamento de relógios com a mesma transparência e a mesma certificação independente que já aplicava a moedas, quadrinhos e cartas. “Empresas assim entendem o valor de um colecionável graduado.”",
-      "Resta o contraste que Savage aponta com um episódio próprio, mais útil que qualquer comunicado de imprensa. Há cerca de quatro anos, interessado em alguns lotes de uma venda importante, pediu quatro ou cinco relatórios de condição — e ouviu, ao entrar no preview em Los Angeles, um comentário sobre “o cara que queria saber tudo sobre tudo”. “Pensei: tem de haver um jeito melhor”, recorda. “Não se deveria ser julgado por querer saber sobre aquilo em que se vai gastar dinheiro.” Aí mora o que esta entrada vale para o ofício: um turbilhão de 2023 e um GMT-Master de 1982 dividem o mesmo catálogo porque nenhum dos dois depende de tela, firmware ou assinatura de serviço para continuar existindo. Dependem de um laudo, de uma proveniência e de um martelo. A mão que chanfrou a ponte já não está na sala — é por isso que o papel que descreve essa mão virou a mercadoria mais nova do leilão."
-    ],
-    "content_paragraphs": [
-      "Há um objeto em circulação neste início de dezembro em que uma roda de roleta gira de verdade: um Jacob & Co. Casino Tourbillon de 2023 fundido em ouro rosa de 18 quilates, com a mesa de jogo miniaturizada funcionando sob o turbilhão. É por ele — e não por uma três-agulhas sóbria — que a Goldin resolveu empurrar a porta da alta relojoaria. O leiloeiro de Nova Jersey, casa feita de cartas de beisebol, memorabilia esportiva e itens de cultura pop, abriu sua primeira venda dedicada exclusivamente a relógios: 85 lotes, catálogo aberto online, lances até 9 de dezembro. Escolher uma roleta de cassino como entrada diz algo sobre a estratégia. A casa não pretende disputar com as antiquárias de Genebra o território da sobriedade demonstrada. Pretende levar para dentro da mecânica a linguagem documental que já usa em papel timbrado e cartão selado.",
-      "A peça que batizou a manchete é mais antiga que o apetite do mercado por ela: um Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, com o aro de vinte e quatro horas dividido em azul e vermelho e o ponteiro extra que lê um segundo fuso enquanto o principal cumpre seu horário. O Robb Report o lista ao lado de um IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021, de um Omega Seamaster “Commander’s Watch” ligado a James Bond, de um Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022 e de um Hublot King Power “Diego Maradona” de 2012 — este com o detalhe mais revelador do lote — a caixa original, uma camisa da seleção argentina assinada e o certificado de autenticidade da própria Hublot. Repare no que a casa escolheu juntar numa só arrematação. A assinatura e o papel entram como partes do objeto; o movimento, sozinho, não fecha a história.",
-      "O que a Goldin transporta para os relógios é a grade — e ela tem endereço. A casa firmou parceria com a Timepiece Grading Specialists (TGS), serviço independente de verificação e classificação de condição fundado por Fred Savage, e cada anúncio do catálogo traz os detalhes do relatório abaixo da descrição. Não é selo decorativo: é a decisão de que um terceiro sem interesse no martelo abra a caixa, leia o calibre e escreva o que encontrou, inclusive o que desagrada. Dave Amerman, responsável pela receita da Goldin, descreve a política como fundadora. Desde o primeiro leilão de Ken Goldin, em 2012, o lema interno é que toda peça vendida chegue ao comprador com certificado de terceira parte neutra. “Não queremos que ninguém compre algo e volte dizendo que não é real”, diz Amerman. “Você não exige respeito e confiança; tem de merecê-los.”",
-      "A origem da aposta é quase doméstica. Quando a Netflix estreou em 2023 a primeira das três temporadas de King of Collectibles, documentário sobre o negócio da casa, o telefone mudou de público. “Depois que o programa foi ao ar, praticamente qualquer pessoa com qualquer coisa colecionável nos procurou”, conta Amerman. “Não vendemos belas-artes, mas ao mesmo tempo estou numa reunião com um cara que tem uma pintura de 80 milhões de dólares. Tivemos todas essas oportunidades de acrescentar outros colecionáveis, mas precisávamos criar um lugar e um ambiente para vendê-los.” A relojoaria entrou por esse vão: não porque a casa descobriu subitamente as complicações suíças, mas porque precisou de um ambiente para o que lhe ofereciam. Savage diz que a aproximação é antiga — ligou a frio, anos atrás, para propor que a Goldin montasse um departamento de relógios com a mesma transparência e a mesma certificação independente que já aplicava a moedas, quadrinhos e cartas. “Empresas assim entendem o valor de um colecionável graduado.”",
-      "Resta o contraste que Savage aponta com um episódio próprio, mais útil que qualquer comunicado de imprensa. Há cerca de quatro anos, interessado em alguns lotes de uma venda importante, pediu quatro ou cinco relatórios de condição — e ouviu, ao entrar no preview em Los Angeles, um comentário sobre “o cara que queria saber tudo sobre tudo”. “Pensei: tem de haver um jeito melhor”, recorda. “Não se deveria ser julgado por querer saber sobre aquilo em que se vai gastar dinheiro.” Aí mora o que esta entrada vale para o ofício: um turbilhão de 2023 e um GMT-Master de 1982 dividem o mesmo catálogo porque nenhum dos dois depende de tela, firmware ou assinatura de serviço para continuar existindo. Dependem de um laudo, de uma proveniência e de um martelo. A mão que chanfrou a ponte já não está na sala — é por isso que o papel que descreve essa mão virou a mercadoria mais nova do leilão."
-    ],
-    "specs": {
-      "Casa / Leilão": "Goldin, leiloeiro de colecionáveis sediado em Nova Jersey — primeira venda dedicada exclusivamente a relógios, 85 lotes",
-      "Peça-âncora / Objeto": "Rolex Oyster Perpetual GMT-Master “Pepsi” de circa 1982, com aro de 24 horas em azul e vermelho e ponteiro de segundo fuso",
-      "Outros Lotes / Loteamento": "Jacob & Co. Casino Tourbillon de 2023 em ouro rosa 18k com roleta funcional; IWC Big Pilot’s Perpetual Calendar Tourbillon “Le Petit Prince” de 2021; Omega Seamaster “Commander’s Watch” de James Bond; Louis Vuitton Tambour Spin Time Air Quantum Automatic de 2022; Hublot King Power “Diego Maradona” de 2012 com caixa original, camisa assinada da Argentina e certificado da Hublot",
-      "Certificação / Laudo": "Timepiece Grading Specialists (TGS), serviço independente de verificação e classificação de condição fundado por Fred Savage; os detalhes do relatório aparecem abaixo da descrição de cada item",
-      "Procedência / Política": "lema da casa desde o primeiro leilão de Ken Goldin, em 2012 — toda peça vendida acompanha certificado de terceira parte neutra, declarado por Dave Amerman, head de receita",
-      "Janela / Encerramento": "lances abertos online até 9 de dezembro, com King of Collectibles (Netflix) como origem do fluxo de consignações desde 2023"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-04T01:24:28.000Z",
-    "published_at": "2026-12-04T01:24:28.000Z",
-    "sourceUrl": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/",
-    "source_url": "https://robbreport.com/style/watch-collector/goldin-auction-house-watches-1238890131/"
   },
 ];
 
