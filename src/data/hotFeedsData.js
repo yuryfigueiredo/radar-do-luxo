@@ -114,6 +114,7 @@ export const INITIAL_HOT_PAUTAS = [
     "publishedTime": "Detectado ao vivo nas últimas 24h",
     "createdAt": "2026-12-12T11:20:13.781Z",
     "validityHours": 24,
+    "statusMotivo": "stupidDOPE bloqueia fetch não-navegador (Sucuri) e a única foto deitada >=1000px do lote 172 mora em www.christies.com/img/LotImages/, que expira o orçamento da auditoria (medido 2026-12-12); lote já fechou sem lances",
     "specsPreview": {
       "atelie": "Savoir-faire artesanal europeu",
       "materia_prima": "Couros e tecidos nobres de curtume tradicional",
@@ -121,7 +122,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "queimada"
   },
   {
     "id": "pauta-live-supercarros-mxkbpfnd-a8fe",
@@ -146,9 +147,10 @@ export const INITIAL_HOT_PAUTAS = [
       "painel": "Instrumentação esqueletizada em titânio e safira",
       "aceleracao": "0-100 km/h em 2,0s (V-Max 445 km/h)"
     },
+    "statusMotivo": "janela ao vivo já carrega o Tourbillon sob três ângulos (lançamento V16 8.3L, 1.800 cv, Équipe Pur Sang) e o dedupe reprova título com 'bugatti'+'tourbillon'; apuração seria boato de relatório, sem fato novo verificável",
     "suggestedImage": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "duplicada"
   },
   {
     "id": "pauta-live-arquitetura-mxkbpg37-lmm4",
@@ -175,7 +177,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "published"
   },
   {
     "id": "pauta-live-relogios-mxkbpfcb-er4a",
@@ -307,9 +309,10 @@ export const INITIAL_HOT_PAUTAS = [
       "telemetria": "Calibração de pista",
       "curadoria": "Gabriel Fontes"
     },
+    "statusMotivo": "o mesmo fato (entrega do P72 nº 007 no México) já está ao vivo em duas matérias publicadas na rodada de 11/12; registro duplicado do mesmo evento",
     "suggestedImage": "https://images.unsplash.com/photo-1661311928884-7e36f478109f?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "duplicada"
   },
   {
     "id": "pauta-live-supercarros-mxjba11f-z34l",
