@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-pagani-utopia-f-160-rumor-5273",
+    "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv",
+    "title": "Pagani Utopia F: os 160 carros do rumor que trocam o farol extra do Zonda F por quádruplos descobertos e teto de vidro",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "13 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "The Supercar Blog escreveu em 13 de dezembro de 2026 que a Pagani trabalha num Utopia F, homenagem ao Zonda F montada sobre a base do Utopia: faróis quádruplos descobertos, concha dianteira nova, teto de vidro inteiramente novo e lanternas traseiras redesenhadas, com tiragem possivelmente limitada a 80 cupês e 80 roadsters e primeiras entregas previstas para o fim de 2028. A fábrica não confirmou nada — e o rumor não precisa confirmar para que a ficha herdada seja medida: o V12 60° de 5.980 cc biturbo desenvolvido pela Mercedes-AMG entrega 864 cv a 6.000 rpm e 1.100 Nm, enquanto o Zonda F de 2005 fez 602 cv com um 7,3 litros aspirado em 25 unidades.",
+    "contentParagraphs": [
+      "<p>The Supercar Blog escreveu em 13 de dezembro de 2026 que a Pagani trabalha num modelo chamado Utopia F — homenagem ao Zonda F montada sobre a base do Utopia — com faróis quádruplos descobertos, concha dianteira e abas novas, teto de vidro inteiramente novo e lanternas traseiras redesenhadas. A tiragem poderia se limitar a 80 cupês e 80 roadsters, 160 no total, com primeiras entregas previstas para o fim de 2028. O texto não traz uma palavra da fábrica, e essa é a régua do que segue: o programa é rumor; a ficha que ele herda é medida.</p>",
+      "<p>O carro que empresta o nome é verificável até o parafuso. O Zonda F estreou no Salão de Genebra de 2005 e é chamado também de Zonda Fangio — homenagem ao piloto Juan Manuel Fangio; a linha inteira, apresentada em Genebra em 1999 com o C12, tinha o nome previsto de 'Fangio F1' e foi rebatizada para o vento Zonda, corrente de ar quente sobre a Argentina, depois da morte do piloto em 1995. O F trouxe o V12 7,3 litros Mercedes-AMG M297 com admissão, escapamento e ECU revistos: 602 cv (594 hp) a 6.150 rpm e 760 Nm a 4.000 rpm, 345 km/h de ponta e 0 a 100 km/h em 3,6 segundos, com 1.230 kg. A produção foi limitada a 25 carros.</p>",
+      "<p>O detalhe que o rumor quer trocar está na frente. O Zonda F saiu de fábrica com um farol a mais e configuração nova de neblina na grelha inferior, além de dianteira revisada, spoiler traseiro novo e freios de carbono-cerâmica de 380 mm com a Brembo, escapamento em Inconel e plenum de admissão em alumínio hidroformado. O Utopia F é descrito com quádruplos faróis descobertos e concha dianteira nova — a assinatura óptica do F de 2005 lida por quem desenha em 2026. O que não muda é o bloco: o rumor mantém o V12 60° de 5.980 cc com dois turbos desenvolvido pela Mercedes-AMG para a Pagani, 864 cv (635 kW) a 6.000 rpm e 1.100 Nm entre 2.800 e 5.900 rpm — os 811 lb-ft citados na fonte — com caixa Xtrac de sete marchas, em manual puro ou automatizada, e diferencial eletromecânico.</p>",
+      "<p>A aritmética da escassez é onde o rumor pesa mais. O Utopia foi apresentado em 12 de setembro de 2022 no Teatro Lirico, em Milão, sob o código interno C10 — o terceiro modelo da casa, depois do C8 Zonda e do C9 Huayra — e sua produção de cupê foi desenhada em 99 exemplares, todos já atribuídos a clientes desde a primeira entrega, em outubro de 2023, com base a partir de US$ 2,19 milhões. O roadster chegou em 30 de julho de 2024, limitado a 130 unidades e preço inicial de € 3,1 milhões. Sobre um cupê esgotado, o rumor soma mais 80: são 179 cupês de um modelo cuja série inteira ficou em 99 — e 160 Utopia F superariam, em número, os 140 Zondas que a casa havia construído em vinte anos de linha, conta feita em 2019.</p>",
+      "<p>O que se pode afirmar hoje é o que se mede: monocoque em carbo-titânio HP62 G2 e Carbo-Triax HP62 com subchassi tubulares dianteiro e traseiro em aço CrMo, discos de carbono-cerâmica Brembo de 410×38 mm à frente com pinças monolíticas de seis pistões e 390×34 mm atrás, aros de liga forjada de 21 polegadas na frente e 22 atrás, tudo montado em San Cesario sul Panaro, na Itália. O Utopia F não tem data, não tem chassi e não tem confirmação da fábrica — tem um nome emprestado de um carro de 25 unidades que precisava de um farol a mais para caber na regra. Se ele existir, o que se compra não é o futuro da Pagani: é um F de 2026 escrito sobre a ficha de 2005.</p>"
+    ],
+    "content_paragraphs": [
+      "<p>The Supercar Blog escreveu em 13 de dezembro de 2026 que a Pagani trabalha num modelo chamado Utopia F — homenagem ao Zonda F montada sobre a base do Utopia — com faróis quádruplos descobertos, concha dianteira e abas novas, teto de vidro inteiramente novo e lanternas traseiras redesenhadas. A tiragem poderia se limitar a 80 cupês e 80 roadsters, 160 no total, com primeiras entregas previstas para o fim de 2028. O texto não traz uma palavra da fábrica, e essa é a régua do que segue: o programa é rumor; a ficha que ele herda é medida.</p>",
+      "<p>O carro que empresta o nome é verificável até o parafuso. O Zonda F estreou no Salão de Genebra de 2005 e é chamado também de Zonda Fangio — homenagem ao piloto Juan Manuel Fangio; a linha inteira, apresentada em Genebra em 1999 com o C12, tinha o nome previsto de 'Fangio F1' e foi rebatizada para o vento Zonda, corrente de ar quente sobre a Argentina, depois da morte do piloto em 1995. O F trouxe o V12 7,3 litros Mercedes-AMG M297 com admissão, escapamento e ECU revistos: 602 cv (594 hp) a 6.150 rpm e 760 Nm a 4.000 rpm, 345 km/h de ponta e 0 a 100 km/h em 3,6 segundos, com 1.230 kg. A produção foi limitada a 25 carros.</p>",
+      "<p>O detalhe que o rumor quer trocar está na frente. O Zonda F saiu de fábrica com um farol a mais e configuração nova de neblina na grelha inferior, além de dianteira revisada, spoiler traseiro novo e freios de carbono-cerâmica de 380 mm com a Brembo, escapamento em Inconel e plenum de admissão em alumínio hidroformado. O Utopia F é descrito com quádruplos faróis descobertos e concha dianteira nova — a assinatura óptica do F de 2005 lida por quem desenha em 2026. O que não muda é o bloco: o rumor mantém o V12 60° de 5.980 cc com dois turbos desenvolvido pela Mercedes-AMG para a Pagani, 864 cv (635 kW) a 6.000 rpm e 1.100 Nm entre 2.800 e 5.900 rpm — os 811 lb-ft citados na fonte — com caixa Xtrac de sete marchas, em manual puro ou automatizada, e diferencial eletromecânico.</p>",
+      "<p>A aritmética da escassez é onde o rumor pesa mais. O Utopia foi apresentado em 12 de setembro de 2022 no Teatro Lirico, em Milão, sob o código interno C10 — o terceiro modelo da casa, depois do C8 Zonda e do C9 Huayra — e sua produção de cupê foi desenhada em 99 exemplares, todos já atribuídos a clientes desde a primeira entrega, em outubro de 2023, com base a partir de US$ 2,19 milhões. O roadster chegou em 30 de julho de 2024, limitado a 130 unidades e preço inicial de € 3,1 milhões. Sobre um cupê esgotado, o rumor soma mais 80: são 179 cupês de um modelo cuja série inteira ficou em 99 — e 160 Utopia F superariam, em número, os 140 Zondas que a casa havia construído em vinte anos de linha, conta feita em 2019.</p>",
+      "<p>O que se pode afirmar hoje é o que se mede: monocoque em carbo-titânio HP62 G2 e Carbo-Triax HP62 com subchassi tubulares dianteiro e traseiro em aço CrMo, discos de carbono-cerâmica Brembo de 410×38 mm à frente com pinças monolíticas de seis pistões e 390×34 mm atrás, aros de liga forjada de 21 polegadas na frente e 22 atrás, tudo montado em San Cesario sul Panaro, na Itália. O Utopia F não tem data, não tem chassi e não tem confirmação da fábrica — tem um nome emprestado de um carro de 25 unidades que precisava de um farol a mais para caber na regra. Se ele existir, o que se compra não é o futuro da Pagani: é um F de 2026 escrito sobre a ficha de 2005.</p>"
+    ],
+    "specs": {
+      "Propulsão herdada": "Pagani V12 60° de 5.980 cc com dois turbos, desenvolvido pela Mercedes-AMG: 864 cv (635 kW) a 6.000 rpm e 1.100 Nm de 2.800 a 5.900 rpm",
+      "Transmissão": "Caixa Pagani by Xtrac de sete marchas, em manual puro ou automatizada, com diferencial eletromecânico — a mesma do Utopia, mantida pelo rumor",
+      "Estrutura / Freios": "Monocoque em carbo-titânio HP62 G2 e Carbo-Triax HP62 com subchassi tubulares em aço CrMo; discos Brembo de carbono-cerâmica de 410×38 mm na frente e 390×34 mm atrás",
+      "Tiragem em rumor": "80 cupês e 80 roadsters, 160 no total — contra os 99 cupês do Utopia já atribuídos a clientes e os 130 roadsters de 2024",
+      "Janela de entregas": "Primeiras entregas previstas para o fim de 2028 segundo The Supercar Blog; nenhuma confirmação da fábrica até 13 de dezembro de 2026",
+      "Precedente medido": "Zonda F de 2005: V12 7,3 litros M297 com 602 cv a 6.150 rpm, 345 km/h de ponta, 1.230 kg e 25 unidades com um farol a mais na dianteira"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 86,
+    "ranking_score": 86,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-13T18:24:00.000Z",
+    "published_at": "2026-12-13T18:24:00.000Z",
+    "sourceUrl": "https://www.thesupercarblog.com/exclusive-paganis-next-hypercar-could-be-a-zonda-inspired-utopia-f/",
+    "source_url": "https://www.thesupercarblog.com/exclusive-paganis-next-hypercar-could-be-a-zonda-inspired-utopia-f/"
+  },
+  {
     "id": "art-cartier-crash-1967-7156",
     "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156",
     "title": "Cartier Crash de 1967: os HK$ 15,6 Milhões e os Três Exemplares de Londres que Valeram um Recorde Mundial",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Próxima onda": "Primeiros Roger Dubuis sobre movimentos de Le Brassus ainda em torno de £ 19 mil; Franck Muller antigos e Jaeger-LeCoultre Reverso em reprecificação"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1428,62 +1483,6 @@ export const ARTICLES = [
     "published_at": "2026-12-05T01:35:00.000Z",
     "sourceUrl": "https://rmsothebys.com/media-center/press-releases/pa27_1/",
     "source_url": "https://rmsothebys.com/media-center/press-releases/pa27_1/"
-  },
-
-{
-    "id": "art-sri-italian-sea-group-4193",
-    "slug": "sri-global-arremata-the-italian-sea-group-220-milhoes-florenca-leilao-sem-segundo-lance-perini-navi-picchiotti",
-    "title": "SRI Global Arremata a The Italian Sea Group por € 220 Milhões em Florença: o Leilão que Fechou Sem Segundo Lance e Entrega Perini Navi e Picchiotti a Dois Sócios",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "4 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://powerboat.news/wp-content/uploads/2026/08/italian-sea-group-signage.webp",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O Powerboat News e a Baird Maritime registram a mesma sessão: em 16 de novembro, sob procedimento do tribunal de Florença, a SRI Global arrematou todo o negócio operacional da The Italian Sea Group por € 220 milhões (US$ 242,3 milhões), e o leilão eletrônico terminou sem que o valor subisse — a Azimut-Benetti, única outra proponente admitida, manteve € 210 milhões e renunciou ao direito de lançar mais. Duas ofertas ficaram fora: € 221 milhões da Palumbo, protocolados em 13 de novembro fora dos prazos e sem incluir o estaleiro turco, e € 250 milhões da T.I.S.G. Asia Investment Holding, de Hong Kong, sobre a qual não há decisão judicial de habilitação nem prova de fundos. O comprador são dois nomes: Giulio Gallazzi com 52% e a Finvacchi, de Bernardo Vacchi, com 48%. Recebem quatro sites produtivos — Marina di Carrara, La Spezia, Viareggio e Terni — e seis marcas: Admiral, Tecnomar, Perini Navi, Picchiotti, NCA Refit e a marcenaria Celi 1920. O grupo pediu concordato preventivo em 1º de julho depois de € 170,9 milhões de prejuízo líquido em 2025 sobre € 295 milhões de receita (–27%); as ações não negociam desde 3 de novembro, os créditos privilegiados recebem integralmente, os quirografários cerca de 10% e os subordinados nada. A locação anterior à venda correria desde 1º de dezembro a € 10.000 mensais por cinco meses, prorrogáveis por três, com cerca de 500 empregados diretos e aproximadamente 2.000 postos em jogo.",
-    "contentParagraphs": [
-      "Existe um número que define um leilão e não é o do vencedor: é o do lance que ninguém deu depois. Em 16 de novembro, num procedimento conduzido sob controle do tribunal de Florença, a SRI Global arrematou todo o negócio operacional da The Italian Sea Group por € 220 milhões (US$ 242,3 milhões), e o leilão eletrônico se encerrou sem que o valor subisse um euro. A Azimut-Benetti, única outra proponente admitida, mantinha € 210 milhões em pé e abriu mão do direito de apresentar lances superiores. A ausência de disputa no fechamento não significa ausência de disputa: ela ocorreu antes, por documentos, e deixou duas propostas de fora — a de € 221 milhões do grupo Palumbo e a de € 250 milhões de uma holding de Hong Kong. Um ativo deste porte não foi barato porque ninguém quis; foi barato porque quem quis chegou depois do prazo.",
-      "O que o tribunal examinou não foi o montante, foi o papel. A oferta de € 221 milhões da Palumbo foi protocolada em 13 de novembro, fora dos prazos do procedimento e sem incluir o estaleiro turco, e ficou de fora. A T.I.S.G. Asia Investment Holding Limited — constituída em Hong Kong, com 50% da Lit Yachting Limited e 50% do próprio chief executive, Traugott Kaminski — declarou em 15 de novembro ter depositado € 250 milhões (US$ 278,6 milhões) na corte e pedido habilitação no processo. O Powerboat News não encontrou decisão judicial sobre esse pedido e, contatada, a empresa respondeu em 17 de novembro apenas que sua oferta havia sido excluída, em declaração que não traz prova de fundos. Aqui vale a régua que separa um patrimônio de uma promessa: preço sem demonstração de caixa não é lance, é comunicado. A regularidade documental custou, nesta sala, trinta milhões de euros a mais do que o numerário anunciado.",
-      "O comprador é mais enxuto que o objeto. Giulio Gallazzi e Bernardo Vacchi compareceram à sessão pela SRI Global: Gallazzi detém 52% da sociedade e a Finvacchi, veículo de investimento de Vacchi, os 48% restantes. Dois nomes recebem quatro sites produtivos — Marina di Carrara, La Spezia, Viareggio e Terni — e seis marcas: Admiral, Tecnomar, Perini Navi, Picchiotti, a NCA Refit e a marcenaria Celi 1920, instalada na Úmbria. Do outro lado estavam o presidente do conselho da The Italian Sea Group, Saverio Schiavone, e o chief executive Giovanni Costantino, com seus assessores. Não há fundo soberano, consórcio bancário ou lista de herdeiros nesta transação: há quatro pessoas nomeadas pela reportagem e um cartório de tribunal. É a forma mais silenciosa de mudança de controle disponível a um grupo industrial — e exatamente a que o capital dinástico prefere quando o preço cai abaixo do que o ativo fatura.",
-      "O preço só faz sentido contra a receita. A The Italian Sea Group abriu procedimento de composição negociada em 16 de março de 2026 e pediu o concordato preventivo em 1º de julho, depois de registrar € 170,9 milhões de prejuízo líquido no exercício de 2025 sobre € 295 milhões de faturamento — queda de 27% na receita. O processo competitivo reuniu 11 propostas não vinculantes até 15 de setembro e cinco vinculantes, e em 2 de novembro o conselho escolheu a da SRI como oferta de referência do plano de reestruturação. € 220 milhões equivale, portanto, a cerca de 74,6% de um único ano de faturamento do grupo: quatro estaleiros e seis marcas trocam de dono por menos do que vendem em doze meses. As ações não negociam desde 3 de novembro. O plano de composição paga integralmente os créditos privilegiados, aproximadamente 10% aos quirografários e nada aos subordinados — a hierarquia de quem perde está escrita antes do nome de quem compra.",
-      "Resta o pedaço mais banal e mais decisivo: a data em que alguém é dono de fato. O plano aluga o negócio à SRI Global antes da venda — pelos relatórios citados antes do leilão, locação a partir de 1º de dezembro por € 10.000 mensais, por cinco meses, prorrogáveis por três. A conta é obscena na sua modéstia: € 20 por empregado direto por mês para uma força de aproximadamente 500 pessoas, num grupo cuja cadeia envolve cerca de 2.000 postos, sendo cerca de 1.500 na rede de fornecedores. A Baird Maritime acrescenta € 40 milhões destinados a reativar a operação, elevando o comprometimento a € 260 milhões, e registra que a própria escassez de caixa deixou em risco os salários de novembro e o décimo terceiro. O conselho tinha reunião marcada para 23 de novembro a fim de pedir ao tribunal a autorização da locação e de um acordo preliminar de venda, sob três condições documentais: prova dos fundos disponíveis da SRI, aprovações das autoridades competentes — incluídas as portuárias — e acordos com os sindicatos; a fonte não relata o resultado dessa reunião. A audiência de admissão do concordato está marcada para 23 de dezembro, e o Powerboat News não encontrou decisão sobre o próprio concordato. A empresa havia declarado considerar possível assinar a locação na primeira semana de dezembro — que é esta. Quatro estaleiros, seis marcas e 2.000 empregos custam hoje € 10.000 por mês: enquanto o tribunal de Florença não assinar, isso é aluguel, não patrimônio."
-    ],
-    "content_paragraphs": [
-      "Existe um número que define um leilão e não é o do vencedor: é o do lance que ninguém deu depois. Em 16 de novembro, num procedimento conduzido sob controle do tribunal de Florença, a SRI Global arrematou todo o negócio operacional da The Italian Sea Group por € 220 milhões (US$ 242,3 milhões), e o leilão eletrônico se encerrou sem que o valor subisse um euro. A Azimut-Benetti, única outra proponente admitida, mantinha € 210 milhões em pé e abriu mão do direito de apresentar lances superiores. A ausência de disputa no fechamento não significa ausência de disputa: ela ocorreu antes, por documentos, e deixou duas propostas de fora — a de € 221 milhões do grupo Palumbo e a de € 250 milhões de uma holding de Hong Kong. Um ativo deste porte não foi barato porque ninguém quis; foi barato porque quem quis chegou depois do prazo.",
-      "O que o tribunal examinou não foi o montante, foi o papel. A oferta de € 221 milhões da Palumbo foi protocolada em 13 de novembro, fora dos prazos do procedimento e sem incluir o estaleiro turco, e ficou de fora. A T.I.S.G. Asia Investment Holding Limited — constituída em Hong Kong, com 50% da Lit Yachting Limited e 50% do próprio chief executive, Traugott Kaminski — declarou em 15 de novembro ter depositado € 250 milhões (US$ 278,6 milhões) na corte e pedido habilitação no processo. O Powerboat News não encontrou decisão judicial sobre esse pedido e, contatada, a empresa respondeu em 17 de novembro apenas que sua oferta havia sido excluída, em declaração que não traz prova de fundos. Aqui vale a régua que separa um patrimônio de uma promessa: preço sem demonstração de caixa não é lance, é comunicado. A regularidade documental custou, nesta sala, trinta milhões de euros a mais do que o numerário anunciado.",
-      "O comprador é mais enxuto que o objeto. Giulio Gallazzi e Bernardo Vacchi compareceram à sessão pela SRI Global: Gallazzi detém 52% da sociedade e a Finvacchi, veículo de investimento de Vacchi, os 48% restantes. Dois nomes recebem quatro sites produtivos — Marina di Carrara, La Spezia, Viareggio e Terni — e seis marcas: Admiral, Tecnomar, Perini Navi, Picchiotti, a NCA Refit e a marcenaria Celi 1920, instalada na Úmbria. Do outro lado estavam o presidente do conselho da The Italian Sea Group, Saverio Schiavone, e o chief executive Giovanni Costantino, com seus assessores. Não há fundo soberano, consórcio bancário ou lista de herdeiros nesta transação: há quatro pessoas nomeadas pela reportagem e um cartório de tribunal. É a forma mais silenciosa de mudança de controle disponível a um grupo industrial — e exatamente a que o capital dinástico prefere quando o preço cai abaixo do que o ativo fatura.",
-      "O preço só faz sentido contra a receita. A The Italian Sea Group abriu procedimento de composição negociada em 16 de março de 2026 e pediu o concordato preventivo em 1º de julho, depois de registrar € 170,9 milhões de prejuízo líquido no exercício de 2025 sobre € 295 milhões de faturamento — queda de 27% na receita. O processo competitivo reuniu 11 propostas não vinculantes até 15 de setembro e cinco vinculantes, e em 2 de novembro o conselho escolheu a da SRI como oferta de referência do plano de reestruturação. € 220 milhões equivale, portanto, a cerca de 74,6% de um único ano de faturamento do grupo: quatro estaleiros e seis marcas trocam de dono por menos do que vendem em doze meses. As ações não negociam desde 3 de novembro. O plano de composição paga integralmente os créditos privilegiados, aproximadamente 10% aos quirografários e nada aos subordinados — a hierarquia de quem perde está escrita antes do nome de quem compra.",
-      "Resta o pedaço mais banal e mais decisivo: a data em que alguém é dono de fato. O plano aluga o negócio à SRI Global antes da venda — pelos relatórios citados antes do leilão, locação a partir de 1º de dezembro por € 10.000 mensais, por cinco meses, prorrogáveis por três. A conta é obscena na sua modéstia: € 20 por empregado direto por mês para uma força de aproximadamente 500 pessoas, num grupo cuja cadeia envolve cerca de 2.000 postos, sendo cerca de 1.500 na rede de fornecedores. A Baird Maritime acrescenta € 40 milhões destinados a reativar a operação, elevando o comprometimento a € 260 milhões, e registra que a própria escassez de caixa deixou em risco os salários de novembro e o décimo terceiro. O conselho tinha reunião marcada para 23 de novembro a fim de pedir ao tribunal a autorização da locação e de um acordo preliminar de venda, sob três condições documentais: prova dos fundos disponíveis da SRI, aprovações das autoridades competentes — incluídas as portuárias — e acordos com os sindicatos; a fonte não relata o resultado dessa reunião. A audiência de admissão do concordato está marcada para 23 de dezembro, e o Powerboat News não encontrou decisão sobre o próprio concordato. A empresa havia declarado considerar possível assinar a locação na primeira semana de dezembro — que é esta. Quatro estaleiros, seis marcas e 2.000 empregos custam hoje € 10.000 por mês: enquanto o tribunal de Florença não assinar, isso é aluguel, não patrimônio."
-    ],
-    "specs": {
-      "Objeto / Perímetro": "Todo o negócio operacional da The Italian Sea Group, com os sites de Marina di Carrara, La Spezia, Viareggio e Terni",
-      "Marcas / Ativos": "Admiral, Tecnomar, Perini Navi, Picchiotti, NCA Refit e a marcenaria Celi 1920, na Úmbria",
-      "Preço / Martelo": "€ 220 milhões (US$ 242,3 milhões) no leilão do tribunal de Florença em 16 de novembro de 2026, encerrado sem lance superior",
-      "Compromisso / Caixa": "€ 40 milhões adicionais para reativar a operação — € 260 milhões de comprometimento declarado",
-      "Ofertas / Excluídas": "Palumbo € 221 milhões (fora do prazo, sem o estaleiro turco) e T.I.S.G. Asia € 250 milhões (sem habilitação nem prova de fundos); Azimut-Benetti manteve € 210 milhões",
-      "Credores / Classes": "Privilegiados integralmente, quirografários cerca de 10%, subordinados nada; admissão do concordato em 23 de dezembro"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-04T22:30:18.000Z",
-    "published_at": "2026-12-04T22:30:18.000Z",
-    "sourceUrl": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/",
-    "source_url": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/"
   },
 
 ];

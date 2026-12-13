@@ -2250,5 +2250,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "relogios",
             "authorSlug": "clara-meirelles",
             "publishedAt": "2026-12-13T15:23:26.000Z"
+      },
+      {
+            "id": "art-pagani-utopia-f-160-rumor-5273",
+            "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv",
+            "title": "Pagani Utopia F: os 160 carros do rumor que trocam o farol extra do Zonda F por quádruplos descobertos e teto de vidro",
+            "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
+            "sourceUrl": "https://www.thesupercarblog.com/exclusive-paganis-next-hypercar-could-be-a-zonda-inspired-utopia-f/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-13T18:24:00.000Z"
       }
 ];
