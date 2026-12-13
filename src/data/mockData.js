@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-cartier-crash-1967-7156",
+    "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156",
+    "title": "Cartier Crash de 1967: os HK$ 15,6 Milhões e os Três Exemplares de Londres que Valeram um Recorde Mundial",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "13 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O Cartier Crash de cerca de 1967 vendido na Important Watches da Sotheby's em abril abriu a HK$ 3 milhões (£ 289 mil), foi disputado por oito arrematantes durante nove minutos e fechou em HK$ 15,6 milhões (aproximadamente £ 1,5 milhão) — novo recorde mundial para qualquer relógio de pulso da maison, e um de apenas três exemplares daquele ano saídos da filial londrina sob Jean-Jacques Cartier. Os números vêm do relatório de Joshua Hendren para a 10 Magazine: em maio, a Phillips em Genebra somou £ 73 milhões e 43 recordes em dois dias, com arrematantes de 74 países; um Patek Philippe Ref. 2523 World Time passou de £ 7,7 milhões (US$ 10,2 milhões), o dobro da estimativa; e um Akrivia AK-06 em aço, um de 25, bateu £ 2,95 milhões. Sam Hines, da Sotheby's, e Remi Guillemin, da Christie's, descrevem a mesma virada demográfica: há vinte anos 85% dos compradores eram dealers; hoje são colecionadores privados, parte deles no início dos trinta.",
+    "contentParagraphs": [
+      "O martelo levou nove minutos para cair, e o número que ficou foi HK$ 15,6 milhões — cerca de £ 1,5 milhão — pelo Cartier Crash de por volta de 1967 posto à venda na Important Watches da Sotheby's em abril, com abertura em HK$ 3 milhões (£ 289 mil). Oito arrematantes empurraram a caixa oval deformada para além de HK$ 7 milhões; os dois últimos, um colecionador japonês e um comprador recém-chegado do Oriente Médio, ficaram sozinhos até o alto do pavão. Sam Hines, chairman global de relógios da casa, descreveu o instante como “uma onda de emoções mistas — alegria, excitação e ansiedade, todas ao mesmo tempo”, e uma das maiores sensações do mundo. O resultado virou o novo recorde mundial para qualquer relógio de pulso da Cartier.",
+      "A escassez explica esse preço melhor que a moda. Naquele ano, a filial londrina da Cartier — então dirigida por Jean-Jacques Cartier, bisneto do fundador Louis-François — produziu três exemplares do Crash. Três caixas curvadas em ouro, num ateliê que trabalhava em tiragens tão pequenas que os sobreviventes de 1967 hoje ocupam o degrau mais alto da coleção, aquele que nenhum catálogo de novidade alcança. É a lição que o mercado acabou de aprender a pagar: há formas que só existem porque uma mão decidiu a curva, e dinheiro nenhum recompra o tempo que aquela decisão levou.",
+      "O Crash não foi exceção, foi sintoma com calendário. Em maio, a praça da Phillips em Genebra se tornou o leilão de relógios mais lucrativo já realizado: £ 73 milhões somados, 43 recordes mundiais em dois dias e arrematantes de 74 países. O lote líder foi um Patek Philippe Ref. 2523 World Time, acima de £ 7,7 milhões (US$ 10,2 milhões) — o dobro da estimativa e apenas o terceiro relógio de pulso vintage a passar de dez milhões de dólares numa sala. Nove relógios de F.P. Journe produziram seis recordes mundiais entre si, e um AK-06 da Akrivia, microbrand de Genebra, um dos só 25 exemplares em aço, bateu £ 2,95 milhões: a manufatura independente, a que vive de buril e não de linha de montagem, assumiu o topo da tabela.",
+      "Mudou o número, mudou sobretudo quem senta na sala. Hines fala de um contingente crescente de fortunas chegando à coleção “a um ritmo nunca visto”, com o Oriente Médio entre as regiões que mais crescem e a Ucrânia emergindo como fonte nova de compradores ricos. “Durante décadas a idade média de um colecionador era 50. Hoje, alguns dos compradores mais importantes do mundo estão no início dos trinta”, diz ele, e nota que o desenho da caixa passou a pesar tanto quanto a complicação dentro dela. Remi Guillemin, chefe de relógios para Europa e Américas na Christie's, descreve um público tão bem instruído que o trabalho da casa deixou de ser explicar e virou surpreender: “o difícil, e o interessante, é conseguir surpreender os colecionadores quando abrem o catálogo a cada seis meses”. Vinte anos atrás, 85% dos compradores da Sotheby's eram dealers que conheciam o mercado por dentro; hoje a mesma proporção é de colecionadores privados, igualmente preparados e mais silenciosos — escondem o que vão arrematar por medo de que a informação vaze, a concorrência apareça e o preço suba.",
+      "A escada de valores é o argumento mais frio dessa história, e ela sobe depressa. Um Patek Philippe Ref. 2499 em ouro rosa, um dos quatro exemplares conhecidos, foi arrematado neste ano por mais de £ 7,5 milhões; o mesmo relógio havia feito cerca de £ 3,2 milhões em 2014 e £ 1,7 milhão em 2008. Hines marca o ponto de virada em 2014, quando o Henry Graves Jr Supercomplication bateu £ 15 milhões na Sotheby's de Genebra, e afirma que os leilões de relógios já caminham no mesmo patamar de algumas categorias de belas-artes em valor por lote. O que ainda não foi precificado está um degrau abaixo: os primeiros Roger Dubuis, montados sobre movimentos de Le Brassus, giram em torno de £ 19 mil, e Franck Muller antigos e Reverso da Jaeger-LeCoultre começam a buscar dinheiro sério. Para quem mede luxo em horas de mão e não em unidades por ano, a conta está fechada — o mercado descobriu, com atraso e com recorde, que não se fabrica mais o que já foi feito."
+    ],
+    "content_paragraphs": [
+      "O martelo levou nove minutos para cair, e o número que ficou foi HK$ 15,6 milhões — cerca de £ 1,5 milhão — pelo Cartier Crash de por volta de 1967 posto à venda na Important Watches da Sotheby's em abril, com abertura em HK$ 3 milhões (£ 289 mil). Oito arrematantes empurraram a caixa oval deformada para além de HK$ 7 milhões; os dois últimos, um colecionador japonês e um comprador recém-chegado do Oriente Médio, ficaram sozinhos até o alto do pavão. Sam Hines, chairman global de relógios da casa, descreveu o instante como “uma onda de emoções mistas — alegria, excitação e ansiedade, todas ao mesmo tempo”, e uma das maiores sensações do mundo. O resultado virou o novo recorde mundial para qualquer relógio de pulso da Cartier.",
+      "A escassez explica esse preço melhor que a moda. Naquele ano, a filial londrina da Cartier — então dirigida por Jean-Jacques Cartier, bisneto do fundador Louis-François — produziu três exemplares do Crash. Três caixas curvadas em ouro, num ateliê que trabalhava em tiragens tão pequenas que os sobreviventes de 1967 hoje ocupam o degrau mais alto da coleção, aquele que nenhum catálogo de novidade alcança. É a lição que o mercado acabou de aprender a pagar: há formas que só existem porque uma mão decidiu a curva, e dinheiro nenhum recompra o tempo que aquela decisão levou.",
+      "O Crash não foi exceção, foi sintoma com calendário. Em maio, a praça da Phillips em Genebra se tornou o leilão de relógios mais lucrativo já realizado: £ 73 milhões somados, 43 recordes mundiais em dois dias e arrematantes de 74 países. O lote líder foi um Patek Philippe Ref. 2523 World Time, acima de £ 7,7 milhões (US$ 10,2 milhões) — o dobro da estimativa e apenas o terceiro relógio de pulso vintage a passar de dez milhões de dólares numa sala. Nove relógios de F.P. Journe produziram seis recordes mundiais entre si, e um AK-06 da Akrivia, microbrand de Genebra, um dos só 25 exemplares em aço, bateu £ 2,95 milhões: a manufatura independente, a que vive de buril e não de linha de montagem, assumiu o topo da tabela.",
+      "Mudou o número, mudou sobretudo quem senta na sala. Hines fala de um contingente crescente de fortunas chegando à coleção “a um ritmo nunca visto”, com o Oriente Médio entre as regiões que mais crescem e a Ucrânia emergindo como fonte nova de compradores ricos. “Durante décadas a idade média de um colecionador era 50. Hoje, alguns dos compradores mais importantes do mundo estão no início dos trinta”, diz ele, e nota que o desenho da caixa passou a pesar tanto quanto a complicação dentro dela. Remi Guillemin, chefe de relógios para Europa e Américas na Christie's, descreve um público tão bem instruído que o trabalho da casa deixou de ser explicar e virou surpreender: “o difícil, e o interessante, é conseguir surpreender os colecionadores quando abrem o catálogo a cada seis meses”. Vinte anos atrás, 85% dos compradores da Sotheby's eram dealers que conheciam o mercado por dentro; hoje a mesma proporção é de colecionadores privados, igualmente preparados e mais silenciosos — escondem o que vão arrematar por medo de que a informação vaze, a concorrência apareça e o preço suba.",
+      "A escada de valores é o argumento mais frio dessa história, e ela sobe depressa. Um Patek Philippe Ref. 2499 em ouro rosa, um dos quatro exemplares conhecidos, foi arrematado neste ano por mais de £ 7,5 milhões; o mesmo relógio havia feito cerca de £ 3,2 milhões em 2014 e £ 1,7 milhão em 2008. Hines marca o ponto de virada em 2014, quando o Henry Graves Jr Supercomplication bateu £ 15 milhões na Sotheby's de Genebra, e afirma que os leilões de relógios já caminham no mesmo patamar de algumas categorias de belas-artes em valor por lote. O que ainda não foi precificado está um degrau abaixo: os primeiros Roger Dubuis, montados sobre movimentos de Le Brassus, giram em torno de £ 19 mil, e Franck Muller antigos e Reverso da Jaeger-LeCoultre começam a buscar dinheiro sério. Para quem mede luxo em horas de mão e não em unidades por ano, a conta está fechada — o mercado descobriu, com atraso e com recorde, que não se fabrica mais o que já foi feito."
+    ],
+    "specs": {
+      "Recorde estabelecido": "Cartier Crash c.1967 arrematado por HK$ 15,6 milhões (~£ 1,5 milhão) na Important Watches da Sotheby's em abril, após nove minutos e oito arrematantes; abertura em HK$ 3 milhões (£ 289 mil)",
+      "Procedência": "Um de apenas três exemplares daquele ano saídos da filial londrina da Cartier, então dirigida por Jean-Jacques Cartier, bisneto do fundador Louis-François",
+      "Praça de referência": "Phillips Genebra, maio: £ 73 milhões no total, 43 recordes mundiais em dois dias, arrematantes de 74 países",
+      "Lote líder": "Patek Philippe Ref. 2523 World Time acima de £ 7,7 milhões (US$ 10,2 milhões) — o dobro da estimativa e só o terceiro relógio de pulso vintage a passar de US$ 10 milhões",
+      "Escadinha de valor": "Patek Philippe Ref. 2499 em ouro rosa, um de quatro conhecidos: £ 1,7 milhão em 2008, cerca de £ 3,2 milhões em 2014, mais de £ 7,5 milhões em 2026",
+      "Próxima onda": "Primeiros Roger Dubuis sobre movimentos de Le Brassus ainda em torno de £ 19 mil; Franck Muller antigos e Jaeger-LeCoultre Reverso em reprecificação"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 86,
+    "ranking_score": 86,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-13T15:23:26.000Z",
+    "published_at": "2026-12-13T15:23:26.000Z",
+    "sourceUrl": "https://10magazine.com/precious-time-tw77/",
+    "source_url": "https://10magazine.com/precious-time-tw77/"
+  },
+  {
     "id": "art-lurssen-49-por-cento-royal-group-7348",
     "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348",
     "title": "Lürssen: os 49% com controle conjunto que um veículo de Cayman pediu a um estaleiro de 1875",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Prazo da revisão": "Fase 1 do controle de concentrações alemão tem um mês a partir da notificação — decisão esperada para o início de janeiro de 2027"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1429,62 +1484,6 @@ export const ARTICLES = [
     "published_at": "2026-12-04T22:30:18.000Z",
     "sourceUrl": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/",
     "source_url": "https://powerboat.news/sri-global-wins-italian-sea-group-auction/"
-  },
-
-{
-    "id": "art-feadship-love-charter-4821",
-    "slug": "feadship-love-262-pes-220-milhoes-piscina-fundo-vidro-charter-2100000-camper-nicholsons",
-    "title": "Feadship Love: 262 Pés, US$ 220 Milhões e a Piscina de Fundo de Vidro que Vai a Charta por US$ 2,1 Milhões Semanais",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "4 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://luxurylaunches.com/wp-content/uploads/2026/12/love-superyacht.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Luxurylaunches registra a Feadship Love — 262 pés, 2.500 GT, cinco pavimentos, US$ 220 milhões — entregue na semana passada a um armador britânico que a matéria não nomeia, depois de quatro anos de construção, e já inscrita na frota de charta da Camper & Nicholsons por cerca de US$ 2,1 milhões por semana. São 12 suítes privadas para 12 hóspedes e 25 tripulantes, um convés exclusivo do armador com duas master suítes de tamanho igual (terraço, Jacuzzi e closet em cada uma), piscina com fundo de vidro no convés principal, beach club no convés inferior, proa que se converte em quadra com rede quando o iate está fundeado, interiores de Sinot Yacht Architecture & Design e garagem com um tender Falcon sob medida de 30 pés (9 metros), três jet tenders Castoldi, motos aquáticas Sea-Doo de 2026 e quatro Seabob F9S. Praça: Caribe no inverno 2026/2027, Mediterrâneo no verão de 2027.",
-    "contentParagraphs": [
-      "A Love foi entregue na semana passada a um armador britânico cujo nome a Luxurylaunches não publica, e entrou na lista de charta antes de qualquer travessia privada: os 262 pés do casco já figuram na frota da Camper & Nicholsons com tarifa na casa de US$ 2,1 milhões por semana. Quatro anos de construção, US$ 220 milhões de valor declarado, disponibilidade no Caribe durante o inverno 2026/2027 e transladação prevista para o Mediterrâneo no verão de 2027. A sequência temporal é o dado duro desta história. Não há folga mensurável entre o termo de entrega e a publicação da tarifa, e o intervalo entre os dois eventos se conta em dias — o que coloca uma estrutura operacional recém-saída de obra trabalhando no regime comercial, sem o período de amaciamento que um armador costuma exigir do próprio barco.",
-      "O layout descrito pela fonte explica por que a tarifa se sustenta em 12 hóspedes e não em 24. São doze suítes privadas para doze hóspedes — um convidado por camarote, sem beliche nem sofá conversível — atendidos por 25 tripulantes, o que dá 2,08 pessoas de serviço para cada pessoa hospedada. A Love é um cinco-pavimentos com um convés exclusivo do armador, e nesse convés existem duas suítes master de tamanho igual, cada uma com terraço próprio, Jacuzzi e closet. Duas master suítes simétricas são decisão de projeto, não de decoração: significam que o iate não tem um único dono de convés. Em charta, isso converte a área mais valiosa do barco em duas suítes negociáveis em vez de uma suíte reservada a um nome — e é essa flexibilidade, e não o mármore, que autoriza o preço semanal.",
-      "Com 2.500 GT de arqueação, a lista de comodidades da fonte inclui piscina com fundo de vidro no convés principal, beach club no convés inferior, Jacuzzi e bar no sun deck, home cinema, salão de beleza, academia, escritório particular e um convés de proa projetado para virar quadra esportiva com rede quando o iate está fundeado. Duas dessas linhas são esforço estrutural, não adjetivo. Uma piscina no convés principal coloca toneladas de água acima da linha de flutuação, a pouca distância do centro de gravidade do barco; o fundo de vidro interrompe a continuidade da chapa do convés e obriga reforço ao redor do vão para que a estrutura continue absorvendo o momento fletor que a chapa deixou de receber sozinho. A quadra de proa trabalha na direção oposta: ocupa a área que nenhuma suíte disputa e só funciona fundeada, o que é um número de uso real, não de catálogo.",
-      "A garagem de tenders e brinquedos é a peça que define quantos dos 12 hóspedes chegam a terra numa travessia só. A fonte lista quatro embarcações: um tender limousine Falcon sob medida de 30 pés (9 metros) e três jet tenders Castoldi, além de motos aquáticas Sea-Doo modelo 2026 e quatro propulsubaquáticos Seabob F9S. O Falcon de 9 metros é o dado que pesa — tender de 7 metros não embarca 12 convidados com roupa de jantar, e o estaleiro optou por carregar um barco de transporte principal em vez de dois menores, com o consequente espaço de garagem e guindaste. Os Seabob exigem plataforma submersa para entrar e sair da água, que é precisamente o beach club de convés inferior citado pela matéria: uma amenidade sustentando a operação da outra, sem área desperdiçada entre os dois conveses.",
-      "Resta a razão entre os dois números que a fonte coloca na mesma frase: US$ 220 milhões de ativo contra US$ 2,1 milhões por semana de charta. Uma semana preenchida equivale a 0,95% do valor declarado do iate, e seriam necessárias cerca de 105 semanas de ocupação bruta para equalizar esse valor — sem descontar combustível, folha de 25 tripulantes, bandeira, seguro e a manutenção de um casco que acabou de sair de quatro anos de obra. A Luxurylaunches não afirma se a agenda de charta nasceu de necessidade de caixa ou de conveniência de calendário; o verificável é o intervalo entre a entrega e a listagem. Interiores de Sinot Yacht Architecture & Design, cinco pavimentos, 25 tripulantes já a bordo: o que está em charta não é apenas o casco, é a estrutura operacional inteira que a entrega da semana passada pôs em movimento."
-    ],
-    "content_paragraphs": [
-      "A Love foi entregue na semana passada a um armador britânico cujo nome a Luxurylaunches não publica, e entrou na lista de charta antes de qualquer travessia privada: os 262 pés do casco já figuram na frota da Camper & Nicholsons com tarifa na casa de US$ 2,1 milhões por semana. Quatro anos de construção, US$ 220 milhões de valor declarado, disponibilidade no Caribe durante o inverno 2026/2027 e transladação prevista para o Mediterrâneo no verão de 2027. A sequência temporal é o dado duro desta história. Não há folga mensurável entre o termo de entrega e a publicação da tarifa, e o intervalo entre os dois eventos se conta em dias — o que coloca uma estrutura operacional recém-saída de obra trabalhando no regime comercial, sem o período de amaciamento que um armador costuma exigir do próprio barco.",
-      "O layout descrito pela fonte explica por que a tarifa se sustenta em 12 hóspedes e não em 24. São doze suítes privadas para doze hóspedes — um convidado por camarote, sem beliche nem sofá conversível — atendidos por 25 tripulantes, o que dá 2,08 pessoas de serviço para cada pessoa hospedada. A Love é um cinco-pavimentos com um convés exclusivo do armador, e nesse convés existem duas suítes master de tamanho igual, cada uma com terraço próprio, Jacuzzi e closet. Duas master suítes simétricas são decisão de projeto, não de decoração: significam que o iate não tem um único dono de convés. Em charta, isso converte a área mais valiosa do barco em duas suítes negociáveis em vez de uma suíte reservada a um nome — e é essa flexibilidade, e não o mármore, que autoriza o preço semanal.",
-      "Com 2.500 GT de arqueação, a lista de comodidades da fonte inclui piscina com fundo de vidro no convés principal, beach club no convés inferior, Jacuzzi e bar no sun deck, home cinema, salão de beleza, academia, escritório particular e um convés de proa projetado para virar quadra esportiva com rede quando o iate está fundeado. Duas dessas linhas são esforço estrutural, não adjetivo. Uma piscina no convés principal coloca toneladas de água acima da linha de flutuação, a pouca distância do centro de gravidade do barco; o fundo de vidro interrompe a continuidade da chapa do convés e obriga reforço ao redor do vão para que a estrutura continue absorvendo o momento fletor que a chapa deixou de receber sozinho. A quadra de proa trabalha na direção oposta: ocupa a área que nenhuma suíte disputa e só funciona fundeada, o que é um número de uso real, não de catálogo.",
-      "A garagem de tenders e brinquedos é a peça que define quantos dos 12 hóspedes chegam a terra numa travessia só. A fonte lista quatro embarcações: um tender limousine Falcon sob medida de 30 pés (9 metros) e três jet tenders Castoldi, além de motos aquáticas Sea-Doo modelo 2026 e quatro propulsubaquáticos Seabob F9S. O Falcon de 9 metros é o dado que pesa — tender de 7 metros não embarca 12 convidados com roupa de jantar, e o estaleiro optou por carregar um barco de transporte principal em vez de dois menores, com o consequente espaço de garagem e guindaste. Os Seabob exigem plataforma submersa para entrar e sair da água, que é precisamente o beach club de convés inferior citado pela matéria: uma amenidade sustentando a operação da outra, sem área desperdiçada entre os dois conveses.",
-      "Resta a razão entre os dois números que a fonte coloca na mesma frase: US$ 220 milhões de ativo contra US$ 2,1 milhões por semana de charta. Uma semana preenchida equivale a 0,95% do valor declarado do iate, e seriam necessárias cerca de 105 semanas de ocupação bruta para equalizar esse valor — sem descontar combustível, folha de 25 tripulantes, bandeira, seguro e a manutenção de um casco que acabou de sair de quatro anos de obra. A Luxurylaunches não afirma se a agenda de charta nasceu de necessidade de caixa ou de conveniência de calendário; o verificável é o intervalo entre a entrega e a listagem. Interiores de Sinot Yacht Architecture & Design, cinco pavimentos, 25 tripulantes já a bordo: o que está em charta não é apenas o casco, é a estrutura operacional inteira que a entrega da semana passada pôs em movimento."
-    ],
-    "specs": {
-      "Casco / Porte": "262 pés de comprimento, 2.500 GT de arqueação, cinco pavimentos",
-      "Estaleiro / Interiores": "Feadship, quatro anos de construção; interiores por Sinot Yacht Architecture & Design",
-      "Acomodação / Operação": "12 suítes privadas para 12 hóspedes + 25 tripulantes — razão de 2,08 tripulantes por hóspede",
-      "Cotação / Ativo": "US$ 220 milhões de valor declarado pela fonte",
-      "Charta / Tarifa": "≈ US$ 2,1 milhões por semana via Camper & Nicholsons — 0,95% do valor do iate por semana ocupada",
-      "Praça / Temporada": "Caribe no inverno 2026/2027, com transladação ao Mediterrâneo no verão de 2027"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-04T18:25:00.000Z",
-    "published_at": "2026-12-04T18:25:00.000Z",
-    "sourceUrl": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php",
-    "source_url": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php"
   },
 
 ];

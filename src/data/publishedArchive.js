@@ -2240,5 +2240,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "destinos",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-13T11:25:02.000Z"
+      },
+      {
+            "id": "art-cartier-crash-1967-7156",
+            "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156",
+            "title": "Cartier Crash de 1967: os HK$ 15,6 Milhões e os Três Exemplares de Londres que Valeram um Recorde Mundial",
+            "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
+            "sourceUrl": "https://10magazine.com/precious-time-tw77/",
+            "categorySlug": "relogios",
+            "authorSlug": "clara-meirelles",
+            "publishedAt": "2026-12-13T15:23:26.000Z"
       }
 ];
