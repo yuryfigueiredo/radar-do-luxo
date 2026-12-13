@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-bugatti-descapotavel-rumor-199-7341",
+    "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341",
+    "title": "Bugatti descapotável: as 199 unidades sem teto que o rumor dá ao V16 aspirado de 1.800 cv",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "12 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "The Supercar Blog escreveu em 9 de dezembro de 2026 que a Bugatti desenvolve um Tourbillon descapotável, possivelmente chamado Grand Sport, com revelação entre o segundo e o terceiro trimestre de 2027 e tiragem de 199 unidades — 51 a menos que os 250 cupês. O CarBuzz repassou o boato em 12 de dezembro com a ressalva que manda: a fábrica não confirmou nada. O resto é verificável na ficha que já existe: portas borboleta que carregam parte do teto e deixam uma espinha central, V16 8,3 litros aspirado da Cosworth com 1.000 cv a 9.000 rpm e 664 lb-ft, três motores elétricos, bateria de 25 kWh e 1.800 cv combinados.",
+    "contentParagraphs": [
+      "<p>O Tourbillon ainda não entregou um chassi sequer a cliente, e a imprensa especializada já discute a versão sem teto. The Supercar Blog publicou em 9 de dezembro de 2026 que a Bugatti trabalha num descapotável do hipercarro — nome provável: Grand Sport — com revelação prevista entre o segundo e o terceiro trimestre de 2027 e produção limitada a 199 unidades. O cupê tem 250. O CarBuzz repassou o rumor em 12 de dezembro carregando a ressalva que importa: nenhuma palavra da fábrica confirma a existência do carro. Antes de qualquer número, essa é a régua do que segue — 199 é hipótese de mercado, não folha de pedido.</p>",
+      "<p>Tirar o teto de um monocoque de fibra de carbono é problema de estrutura, não de estilo. As portas borboleta do Tourbillon carregam parte do teto quando abrem e deixam uma espinha central na cobertura, segundo o CarScoops escreveu em 10 de dezembro de 2026; abrir a cabine significa remover essa peça e devolver rigidez torcional por outro caminho, com reforço em outro ponto do casco e a massa que esse reforço custa. A casa já fez o movimento inverso com manual: o Veyron Grand Sport recebeu teto rígido removível, não capota dobrável, e um guarda-chuva de lona para chuva leve — solução reaproveitada no Mistral W16 montado sobre a base Chiron. Da Chiron em si, a Bugatti nunca entregou um Grand Sport.</p>",
+      "<p>O que não muda é o que empurra. O bloco é o V16 de 8,3 litros aspirado desenvolvido com a Cosworth: 1.000 cv a 9.000 rpm e 664 lb-ft de torque, sem um turbo na equação. Três motores elétricos e uma bateria de 25 kWh entram no conjunto, com câmbio de oito marchas de dupla embreagem, e a soma declarada é 1.800 cv. A casa afirma 0 a 100 km/h em 2,0 segundos, 200 km/h em menos de 5, 300 km/h em menos de 10 e 400 km/h em menos de 25. São marcas de reta, colhidas com a cabine fechada. Num carro aberto, o fluxo que passa acima do capacete — e do crânio — deixa de ser o que o túnel de vento calculou no cupê, e é exatamente aí que um rumor desse tamanho vira programa de validação.</p>",
+      "<p>Existe evidência contra, e ela vem de dentro. O CarBuzz registra que comentários recentes de Mate Rimac apontam noutra direção: um Bugatti leve, despido de assistência híbrida, em vez de um descapotável de 1.800 cv. A favor do boato há duas coisas. A primeira é comercial: o cupê está esgotado há meses, e uma variante mais curta que a série é a alavanca óbvia para manter a fila acesa enquanto as entregas começam. A segunda é um relato concreto: Ahmed Amwell, empresário de Dubai que tem um Tourbillon encomendado, disse num vídeo de YouTube ter recebido convite privado para ver o carro aberto num lançamento reservado — o procedimento de costume da casa com seus clientes antes de qualquer anúncio público.</p>",
+      "<p>O que a diferença entre 199 e 250 revela não é o carro, é a aritmética da escassez: cortar 51 unidades e abrir o teto transforma um hipercarro em ativo de coleção antes de a primeira chave de roda tocar o asfalto. A física é mais seca que o marketing. Um monocoque desenhado com espinha central não recupera rigidez de graça quando a espinha sai, e 1.800 cv num casco reescrito pedem revalidação em pista, não em comunicado. Se o Grand Sport existir, ele chega depois de o cupê rodar. Se não existir, sobe o que já é medível: um aspirado de 8,3 litros que precisa de 9.000 rpm para entregar os 1.000 cv, sem turbo e sem simulador de som — número que nenhum boato de descapotável consegue desmentir.</p>"
+    ],
+    "content_paragraphs": [
+      "<p>O Tourbillon ainda não entregou um chassi sequer a cliente, e a imprensa especializada já discute a versão sem teto. The Supercar Blog publicou em 9 de dezembro de 2026 que a Bugatti trabalha num descapotável do hipercarro — nome provável: Grand Sport — com revelação prevista entre o segundo e o terceiro trimestre de 2027 e produção limitada a 199 unidades. O cupê tem 250. O CarBuzz repassou o rumor em 12 de dezembro carregando a ressalva que importa: nenhuma palavra da fábrica confirma a existência do carro. Antes de qualquer número, essa é a régua do que segue — 199 é hipótese de mercado, não folha de pedido.</p>",
+      "<p>Tirar o teto de um monocoque de fibra de carbono é problema de estrutura, não de estilo. As portas borboleta do Tourbillon carregam parte do teto quando abrem e deixam uma espinha central na cobertura, segundo o CarScoops escreveu em 10 de dezembro de 2026; abrir a cabine significa remover essa peça e devolver rigidez torcional por outro caminho, com reforço em outro ponto do casco e a massa que esse reforço custa. A casa já fez o movimento inverso com manual: o Veyron Grand Sport recebeu teto rígido removível, não capota dobrável, e um guarda-chuva de lona para chuva leve — solução reaproveitada no Mistral W16 montado sobre a base Chiron. Da Chiron em si, a Bugatti nunca entregou um Grand Sport.</p>",
+      "<p>O que não muda é o que empurra. O bloco é o V16 de 8,3 litros aspirado desenvolvido com a Cosworth: 1.000 cv a 9.000 rpm e 664 lb-ft de torque, sem um turbo na equação. Três motores elétricos e uma bateria de 25 kWh entram no conjunto, com câmbio de oito marchas de dupla embreagem, e a soma declarada é 1.800 cv. A casa afirma 0 a 100 km/h em 2,0 segundos, 200 km/h em menos de 5, 300 km/h em menos de 10 e 400 km/h em menos de 25. São marcas de reta, colhidas com a cabine fechada. Num carro aberto, o fluxo que passa acima do capacete — e do crânio — deixa de ser o que o túnel de vento calculou no cupê, e é exatamente aí que um rumor desse tamanho vira programa de validação.</p>",
+      "<p>Existe evidência contra, e ela vem de dentro. O CarBuzz registra que comentários recentes de Mate Rimac apontam noutra direção: um Bugatti leve, despido de assistência híbrida, em vez de um descapotável de 1.800 cv. A favor do boato há duas coisas. A primeira é comercial: o cupê está esgotado há meses, e uma variante mais curta que a série é a alavanca óbvia para manter a fila acesa enquanto as entregas começam. A segunda é um relato concreto: Ahmed Amwell, empresário de Dubai que tem um Tourbillon encomendado, disse num vídeo de YouTube ter recebido convite privado para ver o carro aberto num lançamento reservado — o procedimento de costume da casa com seus clientes antes de qualquer anúncio público.</p>",
+      "<p>O que a diferença entre 199 e 250 revela não é o carro, é a aritmética da escassez: cortar 51 unidades e abrir o teto transforma um hipercarro em ativo de coleção antes de a primeira chave de roda tocar o asfalto. A física é mais seca que o marketing. Um monocoque desenhado com espinha central não recupera rigidez de graça quando a espinha sai, e 1.800 cv num casco reescrito pedem revalidação em pista, não em comunicado. Se o Grand Sport existir, ele chega depois de o cupê rodar. Se não existir, sobe o que já é medível: um aspirado de 8,3 litros que precisa de 9.000 rpm para entregar os 1.000 cv, sem turbo e sem simulador de som — número que nenhum boato de descapotável consegue desmentir.</p>"
+    ],
+    "specs": {
+      "Propulsão": "V16 8,3 litros aspirado desenvolvido com a Cosworth: 1.000 cv a 9.000 rpm e 664 lb-ft, sem turbo; três motores elétricos e bateria de 25 kWh fecham os 1.800 cv combinados",
+      "Transmissão / Declarações": "Câmbio de oito marchas de dupla embreagem; a casa afirma 0 a 100 km/h em 2,0 s, 200 km/h em menos de 5, 300 km/h em menos de 10 e 400 km/h em menos de 25",
+      "Tiragem em rumor": "199 unidades abertas contra 250 cupês — 51 a menos, se o boato publicado em 9 de dezembro de 2026 se confirmar",
+      "Janela de revelação": "Segundo ou terceiro trimestre de 2027, segundo The Supercar Blog; nenhuma confirmação da Bugatti até 12 de dezembro de 2026",
+      "Precedente estrutural": "Veyron Grand Sport com teto rígido removível e guarda-chuva de lona; Mistral W16 sobre a base Chiron; da Chiron, a casa nunca fez Grand Sport",
+      "Contraponto": "Comentários recentes de Mate Rimac, citados pelo CarBuzz, apontam para um Bugatti leve sem assistência híbrida — e não para um descapotável de 1.800 cv"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-13T01:25:00.000Z",
+    "published_at": "2026-12-13T01:25:00.000Z",
+    "sourceUrl": "https://carbuzz.com/convertible-bugatti-tourbillon-rumor/",
+    "source_url": "https://carbuzz.com/convertible-bugatti-tourbillon-rumor/"
+  },
+  {
     "id": "art-rimac-nevera-re-4417",
     "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras",
     "title": "Rimac Nevera: os 275,74 km/h em Ré de Goran Drndak em Papenburg e os Quatro Motores que Giram nos Dois Sentidos",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Procedência / Situação": "Engenharia e fabricação da Rimac na Croácia; mais de vinte marcas de aceleração e frenagem estabelecidas no mesmo complexo em 2023, com a produção do modelo encerrada no fim de 2026"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1433,61 +1488,7 @@ export const ARTICLES = [
     "source_url": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction"
   },
 
-{
-    "id": "art-laurentia-heesen-genova-166-nos-4517",
-    "slug": "laurentia-heesen-55-metros-genova-fdhf-166-nos-4500-milhas-365-milhoes-euro",
-    "title": "Laurentia em Gênova: o Heesen de 55 Metros que Marcou 16,6 Nós Acima do Contrato e Agora Pede € 36,5 Milhões",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "4 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://www.dailynautica.com/wp-content/uploads/2026/12/the-55-metre-heesen-yachts-superyacht-laurentia-off-genoa.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Daily Nautica avistou, fotografou e filmou a Laurentia, superyacht de 55 metros do estaleiro holandês Heesen Yachts entregue em 2017, ao largo de Gênova — o casco à venda por € 36,5 milhões. Segundo casco da série 55m Steel (casco de aço, superestrutura de alumínio, boca de 9,60 m, ~740 GT), traz FDHF da Van Oossanen: dois MTU de 1.000 kW deram 16,6 nós na prova de mar, 0,6 acima do contrato, e 4.500 milhas náuticas a 13 nós com 100.000 litros a bordo. Omega Architects assina as linhas sem pilares laterais em trechos dos conveses; Ramon Alonso, da RADYCA, a bordo de seis cabines para 12 hóspedes e 14 tripulantes. O Superyacht Guide registrou em outubro o corte de € 8,5 milhões sobre os € 45 milhões anteriores na lista da Edmiston.",
-    "contentParagraphs": [
-      "Durante um dia de água fora de Gênova, a equipe da Daily Nautica avistou, fotografou e filmou a Laurentia — 55 metros entregues em 2017 pelo estaleiro holandês Heesen Yachts, segundo casco da série 55m Steel, casco de aço sob superestrutura de alumínio, boca máxima de 9,60 metro, calado de 2,85 metro em meia carga e arqueação na casa das 740 GT. Os números de peso e geometria explicam a permanência do iate em circulação: não é um planador de fim de semana, é uma máquina de deslocamento rápido concebida para atravessar oceanos com lastro suficiente para não sentir a agenda do dia seguinte.",
-      "O que define a Laurentia em termos de física é o Fast Displacement Hull Form da Van Oossanen, uma geometria de casco que reduz a resistência hidrodinâmica ao longo de uma faixa de velocidades, e não num único ponto de teste — menos consumo, mais alcance. Os dados medidos sustentam a tese: dois MTU 8V 4000 M63 de 1.000 kW cada levaram o iate a 16,6 nós nas provas de mar, 0,6 nó acima do número contratual; a 13 nós, com 100.000 litros nos tanques, o estaleiro homologou 4.500 milhas náuticas. Uma margem positiva sobre o contrato é a assinatura de qualidade que interessa: significa que a curva de resistência real ficou abaixo da prevista. As provas registraram ainda resposta firme ao leme — superfície dos lemes e potência do sistema de governo trabalham juntos na manobra com vento forte — e estabilizadores Naiad Dynamics com função a zero velocidade, que cortam a rolagem mesmo fundeados.",
-      "As linhas externas são do estúdio holandês Omega Architects, e o detalhe estrutural mais revelador não é estético: a ausência de pilares laterais em trechos dos conveses, solução que os engenheiros do estaleiro tiveram de resolver internamente para a abertura existir. O efeito duplo é objetivo — perfil de superestrutura mais leve e visada da água desimpedida para quem está a bordo. A vida externa se distribui por quatro conveses: sun deck com Jacuzzi cercado de espreguiçadeiras, salões e mesas ao ar livre alternando-se nos níveis seguintes, e beach club na popa com acesso direto à água, que é o que torna a operação de esportes náuticos simples.",
-      "Para os interiores, o armador chamou Ramon Alonso, do estúdio RADYCA, de Miami — a primeira colaboração dele com a Heesen. O partido é luz: tons claros, mobiliário contemporâneo, janelas de piso a teto e portas de correr que entram o dia dentro do iate. A distribuição fecha em seis cabines para 12 hóspedes, com suíte do armador e VIP atravessando a boca inteira do casco e mais quatro cabines, duas delas de casal; a tripulação tem aquartelamento para 14 pessoas. Onze convidados por tripulante é a razão que separa um cruzeiro oceânico de um hotel flutuante de charter intensivo.",
-      "O iate foi finalista do World Superyacht Awards em 2018, um ano depois da entrega, e hoje carrega preço de oportunidade: a Daily Nautica o lista à venda por € 36,5 milhões, e o Superyacht Guide registrou em 22 de outubro que a cifra saiu dos € 45 milhões anteriores no anúncio público da Edmiston, valor líquido de VAT — corte de € 8,5 milhões, com o iate também no catálogo da Ocean Independence. O martelo pode demorar; a geometria não muda: 4.500 milhas a 13 nós com 100.000 litros a bordo é capacidade comprada em 2017 e verificada em mar, não promessa de brochure. Enquanto o ciclo do mercado ajusta números de anúncio, o casco FDHF continua exatamente onde os engenheiros da Van Oossanen o desenharam — e um iate que bateu o contrato no mar é o tipo de ativo que não depende do humor do comprador para continuar existindo."
-    ],
-    "content_paragraphs": [
-      "Durante um dia de água fora de Gênova, a equipe da Daily Nautica avistou, fotografou e filmou a Laurentia — 55 metros entregues em 2017 pelo estaleiro holandês Heesen Yachts, segundo casco da série 55m Steel, casco de aço sob superestrutura de alumínio, boca máxima de 9,60 metro, calado de 2,85 metro em meia carga e arqueação na casa das 740 GT. Os números de peso e geometria explicam a permanência do iate em circulação: não é um planador de fim de semana, é uma máquina de deslocamento rápido concebida para atravessar oceanos com lastro suficiente para não sentir a agenda do dia seguinte.",
-      "O que define a Laurentia em termos de física é o Fast Displacement Hull Form da Van Oossanen, uma geometria de casco que reduz a resistência hidrodinâmica ao longo de uma faixa de velocidades, e não num único ponto de teste — menos consumo, mais alcance. Os dados medidos sustentam a tese: dois MTU 8V 4000 M63 de 1.000 kW cada levaram o iate a 16,6 nós nas provas de mar, 0,6 nó acima do número contratual; a 13 nós, com 100.000 litros nos tanques, o estaleiro homologou 4.500 milhas náuticas. Uma margem positiva sobre o contrato é a assinatura de qualidade que interessa: significa que a curva de resistência real ficou abaixo da prevista. As provas registraram ainda resposta firme ao leme — superfície dos lemes e potência do sistema de governo trabalham juntos na manobra com vento forte — e estabilizadores Naiad Dynamics com função a zero velocidade, que cortam a rolagem mesmo fundeados.",
-      "As linhas externas são do estúdio holandês Omega Architects, e o detalhe estrutural mais revelador não é estético: a ausência de pilares laterais em trechos dos conveses, solução que os engenheiros do estaleiro tiveram de resolver internamente para a abertura existir. O efeito duplo é objetivo — perfil de superestrutura mais leve e visada da água desimpedida para quem está a bordo. A vida externa se distribui por quatro conveses: sun deck com Jacuzzi cercado de espreguiçadeiras, salões e mesas ao ar livre alternando-se nos níveis seguintes, e beach club na popa com acesso direto à água, que é o que torna a operação de esportes náuticos simples.",
-      "Para os interiores, o armador chamou Ramon Alonso, do estúdio RADYCA, de Miami — a primeira colaboração dele com a Heesen. O partido é luz: tons claros, mobiliário contemporâneo, janelas de piso a teto e portas de correr que entram o dia dentro do iate. A distribuição fecha em seis cabines para 12 hóspedes, com suíte do armador e VIP atravessando a boca inteira do casco e mais quatro cabines, duas delas de casal; a tripulação tem aquartelamento para 14 pessoas. Onze convidados por tripulante é a razão que separa um cruzeiro oceânico de um hotel flutuante de charter intensivo.",
-      "O iate foi finalista do World Superyacht Awards em 2018, um ano depois da entrega, e hoje carrega preço de oportunidade: a Daily Nautica o lista à venda por € 36,5 milhões, e o Superyacht Guide registrou em 22 de outubro que a cifra saiu dos € 45 milhões anteriores no anúncio público da Edmiston, valor líquido de VAT — corte de € 8,5 milhões, com o iate também no catálogo da Ocean Independence. O martelo pode demorar; a geometria não muda: 4.500 milhas a 13 nós com 100.000 litros a bordo é capacidade comprada em 2017 e verificada em mar, não promessa de brochure. Enquanto o ciclo do mercado ajusta números de anúncio, o casco FDHF continua exatamente onde os engenheiros da Van Oossanen o desenharam — e um iate que bateu o contrato no mar é o tipo de ativo que não depende do humor do comprador para continuar existindo."
-    ],
-    "specs": {
-      "Propulsão / Máquinas": "2 × MTU 8V 4000 M63 diesel — 1.000 kW cada",
-      "Velocidade / Prova de mar": "16,6 nós medidos na tentativa — 0,6 nó acima do número contratual; 13 nós de regime econômico",
-      "Casco / Arquitetura naval": "Casco de aço, superestrutura de alumínio, Fast Displacement Hull Form (FDHF) da Van Oossanen — segundo casco da série 55m Steel",
-      "Dimensões / Arqueação": "55 metros, boca de 9,60 m, calado de 2,85 m em meia carga, ~740 GT",
-      "Autonomia / Tanques": "4.500 milhas náuticas a 13 nós com 100.000 litros de combustível",
-      "Listagem / Preço": "€ 36,5 milhões à venda (Daily Nautica); corte de € 8,5 milhões sobre os € 45 milhões anteriores, valor líquido de VAT na lista da Edmiston (Superyacht Guide, 22/10/2026)"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-04T11:25:45.000Z",
-    "published_at": "2026-12-04T11:25:45.000Z",
-    "sourceUrl": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/",
-    "source_url": "https://www.dailynautica.com/en/mega-yacht-en/laurentia-heesen-55-metre-superyacht-spotted-genoa/210635/"
-  },
+
 ];
 
 export const FILMSTRIP_ITEMS = [

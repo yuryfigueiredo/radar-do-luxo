@@ -2220,4 +2220,14 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "arquitetura",
             "authorSlug": "henrique-vianna",
             "publishedAt": "2026-12-12T15:29:00.000Z"
+      },
+      {
+            "id": "art-bugatti-descapotavel-rumor-199-7341",
+            "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341",
+            "title": "Bugatti descapotável: as 199 unidades sem teto que o rumor dá ao V16 aspirado de 1.800 cv",
+            "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
+            "sourceUrl": "https://carbuzz.com/convertible-bugatti-tourbillon-rumor/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-13T01:25:00.000Z"
       }];
