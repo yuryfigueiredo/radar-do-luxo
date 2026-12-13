@@ -2230,4 +2230,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "supercarros",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-13T01:25:00.000Z"
-      }];
+      },
+      {
+            "id": "art-lurssen-49-por-cento-royal-group-7348",
+            "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348",
+            "title": "Lürssen: os 49% com controle conjunto que um veículo de Cayman pediu a um estaleiro de 1875",
+            "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
+            "sourceUrl": "https://powerboat.news/royal-group-seeks-49-percent-stake-in-lurssen/",
+            "categorySlug": "destinos",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-13T11:25:02.000Z"
+      }
+];

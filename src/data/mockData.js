@@ -116,6 +116,61 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-lurssen-49-por-cento-royal-group-7348",
+    "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348",
+    "title": "Lürssen: os 49% com controle conjunto que um veículo de Cayman pediu a um estaleiro de 1875",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "13 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O Bundeskartellamt publicou em 4 de dezembro de 2026 a notificação B11-110/26, registrada em 1º de dezembro: a Jupiter Special Opportunities I (Cayman) Ltd — veículo da Royal Group, de Abu Dhabi, presidida por Sheikh Tahnoon bin Zayed Al Nahyan — pede 49% das cotas e controle conjunto de duas sociedades, a Lürssen Werft Bremen GmbH & Co. KG e a Global Shipyard B.V. Pela inteligência de construção do YachtBuyer, a casa tem 11 superyachts ativos para entregar entre 2027 e 2032, oito acima de 100 metros, com mais de 1,2 quilômetro de casco em construção. O valor não foi divulgado, e a primeira fase da revisão alemã vence no início de janeiro de 2027.",
+    "contentParagraphs": [
+      "O Bundeskartellamt publicou em 4 de dezembro de 2026 uma notificação de controle de concentrações registrada três dias antes, em 1º de dezembro, sob o número B11-110/26. No documento, a compradora tem nome e endereço: Jupiter Special Opportunities I (Cayman) Ltd, de George Town, nas Ilhas Cayman, veículo que o próprio registro identifica como da Royal Group. O alvo são 49% das cotas de duas sociedades, com controle conjunto sobre as duas — a Lürssen Werft Bremen GmbH & Co. KG, de Bremen, e a Global Shipyard B.V., de Aerdenhout, na Holanda. Foi por esse formulário que se soube que o grupo de Abu Dhabi quer sentar à mesa de um estaleiro que a mesma família conduz desde 1875.",
+      "A escolha das duas sociedades não é burocracia, é alavanca. Registros comerciais alemães citados pelo Powerboat News colocam a Global Shipyard B.V. como sócia-general da LBG 2-KG, registrada em fevereiro de 2016 como sócia-general da Lürssen Werft Bremen; e o Lürssen Maritime Beteiligungen — holding das famílias dos primos Peter e Friedrich Lürssen — figura como único sócio-limitado do estaleiro de Bremen. Entrar no topo dessa cadeia, e não em cada galpão, é o que faz um pacote de duas empresas cobrir a operação inteira: o Yacht Style acrescenta, lendo os mesmos registros, que as unidades de Hamburgo e Rendsburg estão direta ou indiretamente sob a unidade de Bremen. Controle conjunto, num desenho assim, não é assento consultivo — é veto sobre decisão estratégica.",
+      "O que esse veto alcança tem metro linear. A notificação lista como mercados afetados a construção e a venda de megaiates, o projeto e a construção de iates e embarcações de apoio, componentes e equipamento offshore, e o reparo, a manutenção, a conversão e a modernização de navios. A carteira medida pela inteligência de construção do YachtBuyer em dezembro de 2026 dá 11 superyachts ativos com entrega entre 2027 e 2032, oito deles acima de 100 metros, comprimento médio de 115 metros, maior projeto em 165 metros e mais de 1,2 quilômetro de casco em construção. No ano que fechou, a casa entregou seis iates acima de 75 metros, anunciou € 50 milhões em obras em Rendsburg e abriu centro de serviços no Port Tarraco, na Espanha.",
+      "A relação entre as partes não começa num formulário. O topo da tonelagem construída em Bremen tem sotaque emiradense: o Azzam, 180,61 metros lançados em Bremen-Vegesack em 2013 e reportado como encomenda do falecido Sheikh Khalifa bin Zayed, e o Blue, 160 metros entregues em julho de 2022 e apontados como de Sheikh Mansour bin Zayed. Ao lado deles, o A+ de 147,25 metros e o Opera de 146,35 metros — os três administrados pela Al Seer Marine, subsidiária listada da International Holding Company, segundo o Yacht Style. A mesma teia sobe até o comprador: o Powerboat News registra que a Royal Group é acionista majoritária da Pal Group of Companies, que detém a maior parte da IHC, e a casa é presidida por Sheikh Tahnoon bin Zayed Al Nahyan, Deputy Ruler de Abu Dhabi, conselheiro nacional de segurança dos Emirados e irmão do presidente. Um comprador que já é armador do estaleiro não precisa ser convencido do produto; precisa de preço, de governança e de regulador.",
+      "Restam as três coisas que a notificação ainda não responde, e uma que ela responde com data. O valor do pacote não foi divulgado — nem neste negócio nem no anterior: a venda da Naval Vessels Lürssen à Rheinmetall, concluída em 1º de março de 2026, também saiu sem preço e deixou a casa construindo apenas iates. A Lürssen confirmou que a família aceitou uma parceria estratégica com a Royal Group, condicionada à aprovação regulatória. E o calendário é duro: sob as regras alemãs, o Bundeskartellamt tem um mês a partir da notificação para fechar a primeira fase, o que põe a decisão no início de janeiro de 2027, salvo abertura de investigação aprofundada. 49% é minoria no papel. O que muda o jogo é a segunda metade da frase — o controle conjunto sobre 1,2 quilômetro de cascos em construção, num estaleiro que nunca teve sócio externo em 151 anos."
+    ],
+    "content_paragraphs": [
+      "O Bundeskartellamt publicou em 4 de dezembro de 2026 uma notificação de controle de concentrações registrada três dias antes, em 1º de dezembro, sob o número B11-110/26. No documento, a compradora tem nome e endereço: Jupiter Special Opportunities I (Cayman) Ltd, de George Town, nas Ilhas Cayman, veículo que o próprio registro identifica como da Royal Group. O alvo são 49% das cotas de duas sociedades, com controle conjunto sobre as duas — a Lürssen Werft Bremen GmbH & Co. KG, de Bremen, e a Global Shipyard B.V., de Aerdenhout, na Holanda. Foi por esse formulário que se soube que o grupo de Abu Dhabi quer sentar à mesa de um estaleiro que a mesma família conduz desde 1875.",
+      "A escolha das duas sociedades não é burocracia, é alavanca. Registros comerciais alemães citados pelo Powerboat News colocam a Global Shipyard B.V. como sócia-general da LBG 2-KG, registrada em fevereiro de 2016 como sócia-general da Lürssen Werft Bremen; e o Lürssen Maritime Beteiligungen — holding das famílias dos primos Peter e Friedrich Lürssen — figura como único sócio-limitado do estaleiro de Bremen. Entrar no topo dessa cadeia, e não em cada galpão, é o que faz um pacote de duas empresas cobrir a operação inteira: o Yacht Style acrescenta, lendo os mesmos registros, que as unidades de Hamburgo e Rendsburg estão direta ou indiretamente sob a unidade de Bremen. Controle conjunto, num desenho assim, não é assento consultivo — é veto sobre decisão estratégica.",
+      "O que esse veto alcança tem metro linear. A notificação lista como mercados afetados a construção e a venda de megaiates, o projeto e a construção de iates e embarcações de apoio, componentes e equipamento offshore, e o reparo, a manutenção, a conversão e a modernização de navios. A carteira medida pela inteligência de construção do YachtBuyer em dezembro de 2026 dá 11 superyachts ativos com entrega entre 2027 e 2032, oito deles acima de 100 metros, comprimento médio de 115 metros, maior projeto em 165 metros e mais de 1,2 quilômetro de casco em construção. No ano que fechou, a casa entregou seis iates acima de 75 metros, anunciou € 50 milhões em obras em Rendsburg e abriu centro de serviços no Port Tarraco, na Espanha.",
+      "A relação entre as partes não começa num formulário. O topo da tonelagem construída em Bremen tem sotaque emiradense: o Azzam, 180,61 metros lançados em Bremen-Vegesack em 2013 e reportado como encomenda do falecido Sheikh Khalifa bin Zayed, e o Blue, 160 metros entregues em julho de 2022 e apontados como de Sheikh Mansour bin Zayed. Ao lado deles, o A+ de 147,25 metros e o Opera de 146,35 metros — os três administrados pela Al Seer Marine, subsidiária listada da International Holding Company, segundo o Yacht Style. A mesma teia sobe até o comprador: o Powerboat News registra que a Royal Group é acionista majoritária da Pal Group of Companies, que detém a maior parte da IHC, e a casa é presidida por Sheikh Tahnoon bin Zayed Al Nahyan, Deputy Ruler de Abu Dhabi, conselheiro nacional de segurança dos Emirados e irmão do presidente. Um comprador que já é armador do estaleiro não precisa ser convencido do produto; precisa de preço, de governança e de regulador.",
+      "Restam as três coisas que a notificação ainda não responde, e uma que ela responde com data. O valor do pacote não foi divulgado — nem neste negócio nem no anterior: a venda da Naval Vessels Lürssen à Rheinmetall, concluída em 1º de março de 2026, também saiu sem preço e deixou a casa construindo apenas iates. A Lürssen confirmou que a família aceitou uma parceria estratégica com a Royal Group, condicionada à aprovação regulatória. E o calendário é duro: sob as regras alemãs, o Bundeskartellamt tem um mês a partir da notificação para fechar a primeira fase, o que põe a decisão no início de janeiro de 2027, salvo abertura de investigação aprofundada. 49% é minoria no papel. O que muda o jogo é a segunda metade da frase — o controle conjunto sobre 1,2 quilômetro de cascos em construção, num estaleiro que nunca teve sócio externo em 151 anos."
+    ],
+    "specs": {
+      "Registro regulatório": "Bundeskartellamt, processo B11-110/26 — notificação registrada em 1º de dezembro de 2026 e publicada em 4 de dezembro de 2026",
+      "Estrutura da compra": "49% das cotas e controle conjunto de duas sociedades: Lürssen Werft Bremen GmbH & Co. KG (Bremen) e Global Shipyard B.V. (Aerdenhout, Holanda)",
+      "Comprador": "Jupiter Special Opportunities I (Cayman) Ltd, de George Town, veículo identificado como da Royal Group, presidida por Sheikh Tahnoon bin Zayed Al Nahyan",
+      "Carteira do estaleiro": "11 superyachts ativos para entrega entre 2027 e 2032, oito acima de 100 m, comprimento médio de 115 m e maior projeto em 165 m (YachtBuyer construction intelligence, dezembro de 2026)",
+      "Precedente societário": "Naval Vessels Lürssen vendida à Rheinmetall em 1º de março de 2026 sem preço divulgado; a casa constrói apenas iates desde então",
+      "Prazo da revisão": "Fase 1 do controle de concentrações alemão tem um mês a partir da notificação — decisão esperada para o início de janeiro de 2027"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-13T11:25:02.000Z",
+    "published_at": "2026-12-13T11:25:02.000Z",
+    "sourceUrl": "https://powerboat.news/royal-group-seeks-49-percent-stake-in-lurssen/",
+    "source_url": "https://powerboat.news/royal-group-seeks-49-percent-stake-in-lurssen/"
+  },
+  {
     "id": "art-bugatti-descapotavel-rumor-199-7341",
     "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341",
     "title": "Bugatti descapotável: as 199 unidades sem teto que o rumor dá ao V16 aspirado de 1.800 cv",
@@ -156,8 +211,8 @@ export const ARTICLES = [
       "Contraponto": "Comentários recentes de Mate Rimac, citados pelo CarBuzz, apontam para um Bugatti leve sem assistência híbrida — e não para um descapotável de 1.800 cv"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1431,63 +1486,6 @@ export const ARTICLES = [
     "sourceUrl": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php",
     "source_url": "https://luxurylaunches.com/transport/feadship-love-on-charter-12042026.php"
   },
-
-{
-    "id": "art-wide-liberty-torgem-1992-aresta-6513",
-    "slug": "wide-liberty-torgem-28-metros-casco-aco-calado-235-abertura-100-mil",
-    "title": "Wide Liberty: o Torgem de 28 Metros com Casco de Aço e Calado de 2,35 m que Abre em € 100.000",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "4 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://photos.superyachtapi.com/download/198720/extra_large",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A SuperYacht Times registrou a Wide Liberty — 28,0 m (91'10\") entregues pelo estaleiro turco Torgem em 1992, casco de aço sob superestrutura de alumínio, boca de 6 metros, calado de 2,35 m e 105 GT — sob o martelo da YachtBid com a Bright Auctions: lances abertos às 17:00 CET de 25 de janeiro e fechados às 19:00 CET de 1º de fevereiro de 2027, com lance inicial de € 100.000. O iate passou por refit substantivo em 2020, já navegou como White Liberty, Suzanna e Sena T, tem geminos MAN para 9 nós de cruzeiro e 12 nós de máximo, cinco cabines para 10 hóspedes e aquartelamento para quatro tripulantes. As visitas acontecem em Nea Peramos, na Grécia, em 11 de dezembro de 2026 e 30 de janeiro de 2027; a retirada está marcada para 15 de fevereiro de 2027. No catálogo da De Valk Yacht Brokers, a mesma embarcação carrega preço pedido de € 750.000.",
-    "contentParagraphs": [
-      "Um intervalo de € 650.000 separa o preço pedido do lance inicial, e é ele que vale leitura: a Wide Liberty foi listada pela De Valk Yacht Brokers a € 750.000 e agora entra na vitrine da YachtBid, com a Bright Auctions executando, sob lance de abertura de € 100.000. Não é anúncio de socorro — é a diferença entre duas formas de vender metal naval. A venda privada espera o comprador que aceita o número; o leilão obriga o número a se manifestar diante de concorrência, dentro de uma janela que abre às 17:00 CET de 25 de janeiro e fecha às 19:00 CET de 1º de fevereiro de 2027. A matéria da SuperYacht Times, assinada por Ann Yabut e publicada em 2 de dezembro, dá o essencial antes de qualquer adjetivo: 28,0 metros (91'10\"), casco de aço, superestrutura de alumínio, boca de 6 metros, calado de 2,35 m, 105 GT.",
-      "Esses cinco números descrevem uma decisão de projeto, e a decisão é deslocamento puro. Doze nós de velocidade máxima com nove nós de regime de cruzeiro formam uma margem estreita: é a faixa onde um casco que empurra a água — em vez de se içar sobre ela — encontra resistência administrável. Um planador da mesma largura ofereceria mais nós, ao preço de ângulo de deadrise, consumo instantâneo e uma estrutura obrigada a suportar o impacto das vagas em regime de planeio. Aqui a estrutura trabalha contra outro esforço: a boca de 6 metros sustenta estabilidade de forma, e o calado de 2,35 m abre portos rasos e fundeios que um calado de 3 metros simplesmente não visita. O desenho não persegue número de catálogo; persegue horas no mar com pouca oscilação — que é o que a geometria de 1992 promete e o armador de 2027 ancora.",
-      "O que envelhece num iate não é o casco de aço, e sim o que foi parafusado sobre ele. A Wide Liberty saiu do estaleiro turco Torgem em 1992 como um Torgem 92 sob medida, com arquitetura naval do próprio builder, e recebeu refit substantivo em 2020 — a data que separa um barco de trinta e quatro anos de um barco com sete anos de acabamento. O histórico de nomes também é informação de mercado, não vaidade: ela já cruzou o mar como White Liberty, Suzanna e Sena T antes de virar Wide Liberty. Cinco cabines para dez hóspedes e aquartelamento para quatro tripulantes fecham uma razão de dois hóspedes por tripulante, número que define operação e custo de manutenção bem mais que qualquer descrição de ambiente.",
-      "A parte que separa um arremate de um problema logístico está no calendário. A YachtBid marca duas inspeções em Nea Peramos, na Grécia: 11 de dezembro de 2026 e 30 de janeiro de 2027, sempre entre 11:00 e 14:00 no horário local. A retirada acontece em 15 de fevereiro de 2027, entre 10:00 e 16:00, catorze dias depois do fechamento da última oferta. Isso significa que quem arremata não recebe um documento e espera — recebe um iate que precisa estar em algum lugar, com tripulação, mastro, seguro e plano de transladação assinando na mesma semana. Vistoriar em dezembro é a única chance de julgar o casco antes de o preço se tornar responsabilidade sua.",
-      "Resta a leitura que a engenharia permite sobre a aritmética do martelo. Um lance inicial de € 100.000 para 105 GT de aço e alumínio com refit de 2020 não afirma que o barco vale isso; afirma que a YachtBid prefere encher a sala de licitantes a defender um piso alto e ouvir silêncio por sete semanas. O metal, esse não negocia: casco de aço bem mantido atravessa ciclos de mercado que destroem revestimentos, e os dois geminos MAN continuam entregando os nove nós que o estaleiro mediu para o formato daquele casco. Se o número de 1º de fevereiro vier baixo, o comprador levou refit, calado curto e três décadas de geometria comprovada. Se vier perto do pedido, o leilão só fez em público o que a listagem privada tentava em particular."
-    ],
-    "content_paragraphs": [
-      "Um intervalo de € 650.000 separa o preço pedido do lance inicial, e é ele que vale leitura: a Wide Liberty foi listada pela De Valk Yacht Brokers a € 750.000 e agora entra na vitrine da YachtBid, com a Bright Auctions executando, sob lance de abertura de € 100.000. Não é anúncio de socorro — é a diferença entre duas formas de vender metal naval. A venda privada espera o comprador que aceita o número; o leilão obriga o número a se manifestar diante de concorrência, dentro de uma janela que abre às 17:00 CET de 25 de janeiro e fecha às 19:00 CET de 1º de fevereiro de 2027. A matéria da SuperYacht Times, assinada por Ann Yabut e publicada em 2 de dezembro, dá o essencial antes de qualquer adjetivo: 28,0 metros (91'10\"), casco de aço, superestrutura de alumínio, boca de 6 metros, calado de 2,35 m, 105 GT.",
-      "Esses cinco números descrevem uma decisão de projeto, e a decisão é deslocamento puro. Doze nós de velocidade máxima com nove nós de regime de cruzeiro formam uma margem estreita: é a faixa onde um casco que empurra a água — em vez de se içar sobre ela — encontra resistência administrável. Um planador da mesma largura ofereceria mais nós, ao preço de ângulo de deadrise, consumo instantâneo e uma estrutura obrigada a suportar o impacto das vagas em regime de planeio. Aqui a estrutura trabalha contra outro esforço: a boca de 6 metros sustenta estabilidade de forma, e o calado de 2,35 m abre portos rasos e fundeios que um calado de 3 metros simplesmente não visita. O desenho não persegue número de catálogo; persegue horas no mar com pouca oscilação — que é o que a geometria de 1992 promete e o armador de 2027 ancora.",
-      "O que envelhece num iate não é o casco de aço, e sim o que foi parafusado sobre ele. A Wide Liberty saiu do estaleiro turco Torgem em 1992 como um Torgem 92 sob medida, com arquitetura naval do próprio builder, e recebeu refit substantivo em 2020 — a data que separa um barco de trinta e quatro anos de um barco com sete anos de acabamento. O histórico de nomes também é informação de mercado, não vaidade: ela já cruzou o mar como White Liberty, Suzanna e Sena T antes de virar Wide Liberty. Cinco cabines para dez hóspedes e aquartelamento para quatro tripulantes fecham uma razão de dois hóspedes por tripulante, número que define operação e custo de manutenção bem mais que qualquer descrição de ambiente.",
-      "A parte que separa um arremate de um problema logístico está no calendário. A YachtBid marca duas inspeções em Nea Peramos, na Grécia: 11 de dezembro de 2026 e 30 de janeiro de 2027, sempre entre 11:00 e 14:00 no horário local. A retirada acontece em 15 de fevereiro de 2027, entre 10:00 e 16:00, catorze dias depois do fechamento da última oferta. Isso significa que quem arremata não recebe um documento e espera — recebe um iate que precisa estar em algum lugar, com tripulação, mastro, seguro e plano de transladação assinando na mesma semana. Vistoriar em dezembro é a única chance de julgar o casco antes de o preço se tornar responsabilidade sua.",
-      "Resta a leitura que a engenharia permite sobre a aritmética do martelo. Um lance inicial de € 100.000 para 105 GT de aço e alumínio com refit de 2020 não afirma que o barco vale isso; afirma que a YachtBid prefere encher a sala de licitantes a defender um piso alto e ouvir silêncio por sete semanas. O metal, esse não negocia: casco de aço bem mantido atravessa ciclos de mercado que destroem revestimentos, e os dois geminos MAN continuam entregando os nove nós que o estaleiro mediu para o formato daquele casco. Se o número de 1º de fevereiro vier baixo, o comprador levou refit, calado curto e três décadas de geometria comprovada. Se vier perto do pedido, o leilão só fez em público o que a listagem privada tentava em particular."
-    ],
-    "specs": {
-      "Propulsão / Máquinas": "2 × MAN (geminos diesel) — 9 nós de cruzeiro, 12 nós de máximo",
-      "Casco / Geometria": "Casco de aço com superestrutura de alumínio — boca de 6,00 m, calado de 2,35 m, 105 GT",
-      "Procedência / Estaleiro": "Torgem Shipyard (Turquia), Torgem 92 sob medida entregue em 1992, arquitetura naval do próprio builder; refit substantivo em 2020",
-      "Acomodação / Operações": "5 cabines para 10 hóspedes + aquartelamento para 4 tripulantes",
-      "Leilão / Janela de Lances": "YachtBid pela Bright Auctions — de 25/01/2027 (17:00 CET) a 01/02/2027 (19:00 CET), lance inicial de € 100.000",
-      "Inspeção / Retirada": "Nea Peramos (Grécia), 11/12/2026 e 30/01/2027, 11:00–14:00 locais; retirada em 15/02/2027, 10:00–16:00"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-04T15:26:30.000Z",
-    "published_at": "2026-12-04T15:26:30.000Z",
-    "sourceUrl": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction",
-    "source_url": "https://www.superyachttimes.com/yacht-news/torgem-wide-liberty-for-auction"
-  },
-
 
 ];
 
