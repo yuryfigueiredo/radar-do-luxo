@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-czapek-aurum-lame-7312",
+    "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem",
+    "title": "Czapek Mount Erebus Aurum: os 10 Exemplares em Ouro 5N e o Último Mostrador lamê Puxado a Pente por Metalem",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "14 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Czapek encomendou a Metalem, fabricante de mostradores de Le Locle que a técnica do lamê acompanha desde os quatro Terre Adélie de 2020, uma última série de dez mostradores: a Mount Erebus Aurum tem caixa, bracelet e mostrador em ouro 18k 5N maciço, 40,5 mm por 10,6 mm, calibre SXH5 de micro-rotor de platina e 60 horas de reserva, sem janela de data para não interromper o acetinado riscado à mão. Dez peças numeradas, CHF 73.000 sem imposto.",
+    "contentParagraphs": [
+        "<p>Um mostrador lamê é feito passando um instrumento em forma de pente sobre a superfície lisa do disco, e é justamente aí que mora a coisa inteira: puxado à mão, o riscado não sai uniforme. As linhas finas e paralelas variam de profundidade, e a luz encontra cada faixa num ângulo diferente quando o pulso gira. Metalem, oficina de Le Locle que desenvolveu essa técnica artesanal nos anos 1990, fez os quatro mostradores do lançamento da Czapek em maio de 2020 e nunca deixou de assinar os lamês da casa. Agora faz os últimos. A Czapek anunciou a Mount Erebus Aurum como a peça que encerra a série — dez mostradores, e depois nenhum outro.</p>",
+        "<p>Não é nostalgia de catálogo: é capacidade. A marca diz que os lamês da Metalem ficaram exigentes demais para sustentar, e que a saída foi encomendar uma última série sobre um disco maciço de ouro 18k 5N, em vez do latão que costuma receber a textura. Caixa, bracelet e mostrador em ouro maciço formam uma massa contínua, sem emenda de material, e a leitura que a casa propõe é a de um sports de ouro de outra década — o relatório cita o Piaget Polo 79 e o Vacheron Historiques 222. A janela de data foi suprimida, como já ocorrera nas edições de mostrador pétreo do Mount Erebus, para que nada rasgue o acetinado; os índices aplicados e os ponteiros em forma de espada recebem banho de ouro e material luminescente.</p>",
+        "<p>A genealogia da peça explica por que a técnica era estrutural e não decorativa. O Antarctique nasceu em maio de 2020 como resposta a acionistas e amigos da marca que pediam um sports elegante com personalidade própria de Czapek — o nome do modelo foi proposto por um acionista, e a casa veio de uma campanha de financiamento coletivo que convidou entusiastas a virar sócios, com Xavier de Roquemaurel tocando uma manufactura que se descreve como horizontal, feita lado a lado com parceiros antigos. Quatro anos depois, de novo por pedido de amigos, veio a linha Mount Erebus, só em ouro amarelo e rosa maciço, batizada com o vulcão ativo da Antártica que expele partículas microscópicas de ouro na coluna de erupção. O primeiro deles, em 2024, trazia um lamê azul-aqua.</p>",
+        "<p>O corpo mede 40,5 mm de diâmetro por 10,6 mm de altura, e é um caso em que a cota conta a história: um sports integrado de ouro maciço com bracelete do mesmo metal raramente fica tão fino. A caixa tem meio-casco tonelético facetado com alças integradas e protetores arredondados sobre a coroa de rosca, safira dos dois lados, estanqueidade de 120 metros. Os acabamentos são os mesmos das outras caixas Mount Erebus — acetinado e espelhado — mas numa peça quase monocromática eles são a única informação visual, e é isso que segura o olhar. A bracelete de ouro 18k maciço alterna elos externos largos e planos acetinados com elos centrais em C espelhados, fecha em fivela de ouro com ajuste fino integrado, operável no pulso sem ferramenta, e sistema Easy Release para trocar por borracha ou jacaré comprados separadamente.</p>",
+        "<p>Dentro, o calibre SXH5 próprio é alimentado por um micro-rotor de platina — platina dentro de um relógio de ouro não é ostentação, é densidade: um rotor mais pesado corda melhor num movimento fino. São sete pontes, entre elas a transversal vazada que segura o volante de inércia variável, 28.800 alternâncias por hora e 60 horas de reserva tiradas de um único barril. Um sports integrado sem calendário e sem submenu não tem nada a exibir além do acabamento e da regularidade; é esse o contrato que o calibre fecha com a caixa de 10,6 mm.</p>",
+        "<p>Dez peças numeradas, CHF 73.000 fora de imposto. O que se encerra aqui não é um modelo, é um gesto: uma técnica que depende de uma mão, de um pente e de um disco de metal mole o bastante para ser riscado sem quebrar. Quando a oficina considera o custo humano insustentável, a escolha honesta não é mecanizar o riscado — é parar. Esses dez mostradores são a última vez que a luz vai cair em ângulos irregulares sobre um Czapek, e é isso que os torna mais difíceis de encontrar do que qualquer complicação do mesmo preço.</p>"
+    ],
+    "content_paragraphs": [
+        "<p>Um mostrador lamê é feito passando um instrumento em forma de pente sobre a superfície lisa do disco, e é justamente aí que mora a coisa inteira: puxado à mão, o riscado não sai uniforme. As linhas finas e paralelas variam de profundidade, e a luz encontra cada faixa num ângulo diferente quando o pulso gira. Metalem, oficina de Le Locle que desenvolveu essa técnica artesanal nos anos 1990, fez os quatro mostradores do lançamento da Czapek em maio de 2020 e nunca deixou de assinar os lamês da casa. Agora faz os últimos. A Czapek anunciou a Mount Erebus Aurum como a peça que encerra a série — dez mostradores, e depois nenhum outro.</p>",
+        "<p>Não é nostalgia de catálogo: é capacidade. A marca diz que os lamês da Metalem ficaram exigentes demais para sustentar, e que a saída foi encomendar uma última série sobre um disco maciço de ouro 18k 5N, em vez do latão que costuma receber a textura. Caixa, bracelet e mostrador em ouro maciço formam uma massa contínua, sem emenda de material, e a leitura que a casa propõe é a de um sports de ouro de outra década — o relatório cita o Piaget Polo 79 e o Vacheron Historiques 222. A janela de data foi suprimida, como já ocorrera nas edições de mostrador pétreo do Mount Erebus, para que nada rasgue o acetinado; os índices aplicados e os ponteiros em forma de espada recebem banho de ouro e material luminescente.</p>",
+        "<p>A genealogia da peça explica por que a técnica era estrutural e não decorativa. O Antarctique nasceu em maio de 2020 como resposta a acionistas e amigos da marca que pediam um sports elegante com personalidade própria de Czapek — o nome do modelo foi proposto por um acionista, e a casa veio de uma campanha de financiamento coletivo que convidou entusiastas a virar sócios, com Xavier de Roquemaurel tocando uma manufactura que se descreve como horizontal, feita lado a lado com parceiros antigos. Quatro anos depois, de novo por pedido de amigos, veio a linha Mount Erebus, só em ouro amarelo e rosa maciço, batizada com o vulcão ativo da Antártica que expele partículas microscópicas de ouro na coluna de erupção. O primeiro deles, em 2024, trazia um lamê azul-aqua.</p>",
+        "<p>O corpo mede 40,5 mm de diâmetro por 10,6 mm de altura, e é um caso em que a cota conta a história: um sports integrado de ouro maciço com bracelete do mesmo metal raramente fica tão fino. A caixa tem meio-casco tonelético facetado com alças integradas e protetores arredondados sobre a coroa de rosca, safira dos dois lados, estanqueidade de 120 metros. Os acabamentos são os mesmos das outras caixas Mount Erebus — acetinado e espelhado — mas numa peça quase monocromática eles são a única informação visual, e é isso que segura o olhar. A bracelete de ouro 18k maciço alterna elos externos largos e planos acetinados com elos centrais em C espelhados, fecha em fivela de ouro com ajuste fino integrado, operável no pulso sem ferramenta, e sistema Easy Release para trocar por borracha ou jacaré comprados separadamente.</p>",
+        "<p>Dentro, o calibre SXH5 próprio é alimentado por um micro-rotor de platina — platina dentro de um relógio de ouro não é ostentação, é densidade: um rotor mais pesado corda melhor num movimento fino. São sete pontes, entre elas a transversal vazada que segura o volante de inércia variável, 28.800 alternâncias por hora e 60 horas de reserva tiradas de um único barril. Um sports integrado sem calendário e sem submenu não tem nada a exibir além do acabamento e da regularidade; é esse o contrato que o calibre fecha com a caixa de 10,6 mm.</p>",
+        "<p>Dez peças numeradas, CHF 73.000 fora de imposto. O que se encerra aqui não é um modelo, é um gesto: uma técnica que depende de uma mão, de um pente e de um disco de metal mole o bastante para ser riscado sem quebrar. Quando a oficina considera o custo humano insustentável, a escolha honesta não é mecanizar o riscado — é parar. Esses dez mostradores são a última vez que a luz vai cair em ângulos irregulares sobre um Czapek, e é isso que os torna mais difíceis de encontrar do que qualquer complicação do mesmo preço.</p>"
+    ],
+    "specs": {
+        "Calibre": "SXH5 próprio com micro-rotor de platina, sete pontes, ponte transversal vazada sobre o volante de inércia variável, 28.800 alternâncias por hora e 60 horas de reserva em um só barril",
+        "Caixa": "Ouro 18k 5N maciço, 40,5 mm de diâmetro por 10,6 mm de altura, meio-casco tonelético facetado, coroa de rosca com protetores, safira dianteira e traseira, estanque a 120 m",
+        "Mostrador": "Última série de lamês da Metalem puxados a pente sobre disco macio de ouro 18k 5N, sem janela de data, índices aplicados e ponteiros em espada banhados a ouro com luminescência",
+        "Bracelete": "Ouro 18k maciço com elos externos largos acetinados e centrais em C espelhados, fivela de ouro com ajuste fino sem ferramenta e Easy Release para correia de borracha ou jacaré",
+        "Procedência": "Genebra, Czapek; mostradores de Le Locle, Metalem, oficina que desenvolveu a técnica do lamê nos anos 1990",
+        "Tiragem e cotação": "10 exemplares numerados, CHF 73.000 fora de imposto"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 85,
+    "ranking_score": 85,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-14T15:23:31.000Z",
+    "published_at": "2026-12-14T15:23:31.000Z",
+    "sourceUrl": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/",
+    "source_url": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/"
+  },
+  {
     "id": "art-sayyid-singer-reimagined-6214",
     "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo",
     "title": "Singer Reimagined Sayyid: os 15 Exemplares em Titânio que Tampam as Quatro Cordas do Calibre com Quatro Rubis",
@@ -158,8 +215,8 @@ export const ARTICLES = [
       "Tiragem e praça": "15 exemplares com pulseira de textile técnico off-white, vendidos só nas boutiques Ahmed Seddiqi nos Emirados, na faixa de CHF 18.500"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1444,61 +1501,6 @@ export const ARTICLES = [
       "published_at": "2026-12-05T18:26:32.000Z",
       "sourceUrl": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001",
       "source_url": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001"
-    },
-
-  {
-      "id": "art-bugatti-la-voiture-noire-custodio-4821",
-      "slug": "bugatti-la-voiture-noire-um-so-exemplar-w16-1479-hp-troca-de-custodio-sem-preco-revelado",
-      "title": "Bugatti La Voiture Noire: Um Só Exemplar, W16 de 1.479 hp e a Troca de Custódio sem Preço Revelado",
-      "category": "Supercarros",
-      "categorySlug": "supercarros",
-      "category_slug": "supercarros",
-      "authorSlug": "gabriel-fontes",
-      "author_slug": "gabriel-fontes",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "5 de dezembro de 2026",
-      "readTime": "6 min de leitura",
-      "read_time": "6 min de leitura",
-      "image": "https://news.dupontregistry.com/cdn/shop/articles/Bugatti_La_Voiture_Noire-17.jpg?v=1796302586",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "A Bugatti confirmou que o La Voiture Noire, exemplar único concluído sobre a base do Chiron, tem custódio novo — e não divulgou nome, valor nem paradeiro. Sobram os números que a própria fábrica já havia posto em público: W16 de 8,0 litros com quatro turbocompressores e 1.479 hp, dois anos de montagem artesanal em Molsheim e € 16,7 milhões com impostos confirmados por Stephan Winkelmann no Salão de Genebra de 2019. A última cifra de oferta conhecida é outra: 23 milhões de francos suíços num processo confidencial, 4 milhões abaixo do anúncio público de 27 milhões feito em setembro de 2025 na SBX Cars.",
-      "contentParagraphs": [
-        "Uma fábrica que anuncia a troca de custódio e esconde nome, valor e endereço não está vendendo um automóvel: está transferindo uma cadeia documental. A Bugatti confirmou que o La Voiture Noire, exemplar único construído sobre a base do Chiron para os 110 anos da marca, passou a um novo dono. Os dados que a própria casa já havia colocado na mesa continuam de pé, e são eles que sustentam o objeto: um W16 de 8,0 litros com quatro turbocompressores entregando 1.479 hp, dois anos de montagem artesanal em Molsheim e € 16,7 milhões com impostos, valor que o então presidente Stephan Winkelmann admitiu em público no Salão de Genebra de 2019, quando o carro foi revelado ao lado do Divo e do Chiron Sport 110 Ans e virou o automóvel novo mais caro do mercado. O que se pagou ontem por ele não está em documento aberto.",
-        "A cadeia de posse é o único histórico auditável deste chassi, e ela foi publicada em pedaços. O jornal alemão Handelsblatt identificou o comprador original como Ferdinand Piëch, o presidente do Grupo Volkswagen que reativou a marca francesa; Piëch morreu em agosto de 2019, e o carro teria passado ao filho Anton Piëch em 2021. Em setembro de 2025, o La Voiture Noire apareceu na vitrine da SBX Cars com pedido de 27 milhões de francos suíços, cerca de US$ 34 milhões. Depois saiu do anúncio público e entrou em venda confidencial, com documento de oferta obtido pelo mesmo jornal pedindo 23 milhões de francos. A régua que esse par de números instala é desconfortável: o canal que promete discrição ao comprador foi o que abriu mão de 4 milhões de francos.",
-        "O argumento técnico do carro não é potência, é junta. O protótipo Aérolithe de 1935, de que descendem os Atlantics, era fechado com painéis de Elektron, uma liga de magnésio de origem aeronáutica que não respondia à soldagem convencional; as chapas se uniam por rebites externos, e a crina dorsal que resultou disso passou a ser a assinatura do Type 57SC Atlantic. No La Voiture Noire a mesma linha percorre o centro do carro, agora em carbono preto, acompanhada de silhueta alongada, ópticas trabalhadas uma a uma, grade esculpida, luz traseira contínua e seis saídas de escape. Étienne Salomé assinou o desenho sob a direção de Achim Anscheidt. É material e processo, não adjetivo: a peça continua legível porque alguém registrou como ela foi presa.",
-        "Da origem do tributo há quatro dados e um vazio. Quatro Type 57SC Atlantic foram construídos entre 1936 e 1938, e Jean Bugatti ficou com o segundo, preto — o carro nunca teve dono registrado em nome próprio, apareceu em salões em Lyon e em Nice e foi emprestado a pilotos de estrada como William Grover-Williams. Jean morreu ao volante num teste nos arredores de Molsheim em 11 de agosto de 1939, aos 30 anos. A posição oficial da marca é que o Atlantic desapareceu em 1940, durante o deslocamento de Molsheim para Bordeaux, e que o último registro documental dele é um inventário ligado a um trem que transportava bens de Ettore Bugatti. As hipóteses de venda privada e de apreensão seguida de desmonte por forças alemãs nunca foram comprovadas.",
-        "O que veio junto com a notícia não é uma folha de especificações, é uma cláusula de guarda. Nenhum dado novo de potência, peso ou velocidade acompanhou o anúncio, e o diretor comercial Hendrik Malinowski descreveu o carro como a resposta para aquilo que o Atlantic perdido de Jean poderia ter se tornado, com a Bugatti trabalhando ao lado do novo custódio para manter autenticidade e ofício. O desenho de negócio já tinha nome e mês: o F.K.P. Hommage, one-off entregue em janeiro de 2026 sob o Programme Solitaire e dedicado ao próprio Piëch. Numa praça em que produto elétrico se redefine a cada ciclo de baterias, o objeto mais disputado desta temporada segue sendo um trem de força de dezesseis cilindros de 2019 — agora com um dono que ninguém tem permissão para escrever."
-      ],
-      "content_paragraphs": [
-        "Uma fábrica que anuncia a troca de custódio e esconde nome, valor e endereço não está vendendo um automóvel: está transferindo uma cadeia documental. A Bugatti confirmou que o La Voiture Noire, exemplar único construído sobre a base do Chiron para os 110 anos da marca, passou a um novo dono. Os dados que a própria casa já havia colocado na mesa continuam de pé, e são eles que sustentam o objeto: um W16 de 8,0 litros com quatro turbocompressores entregando 1.479 hp, dois anos de montagem artesanal em Molsheim e € 16,7 milhões com impostos, valor que o então presidente Stephan Winkelmann admitiu em público no Salão de Genebra de 2019, quando o carro foi revelado ao lado do Divo e do Chiron Sport 110 Ans e virou o automóvel novo mais caro do mercado. O que se pagou ontem por ele não está em documento aberto.",
-        "A cadeia de posse é o único histórico auditável deste chassi, e ela foi publicada em pedaços. O jornal alemão Handelsblatt identificou o comprador original como Ferdinand Piëch, o presidente do Grupo Volkswagen que reativou a marca francesa; Piëch morreu em agosto de 2019, e o carro teria passado ao filho Anton Piëch em 2021. Em setembro de 2025, o La Voiture Noire apareceu na vitrine da SBX Cars com pedido de 27 milhões de francos suíços, cerca de US$ 34 milhões. Depois saiu do anúncio público e entrou em venda confidencial, com documento de oferta obtido pelo mesmo jornal pedindo 23 milhões de francos. A régua que esse par de números instala é desconfortável: o canal que promete discrição ao comprador foi o que abriu mão de 4 milhões de francos.",
-        "O argumento técnico do carro não é potência, é junta. O protótipo Aérolithe de 1935, de que descendem os Atlantics, era fechado com painéis de Elektron, uma liga de magnésio de origem aeronáutica que não respondia à soldagem convencional; as chapas se uniam por rebites externos, e a crina dorsal que resultou disso passou a ser a assinatura do Type 57SC Atlantic. No La Voiture Noire a mesma linha percorre o centro do carro, agora em carbono preto, acompanhada de silhueta alongada, ópticas trabalhadas uma a uma, grade esculpida, luz traseira contínua e seis saídas de escape. Étienne Salomé assinou o desenho sob a direção de Achim Anscheidt. É material e processo, não adjetivo: a peça continua legível porque alguém registrou como ela foi presa.",
-        "Da origem do tributo há quatro dados e um vazio. Quatro Type 57SC Atlantic foram construídos entre 1936 e 1938, e Jean Bugatti ficou com o segundo, preto — o carro nunca teve dono registrado em nome próprio, apareceu em salões em Lyon e em Nice e foi emprestado a pilotos de estrada como William Grover-Williams. Jean morreu ao volante num teste nos arredores de Molsheim em 11 de agosto de 1939, aos 30 anos. A posição oficial da marca é que o Atlantic desapareceu em 1940, durante o deslocamento de Molsheim para Bordeaux, e que o último registro documental dele é um inventário ligado a um trem que transportava bens de Ettore Bugatti. As hipóteses de venda privada e de apreensão seguida de desmonte por forças alemãs nunca foram comprovadas.",
-        "O que veio junto com a notícia não é uma folha de especificações, é uma cláusula de guarda. Nenhum dado novo de potência, peso ou velocidade acompanhou o anúncio, e o diretor comercial Hendrik Malinowski descreveu o carro como a resposta para aquilo que o Atlantic perdido de Jean poderia ter se tornado, com a Bugatti trabalhando ao lado do novo custódio para manter autenticidade e ofício. O desenho de negócio já tinha nome e mês: o F.K.P. Hommage, one-off entregue em janeiro de 2026 sob o Programme Solitaire e dedicado ao próprio Piëch. Numa praça em que produto elétrico se redefine a cada ciclo de baterias, o objeto mais disputado desta temporada segue sendo um trem de força de dezesseis cilindros de 2019 — agora com um dono que ninguém tem permissão para escrever."
-      ],
-      "specs": {
-        "Mecânica / Propulsão": "Bugatti W16 de 8,0 litros com quatro turbocompressores sobre a base do Chiron, 1.479 hp declarados — a arquitetura que Ferdinand Piëch impôs e que o Veyron usou para chegar a 253 mph",
-        "Estrutura / Materiais": "Carroceria em fibra de carbono preta no acabamento Black Carbon Glossy, com costura dorsal herdada dos painéis de Elektron rebitados do protótipo Aérolithe de 1935",
-        "Manufatura / Ateliê": "Molsheim, França — dois anos de montagem artesanal, desenho de Étienne Salomé sob direção de Achim Anscheidt, revelado no Salão de Genebra de 2019",
-        "Tiragem / Escassez": "1 de 1, vendido antes da apresentação pública; ao lado de Divo e Chiron Sport 110 Ans nas celebrações dos 110 anos da marca",
-        "Cotação / Transação": "€ 16,7 milhões com impostos confirmados por Stephan Winkelmann em 2019; pedidos de 27 e depois 23 milhões de francos suíços em 2025; valor da troca atual não divulgado"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 90,
-      "ranking_score": 90,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-12-05T15:24:46.000Z",
-      "published_at": "2026-12-05T15:24:46.000Z",
-      "sourceUrl": "https://news.dupontregistry.com/blogs/bugatti-news/bugatti-confirms-a-new-custodian-for-1-of-1-la-voiture-noire",
-      "source_url": "https://news.dupontregistry.com/blogs/bugatti-news/bugatti-confirms-a-new-custodian-for-1-of-1-la-voiture-noire"
     },
 
 ];

@@ -2280,5 +2280,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "relogios",
             "authorSlug": "clara-meirelles",
             "publishedAt": "2026-12-14T11:23:50.000Z"
+      },
+      {
+            "id": "art-czapek-aurum-lame-7312",
+            "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem",
+            "title": "Czapek Mount Erebus Aurum: os 10 Exemplares em Ouro 5N e o Último Mostrador lamê Puxado a Pente por Metalem",
+            "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
+            "sourceUrl": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/",
+            "categorySlug": "relogios",
+            "authorSlug": "clara-meirelles",
+            "publishedAt": "2026-12-14T15:23:31.000Z"
       }
 ];
