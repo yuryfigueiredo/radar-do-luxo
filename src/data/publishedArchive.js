@@ -2260,5 +2260,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "supercarros",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-13T18:24:00.000Z"
+      },
+      {
+            "id": "art-anel-rubi-birmanes-christies-ny-7361",
+            "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima",
+            "title": "Anel de Rubi Birmanês na Christie's Nova York: US$ 1.856.000 no Martelo, Mais que o Dobro da Estimativa Mínima",
+            "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
+            "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms",
+            "categorySlug": "relogios",
+            "authorSlug": "clara-meirelles",
+            "publishedAt": "2026-12-14T01:34:00.000Z"
       }
 ];

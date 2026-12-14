@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-anel-rubi-birmanes-christies-ny-7361",
+    "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima",
+    "title": "Anel de Rubi Birmanês na Christie's Nova York: US$ 1.856.000 no Martelo, Mais que o Dobro da Estimativa Mínima",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "13 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Christie's arrematou em 8 de dezembro de 2026, no Rockefeller Center, um anel com rubi birmanês não aquecido de 4,26 quilates descrito como 'pigeon blood' pelos laboratórios gemológicos citados pela casa: US$ 1.856.000 contra uma estimativa de US$ 800.000 a US$ 1.200.000 — lote de topo de uma Magnificent Jewels que fechou em US$ 43.475.200, com 90% dos lotes vendidos e martelo a 148% da estimativa mínima. Nove peças passaram de US$ 1 milhão, e um anel de opal negro australiano de 22,68 quilates chegou a US$ 23.000 por quilate.",
+    "contentParagraphs": [
+      "<p>Existe uma cor que a terra só entrega quando cede pouco: o vermelho de um rubi birmanês que nenhum forno foi chamado a melhorar. Foi essa pedra — 4,26 quilates não aquecidos, descritos como 'pigeon blood' pelos laboratórios gemológicos citados pela casa, cercados de diamantes — que a Christie's levou ao martelo em 8 de dezembro de 2026 no Rockefeller Center, em Nova York. Saiu por US$ 1.856.000. A estimativa pedia entre US$ 800.000 e US$ 1.200.000: o martelo passou em mais do dobro o piso e ficou 54% acima do teto. O anel era o lote de topo da Magnificent Jewels.</p>",
+      "<p>A venda inteira, dentro da Luxury Week de dezembro da casa, fechou em US$ 43.475.200, com 90% dos lotes vendidos e martelo somado a 148% da estimativa mínima. Nove peças ultrapassaram US$ 1 milhão. É esse o número que interessa a quem guarda patrimônio em pedra: não o capricho de um único arremate, mas a largura de uma praça onde nove objetos diferentes — de cores, casas e épocas distintas — encontraram comprador acima dos sete dígitos na mesma tarde.</p>",
+      "<p>As gemas coloridas fizeram o trabalho pesado. Um anel de opal negro australiano clássico, com uma gema oval de 22,68 quilates, foi a US$ 537.600: mais de sete vezes e meia a estimativa mínima, o que dá US$ 23.000 por quilate e marca nova para a variedade. Um colar da Tiffany & Co. montado sobre uma turmalina Paraíba brasileira de 6,49 quilates, pedida entre US$ 600.000 e US$ 800.000, realizou US$ 1.792.000. Um anel de diamante fancy intense blue de 2,10 quilates, estimado entre US$ 700.000 e US$ 900.000, fez US$ 1.280.000. E um par de brincos de safira colorida e granada multiplicou por sete o piso da casa: US$ 281.600.</p>",
+      "<p>Havia uma coleção inteira em jogo. As 26 joias da Sra. Tom May renderam US$ 7.585.280, lideradas por um anel Van Cleef & Arpels com diamante de 25,52 quilates, cor D, pureza VVS2, tipo IIa — arrematado a US$ 1.510.400 dentro da faixa pedida de US$ 1,3 milhão a US$ 2,3 milhões. O conjunto trazia seis peças em Mystery Set, a engastação em que as garras desaparecem sob o metal, entre elas um broche-flor de rubi e diamantes, e três Harry Winston: um colar convertible de 1956 que fez US$ 755.200 e um pendente-broche destacável com esmeralda colombiana de 30,42 quilates, de clareza apenas levemente aprimorada pelo método tradicional, vendido a US$ 1.152.000 — perto de quatro vezes o piso.</p>",
+      "<p>A proveniência mais disputada cabia em duas peças Van Cleef & Arpels de Jacqueline Kennedy Onassis. A minaudière de ouro, pedida entre US$ 120.000 e US$ 180.000, foi a US$ 153.600. O colar de esmeralda talhada, rubi e diamantes — desenhado para ser usado em várias configurações, estimado entre US$ 80.000 e US$ 120.000 — subiu a US$ 230.400, quase o triplo do piso. Somadas, US$ 384.000 por dois objetos que uma mulher abriu e fechou com a mão, e que agora mudam de custódia sem perder o gesto.</p>",
+      "<p>O resto da noite confirma o que a casa havia anunciado na apresentação: a mão continua sendo o ativo. Duas criações Cartier fizeram US$ 1.344.000 cada, uma delas mais de seis vezes a estimativa mínima. Jean Schlumberger para a Tiffany & Co. trouxe um conjunto de esmeralda e diamantes a US$ 1.152.000 e um broche 'Flame' a US$ 204.800, ambos acima de cinco vezes o piso. Um anel de safira e diamantes da Boucheron realizou US$ 883.200, e quatro joias de JAR somaram US$ 1.523.200 — entre elas brincos que tinham estado na mostra 'Jewels by JAR' de Somerset House, em Londres, em 2002-2003. Claibourne Poindexter, head de joalheria das Américas da Christie's, falou em resultados que falam da força de uma venda cuidadosamente curada. Um rubi que nenhum forno tocou pagou essa conta sozinho.</p>"
+    ],
+    "content_paragraphs": [
+      "<p>Existe uma cor que a terra só entrega quando cede pouco: o vermelho de um rubi birmanês que nenhum forno foi chamado a melhorar. Foi essa pedra — 4,26 quilates não aquecidos, descritos como 'pigeon blood' pelos laboratórios gemológicos citados pela casa, cercados de diamantes — que a Christie's levou ao martelo em 8 de dezembro de 2026 no Rockefeller Center, em Nova York. Saiu por US$ 1.856.000. A estimativa pedia entre US$ 800.000 e US$ 1.200.000: o martelo passou em mais do dobro o piso e ficou 54% acima do teto. O anel era o lote de topo da Magnificent Jewels.</p>",
+      "<p>A venda inteira, dentro da Luxury Week de dezembro da casa, fechou em US$ 43.475.200, com 90% dos lotes vendidos e martelo somado a 148% da estimativa mínima. Nove peças ultrapassaram US$ 1 milhão. É esse o número que interessa a quem guarda patrimônio em pedra: não o capricho de um único arremate, mas a largura de uma praça onde nove objetos diferentes — de cores, casas e épocas distintas — encontraram comprador acima dos sete dígitos na mesma tarde.</p>",
+      "<p>As gemas coloridas fizeram o trabalho pesado. Um anel de opal negro australiano clássico, com uma gema oval de 22,68 quilates, foi a US$ 537.600: mais de sete vezes e meia a estimativa mínima, o que dá US$ 23.000 por quilate e marca nova para a variedade. Um colar da Tiffany & Co. montado sobre uma turmalina Paraíba brasileira de 6,49 quilates, pedida entre US$ 600.000 e US$ 800.000, realizou US$ 1.792.000. Um anel de diamante fancy intense blue de 2,10 quilates, estimado entre US$ 700.000 e US$ 900.000, fez US$ 1.280.000. E um par de brincos de safira colorida e granada multiplicou por sete o piso da casa: US$ 281.600.</p>",
+      "<p>Havia uma coleção inteira em jogo. As 26 joias da Sra. Tom May renderam US$ 7.585.280, lideradas por um anel Van Cleef & Arpels com diamante de 25,52 quilates, cor D, pureza VVS2, tipo IIa — arrematado a US$ 1.510.400 dentro da faixa pedida de US$ 1,3 milhão a US$ 2,3 milhões. O conjunto trazia seis peças em Mystery Set, a engastação em que as garras desaparecem sob o metal, entre elas um broche-flor de rubi e diamantes, e três Harry Winston: um colar convertible de 1956 que fez US$ 755.200 e um pendente-broche destacável com esmeralda colombiana de 30,42 quilates, de clareza apenas levemente aprimorada pelo método tradicional, vendido a US$ 1.152.000 — perto de quatro vezes o piso.</p>",
+      "<p>A proveniência mais disputada cabia em duas peças Van Cleef & Arpels de Jacqueline Kennedy Onassis. A minaudière de ouro, pedida entre US$ 120.000 e US$ 180.000, foi a US$ 153.600. O colar de esmeralda talhada, rubi e diamantes — desenhado para ser usado em várias configurações, estimado entre US$ 80.000 e US$ 120.000 — subiu a US$ 230.400, quase o triplo do piso. Somadas, US$ 384.000 por dois objetos que uma mulher abriu e fechou com a mão, e que agora mudam de custódia sem perder o gesto.</p>",
+      "<p>O resto da noite confirma o que a casa havia anunciado na apresentação: a mão continua sendo o ativo. Duas criações Cartier fizeram US$ 1.344.000 cada, uma delas mais de seis vezes a estimativa mínima. Jean Schlumberger para a Tiffany & Co. trouxe um conjunto de esmeralda e diamantes a US$ 1.152.000 e um broche 'Flame' a US$ 204.800, ambos acima de cinco vezes o piso. Um anel de safira e diamantes da Boucheron realizou US$ 883.200, e quatro joias de JAR somaram US$ 1.523.200 — entre elas brincos que tinham estado na mostra 'Jewels by JAR' de Somerset House, em Londres, em 2002-2003. Claibourne Poindexter, head de joalheria das Américas da Christie's, falou em resultados que falam da força de uma venda cuidadosamente curada. Um rubi que nenhum forno tocou pagou essa conta sozinho.</p>"
+    ],
+    "specs": {
+      "Pedra central": "Rubi birmanês não aquecido de 4,26 quilates, cor 'pigeon blood' segundo os laboratórios gemológicos citados pela Christie's",
+      "Arremate": "US$ 1.856.000 contra estimativa de US$ 800.000–1.200.000 — lote de topo da Magnificent Jewels",
+      "Fatura da praça": "US$ 43.475.200 no total, 90% dos lotes vendidos, martelo a 148% da estimativa mínima e nove peças acima de US$ 1 milhão",
+      "Outro extremo medido": "Anel de opal negro australiano clássico: gema oval de 22,68 quilates por US$ 537.600, ou US$ 23.000 por quilate",
+      "Proveniência": "Duas joias Van Cleef & Arpels de Jacqueline Kennedy Onassis: minaudière de ouro a US$ 153.600 e colar de esmeralda talhada a US$ 230.400",
+      "Praça e data": "Rockefeller Center, Nova York, 8 de dezembro de 2026 — Luxury Week de dezembro da Christie's"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 86,
+    "ranking_score": 86,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-14T01:34:00.000Z",
+    "published_at": "2026-12-14T01:34:00.000Z",
+    "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms",
+    "source_url": "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms"
+  },
+  {
     "id": "art-pagani-utopia-f-160-rumor-5273",
     "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv",
     "title": "Pagani Utopia F: os 160 carros do rumor que trocam o farol extra do Zonda F por quádruplos descobertos e teto de vidro",
@@ -156,8 +213,8 @@ export const ARTICLES = [
       "Precedente medido": "Zonda F de 2005: V12 7,3 litros M297 com 602 cv a 6.150 rpm, 345 km/h de ponta, 1.230 kg e 25 unidades com um farol a mais na dianteira"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1428,62 +1485,6 @@ export const ARTICLES = [
       "sourceUrl": "https://rmsothebys.com/auctions/pa27/lots/r0010-1989-porsche-959-komfort/",
       "source_url": "https://rmsothebys.com/auctions/pa27/lots/r0010-1989-porsche-959-komfort/"
     },
-
-{
-    "id": "art-bugatti-bolide-carrousel-7412",
-    "slug": "bugatti-bolide-40-exemplares-115-quilometros-sur-mesure-rm-sothebys-paris-3-fevereiro-2027",
-    "title": "Bugatti Bolide: 1 dos 40 com 115 Quilômetros e € 694 Mil em Opções, o Martelo de 3 de Fevereiro no Carrousel do Louvre",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "4 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://cdn.rmsothebys.com/a/1/e/9/0/9/a1e909641dfd5e22a845ce7e3afa039942b1c089.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A RM Sotheby's divulgou em 2 de dezembro os primeiros lotes de sua venda de Paris para 3 de fevereiro de 2027, nas Salles du Carrousel, no Palácio do Louvre, durante a semana da Retromobile. À frente está um Bugatti Bolide 2025 — um dos 40 exemplares de pista da marca — entregue novo em 13 de junho de 2026 a um único proprietário na Alemanha e rodado apenas 115 quilômetros, com € 694.000 em opções Bugatti Sur Mesure registradas de fábrica, entre elas a carroceria em fibra de carbono exposta preta avaliada sozinho em € 500.000. O catálogo soma um Porsche 959 Komfort 1989 entregue ao príncipe Mohammad Bin Fahd Bin Abdulaziz Al Saud, único dos 292 no acabamento Ruby Red Metallic sobre couro Burgundy Metallic, um Mercedes-Benz 540 K Cabriolet A 1938 Best of Show em Salon Privé e um Adler Trumpf Rennlimousine 1936 que correu Le Mans.",
-    "contentParagraphs": [
-      "Há um motivo pelo qual a divulgação de uma venda importa antes do martelo: a lista de consignações é o documento que revela o que o mercado considera transmissível. A RM Sotheby's anunciou em 2 de dezembro os primeiros lotes de seu leilão de Paris para 3 de fevereiro de 2027, de volta às Salles du Carrousel, no Palácio do Louvre, durante a semana da Retromobile. A casa é a maior empresa de leilões de automóveis de coleção do mundo em vendas totais, acumula mais de 40 anos de resultados e responde, hoje, por seis dos dez carros mais caros já arrematados em pregão. O lote anunciado antes de todos — um Mercedes-Benz C 111-II 1970 ainda equipado com seu motor Wankel original de 2,4 litros e quatro rotores — dá o tom da praça: aqui se vende o que tem registro antes de ter desejo.",
-      "À frente dos primeiros lotes está um Bugatti Bolide 2025, e a qualidade que o define vem antes do hodômetro: é um hipercarro de pista, limitado a 40 exemplares, desenvolvido para extrair o último grão de desempenho do W-16 de 8,0 litros da marca sem nenhuma concessão às regras de circulação. Revelado em 2021 como estudo experimental, o Bolide combinou aquele motor a um chassi ultraleve, carroceria mínima e um pacote aerodinâmico projetado para gerar downforce imenso. O exemplar de Paris foi entregue novo em 13 de junho de 2026 a seu proprietário único, na Alemanha, e contabiliza apenas 115 quilômetros. Em linguagem fiduciária, isso não é uma máquina pouco rodada: é uma cadeia de custódia que ainda não foi rompida — carro, primeiro dono e documento de entrega na mesma linha.",
-      "O que avalia o ativo são os números dentro da fábrica. O Bolide traz € 694.000 em opções Bugatti Sur Mesure, o programa sob o qual a marca registra pedidos individualizados na ficha do chassi, e o item mais caro da lista é a carroceria em fibra de carbono exposta preta, sozinha avaliada em € 500.000. Isso vale pelo mesmo motivo pelo qual vale uma escritura: especificação combinada de boca não é patrimônio, é conversa de showroom; opção lançada no arquivo da fábrica é apêndice do título. Para quem audita procedência, o apêndice documentado costuma valer mais que o objeto — e é ele que sobrevive ao objeto nas décadas seguintes.",
-      "O lote mais eloquente do catálogo não é o mais veloz: é um Porsche 959 'Komfort' 1989 entregue novo ao príncipe Mohammad Bin Fahd Bin Abdulaziz Al Saud, concluído em Ruby Red Metallic sobre couro Burgundy Metallic — a combinação que faz dele o único 959 acabado exatamente assim. Dele existem 292 exemplares na especificação Komfort, e este percorreu 1.823 quilômetros na data da catalogação, em estado próximo de showroom. O nome real não acrescenta cv ao motor nem subtrai uma folha da lataria: o que ele muda é o arquivo. Um primeiro dono documentado é o mecanismo pelo qual um carro de 1989 continua produzindo certificados — e é o certificado, não a chapa, que atravessa o século.",
-      "Dois pré-guerra completam o quadro. Um Mercedes-Benz 540 K Cabriolet A 1938: de 419 exemplares do modelo, só 83 receberam a carroceria Cabriolet A de duas portas; este traz o oito-em-linha de 5,4 litros com compressor produzindo 180 cavalos a 3.400 rpm — o que fazia do 540 K um dos automóveis de estrada mais rápidos de sua época — e foi Best of Show no Salon Privé Concours d'Élégance de 2021, em Blenheim Palace. Ao lado dele, um Adler Trumpf Rennlimousine 1936, cuja carroceria aerodinâmica foi desenvolvida em grande parte por Paul Jaray, o engenheiro que levou ao automóvel as formas de fuso que desenhara para dirigíveis Zeppelin; correu as 24 Horas de Le Mans de 1937 com o número 34 e terminou em nono lugar na geral. Quatro carros, quatro regimes de documento: a garagem de dono único, a opção lançada em fábrica, a entrega a uma coroa e o número de corrida arquivado. Em 3 de fevereiro, sob o Louvre, o que sobe ao bloco não é o metal: é o papel que prova que o metal nunca se perdeu."
-    ],
-    "content_paragraphs": [
-      "Há um motivo pelo qual a divulgação de uma venda importa antes do martelo: a lista de consignações é o documento que revela o que o mercado considera transmissível. A RM Sotheby's anunciou em 2 de dezembro os primeiros lotes de seu leilão de Paris para 3 de fevereiro de 2027, de volta às Salles du Carrousel, no Palácio do Louvre, durante a semana da Retromobile. A casa é a maior empresa de leilões de automóveis de coleção do mundo em vendas totais, acumula mais de 40 anos de resultados e responde, hoje, por seis dos dez carros mais caros já arrematados em pregão. O lote anunciado antes de todos — um Mercedes-Benz C 111-II 1970 ainda equipado com seu motor Wankel original de 2,4 litros e quatro rotores — dá o tom da praça: aqui se vende o que tem registro antes de ter desejo.",
-      "À frente dos primeiros lotes está um Bugatti Bolide 2025, e a qualidade que o define vem antes do hodômetro: é um hipercarro de pista, limitado a 40 exemplares, desenvolvido para extrair o último grão de desempenho do W-16 de 8,0 litros da marca sem nenhuma concessão às regras de circulação. Revelado em 2021 como estudo experimental, o Bolide combinou aquele motor a um chassi ultraleve, carroceria mínima e um pacote aerodinâmico projetado para gerar downforce imenso. O exemplar de Paris foi entregue novo em 13 de junho de 2026 a seu proprietário único, na Alemanha, e contabiliza apenas 115 quilômetros. Em linguagem fiduciária, isso não é uma máquina pouco rodada: é uma cadeia de custódia que ainda não foi rompida — carro, primeiro dono e documento de entrega na mesma linha.",
-      "O que avalia o ativo são os números dentro da fábrica. O Bolide traz € 694.000 em opções Bugatti Sur Mesure, o programa sob o qual a marca registra pedidos individualizados na ficha do chassi, e o item mais caro da lista é a carroceria em fibra de carbono exposta preta, sozinha avaliada em € 500.000. Isso vale pelo mesmo motivo pelo qual vale uma escritura: especificação combinada de boca não é patrimônio, é conversa de showroom; opção lançada no arquivo da fábrica é apêndice do título. Para quem audita procedência, o apêndice documentado costuma valer mais que o objeto — e é ele que sobrevive ao objeto nas décadas seguintes.",
-      "O lote mais eloquente do catálogo não é o mais veloz: é um Porsche 959 'Komfort' 1989 entregue novo ao príncipe Mohammad Bin Fahd Bin Abdulaziz Al Saud, concluído em Ruby Red Metallic sobre couro Burgundy Metallic — a combinação que faz dele o único 959 acabado exatamente assim. Dele existem 292 exemplares na especificação Komfort, e este percorreu 1.823 quilômetros na data da catalogação, em estado próximo de showroom. O nome real não acrescenta cv ao motor nem subtrai uma folha da lataria: o que ele muda é o arquivo. Um primeiro dono documentado é o mecanismo pelo qual um carro de 1989 continua produzindo certificados — e é o certificado, não a chapa, que atravessa o século.",
-      "Dois pré-guerra completam o quadro. Um Mercedes-Benz 540 K Cabriolet A 1938: de 419 exemplares do modelo, só 83 receberam a carroceria Cabriolet A de duas portas; este traz o oito-em-linha de 5,4 litros com compressor produzindo 180 cavalos a 3.400 rpm — o que fazia do 540 K um dos automóveis de estrada mais rápidos de sua época — e foi Best of Show no Salon Privé Concours d'Élégance de 2021, em Blenheim Palace. Ao lado dele, um Adler Trumpf Rennlimousine 1936, cuja carroceria aerodinâmica foi desenvolvida em grande parte por Paul Jaray, o engenheiro que levou ao automóvel as formas de fuso que desenhara para dirigíveis Zeppelin; correu as 24 Horas de Le Mans de 1937 com o número 34 e terminou em nono lugar na geral. Quatro carros, quatro regimes de documento: a garagem de dono único, a opção lançada em fábrica, a entrega a uma coroa e o número de corrida arquivado. Em 3 de fevereiro, sob o Louvre, o que sobe ao bloco não é o metal: é o papel que prova que o metal nunca se perdeu."
-    ],
-    "specs": {
-      "Motor / Propulsão": "Bugatti 8,0 litros W-16 em hipercarro de pista sem concessões às regras de circulação viária",
-      "Tiragem / Escassez": "40 exemplares do Bolide no mundo; este é de 2025 e marca 115 quilômetros",
-      "Procedência / Custódia": "Entregue novo em 13 de junho de 2026 a um proprietário único, na Alemanha",
-      "Configuração / Ativo": "€ 694.000 em opções Bugatti Sur Mesure, com carroceria em carbono exposto preta avaliada em € 500.000",
-      "Leilão / Praça": "RM Sotheby's, Salles du Carrousel, Palácio do Louvre, Paris — 3 de fevereiro de 2027, semana da Retromobile",
-      "Catálogo / Contexto": "Junta-se ao Mercedes-Benz C 111-II 1970 (Wankel de 2,4 litros e quatro rotores), ao Porsche 959 Komfort 1989 de 292 exemplares e ao 540 K Cabriolet A 1938 (83 carrocerias desse tipo)"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 92,
-    "ranking_score": 92,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-05T01:35:00.000Z",
-    "published_at": "2026-12-05T01:35:00.000Z",
-    "sourceUrl": "https://rmsothebys.com/media-center/press-releases/pa27_1/",
-    "source_url": "https://rmsothebys.com/media-center/press-releases/pa27_1/"
-  },
 
 ];
 
