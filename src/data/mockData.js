@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-c-romain-gauthier-red-gold-7421",
+    "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g",
+    "title": "C by Romain Gauthier Red Gold Edition: as Cinco Pontes-Dedo em Ouro 18k Maciço e o Mostrador Batido à Mão num Corpo de 120 Gramas",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "14 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O sports integrado que Romain Gauthier estreou em 2021 como Continuum ganha sua edição em ouro vermelho 18k: caixa de 39,5 mm por 9,45 mm, mostrador de safira defumada sobre base de ouro batida à mão em bouchardé e — o detalhe raro — as cinco pontes-dedo do calibre manual também feitas do mesmo ouro maciço. São 120 gramas no pulso contra os 51 g do titânio, 4 Hz, 60 horas de reserva, CHF 85.000 sem imposto.",
+    "contentParagraphs": [
+        "<p>Existe um instante, quando o relógio pousa no pulso, em que o metal se anuncia antes de qualquer ponteiro. O C by Romain Gauthier Red Gold Edition pesa 120 gramas com a pulseira e a fivela montadas, quase o triplo dos 51 gramas da versão em titânio que a casa lançou no começo deste ano. Quem gostou do C compacto e sentiu falta de chumbo encontra aqui a resposta: o mesmo corpo de 39,5 mm, agora inteiro em ouro vermelho 18k. A linhagem vem de longe — o modelo nasceu em 2021 como Continuum, primeira incursão do independentista na relojoaria esportiva, com bracelete integrada e um desenho mais solto que a casa nunca tivera, sem abrir mão da arquitetura de movimento e do acabamento à mão que o definem.</p>",
+        "<p>A caixa conta a história em facetas. São 9,45 mm de altura e 46 mm de lug-to-lug, com um bisel geométrico de seis faces polidas contra superfícies acetinadas; as asas e a lateral alternam espelhado e fosco em sulcos esculpidos, e o mesmo motivo de seis facetas reaparece no fundo de safira. A coroa mudou de lugar — senta às 2 horas, gesto que desloca o ponto de contato e muda a forma como a mão cobre o relógio ao acertar a hora. Estanque a 30 metros, o que diz sem rodeios para onde a peça foi desenhada: para o pulso de quem escreve, não para o fundo do mar.</p>",
+        "<p>O mostrador é onde a mão aparece. Sob uma camada de safira defumada há uma base de ouro vermelho 18k trabalhada pela técnica bouchardé — o ourives percute e grava o disco até render uma textura de covinhas miúdas, irregular de caso a caso, que nenhuma fresagem reproduz igual. As horas e os minutos ficam deslocados do centro, e os segundos pequenos moram às 7 horas, marcados em intervalos de cinco segundos por traços pretos que afinam. Ponteiros em ouro com Super-LumiNova e numerais romanos aplicados sobre a safira fecham uma leitura que prefere o ofício visível à simetria fácil.</p>",
+        "<p>Mas o que separa esta edição das anteriores está por trás do vidro. O calibre é o mesmo manual, feito em casa — 24 rubis, 28.800 alternâncias por hora (4 Hz) e 60 horas de reserva — porém suas cinco pontes-dedo dispostas na horizontal, de herança declarada da Vallée de Joux, são agora feitas do mesmo ouro vermelho 18k: a ponte, e não só a caixa, saiu do metal comum. Cada uma recebe bordas duplamente chanfradas e contornos levantados e foscos à mão, emoldurando as faces planas e as joias, com a textura bouchardé gravada na superfície. Há ainda um acréscimo reservado a esta série: uma decoração gravada à mão nas faces internas das pontes que nenhuma outra versão do C traz.</p>",
+        "<p>Essa decisão pesa porque o C é onde um independentista se expõe por inteiro. A casa da Vallée de Joux trata o acabamento manual quase como contrato com quem compra, e não há atalho possível: um chanfro duplo, um fosco de borda e uma covinha bouchardé são tempo humano que nenhum orçamento encurta. Trocar o titânio leve pelo ouro denso é, nessa chave, menos aposta de material do que recusa — o relógio deixa de perseguir a leveza da estação para aceitar o peso da matéria, justamente o que sobra quando a moda passa.</p>",
+        "<p>O C by Romain Gauthier Red Gold Edition entra na coleção permanente, sem tiragem limitada, mas cada exemplar sai numerado individualmente no verso do movimento — referência MON00545 — e vem com pulseira intercambiável de borracha branca e fivela de pino em ouro vermelho 18k. O preço é CHF 85.000 fora de imposto. Numa peça em que caixa, mostrador e pontes concordam em ser ouro trabalhado à mão, a escassez não vem de um número de série artificial: vem das horas que alguém levou para dar textura a um metal mole — e essas não saem de uma segunda rodada.</p>"
+    ],
+    "content_paragraphs": [
+        "<p>Existe um instante, quando o relógio pousa no pulso, em que o metal se anuncia antes de qualquer ponteiro. O C by Romain Gauthier Red Gold Edition pesa 120 gramas com a pulseira e a fivela montadas, quase o triplo dos 51 gramas da versão em titânio que a casa lançou no começo deste ano. Quem gostou do C compacto e sentiu falta de chumbo encontra aqui a resposta: o mesmo corpo de 39,5 mm, agora inteiro em ouro vermelho 18k. A linhagem vem de longe — o modelo nasceu em 2021 como Continuum, primeira incursão do independentista na relojoaria esportiva, com bracelete integrada e um desenho mais solto que a casa nunca tivera, sem abrir mão da arquitetura de movimento e do acabamento à mão que o definem.</p>",
+        "<p>A caixa conta a história em facetas. São 9,45 mm de altura e 46 mm de lug-to-lug, com um bisel geométrico de seis faces polidas contra superfícies acetinadas; as asas e a lateral alternam espelhado e fosco em sulcos esculpidos, e o mesmo motivo de seis facetas reaparece no fundo de safira. A coroa mudou de lugar — senta às 2 horas, gesto que desloca o ponto de contato e muda a forma como a mão cobre o relógio ao acertar a hora. Estanque a 30 metros, o que diz sem rodeios para onde a peça foi desenhada: para o pulso de quem escreve, não para o fundo do mar.</p>",
+        "<p>O mostrador é onde a mão aparece. Sob uma camada de safira defumada há uma base de ouro vermelho 18k trabalhada pela técnica bouchardé — o ourives percute e grava o disco até render uma textura de covinhas miúdas, irregular de caso a caso, que nenhuma fresagem reproduz igual. As horas e os minutos ficam deslocados do centro, e os segundos pequenos moram às 7 horas, marcados em intervalos de cinco segundos por traços pretos que afinam. Ponteiros em ouro com Super-LumiNova e numerais romanos aplicados sobre a safira fecham uma leitura que prefere o ofício visível à simetria fácil.</p>",
+        "<p>Mas o que separa esta edição das anteriores está por trás do vidro. O calibre é o mesmo manual, feito em casa — 24 rubis, 28.800 alternâncias por hora (4 Hz) e 60 horas de reserva — porém suas cinco pontes-dedo dispostas na horizontal, de herança declarada da Vallée de Joux, são agora feitas do mesmo ouro vermelho 18k: a ponte, e não só a caixa, saiu do metal comum. Cada uma recebe bordas duplamente chanfradas e contornos levantados e foscos à mão, emoldurando as faces planas e as joias, com a textura bouchardé gravada na superfície. Há ainda um acréscimo reservado a esta série: uma decoração gravada à mão nas faces internas das pontes que nenhuma outra versão do C traz.</p>",
+        "<p>Essa decisão pesa porque o C é onde um independentista se expõe por inteiro. A casa da Vallée de Joux trata o acabamento manual quase como contrato com quem compra, e não há atalho possível: um chanfro duplo, um fosco de borda e uma covinha bouchardé são tempo humano que nenhum orçamento encurta. Trocar o titânio leve pelo ouro denso é, nessa chave, menos aposta de material do que recusa — o relógio deixa de perseguir a leveza da estação para aceitar o peso da matéria, justamente o que sobra quando a moda passa.</p>",
+        "<p>O C by Romain Gauthier Red Gold Edition entra na coleção permanente, sem tiragem limitada, mas cada exemplar sai numerado individualmente no verso do movimento — referência MON00545 — e vem com pulseira intercambiável de borracha branca e fivela de pino em ouro vermelho 18k. O preço é CHF 85.000 fora de imposto. Numa peça em que caixa, mostrador e pontes concordam em ser ouro trabalhado à mão, a escassez não vem de um número de série artificial: vem das horas que alguém levou para dar textura a um metal mole — e essas não saem de uma segunda rodada.</p>"
+    ],
+    "specs": {
+        "Calibre": "Manual, feito em casa: 24 rubis, 28.800 alternâncias por hora (4 Hz), 60 horas de reserva e cinco pontes-dedo horizontais em ouro vermelho 18k, de herança da Vallée de Joux, com chanfro duplo e bordas fosqueadas à mão",
+        "Caixa": "Ouro vermelho 18k, 39,5 mm de diâmetro por 9,45 mm de altura e 46 mm de lug-to-lug, bisel geométrico de seis faces polidas sobre acetinado, coroa às 2 h, fundo de safira de seis facetas, estanque a 30 m",
+        "Mostrador": "Safira defumada sobre base de ouro vermelho 18k batida à mão em bouchardé, horas e minutos descentrados, pequenos segundos às 7 h em intervalos de cinco segundos, ponteiros de ouro com Super-LumiNova e numerais romanos aplicados",
+        "Acabamento": "Faces internas das pontes gravadas à mão — decoração exclusiva desta edição — com textura bouchardé obtida por técnica manual de gravação, não por fresagem",
+        "Procedência": "Manufatura independente na Vallée de Joux, Suíça; linhagem do modelo iniciada em 2021 como Continuum, referência MON00545",
+        "Tiragem e cotação": "Coleção permanente sem tiragem limitada, cada exemplar numerado no verso do movimento; pulseira de borracha branca intercambiável e fivela de pino em ouro 18k; CHF 85.000 fora de imposto"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 86,
+    "ranking_score": 86,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-14T22:22:00.000Z",
+    "published_at": "2026-12-14T22:22:00.000Z",
+    "sourceUrl": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
+    "source_url": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/"
+  },
+  {
     "id": "art-ferrari-testa-rossa-0744-6412",
     "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv",
     "title": "Ferrari 250 Testa Rossa 0744: o V12 de dois eixos de cames por bancada que voltou à prata e farda o 849 de 1.036 cv",
@@ -158,8 +215,8 @@ export const ARTICLES = [
         "Produção da série": "250 Testa Rossa fabricado de 1957 a 1961; o nome vem das tampas de comando vermelhas. Von Neumann pagou o dobro de um exemplar comum para enfrentar os Scarabs"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1448,62 +1505,7 @@ export const ARTICLES = [
       "published_at": "2026-12-09T11:27:30.000Z",
       "sourceUrl": "https://luxurylaunches.com/transport/aviva-superyacht-in-dock-12072026.php",
       "source_url": "https://luxurylaunches.com/transport/aviva-superyacht-in-dock-12072026.php"
-    },
-
-  {
-      "id": "art-greubel-nano-foudroyante-titanio-6142",
-      "slug": "greubel-forsey-nano-foudroyante-titanio-428-pecas-16-nanojoules-37-90mm",
-      "title": "Greubel Forsey Nano Foudroyante em Titânio: os 16 Nanojoules por Salto do Cronógrafo de 428 Peças que a Casa Fechou em 37,90 mm",
-      "category": "Alta Relojoaria",
-      "categorySlug": "relogios",
-      "category_slug": "relogios",
-      "authorSlug": "clara-meirelles",
-      "author_slug": "clara-meirelles",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "8 de dezembro de 2026",
-      "readTime": "6 min de leitura",
-      "read_time": "6 min de leitura",
-      "image": "https://monochrome-watches.com/app/uploads/2026/12/Greubel-Forsey-Nano-Foudroyante-Titanium-Hand-Wound-Chronograph-review-1.jpg",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "A Monochrome registrou a terceira encarnação do Nano Foudroyante: depois do inaugural de 2024 em ouro branco com bisel e fundo de tântalo e da edição de 2025 também em ouro branco, a Greubel Forsey refaz o seu cronógrafo de turbilhão voador numa caixa de titânio grau 5 de 37,90 mm (38,30 mm pelo bisel) e 14,34 mm de altura, com safira de perfil caixão nos dois lados e estanqueidade de 30 metros. O movimento manual de manufactura tem 428 componentes, 53 rubis e 142 peças só no turbilhão, e o foudroyante que corona o conjunto salta seis vezes por segundo — um a cada sexto de segundo, ditos 21.600 alternâncias/hora — gastando 16 nanojoules por salto contra os 30 microjoules de um mecanismo tradicional, herança da pesquisa de nanomecânica patenteada pela casa em 2017 como EP 3220207 A1. Décima Invenção Fundamental da Greubel Forsey, a produção sai em 10 a 12 exemplares por ano, limitada pela capacidade da manufatura de La Chaux-de-Fonds, com preço acima de CHF 450.000.",
-      "contentParagraphs": [
-        "Há um atributo que a alta relojoaria quase nunca entrega e que desta vez chegou pelo lado mais silencioso: a leveza. A reedição do Nano Foudroyante pela Greubel Forsey troca o metal nobre por titânio grau 5, e o que impressiona é o que ela recusou trocar. Permanecem as proporções que fizeram do modelo a anomalia mais bem-vinda da casa: 37,90 mm de caixa, 38,30 mm se contado o bisel, 14,34 mm de altura, safira de perfil caixão nos dois lados, estanqueidade de 30 metros, flancos e ansas escovados contra o polimento do bisel e das bordas. Depois de vinte anos de caixas generosas saindo de La Chaux-de-Fonds, um cronógrafo com turbilhão que desaparece no pulso é a complicação mais difícil que a casa executou — e a que menos anuncia ter sido executada.",
-        "O nome tem aritmética, e é uma aritmética pequena. Um foudroyante é normalmente um subidiário ligado ao cronógrafo que percorre uma volta por segundo e abre tantas frações quantos semiciclos o órgão regulador permitir: a 4 Hz, seriam oito. Aqui a frequência é de 21.600 alternâncias por hora, 3 Hz, e o ponteiro salta seis vezes por segundo — um sexto de segundo por salto —, montado sobre o turbilhão, em braço de liga vermelha e orientação vertical constante. O prefixo vem do consumo: o mecanismo é cerca de 1.800 vezes mais eficiente que um dispositivo tradicional e gasta 16 nanojoules por salto em vez dos 30 microjoules usuais, resultado direto da pesquisa de nanomecânica que a casa protegeu em 2017 sob a patente EP 3220207 A1, quando aprendeu a encolher um órgão de exibição para derrubar inércia e energia. E existe a inversão que define a peça: em vez de servir ao cronógrafo, o foudroyante está acoplado ao escapamento do turbilhão e não pode ser interrompido. É a fração mais curta da relojoaria contemporânea a serviço do tempo que corre, não do tempo que se mede — imprestável para qualquer planilha, decisiva para quem olha.",
-        "Pelo fundo de safira a escala muda de tamanho. O calibre manual de manufactura mede 31,60 mm por 9,40 mm e reúne 428 componentes com 53 rubis, e 142 dessas peças pertencem apenas ao turbilhão. A desproporção é assumida em cifras: um barrilete de rotação rápida entrega 24 horas de desempenho cronométrico com o cronógrafo acionado e cerca de 40 horas com ele parado, e o órgão regulador é uma roda de equilíbrio de inércia variável com espiral de curva terminal Phillips, montada num turbilhão voador sustentado em cantiléver pela base — o primeiro da casa. A arquitetura não foi escolha estética: o foudroyante precisava pousar exatamente acima do turbilhão, e isso só cabe se o conjunto estiver preso por baixo. Num objeto assim, a altura se compra com geometria.",
-        "Sob ampliação de dez aumentos é onde esta editoria mora. Pontes e platina são de alpaca — o maillechort, prata-alemão —, recebem jateamento manual e descem em chanfros polidos largos com ângulos internos vivos, aqueles que o rebolo de comando numérico não alcança porque a ferramenta não entra onde a luz entra. As peças do cronógrafo são de aço com as faces superiores brunidas e as bordas chanfradas; a roda de coluna tridimensional combina superfície jateada e granificada com pilares polidos; cada rubi assenta num chatão de ouro, e não há face visível ou oculta que tenha ficado sem acabamento. Na frente, o mostrador é de ouro multicapa, rodinado e jateado em antracite, com anel de horas de marcadores de ouro polido e índices gravados e laqueados; os ponteiros de aço polido com Super-LumiNova empilham-se no eixo central num efeito piramidal. Nenhuma dessas decisões cabe numa especificação de venda. Todas exigem uma mão.",
-        "Antes do nanojoule e antes da alpaca, existe o fato bruto: este é o primeiro cronógrafo da Greubel Forsey em vinte anos de existência, e ele veio pela arquitetura mais nobre que o ofício conhece — roda de coluna com embreagem horizontal, função flyback, um único acionador embutido na coroa e um seletor de modo às duas horas que decide o que o ponteiro central faz. A casa não fixou tiragem. O Nano Foudroyante de titânio sai em dez a doze exemplares por ano, número que não é tática de escassez e sim o teto da manufatura de La Chaux-de-Fonds, com preço ainda a confirmar mas anunciado acima de CHF 450.000, sobre uma pulseira de borracha texturizada feita à mão em bege com fivela de titânio. É a única forma de limite que ainda significa algo neste mercado: dez ou doze relógios porque é o que cabe a mãos que chanfram, brunem e jateiam em turnos que nenhum capital acelera. O metal gélido que pousa no pulso pesa pouco justamente porque a casa passou duas décadas carregando ouro."
-      ],
-      "content_paragraphs": [
-        "Há um atributo que a alta relojoaria quase nunca entrega e que desta vez chegou pelo lado mais silencioso: a leveza. A reedição do Nano Foudroyante pela Greubel Forsey troca o metal nobre por titânio grau 5, e o que impressiona é o que ela recusou trocar. Permanecem as proporções que fizeram do modelo a anomalia mais bem-vinda da casa: 37,90 mm de caixa, 38,30 mm se contado o bisel, 14,34 mm de altura, safira de perfil caixão nos dois lados, estanqueidade de 30 metros, flancos e ansas escovados contra o polimento do bisel e das bordas. Depois de vinte anos de caixas generosas saindo de La Chaux-de-Fonds, um cronógrafo com turbilhão que desaparece no pulso é a complicação mais difícil que a casa executou — e a que menos anuncia ter sido executada.",
-        "O nome tem aritmética, e é uma aritmética pequena. Um foudroyante é normalmente um subidiário ligado ao cronógrafo que percorre uma volta por segundo e abre tantas frações quantos semiciclos o órgão regulador permitir: a 4 Hz, seriam oito. Aqui a frequência é de 21.600 alternâncias por hora, 3 Hz, e o ponteiro salta seis vezes por segundo — um sexto de segundo por salto —, montado sobre o turbilhão, em braço de liga vermelha e orientação vertical constante. O prefixo vem do consumo: o mecanismo é cerca de 1.800 vezes mais eficiente que um dispositivo tradicional e gasta 16 nanojoules por salto em vez dos 30 microjoules usuais, resultado direto da pesquisa de nanomecânica que a casa protegeu em 2017 sob a patente EP 3220207 A1, quando aprendeu a encolher um órgão de exibição para derrubar inércia e energia. E existe a inversão que define a peça: em vez de servir ao cronógrafo, o foudroyante está acoplado ao escapamento do turbilhão e não pode ser interrompido. É a fração mais curta da relojoaria contemporânea a serviço do tempo que corre, não do tempo que se mede — imprestável para qualquer planilha, decisiva para quem olha.",
-        "Pelo fundo de safira a escala muda de tamanho. O calibre manual de manufactura mede 31,60 mm por 9,40 mm e reúne 428 componentes com 53 rubis, e 142 dessas peças pertencem apenas ao turbilhão. A desproporção é assumida em cifras: um barrilete de rotação rápida entrega 24 horas de desempenho cronométrico com o cronógrafo acionado e cerca de 40 horas com ele parado, e o órgão regulador é uma roda de equilíbrio de inércia variável com espiral de curva terminal Phillips, montada num turbilhão voador sustentado em cantiléver pela base — o primeiro da casa. A arquitetura não foi escolha estética: o foudroyante precisava pousar exatamente acima do turbilhão, e isso só cabe se o conjunto estiver preso por baixo. Num objeto assim, a altura se compra com geometria.",
-        "Sob ampliação de dez aumentos é onde esta editoria mora. Pontes e platina são de alpaca — o maillechort, prata-alemão —, recebem jateamento manual e descem em chanfros polidos largos com ângulos internos vivos, aqueles que o rebolo de comando numérico não alcança porque a ferramenta não entra onde a luz entra. As peças do cronógrafo são de aço com as faces superiores brunidas e as bordas chanfradas; a roda de coluna tridimensional combina superfície jateada e granificada com pilares polidos; cada rubi assenta num chatão de ouro, e não há face visível ou oculta que tenha ficado sem acabamento. Na frente, o mostrador é de ouro multicapa, rodinado e jateado em antracite, com anel de horas de marcadores de ouro polido e índices gravados e laqueados; os ponteiros de aço polido com Super-LumiNova empilham-se no eixo central num efeito piramidal. Nenhuma dessas decisões cabe numa especificação de venda. Todas exigem uma mão.",
-        "Antes do nanojoule e antes da alpaca, existe o fato bruto: este é o primeiro cronógrafo da Greubel Forsey em vinte anos de existência, e ele veio pela arquitetura mais nobre que o ofício conhece — roda de coluna com embreagem horizontal, função flyback, um único acionador embutido na coroa e um seletor de modo às duas horas que decide o que o ponteiro central faz. A casa não fixou tiragem. O Nano Foudroyante de titânio sai em dez a doze exemplares por ano, número que não é tática de escassez e sim o teto da manufatura de La Chaux-de-Fonds, com preço ainda a confirmar mas anunciado acima de CHF 450.000, sobre uma pulseira de borracha texturizada feita à mão em bege com fivela de titânio. É a única forma de limite que ainda significa algo neste mercado: dez ou doze relógios porque é o que cabe a mãos que chanfram, brunem e jateiam em turnos que nenhum capital acelera. O metal gélido que pousa no pulso pesa pouco justamente porque a casa passou duas décadas carregando ouro."
-      ],
-      "specs": {
-        "Calibre / Complicações": "Movimento manual de manufactura, 428 componentes e 53 rubis (142 só no turbilhão) — cronógrafo flyback de roda de coluna com embreagem horizontal, primeiro turbilhão voador da casa e indicador de foudroyante a 1/6 de segundo",
-        "Frequência / Energia": "21.600 alternâncias/hora (3 Hz); barrilete de rotação rápida com 24 h de desempenho cronométrico com o cronógrafo acionado e cerca de 40 h parado; 16 nanojoules por salto contra 30 microjoules de um foudroyante tradicional",
-        "Caixa / Materiais": "Titânio grau 5, 37,90 mm de caixa e 38,30 mm pelo bisel x 14,34 mm de altura, safira de perfil caixão nos dois lados, estanque a 30 m, pulseira de borracha texturizada bege feita à mão com fivela de titânio",
-        "Acabamento / Ateliê": "Pontes e platina em alpaca (maillechort) jateada à mão com chanfros polidos de ângulos internos vivos, cronógrafo em aço brunido, roda de coluna tridimensional, rubis em chatões de ouro, mostrador de ouro multicapa rodinado em antracite",
-        "Procedência / Cotação": "Décima Invenção Fundamental da Greubel Forsey, terceira encarnação do modelo (2024 em ouro branco com tântalo, 2025 em ouro branco, 2026 em titânio); 10 a 12 exemplares por ano pela manufatura de La Chaux-de-Fonds, preço acima de CHF 450.000"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 90,
-      "ranking_score": 90,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-12-09T01:22:08.000Z",
-      "published_at": "2026-12-09T01:22:08.000Z",
-      "sourceUrl": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/",
-      "source_url": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/"
-    },
+    }
 
 
 

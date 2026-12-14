@@ -2300,5 +2300,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "supercarros",
             "authorSlug": "gabriel-fontes",
             "publishedAt": "2026-12-14T18:23:47.000Z"
+      },
+      {
+            "id": "art-c-romain-gauthier-red-gold-7421",
+            "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g",
+            "title": "C by Romain Gauthier Red Gold Edition: as Cinco Pontes-Dedo em Ouro 18k Maciço e o Mostrador Batido à Mão num Corpo de 120 Gramas",
+            "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
+            "sourceUrl": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
+            "categorySlug": "relogios",
+            "authorSlug": "clara-meirelles",
+            "publishedAt": "2026-12-14T22:22:00.000Z"
       }
 ];
