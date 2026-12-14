@@ -19,7 +19,7 @@ import { calculateEditorialScore } from '../services/rankingEngine.js';
 
 export const INITIAL_HOT_PAUTAS = [
   {
-    "id": "pauta-live-supercarros-mxm65fza-gchc",
+    "id": "pauta-live-supercarros-mxml5wjw-8d6f",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Supercarros",
     "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
@@ -33,7 +33,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "A lenda de Molsheim substitui o mítico bloco W16 por um V16 aspirado de 8.3L associado a três motores elétricos e instrumentação mecânica de titânio puro.",
     "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV2tEbGxpU2kzQi16bUQxTWVUUWphaEhyWm04NVF5VWlYMHQzN2Fhdk10cmZrSENjMnpzNFhubW9jT1A5c21nM2FqUnFSbGRKaVhiUlUxTU5oQWhnTmFldnZQMjkxcVhjYktvaGxCMm5TZ2VTeVgyUWl0dXcwWUhETmJVc1NvbV9rRks1MXpNemc2Sk9jbWc?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:14.758Z",
+    "createdAt": "2026-12-14T01:20:30.476Z",
     "validityHours": 24,
     "specsPreview": {
       "propulsao": "V16 8.3L Nat. Aspirado + 3 Motores Elétricos",
@@ -41,38 +41,38 @@ export const INITIAL_HOT_PAUTAS = [
       "painel": "Instrumentação esqueletizada em titânio e safira",
       "aceleracao": "0-100 km/h em 2,0s (V-Max 445 km/h)"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "duplicate"
   },
   {
-    "id": "pauta-live-supercarros-mxm65fyf-6gmu",
+    "id": "pauta-live-supercarros-mxml5wlb-7oc3",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Supercarros",
     "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
     "category": "Supercarros",
     "categorySlug": "supercarros",
     "authorSlug": "gabriel-fontes",
-    "rankingScore": 86,
+    "rankingScore": 87,
     "rankingTier": "B",
-    "originalTitle": "Exclusive! Pagani’s next Hypercar could be a Zonda-inspired Utopia F - The Supercar Blog",
-    "suggestedHook": "Hipercarros: Exclusive! Pagani’s next Hypercar could be a Zonda-inspired Utopia F",
-    "summary": "Exclusive! Pagani’s next Hypercar could be a Zonda-inspired Utopia F The Supercar Blog",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUmJ3bkhjb0dRTXptbjVUYTBwZ1E2MndYNUZCUWhiVGp2WVNKSEg0WUkxM3dWX2kwTlNqSWVPdjRkTXBvYzR4eFR5NW90emlEdmpzTmZzN0pkM2c5bURTaGdqTDZ6ZWhUdWdZRHdQTEFCanBVYjRZTTN5aUMzQVBNV1A4QU40d00wMy11dkpKaV9RNVkxYkpWZ213SEJLZzZU?oc=5",
+    "originalTitle": "De Tomaso $2-Million Hypercar Is Finally Reaching Customers - Motor1.com",
+    "suggestedHook": "Hipercarros: De Tomaso $2-Million Hypercar Is Finally Reaching Customers",
+    "summary": "De Tomaso $2-Million Hypercar Is Finally Reaching Customers Motor1.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1fQlNSMWIwLURDRUhMM2VmX21SLTBqN3FoMHBmaVZYcnpXS01lazlBNnQyZTRUYVZZWTJyOGw1cHdUUFpYRnFtZXpkMHpPTmVuZHhEWjhIZkdNREJVbHFnSUdia1dMdExnWXlFZWtQM1VlQk0?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:14.728Z",
+    "createdAt": "2026-12-14T01:20:30.527Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Hipercarro de Colecionismo",
       "telemetria": "Calibração de pista",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1552176625-e47ff529b595?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1661311928884-7e36f478109f?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "published"
+    "status": "duplicate"
   },
   {
-    "id": "pauta-live-supercarros-mxm65g18-3zld",
+    "id": "pauta-live-supercarros-mxml5wxn-w521",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Supercarros",
     "badgeColor": "border-amber-500/40 text-amber-400 bg-amber-500/10",
@@ -86,19 +86,19 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "BMW M350 xDrive meets the V12 Ferrari Purosangue Yahoo",
     "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnRHNTZrcDJpdGpHclJWLUd6b2x0TFFMVkdRYS0zM0dUSFpqLWp4R1ZuUHA3cS1MQVBQVzAteVViUlI3TDNVYnNrLWpiaEtjUUtRdGhwWGxNM1JEM2hIVDFHTE80NG9Pc3dhZVdRbzNHZDdGLWtfYjJ1dUE3dktDVHQxd2c?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:14.828Z",
+    "createdAt": "2026-12-14T01:20:30.971Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Hipercarro de Colecionismo",
       "telemetria": "Calibração de pista",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1577735138919-91b6848511c8?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "burned"
   },
   {
-    "id": "pauta-live-arquitetura-mxm65gi1-zhv1",
+    "id": "pauta-live-arquitetura-mxml5yhe-qd6e",
     "source": "Sotheby's & Christie's Auctions",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -112,7 +112,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Abu Dhabi hosts its first international fine art auction as Collectors' Week realises $58m The Art Newspaper",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLXl5Y3Y5Mi1fS0ttcDdQWUJjMTNaSTQyY3pPX0F4bzIwdHdmQUJlRmxQYmdQcnhnS1NfX2hONVhTdURxZ0R0U19yZDI0Wkh4aUFfTVIzbWhScWVWNnZBM25ha1cwZUVVVlQzcmpPLXB1RTBrSEkyUThJUEN5bjF4eTRRXzllM0JuSWxMNkpCVzQ4OTlySmc3Q0VGUThJNnFlZzZET3pUQzU5NGgwaExqZ1RjX09yRFFNZEV3bHoyei1SdUVLWmNZWFlZVQ?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:15.433Z",
+    "createdAt": "2026-12-14T01:20:32.978Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -122,10 +122,10 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "duplicate"
   },
   {
-    "id": "pauta-live-arquitetura-mxm65gl9-qlil",
+    "id": "pauta-live-arquitetura-mxml5ynz-84ef",
     "source": "Sotheby's & Christie's Auctions",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -139,7 +139,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Rare Burmese ruby ring fetches $1.86 million at Christie's New York auction inkl",
     "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVjVCWkMyVG5uT2ZsUWlkcXZfd2FFckZzTm5BVGtrb3IwZzBQaWM2clJxRkgxX2E1cm5WSTYzNXNZbVVqeXhmWEhkb3p2QXVZV1o0U2NLZ01KbmFVQjk0eGU2eGZHU2cwUi1sU2VZVmxyNTBxNkIyZnJjR3piLUZJSWRLNGpIM3hJamhPb18wQ2ZMaklBM2pGaDRTTUhlSlJB?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:15.549Z",
+    "createdAt": "2026-12-14T01:20:33.215Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -149,10 +149,10 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "published"
   },
   {
-    "id": "pauta-live-relogios-mxm65ftk-81ez",
+    "id": "pauta-live-relogios-mxml5w0j-nciy",
     "source": "Hodinkee",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -166,7 +166,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "A. Lange & Söhne chronographs balance the extremes of what is possible and what is perfect. The result is mechanical harmony.",
     "sourceUrl": "https://www.hodinkee.com/articles/all-roads-lead-to-lange",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:14.552Z",
+    "createdAt": "2026-12-14T01:20:29.779Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -179,7 +179,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mxm65fwx-nyx9",
+    "id": "pauta-live-relogios-mxml5war-5lsy",
     "source": "Monochrome Watches",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -193,7 +193,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Unveiled in May 2020, Czapek’s integrated luxury sports watch, the Antarctique, was the answer to requests from shareholders and brand friends for an elegant sports watch with a distinct Czapek personality. Four years later, and again prompted by friends, Czapek expanded the collection with the Mount Erebus sub-line,",
     "sourceUrl": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:14.673Z",
+    "createdAt": "2026-12-14T01:20:30.147Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -206,7 +206,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-destinos-mxm65g51-eb57",
+    "id": "pauta-live-destinos-mxml5x43-bw4g",
     "source": "Google News Motors (Ferrari/Bugatti)",
     "sourceCategory": "Destinos & Iates",
     "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
@@ -215,24 +215,24 @@ export const INITIAL_HOT_PAUTAS = [
     "authorSlug": "gabriel-fontes",
     "rankingScore": 85,
     "rankingTier": "B",
-    "originalTitle": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner - AOL.com",
+    "originalTitle": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner - DailyVoice.com",
     "suggestedHook": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner",
-    "summary": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner AOL.com",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSlJJMlhzSTdJa2llbmRpdUF1dURONWhXMlB6NlFqMTNfdTk3S2FJM3dDd0VRY0FNY2luX19CNW4xRU5oT2JXNmYxQnRvdUJIbEZkUUlUMTBJeWIzT05yS3E1RnQxa0t0cEE3R010aTVWUVBDaVlqcmxfNUxxQWM4NzRxMA?oc=5",
+    "summary": "Ferrari, Yacht, $784M Medicare Fraud: NJ Jury Convicts Telemedicine Company Owner DailyVoice.com",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSEJETERpVUdiaFljcm9TVHNOR3hKRHFsOHlPV3llWXdzOUIycDVVbTVhVUw3YS0ycTRyeERUZUxZMlJ6dlhnblVrbG1vNTBaR0ZsR19PWHEtaGpESUFucUJOaWd2eEZCSXVEeWdFcjBidGV6R3RZYXpOTXVYSzFVOVI1dFdseV8wZFQ2RjEwZ0lLaXZVNWNkVXlOaVRIdzdhTlBSZU1WZm81TlFBNHc?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:14.965Z",
+    "createdAt": "2026-12-14T01:20:31.203Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Superiate Transoceânico",
       "engenharia": "Casco de aço naval e compósitos",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1577735138919-91b6848511c8?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-destinos-mxm65g9l-0mwk",
+    "id": "pauta-live-destinos-mxml5xko-q06t",
     "source": "Google News Superyachts",
     "sourceCategory": "Destinos & Iates",
     "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
@@ -246,7 +246,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "The Russian billionaire who paid WNBA star Diana Taurasi $1.5 million to skip a season just slashed $20 million off his 240-foot Feadship yacht with seatbelt bow thrill seats and a 25-knot top speed Luxurylaunches",
     "sourceUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRl9RQmdnVDVlRGNZNW5UQndGcUVZd0lGYUQ0NE5IWXRpVzRSenhpRW1DX1BkMmpmOGttS0NEOVRNOG5rVDd4Rkpqel9Vc1VjUlhjYTRZWkFzSVJuMjZjOEpOY1AwX0VxZUxhT1hXTk1DUENkYnRISllsQWxyVWwyRQ?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:15.129Z",
+    "createdAt": "2026-12-14T01:20:31.800Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Superiate Transoceânico",
@@ -258,7 +258,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-destinos-mxm65ggi-6m0e",
+    "id": "pauta-live-destinos-mxml5y9r-m0fy",
     "source": "Google News Superyachts",
     "sourceCategory": "Destinos & Iates",
     "badgeColor": "border-purple-500/40 text-purple-400 bg-purple-500/10",
@@ -272,19 +272,19 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Silvana Armani Net Worth: $1.1 billion (December 2026) CEOWORLD magazine",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02bElJTFV1ZkN4V2hIdzFCVUNyUTZiTkdqTDhpTWZCUTFaZk5RdlE3eGl2Nk5RdjI4VmdPbzhFSnpJdF9zNVpweWJEeVBodDR3Q1EteWlseTl0QTNFRFNWX3ZR?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:15.378Z",
+    "createdAt": "2026-12-14T01:20:32.703Z",
     "validityHours": 24,
     "specsPreview": {
       "categoria": "Superiate Transoceânico",
       "engenharia": "Casco de aço naval e compósitos",
       "curadoria": "Gabriel Fontes"
     },
-    "suggestedImage": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=crop&q=80&w=1400",
+    "suggestedImage": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
     "status": "available"
   },
   {
-    "id": "pauta-live-arquitetura-mxm65ghk-8ju3",
+    "id": "pauta-live-arquitetura-mxml5yfu-wcfq",
     "source": "Google News Architecture & Mansions",
     "sourceCategory": "Arquitetura",
     "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
@@ -298,7 +298,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Billionaire brother of Chemist Warehouse co-founder pays $26m for unit SMH.com.au",
     "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3ZCaHNYTFZnTUZDN0FGRnMyaTFfRm5ONnFjSV9HSzBJaWNjOHdacXFlMUVSRngyVk9WU20wRXlac3pJWE5MRWdkVlAzelZjVlZHNTJWWlJ0Qi1fbzlvSjVPTGxqSXhLUXdQejFVTVNFQmY0SE1xYzR0SGREcXBWQkhMQXhwMW9rNU9kWkZrelNacGdaRy1zZENfX3lhVmE5UFJnMGlYU0daUGEzS19mY2RKaHJsTlFzUThqNURyQVoydmdKaXc?oc=5",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:15.416Z",
+    "createdAt": "2026-12-14T01:20:32.922Z",
     "validityHours": 24,
     "specsPreview": {
       "mercado": "Grandes Leilões Internacionais",
@@ -311,7 +311,7 @@ export const INITIAL_HOT_PAUTAS = [
     "status": "available"
   },
   {
-    "id": "pauta-live-relogios-mxm65fxa-gzgg",
+    "id": "pauta-live-relogios-mxml5wbh-glr5",
     "source": "Monochrome Watches",
     "sourceCategory": "Alta Relojoaria",
     "badgeColor": "border-emerald-500/40 text-emerald-400 bg-emerald-500/10",
@@ -325,7 +325,7 @@ export const INITIAL_HOT_PAUTAS = [
     "summary": "Keeping track of the Tissot PRX could be a hobby of its own. There are three-hand automatics in 40mm, 38mm, 35mm, titanium and forged-carbon editions, special editions with sports and pop-culture tie-ins, and a chronograph family that keeps growing, because they are all so good. Recent additions include a",
     "sourceUrl": "https://monochrome-watches.com/first-look-tissot-prx-powermatic-80-blue-gradient-us-only-dial-value-proposition-specs-price-review/",
     "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T18:20:14.686Z",
+    "createdAt": "2026-12-14T01:20:30.173Z",
     "validityHours": 24,
     "specsPreview": {
       "calibre": "Mecânico de alta complicação",
@@ -335,33 +335,6 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-Featured-600x237.jpg",
     "imageIsFallback": false,
-    "status": "available"
-  },
-  {
-    "id": "pauta-live-arquitetura-mxl5pq6i-gs98",
-    "source": "Sotheby's & Christie's Auctions",
-    "sourceCategory": "Arquitetura",
-    "badgeColor": "border-sky-500/40 text-sky-400 bg-sky-500/10",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "rankingScore": 85,
-    "rankingTier": "B",
-    "originalTitle": "Christie’s $8.5 Billion Total Is the Highest in Its 260-Year History - Observer",
-    "suggestedHook": "Patrimônio & Leilões: Christie’s $8.5 Billion Total Is the Highest in Its 260-Year History",
-    "summary": "Christie’s $8.5 Billion Total Is the Highest in Its 260-Year History Observer",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1V3T0JCMkQ4bFZxTk1uanhiRXpSOXRhYTB0NHlsMHJiMHZYREVFclp4VFZFWkhoR0k1NUVKYnhCbmlpeXRqclZlOEFQRm5DdTA1NkxNUk4yc2JyTnVwQjVZZFRWRG9KbFYtSjlFNDJKbDJ1aFZVZHFjUzcxMFQwbzFnOE1jbVFudllPVVV0eTFUb3NndXpsajFvcDU?oc=5",
-    "publishedTime": "Detectado ao vivo nas últimas 24h",
-    "createdAt": "2026-12-13T01:20:15.306Z",
-    "validityHours": 24,
-    "specsPreview": {
-      "mercado": "Grandes Leilões Internacionais",
-      "custodia": "Refúgio de Liquidez Soberana",
-      "perfil": "Family Offices & Colecionadores",
-      "curadoria": "Henrique Vianna"
-    },
-    "suggestedImage": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=1400",
-    "imageIsFallback": true,
     "status": "available"
   }
 ];
