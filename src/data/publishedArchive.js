@@ -2270,5 +2270,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "relogios",
             "authorSlug": "clara-meirelles",
             "publishedAt": "2026-12-14T01:34:00.000Z"
+      },
+      {
+            "id": "art-sayyid-singer-reimagined-6214",
+            "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo",
+            "title": "Singer Reimagined Sayyid: os 15 Exemplares em Titânio que Tampam as Quatro Cordas do Calibre com Quatro Rubis",
+            "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
+            "sourceUrl": "https://monochrome-watches.com/limited-edition-singer-caballero-titanium-for-ahmed-seddiqi-white-dial-introducing-price/",
+            "categorySlug": "relogios",
+            "authorSlug": "clara-meirelles",
+            "publishedAt": "2026-12-14T11:23:50.000Z"
       }
 ];
