@@ -2290,5 +2290,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "relogios",
             "authorSlug": "clara-meirelles",
             "publishedAt": "2026-12-14T15:23:31.000Z"
+      },
+      {
+            "id": "art-ferrari-testa-rossa-0744-6412",
+            "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv",
+            "title": "Ferrari 250 Testa Rossa 0744: o V12 de dois eixos de cames por bancada que voltou à prata e farda o 849 de 1.036 cv",
+            "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
+            "sourceUrl": "https://supercarblondie.com/ferrari-250-testa-rossa-restored-modern-tribute/",
+            "categorySlug": "supercarros",
+            "authorSlug": "gabriel-fontes",
+            "publishedAt": "2026-12-14T18:23:47.000Z"
       }
 ];

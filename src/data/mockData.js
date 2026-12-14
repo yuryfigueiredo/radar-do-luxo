@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-testa-rossa-0744-6412",
+    "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv",
+    "title": "Ferrari 250 Testa Rossa 0744: o V12 de dois eixos de cames por bancada que voltou à prata e farda o 849 de 1.036 cv",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "14 de dezembro de 2026",
+    "readTime": "6 min de leitura",
+    "read_time": "6 min de leitura",
+    "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A Ferrari Classiche abriu em 2024 o chassi 0744 — o único 250 Testa Rossa Competizione/335 do mundo e o único da série nascido com o V12 experimental de dois eixos de cames por bancada — e o devolveu à prata com faixa preta que Richie Ginther usou na vitória de Riverside em 1959. O resultado foi um segundo lugar de classe no Pebble Beach Concours d'Elegance 2026 para Chris e Ann Cox. Depois a casa tirou o fardamento do arquivo e o montou no 849 Testarossa de 1.036 cv, sem abrir ficha, tiragem nem preço.",
+    "contentParagraphs": [
+        "<p>A Ferrari abriu em 2024, na Classiche de Maranello, o chassi 0744 — um 250 Testa Rossa Competizione/335 de exemplar único no mundo — e o devolveu à configuração exata com que Richie Ginther correu em 1959: prata com faixa preta. O carro restaurado foi ao Pebble Beach Concours d'Elegance de 2026, na Califórnia, onde ficou em segundo lugar de classe para seus donos, Chris e Ann Cox. O que faz o 0744 justificar a operação inteira, porém, não é a tinta: é o cabeçote.</p>",
+        "<p>A própria Ferrari afirma que o 0744 é o único 250 Testa Rossa construído desde o início com o V12 experimental de dois eixos de cames por bancada, um a mais que o desenho da série. A casa produziu o modelo de 1957 a 1961, e o nome significa cabeça vermelha, por causa das tampas de comando pintadas de vermelho. A estreia em corrida foi em Spa, na Bélgica, em maio de 1958 — e durou quatro voltas, até um problema de câmbio encerrar a prova.</p>",
+        "<p>Ainda naquele ano o carro recebeu o bloco maior: 4,0 litros com mais de 420 cv. Foi assim que John von Neumann, concessionário Ferrari na Califórnia, o adquiriu — tendo pago, segundo o relato, o dobro do preço de um 250 Testa Rossa comum, porque queria algo capaz de bater os Scarabs americanos. Phil Hill, futuro campeão do mundo de Fórmula 1, andou com ele primeiro; a vitória solitária da ficha veio com Ginther, no Kiwanis Grand Prix de Riverside, em 1959.</p>",
+        "<p>Foi esse fardamento que a Ferrari resgatou para vestir o 849 Testarossa, que substitui o SF90 Stradale como topo de linha híbrido da marca. Os números: V8 biturbo somado a três motores elétricos, 1.036 cv, 0 a 62 mph (100 km/h) em 2,3 segundos e ponta acima de 205 mph. No post em que mostrou o carro, a casa disse apenas que o 849 reinterpreta o esquema clássico por meio da personalização, sem divulgar nenhum outro detalhe técnico.</p>",
+        "<p>Convém separar as palavras, porque o mercado as troca: o Testa Rossa é o carro de corrida dos anos 1950; o Testarossa é o estradeiro fabricado entre 1984 e 1996, e é sobre o sobrenome deste que o 849 se escreve. E o segundo eixo de came por bancada não é adorno — é geometria de distribuição, que permite comandar a válvula com mais autoridade sem esticar a mola até o limite. É exatamente por isso que a Ferrari rotula o bloco de experimental, num modelo que saiu de série com um só.</p>",
+        "<p>Fica de pé o que é medível: um chassi único, dois eixos de cames onde a série tinha um, 4,0 litros com mais de 420 cv declarados, uma vitória — Riverside, 1959 — e um segundo lugar de classe em Pebble Beach 2026. O 849 prateado é arquivo montado sobre um carro novo, e a casa não divulgou dele nem tiragem nem preço. Do lado do 0744 há número de chassi estampado e resultado de corrida. É a distância entre um restauro e um lançamento.</p>"
+    ],
+    "content_paragraphs": [
+        "<p>A Ferrari abriu em 2024, na Classiche de Maranello, o chassi 0744 — um 250 Testa Rossa Competizione/335 de exemplar único no mundo — e o devolveu à configuração exata com que Richie Ginther correu em 1959: prata com faixa preta. O carro restaurado foi ao Pebble Beach Concours d'Elegance de 2026, na Califórnia, onde ficou em segundo lugar de classe para seus donos, Chris e Ann Cox. O que faz o 0744 justificar a operação inteira, porém, não é a tinta: é o cabeçote.</p>",
+        "<p>A própria Ferrari afirma que o 0744 é o único 250 Testa Rossa construído desde o início com o V12 experimental de dois eixos de cames por bancada, um a mais que o desenho da série. A casa produziu o modelo de 1957 a 1961, e o nome significa cabeça vermelha, por causa das tampas de comando pintadas de vermelho. A estreia em corrida foi em Spa, na Bélgica, em maio de 1958 — e durou quatro voltas, até um problema de câmbio encerrar a prova.</p>",
+        "<p>Ainda naquele ano o carro recebeu o bloco maior: 4,0 litros com mais de 420 cv. Foi assim que John von Neumann, concessionário Ferrari na Califórnia, o adquiriu — tendo pago, segundo o relato, o dobro do preço de um 250 Testa Rossa comum, porque queria algo capaz de bater os Scarabs americanos. Phil Hill, futuro campeão do mundo de Fórmula 1, andou com ele primeiro; a vitória solitária da ficha veio com Ginther, no Kiwanis Grand Prix de Riverside, em 1959.</p>",
+        "<p>Foi esse fardamento que a Ferrari resgatou para vestir o 849 Testarossa, que substitui o SF90 Stradale como topo de linha híbrido da marca. Os números: V8 biturbo somado a três motores elétricos, 1.036 cv, 0 a 62 mph (100 km/h) em 2,3 segundos e ponta acima de 205 mph. No post em que mostrou o carro, a casa disse apenas que o 849 reinterpreta o esquema clássico por meio da personalização, sem divulgar nenhum outro detalhe técnico.</p>",
+        "<p>Convém separar as palavras, porque o mercado as troca: o Testa Rossa é o carro de corrida dos anos 1950; o Testarossa é o estradeiro fabricado entre 1984 e 1996, e é sobre o sobrenome deste que o 849 se escreve. E o segundo eixo de came por bancada não é adorno — é geometria de distribuição, que permite comandar a válvula com mais autoridade sem esticar a mola até o limite. É exatamente por isso que a Ferrari rotula o bloco de experimental, num modelo que saiu de série com um só.</p>",
+        "<p>Fica de pé o que é medível: um chassi único, dois eixos de cames onde a série tinha um, 4,0 litros com mais de 420 cv declarados, uma vitória — Riverside, 1959 — e um segundo lugar de classe em Pebble Beach 2026. O 849 prateado é arquivo montado sobre um carro novo, e a casa não divulgou dele nem tiragem nem preço. Do lado do 0744 há número de chassi estampado e resultado de corrida. É a distância entre um restauro e um lançamento.</p>"
+    ],
+    "specs": {
+        "Motor": "V12 com dois eixos de cames por bancada, que a Ferrari descreve como experimental e como exclusivo do chassi 0744 desde a origem; ainda em 1958 o carro recebeu bloco de 4,0 litros com mais de 420 cv",
+        "Registro de pista": "Estreia em Spa, Bélgica, maio de 1958, encerrada na quarta volta por problema de câmbio; Phil Hill primeiro a correr, vitória única com Richie Ginther no Kiwanis Grand Prix de Riverside, 1959",
+        "Restauro": "Ferrari Classiche, Maranello, com obra iniciada em 2024 para devolver o carro à configuração exata de corrida de 1959 — prata com faixa preta",
+        "Concours": "Segundo lugar na classe no Pebble Beach Concours d'Elegance 2026, Califórnia, sob custódia de Chris e Ann Cox",
+        "Tributo moderno": "Ferrari 849 Testarossa, topo de linha híbrido no lugar do SF90 Stradale: V8 biturbo mais três motores elétricos, 1.036 cv, 0-62 mph em 2,3 s e ponta acima de 205 mph",
+        "Produção da série": "250 Testa Rossa fabricado de 1957 a 1961; o nome vem das tampas de comando vermelhas. Von Neumann pagou o dobro de um exemplar comum para enfrentar os Scarabs"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 86,
+    "ranking_score": 86,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-14T18:23:47.000Z",
+    "published_at": "2026-12-14T18:23:47.000Z",
+    "sourceUrl": "https://supercarblondie.com/ferrari-250-testa-rossa-restored-modern-tribute/",
+    "source_url": "https://supercarblondie.com/ferrari-250-testa-rossa-restored-modern-tribute/"
+  },
+  {
     "id": "art-czapek-aurum-lame-7312",
     "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem",
     "title": "Czapek Mount Erebus Aurum: os 10 Exemplares em Ouro 5N e o Último Mostrador lamê Puxado a Pente por Metalem",
@@ -158,8 +215,8 @@ export const ARTICLES = [
         "Tiragem e cotação": "10 exemplares numerados, CHF 73.000 fora de imposto"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1448,60 +1505,7 @@ export const ARTICLES = [
       "source_url": "https://monochrome-watches.com/greubel-forseys-nano-foudroyante-titanium-chronograph-flying-tourbillon-review-price/"
     },
 
-  {
-      "id": "art-patek-5374-baguetas-2261",
-      "slug": "patek-philippe-5374-300p-228-baguetas-diamante-repetidor-minutos-sothebys-nova-york-dezembro",
-      "title": "Patek Philippe Ref. 5374/300P: as 228 Baguetas de Diamante no Platina do Repetidor de Minutos que a Sotheby's Estima em até US$ 5 Milhões em Nova York",
-      "category": "Alta Relojoaria",
-      "categorySlug": "relogios",
-      "category_slug": "relogios",
-      "authorSlug": "clara-meirelles",
-      "author_slug": "clara-meirelles",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "5 de dezembro de 2026",
-      "readTime": "6 min de leitura",
-      "read_time": "6 min de leitura",
-      "image": "https://sothebys-md.brightspotcdn.com/dims4/default/6ac1c86/2147483647/strip/false/crop/3543x3543+0+0/resize/4096x4096!/quality/90/?url=http%3A%2F%2Fsothebys-brightspot.s3.amazonaws.com%2Fmedia-desk%2Ff3%2F47%2F9cf5ead642d49e54a96ef9e0fa56%2Fn12370-dr2bh-01.jpg",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "A página do lote 26 da Important Watches da Sotheby's, em Nova York, descreve um Patek Philippe Ref. 5374/300P-001 em platina cravada: repetição de minutos com calendário perpétuo, fases da lua, ano bissexto e indicação de 24 horas, circa 2026, estimado entre US$ 2.500.000 e US$ 5.000.000, com sessão abrindo em 7 de dezembro às 15h GMT. A cravação está planilhada em três zonas de diamante — 120 baguetes no bisel e na ala, 86 na faixa intermediária e na peça de deslize, 22 no fecho — que somam exatamente as 228 baguetes e os 11,62 quilates do catálogo, mais 13 baguetes de safira. O lote pertence à Original Owner Collection, 30 relógios quase todos comprados novos pelo mesmo colecionador e esperados em cerca de US$ 9 milhões.",
-      "contentParagraphs": [
-        "Um relógio construído para ser ouvido chegou ao catálogo descrito primeiro pela pedra. A Sotheby's abriu na sua página de lote a ficha de um Patek Philippe Ref. 5374/300P-001: platina cravada de diamantes, repetição de minutos, calendário perpétuo com fases da lua, ano bissexto e indicação de 24 horas, circa 2026, caixa de 42 mm, quadrante azul com gradiente preto e fundo de safira. A estimativa impressa vai de US$ 2.500.000 a US$ 5.000.000, e a sessão da Important Watches de Nova York começa em 7 de dezembro, às 15h GMT. Acima do lote, a casa escreveu a linha que vale tanto quanto o número: Property from the Original Owner Collection.",
-        "A cravação não é adjetivo neste catálogo, é planilha. O lote 26 declara 120 baguetes de diamante entre bisel e ala, pesando 7,1 quilates; 86 baguetes na faixa intermediária e na peça de deslize, com 3,5 quilates; 22 baguetes no fecho dobrável, com 1,02 quilate. As três somas fecham exatamente as 228 baguetes e os 11,62 quilates do total anunciado, e as 13 baguetes de safira (0,72 quilate) ficam na ala, contadas à parte. Distribuída a pedra, sobra a aritmética do assento: cinco centésimos de quilate por baguete, 228 pedras montadas numa caixa que o catálogo declara platina, num caso que a própria casa data de 2026 — o certificado de origem que acompanha o lote também está datado de 2026.",
-        "O detalhe que separa esta peça de um relógio joia comum está justamente onde o dedo pousa. No repetidor de minutos, é a peça de deslize que, empurrada contra a faixa intermediária da caixa, libera a sonnerie e manda o som sair; e é exatamente ali — faixa intermediária e deslize — que o catálogo concentrou as 86 baguetes de 3,5 quilates. O calibre por trás disso é o R 27 Q automático, de 39 rubis, e o lote inclui um fundo de platina maciço além do fundo de safira já montado no relógio: a casa entrega a peça com a opção de fechar o movimento e apagá-lo da vista. É uma máquina de fazer barulho vendida com a contabilidade de uma joia, e o catálogo sustenta os dois livros ao mesmo tempo — o do calibre, em rubis e complicações, e o da pedra, em quilates e unidades.",
-        "O lote não vem sozinho, e isso é o que o torna notícia de mercado. A Original Owner Collection reúne 30 relógios Patek Philippe, quase todos ainda com quem os comprou novos — o Robb Report, que percorreu a coleção antes do leilão, registra que dois deles não passaram pelo primeiro dono e que alguns exemplares nunca tinham ido a hasta. A casa espera cerca de US$ 9 milhões pelo conjunto, o que significa que a estimativa alta deste único 5374/300P já passa da metade do valor previsto para os 30 lotes. A coleção é co-liderada por um Aquanaut repetidor de minutos Ref. 5260/355R, igualmente em sua primeira aparição em leilão. Leigh Safar, chefe global de coleções de Important Watches da Sotheby's, descreveu a proveniência como uma cadeia ininterrupta desde a saída do varejo; Richard Lopez, especialista sênior para as Américas do Norte e Latina, anotou que encontrar um só relógio com o primeiro dono já é raro — uma coleção inteira é outra ordem de acontecimento.",
-        "Há ainda o parágrafo burocrático, e ele diz mais sobre o momento do que qualquer adjetivo. A página do lote traz a ressalva Restricted Species: a casa informa que o item contém espécie ameaçada e que a exportação exige permissão CITES, de modo que um relógio estimado em até US$ 5 milhões depende de um documento biológico para sair do país. O Robb Report situa a coleção num mercado em que muitas referências esportivas modernas da Patek operam abaixo dos picos de três a cinco anos atrás e os donos têm preferido segurar a peça a vendê-la — o que faz de 30 relógios de primeiro dono entrando de uma vez um evento de oferta, não de marketing. O que o dinheiro continua sem comprar é o tempo: no lote 26, a raridade auditável não é o quilate, são os anos em que uma só pessoa pôs o 5374 no pulso, empurrou o deslize e ouviu a platina cantar antes de decidir que era hora de outra pessoa ouvir."
-      ],
-      "content_paragraphs": [
-        "Um relógio construído para ser ouvido chegou ao catálogo descrito primeiro pela pedra. A Sotheby's abriu na sua página de lote a ficha de um Patek Philippe Ref. 5374/300P-001: platina cravada de diamantes, repetição de minutos, calendário perpétuo com fases da lua, ano bissexto e indicação de 24 horas, circa 2026, caixa de 42 mm, quadrante azul com gradiente preto e fundo de safira. A estimativa impressa vai de US$ 2.500.000 a US$ 5.000.000, e a sessão da Important Watches de Nova York começa em 7 de dezembro, às 15h GMT. Acima do lote, a casa escreveu a linha que vale tanto quanto o número: Property from the Original Owner Collection.",
-        "A cravação não é adjetivo neste catálogo, é planilha. O lote 26 declara 120 baguetes de diamante entre bisel e ala, pesando 7,1 quilates; 86 baguetes na faixa intermediária e na peça de deslize, com 3,5 quilates; 22 baguetes no fecho dobrável, com 1,02 quilate. As três somas fecham exatamente as 228 baguetes e os 11,62 quilates do total anunciado, e as 13 baguetes de safira (0,72 quilate) ficam na ala, contadas à parte. Distribuída a pedra, sobra a aritmética do assento: cinco centésimos de quilate por baguete, 228 pedras montadas numa caixa que o catálogo declara platina, num caso que a própria casa data de 2026 — o certificado de origem que acompanha o lote também está datado de 2026.",
-        "O detalhe que separa esta peça de um relógio joia comum está justamente onde o dedo pousa. No repetidor de minutos, é a peça de deslize que, empurrada contra a faixa intermediária da caixa, libera a sonnerie e manda o som sair; e é exatamente ali — faixa intermediária e deslize — que o catálogo concentrou as 86 baguetes de 3,5 quilates. O calibre por trás disso é o R 27 Q automático, de 39 rubis, e o lote inclui um fundo de platina maciço além do fundo de safira já montado no relógio: a casa entrega a peça com a opção de fechar o movimento e apagá-lo da vista. É uma máquina de fazer barulho vendida com a contabilidade de uma joia, e o catálogo sustenta os dois livros ao mesmo tempo — o do calibre, em rubis e complicações, e o da pedra, em quilates e unidades.",
-        "O lote não vem sozinho, e isso é o que o torna notícia de mercado. A Original Owner Collection reúne 30 relógios Patek Philippe, quase todos ainda com quem os comprou novos — o Robb Report, que percorreu a coleção antes do leilão, registra que dois deles não passaram pelo primeiro dono e que alguns exemplares nunca tinham ido a hasta. A casa espera cerca de US$ 9 milhões pelo conjunto, o que significa que a estimativa alta deste único 5374/300P já passa da metade do valor previsto para os 30 lotes. A coleção é co-liderada por um Aquanaut repetidor de minutos Ref. 5260/355R, igualmente em sua primeira aparição em leilão. Leigh Safar, chefe global de coleções de Important Watches da Sotheby's, descreveu a proveniência como uma cadeia ininterrupta desde a saída do varejo; Richard Lopez, especialista sênior para as Américas do Norte e Latina, anotou que encontrar um só relógio com o primeiro dono já é raro — uma coleção inteira é outra ordem de acontecimento.",
-        "Há ainda o parágrafo burocrático, e ele diz mais sobre o momento do que qualquer adjetivo. A página do lote traz a ressalva Restricted Species: a casa informa que o item contém espécie ameaçada e que a exportação exige permissão CITES, de modo que um relógio estimado em até US$ 5 milhões depende de um documento biológico para sair do país. O Robb Report situa a coleção num mercado em que muitas referências esportivas modernas da Patek operam abaixo dos picos de três a cinco anos atrás e os donos têm preferido segurar a peça a vendê-la — o que faz de 30 relógios de primeiro dono entrando de uma vez um evento de oferta, não de marketing. O que o dinheiro continua sem comprar é o tempo: no lote 26, a raridade auditável não é o quilate, são os anos em que uma só pessoa pôs o 5374 no pulso, empurrou o deslize e ouviu a platina cantar antes de decidir que era hora de outra pessoa ouvir."
-      ],
-      "specs": {
-        "Calibre / Complicações": "Automático R 27 Q, 39 rubis — repetição de minutos com calendário perpétuo, fases da lua, ano bissexto e indicação de 24 horas",
-        "Caixa / Materiais": "Platina cravada, 42 mm, quadrante azul com gradiente preto, fundo de safira, fecho dobrável em platina; fundo adicional de platina maciço incluso no lote",
-        "Gemologia / Cravação": "228 baguetes de diamante (11,62 ct): 120 no bisel e na ala (7,1 ct), 86 na faixa intermediária e na peça de deslize (3,5 ct), 22 no fecho (1,02 ct); mais 13 baguetes de safira (0,72 ct) na ala",
-        "Procedência / Documentação": "Lote 26 da Original Owner Collection, com Certificado de Origem datado de 2026, caixa Grand Complications, literature em portfólio de couro e papers",
-        "Cotação / Sessão": "Estimativa de US$ 2.500.000 a US$ 5.000.000; sessão Important Watches da Sotheby's, Nova York, abrindo em 7 de dezembro às 15h GMT; coleção de 30 lotes esperada em cerca de US$ 9 milhões"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 88,
-      "ranking_score": 88,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-12-05T18:26:32.000Z",
-      "published_at": "2026-12-05T18:26:32.000Z",
-      "sourceUrl": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001",
-      "source_url": "https://www.sothebys.com/en/buy/auction/2026/important-watches-2/patek-5374-300p-001"
-    },
+
 
 ];
 
