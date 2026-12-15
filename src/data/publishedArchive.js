@@ -2310,5 +2310,15 @@ export const PUBLISHED_ARCHIVE = [
             "categorySlug": "relogios",
             "authorSlug": "clara-meirelles",
             "publishedAt": "2026-12-14T22:22:00.000Z"
+      },
+      {
+            "id": "art-parure-safiras-sibylla-3714",
+            "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932",
+            "title": "A Parure de Safiras de 1932: O Rei Carlos Gustaf Recompra por US$ 1,5 Milhão o Colar da Princesa Sibylla",
+            "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
+            "sourceUrl": "https://www.nine.com.au/lifestyle/royals/swedens-king-buys-back-royal-jewels-sold-at-auction-20261215-p61mi6.html",
+            "categorySlug": "estilo",
+            "authorSlug": "clara-meirelles",
+            "publishedAt": "2026-12-15T01:25:00.000Z"
       }
 ];

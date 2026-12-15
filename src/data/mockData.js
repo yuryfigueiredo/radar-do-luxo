@@ -116,6 +116,63 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-parure-safiras-sibylla-3714",
+    "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932",
+    "title": "A Parure de Safiras de 1932: O Rei Carlos Gustaf Recompra por US$ 1,5 Milhão o Colar da Princesa Sibylla",
+    "category": "Alta-Costura",
+    "categorySlug": "estilo",
+    "category_slug": "estilo",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "15 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O rei Carlos Gustaf XVI da Suécia recomprou por US$ 1,5 milhão a parure de safiras e diamantes da Princesa Sibylla, que parentes haviam listado a leilão em novembro: o colar e os brincos correspondentes arremataram por 10 milhões de coroas suecas, ao lado de mais seis peças das princesas Sibylla e Birgitta. Uma fundação real que gerencia objetos de arte da casa adquiriu as joias — e na sexta-feira a Princesa Herdeira Victoria as vestiu no King's Dinner for Nobel Laureates, no Palácio Real de Estocolmo.",
+    "contentParagraphs": [
+        "Safira não esquece de onde veio. O rei Carlos Gustaf XVI da Suécia recomprou por US$ 1,5 milhão uma parure de safiras e diamantes — o colar e os brincos correspondentes que pertenceram à Princesa Sibylla de Saxe-Coburgo e Gota e que a Princesa Birgitta, irmã mais velha e finada do rei, usava com frequência. Parentes haviam listado o conjunto à venda em leilão, em novembro; nesta sexta-feira, no Palácio Real de Estocolmo, a joia voltou ao pulso de quem herda o trono: Victoria, 49 anos, apareceu no King's Dinner for Nobel Laureates com o colar e os brincos, combinados à tiara Connaught Diamond e a um vestido azul-marinho.",
+        "A venda que tornou a recompra necessária aconteceu na sessão Royal & Noble Jewels da Sotheby's, em novembro. O colar e os brincos arremataram por 10 milhões de coroas suecas. O mesmo catálogo levou outras seis peças das princesas Sibylla e Birgitta: um broche de diamantes e safira rosa, dois braceletes e três anéis. Na Suécia, especialistas disseram que o rei tinha sido surpreendido pela decisão da família de levar as joias ao mercado aberto; outros classificaram o leilão como 'inapropriado'. Birgitta havia morrido em 2024, aos 87 anos.",
+        "A versão oficial veio do Royal Court of Sweden: uma fundação real — um 'movable property foundation', fundo que gerencia os objetos de arte da casa — adquiriu o colar de safiras da Princesa Sibylla e os brincos correspondentes. A Casa Real afirmou que, por meio da aquisição, as joias passarão a 'pertencer novamente às coleções reais suecas e serão preservadas para as gerações futuras', e que a compra foi realizada 'em diálogo com a família da Princesa Birgitta'. O valor da recompra, segundo o Nine.com.au, foi de US$ 1,5 milhão.",
+        "Ler esta parure é ler um mapa da Europa do século XX. Antes de montadas no colar e nos brincos, as pedras soltas pertenceram à tsarina Maria Feodorovna — nascida Dagmar da Dinamarca, mãe do último tsar da Rússia, Nicolau II, que sobreviveu à revolução e passou os últimos anos na sua Dinamarca natal. Depois vieram a pertencer ao tsar Ferdinand I da Bulgária, nascido príncipe de Saxe-Coburgo e Gota, que as deu de presente de casamento à Princesa Sibylla em 1932, no ano em que ela se casou com o príncipe herdeiro Gustaf Adolf da Suécia. Rússia, Bulgária, Suécia: uma única corrente de custódia atravessou três cortes.",
+        "Sibylla usou a parure em muitas ocasiões oficiais. Depois da morte dela, o conjunto passou à filha Birgitta, que levou o colar e os brincos correspondentes às celebrações da família e às cerimônias reais — entre elas os casamentos da Princesa Herdeira Victoria e da Princesa Madeleine. As joias carregavam, assim, uma dupla procedência: as gemas, de origem imperial; a história de uso, de linhagem dinástica.",
+        "O Royal Court emoldurou a recompra como assunto de patrimônio: ao reincorporar as joias às coleções reais, 'garante-se que estes objetos cultural e historicamente valiosos sejam geridos para o futuro e permaneçam como parte do patrimônio cultural real sueco'. O leilão de novembro expôs exatamente o inverso — que objetos sem guardião institucional circulam como qualquer ativo. A safira voltou ao vestuário de palácio onde sempre foi fotografada, e o próximo martelo que cair sobre as mesmas pedras encontrará uma coleção permanente do outro lado."
+    ],
+    "content_paragraphs": [
+        "Safira não esquece de onde veio. O rei Carlos Gustaf XVI da Suécia recomprou por US$ 1,5 milhão uma parure de safiras e diamantes — o colar e os brincos correspondentes que pertenceram à Princesa Sibylla de Saxe-Coburgo e Gota e que a Princesa Birgitta, irmã mais velha e finada do rei, usava com frequência. Parentes haviam listado o conjunto à venda em leilão, em novembro; nesta sexta-feira, no Palácio Real de Estocolmo, a joia voltou ao pulso de quem herda o trono: Victoria, 49 anos, apareceu no King's Dinner for Nobel Laureates com o colar e os brincos, combinados à tiara Connaught Diamond e a um vestido azul-marinho.",
+        "A venda que tornou a recompra necessária aconteceu na sessão Royal & Noble Jewels da Sotheby's, em novembro. O colar e os brincos arremataram por 10 milhões de coroas suecas. O mesmo catálogo levou outras seis peças das princesas Sibylla e Birgitta: um broche de diamantes e safira rosa, dois braceletes e três anéis. Na Suécia, especialistas disseram que o rei tinha sido surpreendido pela decisão da família de levar as joias ao mercado aberto; outros classificaram o leilão como 'inapropriado'. Birgitta havia morrido em 2024, aos 87 anos.",
+        "A versão oficial veio do Royal Court of Sweden: uma fundação real — um 'movable property foundation', fundo que gerencia os objetos de arte da casa — adquiriu o colar de safiras da Princesa Sibylla e os brincos correspondentes. A Casa Real afirmou que, por meio da aquisição, as joias passarão a 'pertencer novamente às coleções reais suecas e serão preservadas para as gerações futuras', e que a compra foi realizada 'em diálogo com a família da Princesa Birgitta'. O valor da recompra, segundo o Nine.com.au, foi de US$ 1,5 milhão.",
+        "Ler esta parure é ler um mapa da Europa do século XX. Antes de montadas no colar e nos brincos, as pedras soltas pertenceram à tsarina Maria Feodorovna — nascida Dagmar da Dinamarca, mãe do último tsar da Rússia, Nicolau II, que sobreviveu à revolução e passou os últimos anos na sua Dinamarca natal. Depois vieram a pertencer ao tsar Ferdinand I da Bulgária, nascido príncipe de Saxe-Coburgo e Gota, que as deu de presente de casamento à Princesa Sibylla em 1932, no ano em que ela se casou com o príncipe herdeiro Gustaf Adolf da Suécia. Rússia, Bulgária, Suécia: uma única corrente de custódia atravessou três cortes.",
+        "Sibylla usou a parure em muitas ocasiões oficiais. Depois da morte dela, o conjunto passou à filha Birgitta, que levou o colar e os brincos correspondentes às celebrações da família e às cerimônias reais — entre elas os casamentos da Princesa Herdeira Victoria e da Princesa Madeleine. As joias carregavam, assim, uma dupla procedência: as gemas, de origem imperial; a história de uso, de linhagem dinástica.",
+        "O Royal Court emoldurou a recompra como assunto de patrimônio: ao reincorporar as joias às coleções reais, 'garante-se que estes objetos cultural e historicamente valiosos sejam geridos para o futuro e permaneçam como parte do patrimônio cultural real sueco'. O leilão de novembro expôs exatamente o inverso — que objetos sem guardião institucional circulam como qualquer ativo. A safira voltou ao vestuário de palácio onde sempre foi fotografada, e o próximo martelo que cair sobre as mesmas pedras encontrará uma coleção permanente do outro lado."
+    ],
+    "specs": {
+        "A peça": "Parure de safiras e diamantes — colar e brincos correspondentes — montada a partir de pedras soltas de origem imperial, de uso contínuo pela casa bernadotte desde 1932",
+        "Proveniência das pedras": "Tsarina Maria Feodorovna (Dagmar da Dinamarca), mãe do tsar Nicolau II da Rússia → tsar Ferdinand I da Bulgária → presente de casamento à Princesa Sibylla em 1932",
+        "Linhagem de uso": "Princesa Sibylla de Saxe-Coburgo e Gota, descendente da rainha Victoria; Princesa Birgitta (morrida em 2024, aos 87), irmã do rei Carlos Gustaf XVI; vestida nos casamentos de Victoria e Madeleine",
+        "Leilão de novembro": "Sessão Royal & Noble Jewels da Sotheby's: colar e brincos arrematados por 10 milhões de coroas suecas, entre outras seis peças de Sibylla e Birgitta — broche de diamantes e safira rosa, dois braceletes e três anéis",
+        "Recompra": "US$ 1,5 milhão, adquiridos por fundação real — um 'movable property foundation' que gerencia os objetos de arte da casa — anunciada pelo Royal Court of Sweden em diálogo com a família de Birgitta",
+        "Retorno à corte": "Victoria, 49, Princesa Herdeira, vestiu o colar e os brincos na sexta-feira no King's Dinner for Nobel Laureates, no Palácio Real de Estocolmo, com o tiara Connaught Diamond e vestido azul-marinho"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "qoder:agente-editorial",
+    "publishedAt": "2026-12-15T01:25:00.000Z",
+    "published_at": "2026-12-15T01:25:00.000Z",
+    "sourceUrl": "https://www.nine.com.au/lifestyle/royals/swedens-king-buys-back-royal-jewels-sold-at-auction-20261215-p61mi6.html",
+    "source_url": "https://www.nine.com.au/lifestyle/royals/swedens-king-buys-back-royal-jewels-sold-at-auction-20261215-p61mi6.html"
+  },
+  {
     "id": "art-c-romain-gauthier-red-gold-7421",
     "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g",
     "title": "C by Romain Gauthier Red Gold Edition: as Cinco Pontes-Dedo em Ouro 18k Maciço e o Mostrador Batido à Mão num Corpo de 120 Gramas",
@@ -158,8 +215,8 @@ export const ARTICLES = [
         "Tiragem e cotação": "Coleção permanente sem tiragem limitada, cada exemplar numerado no verso do movimento; pulseira de borracha branca intercambiável e fivela de pino em ouro 18k; CHF 85.000 fora de imposto"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
+    "isHero": false,
+    "is_hero": false,
     "isHeroSecondary": false,
     "is_hero_secondary": false,
     "isPinnedHero": false,
@@ -1452,60 +1509,6 @@ export const ARTICLES = [
       "source_url": "https://wisevoter.com/world/2026/12/09/billionaires-superyacht-fleet-st-barts-new-years"
     },
 
-  {
-      "id": "art-aviva-dique-gibraltar-7158",
-      "slug": "aviva-dique-seco-gibraltar-4966-ar-joe-lewis-quadra-padel-mtu-refit",
-      "title": "Aviva no Dique Seco de Gibraltar: 4.966 AR, Dois MTU e o Iate de US$ 250 Milhões que Joe Lewis Construiu ao Redor de uma Quadra de Padel",
-      "category": "Destinos & Iates",
-      "categorySlug": "destinos",
-      "category_slug": "destinos",
-      "authorSlug": "gabriel-fontes",
-      "author_slug": "gabriel-fontes",
-      "type": "article",
-      "badge": "CURADORIA RADAR",
-      "date": "7 de dezembro de 2026",
-      "readTime": "6 min de leitura",
-      "read_time": "6 min de leitura",
-      "image": "https://luxurylaunches.com/wp-content/uploads/2026/12/superyacht-aviva.jpeg",
-      "imageFocus": "center",
-      "image_focus": "center",
-      "excerpt": "A Luxury Launches registrou a entrada da Aviva em dique seco em Gibraltar para a Special Survey de dez anos da classe: andaime completo e lona de proteção envolvendo a superestrutura, e um casco azul empoeirado que passou quase uma década sem repintura porque Joe Lewis, 89 anos, mora a bordo desde que recebeu o 322 pés do estaleiro Abeking & Rasmussen, em 2017. A embarcação é avaliada em US$ 250 milhões e sua quadra de pádel interna em tamanho real levou a arqueação bruta a 4,966 AR — uma das relações de volume mais altas já construídas nessa comprimento. O Yacht Report apurou que a repintadura sozinha consome de três a seis meses e de US$ 5 milhões a US$ 12 milhões; o refit mecânico e de classe completo pode chegar a US$ 10 milhões a US$ 25 milhões ou mais. Enquanto isso, o proprietário se recolhe nas Bahamas — Albany, o complexo fechado de 600 acres que ele mesmo desenvolveu em New Providence, ou Lyford Cay.",
-      "contentParagraphs": [
-        "Um casco em dique seco é o único momento em que um iate deixa de mentir por aparência. A Aviva entrou no dique de Gibraltar para a Special Survey de dez anos, e as imagens de Gibraltar Yachting mostram o que a telemetria de um canteiro mostra: andaime fechando a superestrutura inteira, lona de proteção armada sobre a obra viva, e uma pintura azul que perdeu o brilho de forma irregular — remendo sobre remendo, sinal de que a tinta de barreira foi tocada localmente, nunca no conjunto. O Yacht Report estima a repintadura em três a seis meses e US$ 5 milhões a US$ 12 milhões, e o motivo do adiamento é doméstico, não técnico: Lewis mora a bordo desde 2017 e, na última janela de cinco anos, recusou tirar a casa de serviço.",
-        "O número que define a Aviva não é o comprimento. É 4.966 de arqueação bruta num 322 pés (98,4 m) — uma razão de volume que colocaria essa unidade entre as mais cavernosas já construídas dentro da sua classe de tamanho, e que não veio de luxo distribuído em camarotes. Veio de uma decisão de programa: o estaleiro alemão Abeking & Rasmussen, casco nº 6501, teve de desenhar a embarcação ao redor de uma quadra de pádel interna em tamanho competitivo, com cerca de 10 m de largura, 20 m de comprimento e 6,65 m de pé-direito, segundo a ficha publicada pelo Motor Yachting. Um vão assim não se espreme entre anteparas: ele exige altura de pavimento contínua, vãos longos e reforço de estrutura em cada convés que atravessa. Reymond Langton assinou exterior e interior, e o volume que a quadra cobrou é o volume que a casa inteira hoje tem.",
-        "Há uma frase do proprietário que resume a lógica de materiais dessa obra. Lewis dispensou o convés em teca, o padrão da classe, com o argumento de que não estava a bordo do 'Titanic'. Em termos de engenharia naval a recusa tem corpo: teca maciça é peso alto, colado em substrato, com manutenção de juntas a cada ciclo de sol e sal. O que ficou embaixo é o que a vistoria de dez anos vai medir agora — chapas de aço cujo remanescente de espessura se verifica por ultrassom ponto a ponto na obra viva, cordões de solda inspecionados e tinta antiincrustante removida até a chapa nua onde o revestimento falhou. Não é estética: é a verificação de que a seção estrutural ainda tem a margem que o plano de classe exige.",
-        "A parte mecânica é onde um survey de dez anos se separa de uma docagem de rotina, dessas que a Aviva já faz a cada dois anos. Os dois motores diesel MTU vão para inspeção profunda; os lemes descem do portaló; os eixos propulsores são extraídos para ensaio de trincas e os rolamentos cutlass são substituídos; propulsores de proa e popa, estabilizadores e válvulas de mar vão ao chão de bancada para desmontagem e reconstituição. Depois vêm as artérias: tanques de combustível, lastro, águas negras e água doce esvaziados, limpos e inspecionados por dentro. Por último o conjunto de segurança — supressão de incêndio, botes salva-vidas, davits, geradores de emergência e eletrônica de navegação — é atualizado contra códigos ambientais e de salvaguarda mais recentes do que os que valiam em 2017.",
-        "A conta total desse escopo foi estimada pela imprensa náutica entre US$ 10 milhões e US$ 25 milhões, ou mais, e é o preço de manter em condição uma unidade de US$ 250 milhões que trabalha como residência e escritório. Enquanto o casco fica fora d'água, o proprietário de 89 anos e US$ 7 bilhões em patrimônio deve se fixar em New Providence, nas Bahamas: Albany, o complexo fechado de 600 acres que ele desenvolveu, com marina para megaiates, villas privadas e golfe de campeonato; ou Lyford Cay, no extremo oeste da mesma ilha. A Aviva carrega uma coleção de arte avaliada em mais de US$ 1 bilhão em seus conveses inferiores. É útil lembrar disso na ordem correta: a quadra de pádel não é um acessório que coube num iate grande — é a razão pela qual o iate precisou ser grande."
-      ],
-      "content_paragraphs": [
-        "Um casco em dique seco é o único momento em que um iate deixa de mentir por aparência. A Aviva entrou no dique de Gibraltar para a Special Survey de dez anos, e as imagens de Gibraltar Yachting mostram o que a telemetria de um canteiro mostra: andaime fechando a superestrutura inteira, lona de proteção armada sobre a obra viva, e uma pintura azul que perdeu o brilho de forma irregular — remendo sobre remendo, sinal de que a tinta de barreira foi tocada localmente, nunca no conjunto. O Yacht Report estima a repintadura em três a seis meses e US$ 5 milhões a US$ 12 milhões, e o motivo do adiamento é doméstico, não técnico: Lewis mora a bordo desde 2017 e, na última janela de cinco anos, recusou tirar a casa de serviço.",
-        "O número que define a Aviva não é o comprimento. É 4.966 de arqueação bruta num 322 pés (98,4 m) — uma razão de volume que colocaria essa unidade entre as mais cavernosas já construídas dentro da sua classe de tamanho, e que não veio de luxo distribuído em camarotes. Veio de uma decisão de programa: o estaleiro alemão Abeking & Rasmussen, casco nº 6501, teve de desenhar a embarcação ao redor de uma quadra de pádel interna em tamanho competitivo, com cerca de 10 m de largura, 20 m de comprimento e 6,65 m de pé-direito, segundo a ficha publicada pelo Motor Yachting. Um vão assim não se espreme entre anteparas: ele exige altura de pavimento contínua, vãos longos e reforço de estrutura em cada convés que atravessa. Reymond Langton assinou exterior e interior, e o volume que a quadra cobrou é o volume que a casa inteira hoje tem.",
-        "Há uma frase do proprietário que resume a lógica de materiais dessa obra. Lewis dispensou o convés em teca, o padrão da classe, com o argumento de que não estava a bordo do 'Titanic'. Em termos de engenharia naval a recusa tem corpo: teca maciça é peso alto, colado em substrato, com manutenção de juntas a cada ciclo de sol e sal. O que ficou embaixo é o que a vistoria de dez anos vai medir agora — chapas de aço cujo remanescente de espessura se verifica por ultrassom ponto a ponto na obra viva, cordões de solda inspecionados e tinta antiincrustante removida até a chapa nua onde o revestimento falhou. Não é estética: é a verificação de que a seção estrutural ainda tem a margem que o plano de classe exige.",
-        "A parte mecânica é onde um survey de dez anos se separa de uma docagem de rotina, dessas que a Aviva já faz a cada dois anos. Os dois motores diesel MTU vão para inspeção profunda; os lemes descem do portaló; os eixos propulsores são extraídos para ensaio de trincas e os rolamentos cutlass são substituídos; propulsores de proa e popa, estabilizadores e válvulas de mar vão ao chão de bancada para desmontagem e reconstituição. Depois vêm as artérias: tanques de combustível, lastro, águas negras e água doce esvaziados, limpos e inspecionados por dentro. Por último o conjunto de segurança — supressão de incêndio, botes salva-vidas, davits, geradores de emergência e eletrônica de navegação — é atualizado contra códigos ambientais e de salvaguarda mais recentes do que os que valiam em 2017.",
-        "A conta total desse escopo foi estimada pela imprensa náutica entre US$ 10 milhões e US$ 25 milhões, ou mais, e é o preço de manter em condição uma unidade de US$ 250 milhões que trabalha como residência e escritório. Enquanto o casco fica fora d'água, o proprietário de 89 anos e US$ 7 bilhões em patrimônio deve se fixar em New Providence, nas Bahamas: Albany, o complexo fechado de 600 acres que ele desenvolveu, com marina para megaiates, villas privadas e golfe de campeonato; ou Lyford Cay, no extremo oeste da mesma ilha. A Aviva carrega uma coleção de arte avaliada em mais de US$ 1 bilhão em seus conveses inferiores. É útil lembrar disso na ordem correta: a quadra de pádel não é um acessório que coube num iate grande — é a razão pela qual o iate precisou ser grande."
-      ],
-      "specs": {
-        "Arquitetura Naval / Estaleiro": "Abeking & Rasmussen (Alemanha), casco nº 6501, entregue em 2017 — 98,4 m / 322 pés, exterior e interior por Reymond Langton Design",
-        "Volume / Programa": "4.966 AR de arqueação bruta: a quadra de pádel interna em tamanho real, com aproximadamente 10 m × 20 m e 6,65 m de pé-direito, é o elemento que define o volume do iate de US$ 250 milhões",
-        "Propulsão / Mecânica em Vistoria": "Dois motores diesel MTU em inspeção profunda; lemes baixados, eixos propulsores extraídos para ensaio de trincas, rolamentos cutlass substituídos, propulsores, estabilizadores e válvulas de mar desmontados e reconstituídos",
-        "Casco / Medição": "Medição ultrassônica de espessura residual em toda a obra viva do casco de aço, inspeção de cordões de solda e remoção da tinta antiincrustante até a chapa nua onde o revestimento falhou",
-        "Custos / Cronograma": "Repintadura do casco estimada em 3 a 6 meses e US$ 5 milhões a US$ 12 milhões; refit mecânico e de classe completo entre US$ 10 milhões e US$ 25 milhões, ou mais"
-      },
-      "status": "published",
-      "isHero": false,
-      "is_hero": false,
-      "isHeroSecondary": false,
-      "is_hero_secondary": false,
-      "isPinnedHero": false,
-      "is_pinned_hero": false,
-      "rankingScore": 89,
-      "ranking_score": 89,
-      "engineSource": "qoder:agente-editorial",
-      "publishedAt": "2026-12-09T11:27:30.000Z",
-      "published_at": "2026-12-09T11:27:30.000Z",
-      "sourceUrl": "https://luxurylaunches.com/transport/aviva-superyacht-in-dock-12072026.php",
-      "source_url": "https://luxurylaunches.com/transport/aviva-superyacht-in-dock-12072026.php"
-    }
 
 
 
