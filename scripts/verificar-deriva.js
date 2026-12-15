@@ -96,6 +96,11 @@ async function main() {
     git(['status', '--porcelain']),
   ]);
   const remoto = remotoBruto.split('\t')[0];
+  // A fila de pautas é regenerável e suja sozinha entre rodadas — é o que a coleta
+  // escreve, e o portão de abertura da rodada tolera apenas ela. A mesma régua aqui,
+  // ou a porta de deriva travaria o próprio loop que veio vigiar.
+  const arqSujo = sujo.split('\n').filter(Boolean).map((l) => l.slice(3).replace(/.* -> /, ''));
+  const pendentes = arqSujo.filter((f) => f !== 'src/data/hotFeedsData.js');
   // A direção importa: atrás = puxar; à frente = alguém escreveu aqui e a automação
   // que roda em outra máquina forkou. Medido 2026-11-16: remoto b86229c, local e80a425.
   let diferenca = '';
@@ -125,8 +130,14 @@ async function main() {
     }
   }
   registrar('cabeça == origin/main', Boolean(remoto) && head === remoto, `local ${head.slice(0, 7)} / remoto ${(remoto || '?').slice(0, 7)}${diferenca}`);
-  registrar('árvore de trabalho limpa', sujo === '', sujo === '' ? 'nada pendente' : `${sujo.split('\n').length} arquivo(s) modificados: ${sujo.split('\n').slice(0, 3).join(' ')}`);
-  if (sujo !== '') passos.push(`deixar a pasta limpa: commitar ${sujo.split('\n').length} arquivo(s) pendentes (ou desfazer as mudanças)`);
+  registrar(
+    'árvore de trabalho limpa',
+    pendentes.length === 0,
+    pendentes.length === 0
+      ? arqSujo.length ? 'só a fila de pautas pendente — tolerada, como na rodada' : 'nada pendente'
+      : `${pendentes.length} arquivo(s) modificados: ${pendentes.slice(0, 3).join(' ')}`,
+  );
+  if (pendentes.length) passos.push(`deixar a pasta limpa: commitar ${pendentes.length} arquivo(s) pendentes (ou desfazer as mudanças)`);
 
   // 2. O marcador que o app usa para decidir se o acervo salvo no navegador vale.
   //    Ele NÃO prova igualdade de conteúdo: em 2026-11-16 22:20 o commit b86229c mudou
