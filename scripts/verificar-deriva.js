@@ -90,10 +90,14 @@ async function main() {
   console.log(`   alvo:  ${BASE}\n`);
 
   // 1. A pasta está no commit que o mundo considera principal?
+  // O status é lido sem trim: o porcelain é "XY caminho" com prefixo de 3 chars, e o
+  // trim do helper git() comia o espaço inicial da primeira linha — medido 2026-12-15,
+  // " M src/..." virava "M src/..." e o slice(3) cortava um char a mais ("rc/..."),
+  // fazendo a tolerância à fila de pautas nunca casar.
   const [head, remotoBruto, sujo] = await Promise.all([
     git(['rev-parse', 'HEAD']),
     git(['ls-remote', 'origin', 'refs/heads/main']),
-    git(['status', '--porcelain']),
+    rodar('git', ['status', '--porcelain'], { cwd: RAIZ, maxBuffer: 4 * 1024 * 1024 }).then((r) => r.stdout),
   ]);
   const remoto = remotoBruto.split('\t')[0];
   // A fila de pautas é regenerável e suja sozinha entre rodadas — é o que a coleta
