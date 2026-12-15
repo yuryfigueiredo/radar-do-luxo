@@ -74,6 +74,11 @@ const paragrafos = item.contentParagraphs || [];
 const chars = paragrafos.join('').length;
 porta('texto', paragrafos.length >= 4 && chars >= 1200, `${paragrafos.length} parágrafos, ${chars} caracteres`);
 
+// O site renderiza texto puro como texto escapado: "<p>" no dado virava tag literal
+// na página publicada. Rodada Czapek Mount Erebus Aurum (2026-12-14) saiu com isso.
+const comMarca = [item.title, item.excerpt, ...paragrafos].filter((v) => typeof v === 'string' && /<\s*[a-zA-Z/]/.test(v));
+porta('html', comMarca.length === 0, comMarca.length ? `${comMarca.length} campo(s) com tag HTML: ${comMarca[0].slice(0, 50)}…` : 'nenhuma tag HTML em título, resumo ou parágrafos');
+
 const ficha = Object.entries(item.specs || {}).filter(([, v]) => String(v).trim().length > 3);
 porta('ficha', ficha.length >= 4 && ficha.length <= 6, `${ficha.length} campos homologados (exigido 4 a 6)`);
 

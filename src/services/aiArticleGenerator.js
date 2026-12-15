@@ -781,17 +781,20 @@ export function parseArticleJson(text) {
   } catch {
     return null;
   }
+  // Modelo às vezes devolve parágrafos embrulhados em <p>...</p> mesmo com o prompt
+  // pedindo texto puro. O site renderiza como texto escapado, então a tag virava
+  // "<p>" literal na página publicada. Remove marcação antes de aceitar o JSON.
+  const semMarca = (valor) => (typeof valor === 'string' ? valor.replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim() : '');
   const paragraphs = Array.isArray(parsed?.contentParagraphs)
-    ? parsed.contentParagraphs.filter(p => typeof p === 'string' && p.trim().length > 0)
+    ? parsed.contentParagraphs.map(semMarca).filter(p => p.length > 0)
     : [];
-  const title = typeof parsed?.title === 'string' ? parsed.title.trim() : '';
+  const title = semMarca(parsed?.title);
   if (title.length < 12 || paragraphs.length < 2) return null;
   // Modelo que ignora a instrução de idioma devolve a manchete crua da RSS. Aceitar isso é
   // publicar texto sem tradução assinado por um editor. Devolver null faz a cadeia descer.
   if (temMancheteForasteira(title)) return null;
-  const excerpt = typeof parsed?.excerpt === 'string' && parsed.excerpt.trim()
-    ? parsed.excerpt.trim()
-    : `${paragraphs[0].slice(0, 180).trim()}…`; // a busca do site lê excerpt; sem ele, quebra
+  const excerptLimpo = semMarca(parsed?.excerpt);
+  const excerpt = excerptLimpo ? excerptLimpo : `${paragraphs[0].slice(0, 180).trim()}…`; // a busca do site lê excerpt; sem ele, quebra
   return { ...parsed, title, excerpt, contentParagraphs: paragraphs };
 }
 
