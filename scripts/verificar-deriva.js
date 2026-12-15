@@ -56,27 +56,32 @@ async function buscar(url, texto = false) {
   return { status: res.status, tipo: res.headers.get('content-type') || '', corpo: texto ? await res.text() : '' };
 }
 
-/** O número da rodada mora numa constante do fonte e é inlined no bundle. */
+/** O carimbo é computado em runtime por carimboDoAcervo e nunca existe literal no
+ * bundle — importar o mesmo módulo é a única régua sem segunda versão do critério. */
 async function versaoLocal() {
-  const fonte = await git(['show', 'HEAD:src/services/radarService.js']);
-  const m = fonte.match(/CURRENT_CONTENT_VERSION\s*=\s*'([^']+)'/);
-  if (!m) throw new Error('CURRENT_CONTENT_VERSION não encontrada em src/services/radarService.js');
-  return m[1];
+  const { CURRENT_CONTENT_VERSION } = await import(pathToFileURL(path.join(RAIZ, 'src/services/radarService.js')).href);
+  if (!CURRENT_CONTENT_VERSION) throw new Error('CURRENT_CONTENT_VERSION não encontrada em src/services/radarService.js');
+  return CURRENT_CONTENT_VERSION;
 }
 
 /** Endereços de matéria desta pasta, para amostrar quando o sitemap do ar não tem nenhum. */
 async function slugsLocais() {
   const { ARTICLES } = await import(pathToFileURL(path.join(RAIZ, 'src/data/mockData.js')).href);
-  return (Array.isArray(ARTICLES) ? ARTICLES : []).map((a) => a?.slug).filter(Boolean);
+  return (Array.isArray(ARTICLES) ? ARTICLES : [])
+    .filter((a) => a && a.slug && a.status !== 'draft')
+    .map((a) => a.slug);
 }
 
-async function versaoNoAr() {
+/** A janela que o ar serve: a home pré-renderizada lista exatamente as matérias da
+ * janela viva, então os slugs do HTML dela são a prova direta de "o ar == esta pasta".
+ * O marcador de versão no bundle deixou de existir quando o carimbo virou computado
+ * (commit eba0754); a regex antiga não casava com nada e a porta respondia "não
+ * encontrada" para sempre — a checagem de conteúdo substitui o marker morto. */
+async function janelaNoAr() {
   const pagina = await buscar(`${BASE}/`, true);
-  const asset = (pagina.corpo.match(/\/assets\/(index-[\w-]+\.js)/) || [])[1];
-  if (!asset) return { erro: `/ respondeu ${pagina.status} sem referência a /assets/index-*.js (shell? página errada?)` };
-  const bundle = await buscar(`${BASE}/assets/${asset}`, true);
-  const versoes = [...new Set([...bundle.corpo.matchAll(/v\d+\.\d+_\d{13}/g)].map((m) => m[0]))];
-  return { asset, versoes, bytes: bundle.corpo.length };
+  if (pagina.status !== 200) return { erro: `/ respondeu ${pagina.status}` };
+  const slugs = [...new Set([...pagina.corpo.matchAll(/href="\/artigo\/([^"/]+)"/g)].map((m) => m[1]))];
+  return { slugs, bytes: pagina.corpo.length };
 }
 
 async function main() {
@@ -129,13 +134,23 @@ async function main() {
   //    verde. Quem pega a deriva nesse caso é o check 1, e é por isso que ele é o primeiro.
   const local = await versaoLocal();
   if (SEM_REDE) {
-    linhas.push(`· versão local                   ${local} (rede pulada com --sem-rede)`);
+    linhas.push(`· carimbo local                  ${local} (rede pulada com --sem-rede)`);
   } else {
-    const ar = await versaoNoAr();
+    const ar = await janelaNoAr();
     if (ar.erro) {
-      registrar('bundle servido legível', false, ar.erro);
+      registrar('home legível no ar', false, ar.erro);
     } else {
-      registrar('marcador de versão do acervo == HEAD', ar.versoes.includes(local), `HEAD ${local} | no ar ${ar.versoes.join(', ') || 'nenhuma'} (${ar.asset}, ${ar.bytes} bytes)`);
+      const locais = new Set(await slugsLocais());
+      const noAr = new Set(ar.slugs);
+      const faltando = [...locais].filter((s) => !noAr.has(s));
+      const sobrando = [...noAr].filter((s) => !locais.has(s));
+      registrar(
+        'janela ao vivo == janela desta pasta',
+        !faltando.length && !sobrando.length,
+        `no ar ${noAr.size} slugs · aqui ${locais.size} · carimbo ${local}` +
+          (faltando.length ? ` · sem página no ar: ${faltando.slice(0, 3).join(', ')}` : '') +
+          (sobrando.length ? ` · fora da janela local: ${sobrando.slice(0, 3).join(', ')}` : ''),
+      );
 
       // 3. Metadado e corpo por matéria: o que a Fase 1 prometeu entregar.
       const sitemap = await buscar(`${BASE}/sitemap.xml`, true);

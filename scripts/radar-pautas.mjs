@@ -18,6 +18,11 @@ const { PUBLISHED_ARCHIVE } = await import(path.join(RAIZ, 'src/data/publishedAr
 
 const ARTICLES_SRC = path.join(RAIZ, 'src/data/mockData.js');
 const { ARTICLES } = await import(ARTICLES_SRC);
+// A régua de "mesma história" do publicador e do scout: o overlap de título sozinho
+// deu 0,33 para a Ferrari 250 Testa Rossa já publicada (título EN × título pt-BR) e
+// ofereceu a história de novo; sameStory casa as entidades e pega o caso (auditoria
+// 2026-12-14). Mesma função dos portões — nenhuma segunda versão do critério.
+const { sameStory } = await import(path.join(RAIZ, 'src/services/editorialDedupe.js'));
 
 const normaliza = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9 ]/g, ' ').replace(/\s+/g, ' ').trim();
 const palavras = (t) => normaliza(t).split(' ').filter((w) => w.length >= 5);
@@ -38,8 +43,10 @@ const agora = Date.now();
 // ("Detectado ao vivo nas últimas 24h"), não data.
 const CONSUMIDA = ['published', 'duplicate', 'burned', 'consumed', 'queimada', 'duplicada', 'publicada'];
 const avaliadas = INITIAL_HOT_PAUTAS.map((p) => {
+  const titulosPauta = [p.originalTitle, p.title, p.hook].map((t) => String(t || '').trim()).filter(Boolean);
   const publicada = urlsSaidas.has(String(p.sourceUrl || '').replace(/\/+$/, ''))
-    || publicadas.some((a) => sobreposicao(a.title || a.titulo || '', p.originalTitle) >= 0.72);
+    || publicadas.some((a) => sobreposicao(a.title || a.titulo || '', p.originalTitle) >= 0.72)
+    || titulosPauta.some((t) => publicadas.some((a) => sameStory(t, String(a.title || a.titulo || ''))));
   const emitida = CONSUMIDA.includes((p.status || '').toLowerCase());
   const criado = new Date(p.createdAt || 0).getTime();
   const idadeH = Number.isFinite(criado) ? (agora - criado) / 3_600_000 : 999;

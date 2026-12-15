@@ -46,6 +46,21 @@ function substituir(html, regex, novo, rotulo) {
   return html.replace(regex, () => novo);
 }
 
+// A SERP trunca title perto de 60 e description perto de 155; acima disso o Google
+// corta no meio e o CTR morre (auditoria 2026-12-14: titles de até 174 chars,
+// descriptions de até 959). Corta em fronteira de palavra, com reticência.
+function corta(texto, max) {
+  const s = String(texto ?? '');
+  if (s.length <= max) return s;
+  return `${s.slice(0, max - 1).replace(/\s+\S*$/, '')}…`;
+}
+
+const MARCA = ' | Radar do Luxo';
+function tituloDeSerper(titulo) {
+  const completo = `${titulo}${MARCA}`;
+  return completo.length <= 65 ? completo : `${corta(titulo, 48)}${MARCA}`;
+}
+
 function paragrafosDe(artigo) {
   const lista = artigo.contentParagraphs || artigo.content_paragraphs;
   return Array.isArray(lista) ? lista.filter((p) => typeof p === 'string' && p.trim()) : [];
@@ -232,6 +247,27 @@ function corpoPaginaInicial() {
   ].join('\n');
 }
 
+function corpoListagem({ titulo, descricao, artigos }) {
+  // Mesma medida e tipografia do corpo da home: listagem de endereços, sem imitar
+  // o layout do app — o bundle assume a tela completa para o leitor humano.
+  const blocos = [
+    '<main class="max-w-3xl mx-auto px-4 py-16">',
+    `  <h1 class="font-serif text-3xl font-bold mb-2">${esc(titulo)}</h1>`,
+    `  <p class="mb-8">${esc(descricao)}</p>`,
+  ];
+  if (artigos.length) {
+    blocos.push('  <ul class="space-y-3">');
+    for (const a of artigos) {
+      blocos.push(`    <li class="font-serif text-lg leading-snug"><a class="hover:text-lux-gold" href="/artigo/${esc(a.slug)}">${esc(a.title)}</a></li>`);
+    }
+    blocos.push('  </ul>');
+  } else {
+    blocos.push('  <p>Nenhuma matéria nesta seção ainda.</p>');
+  }
+  blocos.push('</main>');
+  return blocos.join('\n');
+}
+
 function sitemapXml() {
   const hoje = new Date().toISOString().slice(0, 10);
   const entradas = [
@@ -240,6 +276,10 @@ function sitemapXml() {
       const publicado = dataDePublicacao(a);
       return [`/artigo/${a.slug}`, publicado ? publicado.toISOString().slice(0, 10) : hoje, 'monthly', '0.8'];
     }),
+    // Categorias e autores entraram no ar endereçável nesta passada; sem entrada no
+    // sitemap continuam órfãs para o Google.
+    ...CATEGORIES.map((c) => [`/categoria/${c.slug}`, hoje, 'daily', '0.6']),
+    ...Object.keys(AUTHORS).map((s) => [`/autor/${s}`, hoje, 'monthly', '0.5']),
   ];
   const urls = entradas
     .map(
@@ -251,7 +291,7 @@ function sitemapXml() {
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
 }
 
-const { ARTICLES, AUTHORS } = await import(pathToFileURL(path.join(RAIZ, 'src/data/mockData.js')).href);
+const { ARTICLES, AUTHORS, CATEGORIES } = await import(pathToFileURL(path.join(RAIZ, 'src/data/mockData.js')).href);
 
 const vistas = new Set();
 const publicadas = [];
@@ -284,8 +324,8 @@ for (const artigo of publicadas) {
   // build aqui tiraria do ar matérias corretas por causa de uma rodada ruim do crawler.
   if (!paragrafos.length) avisos.push(`matéria sem parágrafos: ${artigo.slug}`);
   const html = aplicarMetadados(template, {
-    titulo: `${artigo.title} | Radar do Luxo`,
-    descricao: artigo.excerpt || paragrafos[0]?.slice(0, 200) || artigo.title,
+    titulo: tituloDeSerper(artigo.title),
+    descricao: corta(artigo.excerpt || paragrafos[0] || artigo.title, 155),
     url,
     imagem: artigo.image ? { url: artigo.image } : CAPA_PADRAO,
     ogType: 'article',
@@ -296,6 +336,68 @@ for (const artigo of publicadas) {
   await mkdir(pasta, { recursive: true });
   await writeFile(path.join(pasta, 'index.html'), html, 'utf8');
   escritos += 1;
+}
+
+// Categorias e autores endereçáveis: o app tem essas rotas, mas o rewrite do
+// vercel.json as devolvia como shell da home para QUALQUER slug (soft-404 infinito,
+// auditado em 2026-12-14). Pré-renderizar as reais e tirar o rewrite faz o slug
+// desconhecido responder 404 de verdade e as reais ficarem indexáveis.
+const porCategoria = new Map();
+const porAutor = new Map();
+for (const artigo of publicadas) {
+  if (artigo.categorySlug) {
+    if (!porCategoria.has(artigo.categorySlug)) porCategoria.set(artigo.categorySlug, []);
+    porCategoria.get(artigo.categorySlug).push(artigo);
+  }
+  if (artigo.authorSlug) {
+    if (!porAutor.has(artigo.authorSlug)) porAutor.set(artigo.authorSlug, []);
+    porAutor.get(artigo.authorSlug).push(artigo);
+  }
+}
+
+let listagensEscritas = 0;
+const secoes = [
+  ...CATEGORIES.map((c) => ({
+    pasta: 'categoria',
+    slug: c.slug,
+    titulo: c.name,
+    descricao: c.desc || `Matérias do Radar do Luxo na seção ${c.name}.`,
+    artigos: c.slug === 'todos' ? publicadas : porCategoria.get(c.slug) || [],
+    jsonLd: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${c.name} | Radar do Luxo`, inLanguage: 'pt-BR' },
+  })),
+  ...Object.values(AUTHORS).map((a) => ({
+    pasta: 'autor',
+    slug: a.slug,
+    titulo: a.name,
+    descricao: a.role || `Matérias de ${a.name} no Radar do Luxo.`,
+    artigos: porAutor.get(a.slug) || [],
+    jsonLd: {
+      '@context': 'https://schema.org',
+      '@type': 'ProfilePage',
+      name: `${a.name} | Radar do Luxo`,
+      inLanguage: 'pt-BR',
+      mainEntity: { '@type': 'Person', name: a.name, jobTitle: a.role },
+    },
+  })),
+];
+for (const secao of secoes) {
+  if (!SLUG_VALIDO.test(secao.slug)) {
+    throw new Error(`slug fora do formato em ${secao.pasta}, pré-render abortado: ${JSON.stringify(String(secao.slug).slice(0, 60))}`);
+  }
+  const url = `${SITE_URL}/${secao.pasta}/${secao.slug}`;
+  const html = aplicarMetadados(template, {
+    titulo: tituloDeSerper(secao.titulo),
+    descricao: corta(secao.descricao, 155),
+    url,
+    imagem: CAPA_PADRAO,
+    ogType: 'website',
+    jsonLd: { ...secao.jsonLd, url },
+    corpo: corpoListagem({ titulo: secao.titulo, descricao: secao.descricao, artigos: secao.artigos }),
+  });
+  const pasta = path.join(DIST, secao.pasta, secao.slug);
+  await mkdir(pasta, { recursive: true });
+  await writeFile(path.join(pasta, 'index.html'), html, 'utf8');
+  listagensEscritas += 1;
 }
 
 // A home: mesmo metadado do index.html do build, com o acervo endereçado em HTML cru.
@@ -340,5 +442,5 @@ if (avisos.length) {
 }
 
 console.log(
-  `✅ pré-render: ${escritos} matérias em dist/artigo/, home com acervo, 404.html e sitemap.xml com ${publicadas.length + 1} URLs`,
+  `✅ pré-render: ${escritos} matérias em dist/artigo/, ${listagensEscritas} seções em dist/categoria/ e dist/autor/, home com acervo, 404.html e sitemap.xml com ${publicadas.length + listagensEscritas + 1} URLs`,
 );

@@ -3,8 +3,6 @@
   "buildCommand": "npm run build",
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/categoria/:slug", "destination": "/index.html" },
-    { "source": "/autor/:slug", "destination": "/index.html" },
     { "source": "/admin", "destination": "/index.html" },
     { "source": "/privacidade", "destination": "/index.html" },
     { "source": "/termos", "destination": "/index.html" }

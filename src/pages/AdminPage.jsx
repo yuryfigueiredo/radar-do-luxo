@@ -62,9 +62,12 @@ import { getHeroAnalysis, calculateEditorialScore, calculateCapaWeight } from '.
 import { isFounderModeActive, setFounderMode } from '../services/analyticsService';
 
 export default function AdminPage() {
-  const masterPin = import.meta.env.VITE_ADMIN_PIN || 'RADAR2026';
+  // PIN só por variável de ambiente. O default hardcoded ia a público no bundle e o
+  // ?auth=true entrava qualquer visitante no painel (auditoria 2026-12-14). Sem
+  // VITE_ADMIN_PIN definido, o painel fica trancado — é o estado seguro.
+  const masterPin = import.meta.env.VITE_ADMIN_PIN || '';
   const [isAuthenticated, setIsAuthenticated] = useState(() => {
-    return sessionStorage.getItem('radar_admin_auth') === 'true' || window.location.search.includes('auth=true');
+    return sessionStorage.getItem('radar_admin_auth') === 'true';
   });
   const [pinInput, setPinInput] = useState('');
   const [isFounderMode, setIsFounderMode] = useState(() => isFounderModeActive());
@@ -187,7 +190,7 @@ export default function AdminPage() {
   // Authentication Handler
   const handleLogin = (e) => {
     e.preventDefault();
-    if (pinInput.trim() === masterPin) {
+    if (masterPin && pinInput.trim() === masterPin) {
       setIsAuthenticated(true);
       sessionStorage.setItem('radar_admin_auth', 'true');
       setPinError(false);
@@ -599,34 +602,13 @@ export default function AdminPage() {
               <Unlock className="w-4 h-4" />
               <span>Desbloquear Mesa Editorial</span>
             </button>
-
-            <button
-              type="button"
-              onClick={() => {
-                setIsAuthenticated(true);
-                sessionStorage.setItem('radar_admin_auth', 'true');
-              }}
-              className="w-full py-2.5 rounded-lg border border-lux-border-light dark:border-lux-border-dark hover:border-lux-gold text-lux-text-secondary dark:text-lux-text-darkSecondary font-semibold text-xs uppercase tracking-wider transition-colors flex items-center justify-center gap-2"
-            >
-              <CheckCircle2 className="w-4 h-4 text-lux-emerald" />
-              <span>Entrar Direto (Ambiente Local)</span>
-            </button>
           </form>
 
-          <div className="mt-6 pt-4 border-t border-lux-border-light dark:border-lux-border-dark text-[11px] text-lux-text-muted">
-            <span>Dica de desenvolvimento: PIN padrão é </span>
-            <button
-              type="button"
-              onClick={() => {
-                setPinInput('RADAR2026');
-                setIsAuthenticated(true);
-                sessionStorage.setItem('radar_admin_auth', 'true');
-              }}
-              className="text-lux-gold font-bold underline hover:opacity-80"
-            >
-              RADAR2026 (Clique para Entrar)
-            </button>
-          </div>
+          {!masterPin && (
+            <div className="mt-6 pt-4 border-t border-lux-border-light dark:border-lux-border-dark text-[11px] text-lux-text-muted">
+              <span>Painel bloqueado: defina VITE_ADMIN_PIN no ambiente de build para habilitar o acesso.</span>
+            </div>
+          )}
         </div>
       </div>
     );
