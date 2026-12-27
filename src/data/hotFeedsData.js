@@ -69,7 +69,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-supercarros-mxo0ldaj-54wt",
@@ -96,7 +96,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1661311928884-7e36f478109f?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-supercarros-mxo0ldcz-krem",
@@ -122,7 +122,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-arquitetura-mxo0ld5i-mts1",
@@ -149,7 +149,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://robbreport.com/wp-content/uploads/2026/12/1970-Mercedes-Benz-C-111-opner.jpg",
     "imageIsFallback": false,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-relogios-mxo0ld55-d79k",
@@ -176,7 +176,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://robbreport.com/wp-content/uploads/2026/12/dunhill-silver-smoking-desk-compendium.jpg",
     "imageIsFallback": false,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-relogios-mxo0ld64-hnjh",
@@ -203,7 +203,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://hodinkee.imgix.net/uploads/articles/a6185d77-4002-4e82-8d37-ec56b5e57159/Site-article-hero-image_template-Hodinkee-1.png?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
     "imageIsFallback": false,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-destinos-mxo0ldfi-9hha",
@@ -229,7 +229,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-destinos-mxo0ldis-2nkr",
@@ -255,7 +255,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1621277224630-81d9af65e40c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-arquitetura-mxo0ldjs-vcn9",
@@ -282,7 +282,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-destinos-mxo0ldfz-s0m0",
@@ -308,7 +308,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1604737637145-48cc31d160eb?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-relogios-mxo0ld6q-6ky2",
@@ -335,7 +335,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://hodinkee.imgix.net/uploads/articles/42777464-38b3-4278-829f-1cc29d4aed0b/20261029_ChopardUSLimitedEdition_002.jpg?ixlib=rails-1.1.0&fm=jpg&q=55&auto=format&usm=12&w=2000",
     "imageIsFallback": false,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-estilo-mxo0ldkq-cod8",
@@ -361,7 +361,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-arquitetura-mxnllaad-wb3s",
@@ -388,7 +388,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-arquitetura-mxnlla8k-0isw",
@@ -415,7 +415,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-destinos-mxn6llfy-7aco",
@@ -441,7 +441,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-supercarros-mxn6ljp8-ul4t",
@@ -467,7 +467,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-destinos-mxml5x43-bw4g",
@@ -493,7 +493,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=crop&q=80&w=1400",
     "imageIsFallback": true,
-    "status": "available"
+    "status": "expired"
   },
   {
     "id": "pauta-live-relogios-mxml5wbh-glr5",
@@ -520,7 +520,7 @@ export const INITIAL_HOT_PAUTAS = [
     },
     "suggestedImage": "https://monochrome-watches.com/app/uploads/2026/12/Tissot-PRX-Powermatic-80-Gradient-Blue-Dial-US-Only-Featured-600x237.jpg",
     "imageIsFallback": false,
-    "status": "available"
+    "status": "expired"
   }
 ];
 
