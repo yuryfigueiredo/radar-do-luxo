@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-superiates-de-100-metros-a-odiss-5198",
+    "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130",
+    "title": "Superiates de 100 Metros: A Odisseia Náutica de 30 Nós em Aguas Caribenhas para a Virada de 2027",
+    "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTdVJlQnI3VXVsNnhJdkxmVklSVkFBWkFtYlM5bmJGai1yWXlhakprRnZIS1ZpLWlkdEtsbFpGVVdUS2R1RXZiUnU3YTA?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-27T18:33:35.197Z"
+  },
+  {
     "id": "art-mansao-em-nova-york-us-13625-mil-2832",
     "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757",
     "title": "Mansão em Nova York: US$ 136,25 Milhões por uma Concha de Concreto em Estado Bruto de Construção",

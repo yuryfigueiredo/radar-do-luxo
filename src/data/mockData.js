@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-superiates-de-100-metros-a-odiss-5198",
+    "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130",
+    "title": "Superiates de 100 Metros: A Odisseia Náutica de 30 Nós em Aguas Caribenhas para a Virada de 2027",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "27 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Enquanto os portos tradicionais acumulam excessos, a elite global isola seus cascos de alumínio e titânio em baias protegidas das Granadinas, queimando combustíveis fósseis em silêncio absoluto.",
+    "contentParagraphs": [
+      "O Atlântico tropical não perdoa tolerâncias imprecisas. Cascos projetados com coeficientes de arrasto hidrodinâmico rigorosos cortam as marés do Caribe a velocidades que desafiam a lógica de embarcações de deslocamento completo, estabilizados por aletas giroscópicas que anulam qualquer força G lateral indesejada. A chegada de 2027 nos conveses de popa em teca burmesa não é celebrada com brindes superficiais, mas com a telemetria inercial monitorando a posição estática exata de cada superiate ancorado entre ilhas privadas.",
+      "A engenharia naval aplicada a essas plataformas flutuantes supera em complexidade a de muitos complexos aeroespaciais. Seis geradores a diesel acoplados a propulsores azimutais mantêm o posicionamento dinâmico milimétrico, ignorando rajadas de vento enquanto centenas de convidados desfrutam de interiores revestidos em fibra de carbono exposta e painéis de Inconel 625. Cada linha d'água foi calculada em canal de provas para otimizar o fluxo de Venturi sob a quilha, garantindo estabilidade absoluta mesmo quando os botes de apoio tenderem a registrar picos de aceleração de 50 nós sobre vagas encrespadas.",
+      "Bilionários não buscam apenas discrição geográfica; eles exigem imunidade operacional. Os sistemas de filtragem de ar de grau hospitalar e as blindagens balísticas discretas integradas aos superestruturas em compósito de vidro e aramida transformam o convés principal em um refúgio intransponível contra o escrutínio global. O consumo de combustível por hora de navegação equivale ao orçamento energético de uma pequena municipalidade, queimado sem remorso para garantir que a transição para o novo ano ocorra exatamente na longitude e latitude desejadas.",
+      "No final, a ostentação silenciosa dessas fortalezas flutuantes revela a verdadeira natureza do luxo marítimo contemporâneo. Não se trata de ostentar ostensivamente nos píers de St. Barths, mas de manter motores V12 a diesel em marcha lenta rigorosa, aguardando o momento exato em que a proa cortará novamente o horizonte azul-turquesa em direção ao desconhecido."
+    ],
+    "content_paragraphs": [
+      "O Atlântico tropical não perdoa tolerâncias imprecisas. Cascos projetados com coeficientes de arrasto hidrodinâmico rigorosos cortam as marés do Caribe a velocidades que desafiam a lógica de embarcações de deslocamento completo, estabilizados por aletas giroscópicas que anulam qualquer força G lateral indesejada. A chegada de 2027 nos conveses de popa em teca burmesa não é celebrada com brindes superficiais, mas com a telemetria inercial monitorando a posição estática exata de cada superiate ancorado entre ilhas privadas.",
+      "A engenharia naval aplicada a essas plataformas flutuantes supera em complexidade a de muitos complexos aeroespaciais. Seis geradores a diesel acoplados a propulsores azimutais mantêm o posicionamento dinâmico milimétrico, ignorando rajadas de vento enquanto centenas de convidados desfrutam de interiores revestidos em fibra de carbono exposta e painéis de Inconel 625. Cada linha d'água foi calculada em canal de provas para otimizar o fluxo de Venturi sob a quilha, garantindo estabilidade absoluta mesmo quando os botes de apoio tenderem a registrar picos de aceleração de 50 nós sobre vagas encrespadas.",
+      "Bilionários não buscam apenas discrição geográfica; eles exigem imunidade operacional. Os sistemas de filtragem de ar de grau hospitalar e as blindagens balísticas discretas integradas aos superestruturas em compósito de vidro e aramida transformam o convés principal em um refúgio intransponível contra o escrutínio global. O consumo de combustível por hora de navegação equivale ao orçamento energético de uma pequena municipalidade, queimado sem remorso para garantir que a transição para o novo ano ocorra exatamente na longitude e latitude desejadas.",
+      "No final, a ostentação silenciosa dessas fortalezas flutuantes revela a verdadeira natureza do luxo marítimo contemporâneo. Não se trata de ostentar ostensivamente nos píers de St. Barths, mas de manter motores V12 a diesel em marcha lenta rigorosa, aguardando o momento exato em que a proa cortará novamente o horizonte azul-turquesa em direção ao desconhecido."
+    ],
+    "specs": {
+      "Comprimento Total": "115 metros",
+      "Propulsão": "2x Motores MTU 20V 4000 M73L",
+      "Casco": "Alumínio naval e superestrutura em compósito",
+      "Velocidade de Cruzeiro": "22 nós",
+      "Autonomia": "6.500 milhas náuticas a 15 nós",
+      "Estabilização": "Sistema giroscópico ativo Zero-Speed"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-27T18:33:35.197Z",
+    "published_at": "2026-12-27T18:33:35.197Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTdVJlQnI3VXVsNnhJdkxmVklSVkFBWkFtYlM5bmJGai1yWXlhakprRnZIS1ZpLWlkdEtsbFpGVVdUS2R1RXZiUnU3YTA?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTdVJlQnI3VXVsNnhJdkxmVklSVkFBWkFtYlM5bmJGai1yWXlhakprRnZIS1ZpLWlkdEtsbFpGVVdUS2R1RXZiUnU3YTA?oc=5"
+  },
+  {
     "id": "art-mansao-em-nova-york-us-13625-mil-2832",
     "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757",
     "title": "Mansão em Nova York: US$ 136,25 Milhões por uma Concha de Concreto em Estado Bruto de Construção",
@@ -229,7 +282,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "27 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -257,10 +310,10 @@ export const ARTICLES = [
       "foco_infraestrutura": "Docas de grande calado e alta voltagem"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 95,
@@ -1436,61 +1489,6 @@ export const ARTICLES = [
     "published_at": "2026-12-10T11:26:00.000Z",
     "sourceUrl": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/",
     "source_url": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/"
-  },
-  {
-    "id": "art-ferrari-luce-comandos-usinados-4172",
-    "slug": "ferrari-luce-volante-aluminio-usinado-milao-8-por-cento-560800-us-lovefrom",
-    "title": "Ferrari Luce: os 8% que Milão Cobrou no Dia Seguinte e os Comandos de Alumínio que Nenhuma Tinta Explica",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "9 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/05/Ferrari-Luce-electric-car-hero.jpeg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "Benedetto Vigna admitiu ao Il Sole 24 Ore que o azul-claro escolhido para a apresentação do Luce em Roma, em 25 de maio, foi um erro — 'ponto final', e que teria escolhido tons mais escuros e elegantes. Os números da temporada são outros: o primeiro elétrico da Ferrari parte de US$ 560.800 nos Estados Unidos, a alocação de 2026 de pouco menos de 500 unidades se esgotou em menos de dois meses e a de 2027 também está comprometida, enquanto a ação caiu quase 8% em Milão no pregão seguinte à revelação. A peça que a tinta ofuscou é a mais difícil de fabricar: volante de três raios em alumínio usinado com elementos de vidro, mostradores mecânicos sobre OLED Samsung sob medida, comandos usinados de tarugo único e chave com tela de tinta eletrônica — mostrados em fevereiro, meses antes da carroceria.",
-    "contentParagraphs": [
-      "Existe uma distância entre o que um estúdio desenha e o que um pregão cobra no dia seguinte. A Ferrari revelou o Luce em Roma, em 25 de maio, como seu primeiro carro elétrico: cinco portas, silhueta alta, superfícies contínuas e uma área envidraçada que dispensa as arestas que o comprador de Maranello aprendeu a reconhecer como assinatura. No pregão de Milão seguinte à apresentação, a ação caiu quase 8%. Seis meses depois, Benedetto Vigna admitiu um erro — e escolheu o mais barato de admitir. Ao Il Sole 24 Ore, falou do azul-claro dos carros de show como equivoco assumido em ponto final, disse que teria preferido tons mais escuros e mais elegantes e argumentou que aquela cor funciona na Índia, na China e na Califórnia, mas não entre gente vestida de outro modo na rua em que o carro foi lançado.",
-      "O problema é que a parte do Luce que dá trabalho fabricar nunca esteve na lata. A Ferrari e o estúdio LoveFrom mostraram o habitáculo em fevereiro, meses antes de qualquer imagem da carroceria, e ele foi desenhado em volta de comando físico: volante de três raios em alumínio usinado com elementos de vidro, painel que se desloca junto com o volante em vez de ficar ancorado na tábula, mostradores mecânicos montados sobre telas OLED feitas sob medida pela Samsung, botões e comandos giratórios usinados cada um a partir de um único tarugo de metal, e chave com display de tinta eletrônica que muda de cor quando encaixada no suporte. Usinagem, tolerância e cinemática são essas — o oposto de um painel que recebe aplicativo. Na apresentação de maio, virou rodapé.",
-      "A discussão migrou da peça para a pintura porque a peça divide. Marc Newson, cofundador da LoveFrom e autor da forma, disse à Top Gear no lançamento que o trabalho teria sido mais simples se tivesse podido baixar aquele ponto do teto em duas polegadas. Quando quem desenhou o carro pede duas polegadas de teto, a reclamação registrada é de volume, não de pigmento. Luca di Montezemolo, ex-presidente da Ferrari, foi mais duro ao falar em risco de destruir um mito e na esperança de que a empresa retirasse o cavalo rampante do carro. Na internet, a comparação saiu do vocabulário de colecionador: citaram um sedã médio japonês e uma minivan. Nenhuma das três críticas se resolve no configurador.",
-      "O livro de pedidos, esse sim, ignorou a cor. O Luce parte de US$ 560.800 nos Estados Unidos; a alocação de 2026, de pouco menos de 500 unidades, foi absorvida em menos de dois meses, e Vigna declarou na conferência de resultados do terceiro trimestre que a produção de 2027 também está toda comprometida. A MotorBiscuit registrou em 9 de dezembro que a primeira unidade de produção foi arrematada por US$ 40 milhões, com o valor destinado à Ferrari Foundation, e que a marca já mexeu no que é ajustável: o azul e o laranja das fotos de imprensa saíram do configurador online em favor de tons sóbrios, e o site apresenta o carro em vermelho.",
-      "A confissão cosmética serve para desviar a régua de uma mudança de rota. Em 2022 Vigna previa que 40% da linha seria elétrica em 2030; o número agora é 20%, e ele sustenta que a queda é menor do que parece porque a linha cresceu com modelos a combustão pelo caminho. O próprio CEO apontou onde o elétrico ainda não entrega: uma volta em pista e a bateria acaba. É essa a frase que define o produto. Cor se troca no configurador em uma tarde; coeficiente de arrasto de um teto alto, distribuição de massa sobre um piso de células e a capacidade de repetir volta rápida sem derrating são decisões que nenhuma tinta cobre. O Luce será julgado pelo que não se repinta — e o azul de maio já é detalhe de catálogo."
-    ],
-    "content_paragraphs": [
-      "Existe uma distância entre o que um estúdio desenha e o que um pregão cobra no dia seguinte. A Ferrari revelou o Luce em Roma, em 25 de maio, como seu primeiro carro elétrico: cinco portas, silhueta alta, superfícies contínuas e uma área envidraçada que dispensa as arestas que o comprador de Maranello aprendeu a reconhecer como assinatura. No pregão de Milão seguinte à apresentação, a ação caiu quase 8%. Seis meses depois, Benedetto Vigna admitiu um erro — e escolheu o mais barato de admitir. Ao Il Sole 24 Ore, falou do azul-claro dos carros de show como equivoco assumido em ponto final, disse que teria preferido tons mais escuros e mais elegantes e argumentou que aquela cor funciona na Índia, na China e na Califórnia, mas não entre gente vestida de outro modo na rua em que o carro foi lançado.",
-      "O problema é que a parte do Luce que dá trabalho fabricar nunca esteve na lata. A Ferrari e o estúdio LoveFrom mostraram o habitáculo em fevereiro, meses antes de qualquer imagem da carroceria, e ele foi desenhado em volta de comando físico: volante de três raios em alumínio usinado com elementos de vidro, painel que se desloca junto com o volante em vez de ficar ancorado na tábula, mostradores mecânicos montados sobre telas OLED feitas sob medida pela Samsung, botões e comandos giratórios usinados cada um a partir de um único tarugo de metal, e chave com display de tinta eletrônica que muda de cor quando encaixada no suporte. Usinagem, tolerância e cinemática são essas — o oposto de um painel que recebe aplicativo. Na apresentação de maio, virou rodapé.",
-      "A discussão migrou da peça para a pintura porque a peça divide. Marc Newson, cofundador da LoveFrom e autor da forma, disse à Top Gear no lançamento que o trabalho teria sido mais simples se tivesse podido baixar aquele ponto do teto em duas polegadas. Quando quem desenhou o carro pede duas polegadas de teto, a reclamação registrada é de volume, não de pigmento. Luca di Montezemolo, ex-presidente da Ferrari, foi mais duro ao falar em risco de destruir um mito e na esperança de que a empresa retirasse o cavalo rampante do carro. Na internet, a comparação saiu do vocabulário de colecionador: citaram um sedã médio japonês e uma minivan. Nenhuma das três críticas se resolve no configurador.",
-      "O livro de pedidos, esse sim, ignorou a cor. O Luce parte de US$ 560.800 nos Estados Unidos; a alocação de 2026, de pouco menos de 500 unidades, foi absorvida em menos de dois meses, e Vigna declarou na conferência de resultados do terceiro trimestre que a produção de 2027 também está toda comprometida. A MotorBiscuit registrou em 9 de dezembro que a primeira unidade de produção foi arrematada por US$ 40 milhões, com o valor destinado à Ferrari Foundation, e que a marca já mexeu no que é ajustável: o azul e o laranja das fotos de imprensa saíram do configurador online em favor de tons sóbrios, e o site apresenta o carro em vermelho.",
-      "A confissão cosmética serve para desviar a régua de uma mudança de rota. Em 2022 Vigna previa que 40% da linha seria elétrica em 2030; o número agora é 20%, e ele sustenta que a queda é menor do que parece porque a linha cresceu com modelos a combustão pelo caminho. O próprio CEO apontou onde o elétrico ainda não entrega: uma volta em pista e a bateria acaba. É essa a frase que define o produto. Cor se troca no configurador em uma tarde; coeficiente de arrasto de um teto alto, distribuição de massa sobre um piso de células e a capacidade de repetir volta rápida sem derating são decisões que nenhuma tinta cobre. O Luce será julgado pelo que não se repinta — e o azul de maio já é detalhe de catálogo."
-    ],
-    "specs": {
-      "Propulsão / Arquitetura": "Primeiro carro elétrico da Ferrari: cinco portas, silhueta alta, superfícies contínuas e glasshouse integral, revelado em Roma em 25 de maio de 2026",
-      "Habitáculo / Comandos": "Volante de três raios em alumínio usinado com elementos de vidro, painel solidário à coluna, mostradores mecânicos sobre OLED Samsung sob medida, botões usinados de tarugo único e chave com display de tinta eletrônica",
-      "Preço / Cotação": "US$ 560.800 como ponto de partida nos Estados Unidos",
-      "Tiragem / Escassez": "Alocação de 2026 de pouco menos de 500 unidades esgotada em menos de dois meses; produção de 2027 comprometida, declarada na conferência do terceiro trimestre",
-      "Mercado / Reação": "Ação da Ferrari caiu quase 8% em Milão no pregão seguinte à revelação; meta de eletrificação da linha revisada de 40% (previsão de 2022) para 20% em 2030",
-      "Leilão / Proveniência": "Primeira unidade de produção arrematada por US$ 40 milhões com renda à Ferrari Foundation, registro da MotorBiscuit de 9 de dezembro de 2026"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-10T01:27:30.000Z",
-    "published_at": "2026-12-10T01:27:30.000Z",
-    "sourceUrl": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
-    "source_url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/"
   }
 ];
 
@@ -1498,13 +1496,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "SUPERCARROS",
+    "title": "De Tomaso P72 \"007\": o Segundo dos 72 ...",
+    "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush"
+  },
+  {
+    "id": "film-2",
+    "category": "SUPERCARROS",
     "title": "Bugatti Tourbillon Équipe Pur Sang: o ...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Ferrari Scuderia 16M: 499 Exemplos de ...",
     "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
@@ -1512,7 +1518,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "RELOGIOS",
     "title": "La Pierrette: os 60 Milhões de Rubis S...",
     "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
@@ -1520,7 +1526,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC...",
     "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
@@ -1528,20 +1534,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Mansory Vincerò: os US$ 14.999.980 do ...",
     "image": "https://cdn.motor1.com/images/mgl/L36nXm/s1/bugatti-mistral-vincero-by-mansory-for-sale.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami"
-  },
-  {
-    "id": "film-6",
-    "category": "RELOGIOS",
-    "title": "Broche Cartier de Rubi Pigeon Blood: o...",
-    "image": "https://assets.astaguru.com/auctions/215/jsw26-10l.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong"
   }
 ];
 
