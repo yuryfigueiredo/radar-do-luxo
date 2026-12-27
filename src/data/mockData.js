@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-mansao-em-nova-york-us-13625-mil-2832",
+    "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757",
+    "title": "Mansão em Nova York: US$ 136,25 Milhões por uma Concha de Concreto em Estado Bruto de Construção",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "27 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A transação imobiliária de maior monta em Manhattan desafia a lógica do mercado ao precificar o vazio arquitetônico e a promessa de soberania residencial em um mercado de liquidez escassa.",
+    "contentParagraphs": [
+      "O silêncio mineral que envolve esta transação de nove dígitos em Nova York não é fruto de uma entrega finalizada, mas da audácia de uma aquisição em meio ao canteiro de obras. O mercado imobiliário de ultra-alto padrão, frequentemente ruidoso em suas avaliações, encontra aqui uma exceção à regra: o comprador não adquiriu metros quadrados habitáveis, mas a soberania total sobre um volume espacial ainda virgem, pronto para ser moldado por uma governança dinástica que despreza o conceito de 'chave na mão'.",
+      "A métrica de US$ 136,25 milhões impõe um novo patamar de custo por metro quadrado para o mercado de residências unifamiliares, superando as barreiras de entrada tradicionais de Manhattan. A estrutura, ainda em fase de esqueleto, exige uma logística de conservação e um aporte adicional de capital que elevará o custo total do patrimônio para patamares inatingíveis para o investidor institucional médio. A precisão deste investimento reside na localização geodésica e na imunidade temporal que apenas propriedades desta magnitude conseguem garantir contra a desvalorização cambial.",
+      "Enquanto o dinheiro novo busca o ruído de acabamentos efêmeros e a ostentação de tecnologias que se tornarão obsoletas em um ciclo de cinco anos, esta aquisição foca no travertino romano navona e na solidez estrutural que resiste a séculos de intempéries. É um refúgio de liquidez tangível, um ativo que não depende da volatilidade dos mercados de capitais, consolidando-se como um pilar de custódia fiduciária para famílias que operam fora da órbita do varejo financeiro.",
+      "O veredito é inequívoco: o valor não reside no luxo aparente, mas na escassez absoluta de espaços desta dimensão na ilha de Manhattan. Este ativo não é uma moradia, mas um monumento à preservação de capital, onde a ausência de acabamentos finais é a prova definitiva de que o proprietário detém controle absoluto sobre o tempo e a forma, transformando o concreto bruto em um cofre habitável de proporções monumentais."
+    ],
+    "content_paragraphs": [
+      "O silêncio mineral que envolve esta transação de nove dígitos em Nova York não é fruto de uma entrega finalizada, mas da audácia de uma aquisição em meio ao canteiro de obras. O mercado imobiliário de ultra-alto padrão, frequentemente ruidoso em suas avaliações, encontra aqui uma exceção à regra: o comprador não adquiriu metros quadrados habitáveis, mas a soberania total sobre um volume espacial ainda virgem, pronto para ser moldado por uma governança dinástica que despreza o conceito de 'chave na mão'.",
+      "A métrica de US$ 136,25 milhões impõe um novo patamar de custo por metro quadrado para o mercado de residências unifamiliares, superando as barreiras de entrada tradicionais de Manhattan. A estrutura, ainda em fase de esqueleto, exige uma logística de conservação e um aporte adicional de capital que elevará o custo total do patrimônio para patamares inatingíveis para o investidor institucional médio. A precisão deste investimento reside na localização geodésica e na imunidade temporal que apenas propriedades desta magnitude conseguem garantir contra a desvalorização cambial.",
+      "Enquanto o dinheiro novo busca o ruído de acabamentos efêmeros e a ostentação de tecnologias que se tornarão obsoletas em um ciclo de cinco anos, esta aquisição foca no travertino romano navona e na solidez estrutural que resiste a séculos de intempéries. É um refúgio de liquidez tangível, um ativo que não depende da volatilidade dos mercados de capitais, consolidando-se como um pilar de custódia fiduciária para famílias que operam fora da órbita do varejo financeiro.",
+      "O veredito é inequívoco: o valor não reside no luxo aparente, mas na escassez absoluta de espaços desta dimensão na ilha de Manhattan. Este ativo não é uma moradia, mas um monumento à preservação de capital, onde a ausência de acabamentos finais é a prova definitiva de que o proprietário detém controle absoluto sobre o tempo e a forma, transformando o concreto bruto em um cofre habitável de proporções monumentais."
+    ],
+    "specs": {
+      "valor_transacao": "US$ 136.250.000,00",
+      "status_imovel": "Em construção (Raw Shell)",
+      "localizacao": "Manhattan, Nova York",
+      "ativo": "Patrimônio Imobiliário de Ultra-Alto Valor",
+      "natureza": "Residência Unifamiliar Privada"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 83,
+    "ranking_score": 83,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2026-12-27T17:09:32.831Z",
+    "published_at": "2026-12-27T17:09:32.831Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEp4cFQ4Z1JFM0ROb0M0R1hIa3p3ajJmdTRBV1ZNSXFIRjBqbExGdUJtTDNHZG05MFRJbmdxTEkyblgyaWU1a2U3UWtueVE1SEdBYV9zay1VUm82bFRMWnpaZ1hFbUpCeDZKSjN1TEFGZGY4ZWtoS2pqRVdsU1cxYWs0bXZ5UEtXOTRTUjBvdGplZEYx?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEp4cFQ4Z1JFM0ROb0M0R1hIa3p3ajJmdTRBV1ZNSXFIRjBqbExGdUJtTDNHZG05MFRJbmdxTEkyblgyaWU1a2U3UWtueVE1SEdBYV9zay1VUm82bFRMWnpaZ1hFbUpCeDZKSjN1TEFGZGY4ZWtoS2pqRVdsU1cxYWs0bXZ5UEtXOTRTUjBvdGplZEYx?oc=5"
+  },
+  {
     "id": "art-st-barts-o-refugio-de-40-megaiat-2506",
     "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498",
     "title": "St. Barts: O Refúgio de 40 Megaiates e a Soberania Patrimonial que Rejeita o Ruído do Capital Volátil",
@@ -1439,61 +1491,6 @@ export const ARTICLES = [
     "published_at": "2026-12-10T01:27:30.000Z",
     "sourceUrl": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/",
     "source_url": "https://electrek.co/2026/12/08/ferrari-ceo-luce-ev-wrong-color-launch/"
-  },
-  {
-    "id": "art-asta-guru-choker-esmeralda-5173",
-    "slug": "asta-guru-choker-esmeralda-colombiana-32-06-quilates-509-pedras-ouro-18k-17388910-janeiro",
-    "title": "Choker de Esmeralda Colombiana da AstaGuru: 32,06 Quilates Certificados e 509 Pedras em Ouro 18k que Fecharam por ₹ 1.73.88.910 em Janeiro",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "category_slug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "9 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://assets.astaguru.com/auctions/215/jsw26-4Al.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O lote 4 do leilão Legacy Jewellery, Silver & Timepieces da AstaGuru, de 14 e 15 de janeiro de 2026, arrematou um colar-garganta de esmeralda colombiana e diamante por ₹ 1.73.88.910 com margem incluída, dentro da estimativa de ₹ 1.43.71.000 a ₹ 1.75.00.000. A ficha registra 83,620 g de peso bruto, 32,06 quilates de esmeralda certificada de origem colombiana e 82,17 quilates de diamante em 509 pedras, montados em ouro branco 18k com relatório do Gemmological Institute of India. A pesquisa de mercado da Outlook Luxe, de 9 de dezembro de 2026, coloca a casa também com outro colar-garganta colombiano vendido em 2024 por ₹ 2,52 crore.",
-    "contentParagraphs": [
-      "Há números que se leem como opinião e há números que se leem como registro. O lote 4 do leilão Legacy Jewellery, Silver & Timepieces, da casa indiana AstaGuru, realizado em 14 e 15 de janeiro de 2026, é do segundo tipo: um colar-garganta de esmeralda colombiana e diamante, estimado em ₹ 1.43.71.000 a ₹ 1.75.00.000, arrematado por ₹ 1.73.88.910 com margem incluída — dentro da faixa, próximo ao teto. A ficha do lote pesa o objeto em unidades de instrumento: 83,620 g de peso bruto, 32,06 quilates de esmeralda em uma única pedra e 82,17 quilates de diamante em 509 pedras, com 13,7 polegadas (35 cm) de extensão. Nada nessa planilha é adjetivo. É massa, quilate e contagem — e é desse modo que um objeto passa a ser lido como ativo.",
-      "O que sustenta o arremate não é o brilho, é a certidão. A folha do lote registra esmeralda natural de origem colombiana certificada, diamantes de cor G–H e claridade VS–SI em cortes redondo brilhante, oval, pera, almofada e triangular, e o relatório do Gemmological Institute of India nº JEW-25103338-001. A pedra central, em corte almofada, monta-se em ouro branco 18k com halo duplo de diamantes redondos e três fileiras compondo a band — a mesma peça que a pesquisa de mercado da Outlook Luxe, publicada em 9 de dezembro de 2026, registra como venda de ₹ 1,73 crore em janeiro. Proveniência registrada vale mais que o objeto físico: um bem histórico sem linhagem documental contínua perde seu valor fiduciário, e um bem com relatório numerado não perde, porque o certificado atravessa a venda junto com a pedra.",
-      "A mesma pesquisa mostra a escala do apetite. A maior venda de joalheria da AstaGuru até hoje é outro colar-garganta de esmeralda colombiana e diamante, vendido em 2024 por ₹ 2,52 crore; o lote de janeiro de 2026 é a segunda leitura do mesmo instrumento. Esmeraldas do Vale de Panjshir, no Afeganistão, alcançaram ₹ 57,17 lakh num colar; rubis birmaneses fecharam um par de braceletes do século 19 com polki em ₹ 20,45 lakh e um conjunto de rubi e diamante em ₹ 24,2 lakh, nas vendas de 2026 da casa. No Art Déco, um broche de esmeralda colombiana e diamante dos anos 1930 saiu por ₹ 1,17 crore e uma bracelete dos anos 1950 por ₹ 17,54 lakh. Romil Dalal, diretor associativo de relações com clientes de joalheria da AstaGuru, atribui o apetite às técnicas meenakari, kundan, jadau e polki, cujo apelo reside tanto no processo quanto na peça acabada.",
-      "Do outro lado do instrumento, a Christie's mantém a régua em dólar. O diamante Sakura, 15,81 quilates vivid purple-pink internamente impecável tipo IIa, saiu por US$ 29,3 milhões no Magnificent Jewels de Hong Kong em maio de 2021; o Pink Legacy, 18,96 quilates de corte retangular fancy vivid pink, alcançou US$ 50 milhões na mesma casa. Na próxima sessão de Magnificent Jewels em Hong Kong entram um anel de 8,41 quilates fancy vivid purple-pink tipo IIa estimado em HKD 2 a 3 milhões e um broche Art Déco da Cartier com rubi birmanês de 10,10 quilates, o vermelho 'pigeon blood', estimado em HKD 40 a 60 milhões. Rupees em Bombaim e dólares em Hong Kong medem a mesma coisa: raridade certificada. E os compradores, nos dois quadrantes, não constam de lista pública alguma — as maiores fortunas dinásticas jamais aparecem em listagens públicas; o que fica no livro de causa é o nome do objeto, não o de quem o pagou.",
-      "A distância entre estimativa e martelo é a distância entre hipótese e veredicto. ₹ 1.43.71.000 era hipótese escrita antes do bloco; ₹ 1.73.88.910 é o veredicto de quem pagou. Entre os dois números há 82,17 quilates de diamante em 509 pedras, 32,06 quilates de esmeralda certificada e 83,620 gramas de metal e pedra — e há um relatório de laboratório com número de série que segue a peça adiante. Riqueza, nesta leitura, não é o que reluz no pescoço de quem usa: é a certidão que sobrevive ao pescoço, à venda e à geração seguinte. A pedra não falha; o que falha é quem compra sem perguntar de onde ela veio."
-    ],
-    "content_paragraphs": [
-      "Há números que se leem como opinião e há números que se leem como registro. O lote 4 do leilão Legacy Jewellery, Silver & Timepieces, da casa indiana AstaGuru, realizado em 14 e 15 de janeiro de 2026, é do segundo tipo: um colar-garganta de esmeralda colombiana e diamante, estimado em ₹ 1.43.71.000 a ₹ 1.75.00.000, arrematado por ₹ 1.73.88.910 com margem incluída — dentro da faixa, próximo ao teto. A ficha do lote pesa o objeto em unidades de instrumento: 83,620 g de peso bruto, 32,06 quilates de esmeralda em uma única pedra e 82,17 quilates de diamante em 509 pedras, com 13,7 polegadas (35 cm) de extensão. Nada nessa planilha é adjetivo. É massa, quilate e contagem — e é desse modo que um objeto passa a ser lido como ativo.",
-      "O que sustenta o arremate não é o brilho, é a certidão. A folha do lote registra esmeralda natural de origem colombiana certificada, diamantes de cor G–H e claridade VS–SI em cortes redondo brilhante, oval, pera, almofada e triangular, e o relatório do Gemmological Institute of India nº JEW-25103338-001. A pedra central, em corte almofada, monta-se em ouro branco 18k com halo duplo de diamantes redondos e três fileiras compondo a band — a mesma peça que a pesquisa de mercado da Outlook Luxe, publicada em 9 de dezembro de 2026, registra como venda de ₹ 1,73 crore em janeiro. Proveniência registrada vale mais que o objeto físico: um bem histórico sem linhagem documental contínua perde seu valor fiduciário, e um bem com relatório numerado não perde, porque o certificado atravessa a venda junto com a pedra.",
-      "A mesma pesquisa mostra a escala do apetite. A maior venda de joalheria da AstaGuru até hoje é outro colar-garganta de esmeralda colombiana e diamante, vendido em 2024 por ₹ 2,52 crore; o lote de janeiro de 2026 é a segunda leitura do mesmo instrumento. Esmeraldas do Vale de Panjshir, no Afeganistão, alcançaram ₹ 57,17 lakh num colar; rubis birmaneses fecharam um par de braceletes do século 19 com polki em ₹ 20,45 lakh e um conjunto de rubi e diamante em ₹ 24,2 lakh, nas vendas de 2026 da casa. No Art Déco, um broche de esmeralda colombiana e diamante dos anos 1930 saiu por ₹ 1,17 crore e uma bracelete dos anos 1950 por ₹ 17,54 lakh. Romil Dalal, diretor associativo de relações com clientes de joalheria da AstaGuru, atribui o apetite às técnicas meenakari, kundan, jadau e polki, cujo apelo reside tanto no processo quanto na peça acabada.",
-      "Do outro lado do instrumento, a Christie's mantém a régua em dólar. O diamante Sakura, 15,81 quilates vivid purple-pink internamente impecável tipo IIa, saiu por US$ 29,3 milhões no Magnificent Jewels de Hong Kong em maio de 2021; o Pink Legacy, 18,96 quilates de corte retangular fancy vivid pink, alcançou US$ 50 milhões na mesma casa. Na próxima sessão de Magnificent Jewels em Hong Kong entram um anel de 8,41 quilates fancy vivid purple-pink tipo IIa estimado em HKD 2 a 3 milhões e um broche Art Déco da Cartier com rubi birmanês de 10,10 quilates, o vermelho 'pigeon blood', estimado em HKD 40 a 60 milhões. Rupees em Bombaim e dólares em Hong Kong medem a mesma coisa: raridade certificada. E os compradores, nos dois quadrantes, não constam de lista pública alguma — as maiores fortunas dinásticas jamais aparecem em listagens públicas; o que fica no livro de causa é o nome do objeto, não o de quem o pagou.",
-      "A distância entre estimativa e martelo é a distância entre hipótese e veredicto. ₹ 1.43.71.000 era hipótese escrita antes do bloco; ₹ 1.73.88.910 é o veredicto de quem pagou. Entre os dois números há 82,17 quilates de diamante em 509 pedras, 32,06 quilates de esmeralda certificada e 83,620 gramas de metal e pedra — e há um relatório de laboratório com número de série que segue a peça adiante. Riqueza, nesta leitura, não é o que reluz no pescoço de quem usa: é a certidão que sobrevive ao pescoço, à venda e à geração seguinte. A pedra não falha; o que falha é quem compra sem perguntar de onde ela veio."
-    ],
-    "specs": {
-      "Pedra Central / Esmeralda": "Esmeralda natural de origem colombiana, certificada, 32,06 quilates em uma única pedra, corte almofada, montada em ouro branco 18k com halo duplo de diamantes redondos",
-      "Diamantes / Composição": "82,17 quilates em 509 diamantes certificados, cor G–H e claridade VS–SI, em cortes redondo brilhante, oval, pera, almofada e triangular; três fileiras compõem a band do colar-garganta",
-      "Massa / Dimensão": "83,620 g de peso bruto e 13,7 polegadas (35 cm) de extensão, conforme a ficha do lote 4",
-      "Arremate / Estimativa": "Leilão Legacy Jewellery, Silver & Timepieces da AstaGuru, 14 e 15 de janeiro de 2026: estimado em ₹ 1.43.71.000 a ₹ 1.75.00.000 e arrematado por ₹ 1.73.88.910, com margem incluída",
-      "Certidão / Procedência": "Relatório do Gemmological Institute of India nº JEW-25103338-001; origem da esmeralda certificada como Colômbia",
-      "Referência de Mercado": "Maior venda de joalheria da AstaGuru até hoje: outro colar-garganta de esmeralda colombiana e diamante, vendido em 2024 por ₹ 2,52 crore; pesquisa de mercado da Outlook Luxe, 9 de dezembro de 2026"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-09T22:26:00.000Z",
-    "published_at": "2026-12-09T22:26:00.000Z",
-    "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
-    "source_url": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors"
   }
 ];
 
@@ -1501,13 +1498,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "SUPERCARROS",
+    "title": "Bugatti Tourbillon Équipe Pur Sang: o ...",
+    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador"
+  },
+  {
+    "id": "film-2",
+    "category": "SUPERCARROS",
     "title": "Ferrari Scuderia 16M: 499 Exemplos de ...",
     "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "RELOGIOS",
     "title": "La Pierrette: os 60 Milhões de Rubis S...",
     "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
@@ -1515,7 +1520,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC...",
     "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
@@ -1523,7 +1528,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Mansory Vincerò: os US$ 14.999.980 do ...",
     "image": "https://cdn.motor1.com/images/mgl/L36nXm/s1/bugatti-mistral-vincero-by-mansory-for-sale.jpg",
@@ -1531,20 +1536,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "RELOGIOS",
     "title": "Broche Cartier de Rubi Pigeon Blood: o...",
     "image": "https://assets.astaguru.com/auctions/215/jsw26-10l.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong"
-  },
-  {
-    "id": "film-6",
-    "category": "ARQUITETURA",
-    "title": "Feadship HIVE: 114,9 Metros de Eslora ...",
-    "image": "https://forbes.es/wp-content/uploads/2026/12/Feadship.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "feadship-hive-114-9-metros-atrio-quatro-cubertas-colmeia-monaco-yacht-show"
   }
 ];
 

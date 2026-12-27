@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-mansao-em-nova-york-us-13625-mil-2832",
+    "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757",
+    "title": "Mansão em Nova York: US$ 136,25 Milhões por uma Concha de Concreto em Estado Bruto de Construção",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEp4cFQ4Z1JFM0ROb0M0R1hIa3p3ajJmdTRBV1ZNSXFIRjBqbExGdUJtTDNHZG05MFRJbmdxTEkyblgyaWU1a2U3UWtueVE1SEdBYV9zay1VUm82bFRMWnpaZ1hFbUpCeDZKSjN1TEFGZGY4ZWtoS2pqRVdsU1cxYWs0bXZ5UEtXOTRTUjBvdGplZEYx?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-27T17:09:32.831Z"
+  },
+  {
     "id": "art-st-barts-o-refugio-de-40-megaiat-2506",
     "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498",
     "title": "St. Barts: O Refúgio de 40 Megaiates e a Soberania Patrimonial que Rejeita o Ruído do Capital Volátil",
