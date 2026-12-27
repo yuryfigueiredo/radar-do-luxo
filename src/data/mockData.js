@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-st-barts-o-refugio-de-40-megaiat-2506",
+    "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498",
+    "title": "St. Barts: O Refúgio de 40 Megaiates e a Soberania Patrimonial que Rejeita o Ruído do Capital Volátil",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "27 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A baía de Gustavia abriga o monólito definitivo da discrição financeira global, onde a imunidade temporal e a custódia fiduciária substituem o espetáculo efêmero das massas.",
+    "contentParagraphs": [
+      "O dinheiro recente faz ruído. O patrimônio dinástico busca o silêncio mineral. Enquanto as rotas marítimas convencionais se corrompem pelo frenesi da ostentação sazonal, St. Barts permanece como a fortaleza inexpugnável das grandes fortunas seculares. Suas águas profundas não acolhem apenas embarcações; elas abrigam o refúgio de liquidez mais intransigente do Atlântico Norte, onde a arquitetura naval de cem metros de comprimento flutua sobre cascos de aço balístico e superestruturas em alumínio naval.",
+      "A geometria portuária de Gustavia impõe limites estritos. Apenas cascos com calados milimetricamente calculados e sistemas de propulsão azimutal conseguem disputar as escassas vagas de atracação durante o solstício de inverno. A engenharia de bordo destes megaiates revela garagens submersas para tenders costeiros, estabilizadores gyroscópicos de última geração e sistemas de dessalinização capazes de garantir autonomia absoluta por meses, operando em silêncio acústico absoluto para preservar o repouso de seus proprietários soberanos.",
+      "Neste ecossistema insular, a governança dinástica dita as regras do real estate e da circulação restrita. Vilas encrustadas em rochas vulcânicas, com paredes de pedra seca e caixilharia em teca burmeses, custam a valorizar-se em múltiplos de dezenas de milhões de euros, trocando de mãos sem jamais tocar em catálogos imobiliários públicos. A privacidade não é um serviço contratado; é uma lei física do relevo e do isolamento jurisdicional rigorosamente protegido por fundos patrimoniais e holdings familiares.",
+      "O verdadeiro luxo, afinal, não reside na exibição de ativos, mas na liberdade de desaparecer diante dos olhos do mundo. St. Barts cumpre esse desígnio histórico com a precisão de um cofre suíço ancorado no Caribe, provando que a soberania patrimonial sobrevive intacta quando blindada contra a pressa e a vulgaridade do mercado moderno."
+    ],
+    "content_paragraphs": [
+      "O dinheiro recente faz ruído. O patrimônio dinástico busca o silêncio mineral. Enquanto as rotas marítimas convencionais se corrompem pelo frenesi da ostentação sazonal, St. Barts permanece como a fortaleza inexpugnável das grandes fortunas seculares. Suas águas profundas não acolhem apenas embarcações; elas abrigam o refúgio de liquidez mais intransigente do Atlântico Norte, onde a arquitetura naval de cem metros de comprimento flutua sobre cascos de aço balístico e superestruturas em alumínio naval.",
+      "A geometria portuária de Gustavia impõe limites estritos. Apenas cascos com calados milimetricamente calculados e sistemas de propulsão azimutal conseguem disputar as escassas vagas de atracação durante o solstício de inverno. A engenharia de bordo destes megaiates revela garagens submersas para tenders costeiros, estabilizadores gyroscópicos de última geração e sistemas de dessalinização capazes de garantir autonomia absoluta por meses, operando em silêncio acústico absoluto para preservar o repouso de seus proprietários soberanos.",
+      "Neste ecossistema insular, a governança dinástica dita as regras do real estate e da circulação restrita. Vilas encrustadas em rochas vulcânicas, com paredes de pedra seca e caixilharia em teca burmeses, custam a valorizar-se em múltiplos de dezenas de milhões de euros, trocando de mãos sem jamais tocar em catálogos imobiliários públicos. A privacidade não é um serviço contratado; é uma lei física do relevo e do isolamento jurisdicional rigorosamente protegido por fundos patrimoniais e holdings familiares.",
+      "O verdadeiro luxo, afinal, não reside na exibição de ativos, mas na liberdade de desaparecer diante dos olhos do mundo. St. Barts cumpre esse desígnio histórico com a precisão de um cofre suíço ancorado no Caribe, provando que a soberania patrimonial sobrevive intacta quando blindada contra a pressa e a vulgaridade do mercado moderno."
+    ],
+    "specs": {
+      "localizacao_alvo": "Baía de Gustavia, St. Barts, Antilhas Menores",
+      "concentracao_media": "Mais de 40 megaiates simultâneos no solstício",
+      "perfil_patrimonial": "Family Offices e Trust Funds de jurisdição suíça e Delaware",
+      "restricao_portuaria": "Calado máximo restrito a cascos de grande porte com propulsão azimutal",
+      "valor_imobiliario_medio": "Vilas privativas a partir de 25 milhões de euros"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-27T11:09:52.506Z",
+    "published_at": "2026-12-27T11:09:52.506Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR20tZEw2N3VIZFBYVXd0ZXF1Z1JyWHZaRWVMcGxMNTRSbkM2V0VMLVoxRzZ1VkNNNmVRV3RTREZhWFNhZEVBLTVKMVo1eXNmZFBDemp5TVVxVDZqY21Vdmk1a1FUQmdqbDVoNlNmYU9xRmpQdHVVVUpHUXJPUmw1emdtYmRBd01WZnRRZ2IxT3V1TDdyWkxzWVBtUDNWZU1iOGZIaU4yMTFiaGZnM0IzZEl0emMtWjBXT0t5Nm5MTm1DeVd3YmxOVk9PSV9EYlB2UGfSAdcBQVVfeXFMT2Z0Q3FaZjlmbEowbGZ5aV9LcE1KNEFySnB3NUVJTmhydVYwTzBjY2JrTzNINGJBU2syWC1lc0gyaHc5Vk11aTY2bHpBOFFrdGFjVzhYRENaRVkyWnFwRXgyMEdUU3kxdXF2WXZaYTdlcHdpOGRLRGtfdzB0TUIwNFc2OXZBZDFzNHhGdWRQbF9waFV3VVIwd2JBOWQ4MkRrVU82SnNlZXhfN3NLTHc1eDkzS0pBeDRpTEV1eHhaVFc4QXowZmJOQ18zOHRhX09EYkU1ZXpPSlE?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR20tZEw2N3VIZFBYVXd0ZXF1Z1JyWHZaRWVMcGxMNTRSbkM2V0VMLVoxRzZ1VkNNNmVRV3RTREZhWFNhZEVBLTVKMVo1eXNmZFBDemp5TVVxVDZqY21Vdmk1a1FUQmdqbDVoNlNmYU9xRmpQdHVVVUpHUXJPUmw1emdtYmRBd01WZnRRZ2IxT3V1TDdyWkxzWVBtUDNWZU1iOGZIaU4yMTFiaGZnM0IzZEl0emMtWjBXT0t5Nm5MTm1DeVd3YmxOVk9PSV9EYlB2UGfSAdcBQVVfeXFMT2Z0Q3FaZjlmbEowbGZ5aV9LcE1KNEFySnB3NUVJTmhydVYwTzBjY2JrTzNINGJBU2syWC1lc0gyaHc5Vk11aTY2bHpBOFFrdGFjVzhYRENaRVkyWnFwRXgyMEdUU3kxdXF2WXZaYTdlcHdpOGRLRGtfdzB0TUIwNFc2OXZBZDFzNHhGdWRQbF9waFV3VVIwd2JBOWQ4MkRrVU82SnNlZXhfN3NLTHc1eDkzS0pBeDRpTEV1eHhaVFc4QXowZmJOQ18zOHRhX09EYkU1ZXpPSlE?oc=5"
+  },
+  {
     "id": "art-superiates-o-deficit-critico-de--2416",
     "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406",
     "title": "Superiates: O Déficit Crítico de 50.000 Vagas que Atraiu Bilhões de Fundos Globais para a Infraestrutura Naval",
@@ -1442,67 +1494,20 @@ export const ARTICLES = [
     "published_at": "2026-12-09T22:26:00.000Z",
     "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
     "source_url": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors"
-  },
-  {
-    "id": "art-christina-o-pelorus-214-metros-6182",
-    "slug": "christina-o-pelorus-214-metros-historia-2130-cortes-preco-1425-bilhao-mercado-iates",
-    "title": "Christina O e Pelorus: 214 Metros de História e os 2.130 Cortes de Preço que Tiraram US$ 1,425 Bilhão do Mercado de Iates",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "9 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://cdn.northropandjohnson.com/uploads/EE3A6603RT.jpg?w=1200&h=628&fit=crop&auto=format",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Northrop & Johnson contou 574 iates usados de 24 m e mais vendidos no mundo entre janeiro e novembro de 2026 — cinco cascos a mais que em 2025 — e US$ 580 milhões a menos em valor somado. O livro de causa pesa mais: 2.130 cortes de preço pedido, somando US$ 1,425 bilhão, com média de US$ 669.000 por corte. A faixa de 40 a 50 m cresceu cerca de 15%; acima de 65 m, caiu 31,8%. O relatório é do Deep Data Team da corretora e as cifras são preliminares.",
-    "contentParagraphs": [
-      "Cinquenta e sete contra cinquenta e seis é ruído de contagem; US$ 580 milhões a menos é instrumento. Entre janeiro e novembro de 2026, 574 iates usados de 79 pés (24 m) e acima trocaram de dono no mundo, contra 569 no mesmo período de 2025 — cinco cascos a mais negociados — e o valor somado das transações recuou de US$ 6,66 bilhões para US$ 6,08 bilhões. O dado tem a natureza de telemetria: não é a impressão de quem observa o porto, é recenseamento de quem fechou contrato. E ele inverte a intuição de que mercado fraco significa menos negócios: o volume subiu 0,9% e o valor caiu. A distância entre os dois números mora no preço por casco, e é esse preço — não a contagem de cascos — que mede quanto o comprador ainda paga de verdade.",
-      "O livro de causa é onde o mercado assina o próprio arrasto. A corretora Northrop & Johnson, em relatório do Deep Data Team, registrou 2.130 reduções de preço pedido entre janeiro e novembro de 2026 — mais de seis por dia — cujo valor somado saltou de US$ 1,321 bilhão para US$ 1,425 bilhão, alta de 7,9% sobre o mesmo período de 2025. A média por corte é de cerca de US$ 669.000. Lido como telemetria, o número diz outra coisa: o preço pedido é uma hipótese, e 2.130 hipóteses foram refutadas em onze meses. Um casco que não encontra água não está mal construído; está mal precificado, e o mercado corrigiu o erro pelo método de sempre — baixar o número até ele voltar a vender.",
-      "Do lado da oferta, a janela se abriu em vez de fechar. 1.720 novas listagens em regime de central agency entraram no mercado entre janeiro e novembro, contra 1.694 no ano anterior — alta de 1,5% — e, neste momento, 2.024 motiaiotes e 261 veleiros de 24 m e acima estão efetivamente à venda. As reduções (2.130) superam as entradas (1.720): o estoque não está escasseando, está sendo recapriculado em tempo real. Para quem compra, isso significa escolha estrutural e não sazonal; para quem vende, significa que o preço pedido concorre contra cada casco que ainda não encontrou comprador — inclusive contra os próprios cortes já feitos.",
-      "O gradiente por tamanho é onde a demanda se revela. A faixa de 131 a 164 pés (40 a 50 m) foi a que cresceu: 77 vendas contra 67 no ano passado, alta de cerca de 15%. A faixa de 79 a 98 pés (24 a 30 m) segue a mais ativa, com 259 vendas contra 260; a de 98 a 131 pés (30 a 40 m), 188 contra 182. Juntas, as faixas de 24 a 40 m concentram cerca de 78% de todas as transações. No topo, o oposto: acima de 213 pés (65 m), apenas 15 iates trocaram de mão contra 22 — queda de 31,8%. Os extremos do período são o motiaiotes de 404 pés e 4 polegadas (123 m) Lürssen GOLDEN ODYSSEY, entregue em 2015 e vendido com preço sob consulta, e o veleiro de 196 pés e 2 polegadas (59,79 m) GERMANIA NOVA, construído pela Factoria Naval Marin em 2011, com último preço pedido de € 3,75 milhões.",
-      "Dezembro abriu com história à venda. A PELORUS, de 377 pés (115 m) da Lürssen, e a CHRISTINA O, de 325 pés (99 m), colocaram 214 metros de superyacht à espera de dono novo — da era Onassis ao megaiate de cem metros — e nenhuma das duas aparece nos números de janeiro a novembro, porque ambas fecharam depois do corte do relatório. É a mesma lição do livro de causa em outro registro: o casco guarda o valor, mas o preço é variável de curto prazo. As cifras são preliminares e sujeitas a reporte retrospectivo, adverte a própria corretora; ainda assim, a escala é a mesma: 574 cascos vendidos, US$ 580 milhões a menos, 2.130 cortes somando US$ 1,425 bilhão. Luxo, no brokerage, não é o que reluz no convés — é a disposição de quem vende em recalcular o número até ele encontrar água."
-    ],
-    "content_paragraphs": [
-      "Cinquenta e sete contra cinquenta e seis é ruído de contagem; US$ 580 milhões a menos é instrumento. Entre janeiro e novembro de 2026, 574 iates usados de 79 pés (24 m) e acima trocaram de dono no mundo, contra 569 no mesmo período de 2025 — cinco cascos a mais negociados — e o valor somado das transações recuou de US$ 6,66 bilhões para US$ 6,08 bilhões. O dado tem a natureza de telemetria: não é a impressão de quem observa o porto, é recenseamento de quem fechou contrato. E ele inverte a intuição de que mercado fraco significa menos negócios: o volume subiu 0,9% e o valor caiu. A distância entre os dois números mora no preço por casco, e é esse preço — não a contagem de cascos — que mede quanto o comprador ainda paga de verdade.",
-      "O livro de causa é onde o mercado assina o próprio arrasto. A corretora Northrop & Johnson, em relatório do Deep Data Team, registrou 2.130 reduções de preço pedido entre janeiro e novembro de 2026 — mais de seis por dia — cujo valor somado saltou de US$ 1,321 bilhão para US$ 1,425 bilhão, alta de 7,9% sobre o mesmo período de 2025. A média por corte é de cerca de US$ 669.000. Lido como telemetria, o número diz outra coisa: o preço pedido é uma hipótese, e 2.130 hipóteses foram refutadas em onze meses. Um casco que não encontra água não está mal construído; está mal precificado, e o mercado corrigiu o erro pelo método de sempre — baixar o número até ele voltar a vender.",
-      "Do lado da oferta, a janela se abriu em vez de fechar. 1.720 novas listagens em regime de central agency entraram no mercado entre janeiro e novembro, contra 1.694 no ano anterior — alta de 1,5% — e, neste momento, 2.024 motiaiotes e 261 veleiros de 24 m e acima estão efetivamente à venda. As reduções (2.130) superam as entradas (1.720): o estoque não está escasseando, está sendo recapriculado em tempo real. Para quem compra, isso significa escolha estrutural e não sazonal; para quem vende, significa que o preço pedido concorre contra cada casco que ainda não encontrou comprador — inclusive contra os próprios cortes já feitos.",
-      "O gradiente por tamanho é onde a demanda se revela. A faixa de 131 a 164 pés (40 a 50 m) foi a que cresceu: 77 vendas contra 67 no ano passado, alta de cerca de 15%. A faixa de 79 a 98 pés (24 a 30 m) segue a mais ativa, com 259 vendas contra 260; a de 98 a 131 pés (30 a 40 m), 188 contra 182. Juntas, as faixas de 24 a 40 m concentram cerca de 78% de todas as transações. No topo, o oposto: acima de 213 pés (65 m), apenas 15 iates trocaram de mão contra 22 — queda de 31,8%. Os extremos do período são o motiaiotes de 404 pés e 4 polegadas (123 m) Lürssen GOLDEN ODYSSEY, entregue em 2015 e vendido com preço sob consulta, e o veleiro de 196 pés e 2 polegadas (59,79 m) GERMANIA NOVA, construído pela Factoria Naval Marin em 2011, com último preço pedido de € 3,75 milhões.",
-      "Dezembro abriu com história à venda. A PELORUS, de 377 pés (115 m) da Lürssen, e a CHRISTINA O, de 325 pés (99 m), colocaram 214 metros de superyacht à espera de dono novo — da era Onassis ao megaiate de cem metros — e nenhuma das duas aparece nos números de janeiro a novembro, porque ambas fecharam depois do corte do relatório. É a mesma lição do livro de causa em outro registro: o casco guarda o valor, mas o preço é variável de curto prazo. As cifras são preliminares e sujeitas a reporte retrospectivo, adverte a própria corretora; ainda assim, a escala é a mesma: 574 cascos vendidos, US$ 580 milhões a menos, 2.130 cortes somando US$ 1,425 bilhão. Luxo, no brokerage, não é o que reluz no convés — é a disposição de quem vende em recalcular o número até ele encontrar água."
-    ],
-    "specs": {
-      "Recenseamento / Volume": "574 iates usados de 79 pés (24 m) e acima vendidos no mundo entre janeiro e novembro de 2026, contra 569 no mesmo período de 2025 — cinco cascos a mais e US$ 580 milhões a menos em valor somado (US$ 6,08 bilhões contra US$ 6,66 bilhões)",
-      "Cortes de Preço / Livro de Causa": "2.130 reduções de preço pedido em onze meses — mais de seis por dia — somando US$ 1,425 bilhão contra US$ 1,321 bilhão em 2025 (+7,9%), com média de cerca de US$ 669.000 por corte",
-      "Oferta / Janela": "1.720 novas listagens centrais em janeiro-novembro (+1,5% sobre 1.694) e, agora, 2.024 motiaiotes e 261 veleiros de 24 m e acima à venda",
-      "Gradiente / Casco": "40-50 m: 77 vendas contra 67 (cerca de +15%); acima de 65 m: 15 contra 22 (queda de 31,8%); a faixa de 24-40 m concentra cerca de 78% das transações",
-      "Extremos / Período": "Maior motiaiotes vendido: Lürssen GOLDEN ODYSSEY de 404 pés e 4 pol. (123 m), 2015, preço sob consulta. Maior veleiro: GERMANIA NOVA de 196 pés e 2 pol. (59,79 m), Factoria Naval Marin 2011, último pedido € 3,75 milhões",
-      "Procedência / Apuração": "Northrop & Johnson, Deep Data Team, relatório \"Eleven Months in Numbers: The Global Brokerage Market January – November 2026\"; cifras preliminares, sujeitas a reporte retrospectivo"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "radar-pautas",
-    "publishedAt": "2026-12-09T18:26:00.000Z",
-    "published_at": "2026-12-09T18:26:00.000Z",
-    "sourceUrl": "https://www.northropandjohnson.com/navigator-news/brokerage-new-build/eleven-months-in-numbers-the-global-brokerage-market-january-november-2026",
-    "source_url": "https://www.northropandjohnson.com/navigator-news/brokerage-new-build/eleven-months-in-numbers-the-global-brokerage-market-january-november-2026"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Ferrari Scuderia 16M: 499 Exemplos de ...",
+    "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat"
+  },
+  {
+    "id": "film-2",
     "category": "RELOGIOS",
     "title": "La Pierrette: os 60 Milhões de Rubis S...",
     "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
@@ -1510,7 +1515,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC...",
     "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
@@ -1518,7 +1523,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Mansory Vincerò: os US$ 14.999.980 do ...",
     "image": "https://cdn.motor1.com/images/mgl/L36nXm/s1/bugatti-mistral-vincero-by-mansory-for-sale.jpg",
@@ -1526,7 +1531,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "RELOGIOS",
     "title": "Broche Cartier de Rubi Pigeon Blood: o...",
     "image": "https://assets.astaguru.com/auctions/215/jsw26-10l.jpg",
@@ -1534,20 +1539,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ARQUITETURA",
     "title": "Feadship HIVE: 114,9 Metros de Eslora ...",
     "image": "https://forbes.es/wp-content/uploads/2026/12/Feadship.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "feadship-hive-114-9-metros-atrio-quatro-cubertas-colmeia-monaco-yacht-show"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Ferrari Luce: os 8% que Milão Cobrou n...",
-    "image": "https://electrek.co/wp-content/uploads/sites/3/2026/05/Ferrari-Luce-electric-car-hero.jpeg",
-    "tag": "CURADORIA RADAR",
-    "slug": "ferrari-luce-volante-aluminio-usinado-milao-8-por-cento-560800-us-lovefrom"
   }
 ];
 

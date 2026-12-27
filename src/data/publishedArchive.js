@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-st-barts-o-refugio-de-40-megaiat-2506",
+    "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498",
+    "title": "St. Barts: O Refúgio de 40 Megaiates e a Soberania Patrimonial que Rejeita o Ruído do Capital Volátil",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR20tZEw2N3VIZFBYVXd0ZXF1Z1JyWHZaRWVMcGxMNTRSbkM2V0VMLVoxRzZ1VkNNNmVRV3RTREZhWFNhZEVBLTVKMVo1eXNmZFBDemp5TVVxVDZqY21Vdmk1a1FUQmdqbDVoNlNmYU9xRmpQdHVVVUpHUXJPUmw1emdtYmRBd01WZnRRZ2IxT3V1TDdyWkxzWVBtUDNWZU1iOGZIaU4yMTFiaGZnM0IzZEl0emMtWjBXT0t5Nm5MTm1DeVd3YmxOVk9PSV9EYlB2UGfSAdcBQVVfeXFMT2Z0Q3FaZjlmbEowbGZ5aV9LcE1KNEFySnB3NUVJTmhydVYwTzBjY2JrTzNINGJBU2syWC1lc0gyaHc5Vk11aTY2bHpBOFFrdGFjVzhYRENaRVkyWnFwRXgyMEdUU3kxdXF2WXZaYTdlcHdpOGRLRGtfdzB0TUIwNFc2OXZBZDFzNHhGdWRQbF9waFV3VVIwd2JBOWQ4MkRrVU82SnNlZXhfN3NLTHc1eDkzS0pBeDRpTEV1eHhaVFc4QXowZmJOQ18zOHRhX09EYkU1ZXpPSlE?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-27T11:09:52.506Z"
+  },
+  {
     "id": "art-superiates-o-deficit-critico-de--2416",
     "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406",
     "title": "Superiates: O Déficit Crítico de 50.000 Vagas que Atraiu Bilhões de Fundos Globais para a Infraestrutura Naval",
