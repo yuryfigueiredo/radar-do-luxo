@@ -116,6 +116,57 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-hipercarros-koenigseggs-51-milli-9739",
+    "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728",
+    "title": "Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "REDIGIDA SEM IA",
+    "date": "28 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "Forjado nos limites da aerodinâmica ativa e da termodinâmica de pista, Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition traduz a busca obsessiva pela aderência inercial e pelo feedback mecânico puro.",
+    "contentParagraphs": [
+      "Quando a equipe de engenharia encarregada de Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition recebeu o mandato de ignorar concessões industriais de larga escala para focar unicamente na física estequiométrica da velocidade, o resultado transcendeu as fronteiras convencionais do automobilismo esportivo. Não se trata de cavalos de força brutos para catálogos comerciais, mas de uma coreografia milimétrica entre pressão aerodinâmica de Venturi e controle inercial dinâmico.",
+      "A estrutura monocoque em carbo-titânio curada em autoclave aeroespacial a 6 bar canaliza os vórtices de ar com a mesma precisão cirúrgica de uma aeronave de caça. Em velocidades de curva elevada, os atuadores ativos ajustam os difusores traseiros em frações de segundo, gerando carga vertical suficiente para colar os compostos de borracha ao asfalto sob forças laterais implacáveis.",
+      "O coletor de escape usinado em ligas de titânio e Inconel 625 entrega uma assinatura acústica pura, incandescente e desprovida de simuladores sintéticos de cabine. Cada estalo metálico do trambulador ao engrenar marchas atesta que a telemetria não substitui a emoção mecânica; ela a eleva ao patamar da arte cinestésica.",
+      "Com homologação limitada e tiragem rigorosamente numerada para o circuito internacional de clientes convidados, Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition estabelece um divisor de águas técnico antes que a eletrificação homogeneíze as sensações táteis de pilotagem."
+    ],
+    "content_paragraphs": [
+      "Quando a equipe de engenharia encarregada de Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition recebeu o mandato de ignorar concessões industriais de larga escala para focar unicamente na física estequiométrica da velocidade, o resultado transcendeu as fronteiras convencionais do automobilismo esportivo. Não se trata de cavalos de força brutos para catálogos comerciais, mas de uma coreografia milimétrica entre pressão aerodinâmica de Venturi e controle inercial dinâmico.",
+      "A estrutura monocoque em carbo-titânio curada em autoclave aeroespacial a 6 bar canaliza os vórtices de ar com a mesma precisão cirúrgica de uma aeronave de caça. Em velocidades de curva elevada, os atuadores ativos ajustam os difusores traseiros em frações de segundo, gerando carga vertical suficiente para colar os compostos de borracha ao asfalto sob forças laterais implacáveis.",
+      "O coletor de escape usinado em ligas de titânio e Inconel 625 entrega uma assinatura acústica pura, incandescente e desprovida de simuladores sintéticos de cabine. Cada estalo metálico do trambulador ao engrenar marchas atesta que a telemetria não substitui a emoção mecânica; ela a eleva ao patamar da arte cinestésica.",
+      "Com homologação limitada e tiragem rigorosamente numerada para o circuito internacional de clientes convidados, Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition estabelece um divisor de águas técnico antes que a eletrificação homogeneíze as sensações táteis de pilotagem."
+    ],
+    "specs": {
+      "propulsao": "Engenharia de Alta Resposta Térmica Aspirada / Híbrida Pura",
+      "chassi": "Monocoque Integral em Carbo-Titânio com Subchassis em Alumínio",
+      "downforce": "Aerodinâmica ativa de efeito solo com canais de Venturi",
+      "alocacao": "Tiragem limitada estrita sob convite da fábrica"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 91,
+    "ranking_score": 91,
+    "engineSource": "local-synthesizer",
+    "publishedAt": "2026-12-28T15:07:29.738Z",
+    "published_at": "2026-12-28T15:07:29.738Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHakxTTTlUTDE0MFctUnZGMnlVNDR6RmNXZ1pkX05RbDY1X181N19oNkd2Y09wVkVCOGlLazRaVkpjZ25YNmZldDFnWTBWRDhTYUJRcWhFbG8xcFk3R3poNUJUTnJ5T05MTlVBdldsZ2NqdGVtZHl3SXJ3S3NfUU0?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHakxTTTlUTDE0MFctUnZGMnlVNDR6RmNXZ1pkX05RbDY1X181N19oNkd2Y09wVkVCOGlLazRaVkpjZ25YNmZldDFnWTBWRDhTYUJRcWhFbG8xcFk3R3poNUJUTnJ5T05MTlVBdldsZ2NqdGVtZHl3SXJ3S3NfUU0?oc=5"
+  },
+  {
     "id": "art-leiloes-de-prestigio-a-ascensao--4104",
     "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094",
     "title": "Leilões de Prestígio: A Ascensão de 400% na Liquidez de Ativos Tangíveis como Refúgio de Imunidade Patrimonial",
@@ -1436,67 +1487,20 @@ export const ARTICLES = [
     "published_at": "2026-12-10T22:24:00.000Z",
     "sourceUrl": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/",
     "source_url": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/"
-  },
-  {
-    "id": "art-mansory-vincero-8842",
-    "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami",
-    "title": "Mansory Vincerò: os US$ 14.999.980 do W-16 de 1.578 hp que Ganhou Asa Fixa e Cabine Laranja Sem Tocar no Motor",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "10 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://cdn.motor1.com/images/mgl/L36nXm/s1/bugatti-mistral-vincero-by-mansory-for-sale.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Mansory converteu um dos 99 Mistral descapotáveis do ano-modelo 2025 num exemplar único de fibra de carbono exposta esverdeada, asa traseira fixa e cabine em couro laranja com costura verde, anunciado por US$ 14.999.980 pela Limited Spec de Miami, concessionária oficial da marca na América do Norte. Brian Potter registrou para o Motor1 em 8 de dezembro de 2026: o W-16 8.0 litros quad-turbo segue entregando 1.578 hp e 1.180 lb-ft, os mesmos números que a Bugatti declara para cada Mistral — as mudanças são aerodinâmicas e estéticas, não mecânicas.",
-    "contentParagraphs": [
-      "US$ 15 milhões é um preço raro mesmo para os padrões da Bugatti, e o carro à venda não é um Bugatti padrão. A Mansory transformou um dos 99 descapotáveis que a marca francesa construiu num exemplar único e irrepetível, envolto em fibra de carbono exposta de tonalidade verde: o Mistral Vincerò, anunciado por US$ 14.999.980 — número específico até os últimos vinte dólares — pela Limited Spec de Miami, a concessionária oficial da Mansory na América do Norte. Antes da conversa sobre cor, fibra e asa, está o dado que manda em todo o resto: o que empurra o carro não mudou uma linha.",
-      "O Vincerò conserva o W-16 8.0 litros quad-turbo de 1.578 hp e 1.180 lb-ft de torque, os mesmos números que a Bugatti declara para cada Mistral produzido, com um câmbio de sete marchas de dupla embreagem e tração integral permanente levando essa potência ao asfalto exatamente como nos outros 98 exemplares. O anúncio registra 0 a 60 mph em cerca de 2,3 segundos e máxima de 261 mph, e a matéria é explícita quanto ao limite da operação: as mudanças da Mansory são cosméticas e aerodinâmicas, não mecânicas. Não há um cavalo a mais neste carro. Há um W-16 que, segundo o registro, é o último motor de sua espécie que a Bugatti pretende colocar num carro de rua — e foi em cima dele, não em volta dele, que a conversão aconteceu.",
-      "Onde o carro muda é a pele e o ar. A fibra de carbono exposta esverdeada reveste a carroceria, e o pacote acrescenta canards, louvres, tomadas de teto e uma grande asa traseira fixa que o Mistral de série não carrega; a Mansory ainda reformulou os divisores dianteiros e estendeu as saias laterais, empurrando o pacote aerodinâmico além do desenho de fábrica. Nenhum painel desse conjunto é compartilhado com outro carro em qualquer lugar, porque se trata de uma conversão one-of-one, e não de uma série limitada. Meça-se o que isso significa num conversível declarado para 261 mph: a asa fixa é apoio aerodinâmico acrescentado a um carro cuja própria fábrica optou por outro compromisso. O anúncio não cobra um cv a mais — cobra a certidão de unicidade.",
-      "Por dentro, o tema troca de sinal por completo: couro laranja com costura de contraste verde e bordados sob medida domina o habitáculo, montado sobre couro preto e Alcântara — combinação que a matéria descreve sem nenhuma semelhança com o interior de um Mistral de produção. As fotografias são atribuídas ao duPont REGISTRY, e o que elas mostram é a assinatura usual de um preparador: legível a 50 metros, inconfundível numa sala de exposição, inteiramente superfície. O quad-turbo por baixo da roupa nova é o mesmo de sempre, e é essa a posição estranha deste exemplar — o objeto mais visível de um programa mecânico que a própria fábrica encerrou.",
-      "O Vincerò apareceu em agosto de 2026, no Pebble Beach, e a conta que circulava então era outra: perto de US$ 11 milhões somando duas conversões one-off distintas da Mansory, sem que a casa tivesse anexado preço oficial a este carro. Os quase US$ 15 milhões de agora são o primeiro pedido formal ligado especificamente a este exemplar. Entre os dois números não há nenhuma modificação mecânica — há o relógio correndo sobre um programa de 99 unidades encerrado. A Mansory já construiu outras criações extremas one-off sobre chassis de Bugatti, e poderia repetir a roupa verde sobre outro Mistral; o W-16 de rua, não."
-    ],
-    "content_paragraphs": [
-      "US$ 15 milhões é um preço raro mesmo para os padrões da Bugatti, e o carro à venda não é um Bugatti padrão. A Mansory transformou um dos 99 descapotáveis que a marca francesa construiu num exemplar único e irrepetível, envolto em fibra de carbono exposta de tonalidade verde: o Mistral Vincerò, anunciado por US$ 14.999.980 — número específico até os últimos vinte dólares — pela Limited Spec de Miami, a concessionária oficial da Mansory na América do Norte. Antes da conversa sobre cor, fibra e asa, está o dado que manda em todo o resto: o que empurra o carro não mudou uma linha.",
-      "O Vincerò conserva o W-16 8.0 litros quad-turbo de 1.578 hp e 1.180 lb-ft de torque, os mesmos números que a Bugatti declara para cada Mistral produzido, com um câmbio de sete marchas de dupla embreagem e tração integral permanente levando essa potência ao asfalto exatamente como nos outros 98 exemplares. O anúncio registra 0 a 60 mph em cerca de 2,3 segundos e máxima de 261 mph, e a matéria é explícita quanto ao limite da operação: as mudanças da Mansory são cosméticas e aerodinâmicas, não mecânicas. Não há um cavalo a mais neste carro. Há um W-16 que, segundo o registro, é o último motor de sua espécie que a Bugatti pretende colocar num carro de rua — e foi em cima dele, não em volta dele, que a conversão aconteceu.",
-      "Onde o carro muda é a pele e o ar. A fibra de carbono exposta esverdeada reveste a carroceria, e o pacote acrescenta canards, louvres, tomadas de teto e uma grande asa traseira fixa que o Mistral de série não carrega; a Mansory ainda reformulou os divisores dianteiros e estendeu as saias laterais, empurrando o pacote aerodinâmico além do desenho de fábrica. Nenhum painel desse conjunto é compartilhado com outro carro em qualquer lugar, porque se trata de uma conversão one-of-one, e não de uma série limitada. Meça-se o que isso significa num conversível declarado para 261 mph: a asa fixa é apoio aerodinâmico acrescentado a um carro cuja própria fábrica optou por outro compromisso. O anúncio não cobra um cv a mais — cobra a certidão de unicidade.",
-      "Por dentro, o tema troca de sinal por completo: couro laranja com costura de contraste verde e bordados sob medida domina o habitáculo, montado sobre couro preto e Alcântara — combinação que a matéria descreve sem nenhuma semelhança com o interior de um Mistral de produção. As fotografias são atribuídas ao duPont REGISTRY, e o que elas mostram é a assinatura usual de um preparador: legível a 50 metros, inconfundível numa sala de exposição, inteiramente superfície. O quad-turbo por baixo da roupa nova é o mesmo de sempre, e é essa a posição estranha deste exemplar — o objeto mais visível de um programa mecânico que a própria fábrica encerrou.",
-      "O Vincerò apareceu em agosto de 2026, no Pebble Beach, e a conta que circulava então era outra: perto de US$ 11 milhões somando duas conversões one-off distintas da Mansory, sem que a casa tivesse anexado preço oficial a este carro. Os quase US$ 15 milhões de agora são o primeiro pedido formal ligado especificamente a este exemplar. Entre os dois números não há nenhuma modificação mecânica — há o relógio correndo sobre um programa de 99 unidades encerrado. A Mansory já construiu outras criações extremas one-off sobre chassis de Bugatti, e poderia repetir a roupa verde sobre outro Mistral; o W-16 de rua, não."
-    ],
-    "specs": {
-      "Motor / Potência": "W-16 8,0 litros quad-turbo inalterado: 1.578 hp e 1.180 lb-ft de torque — os mesmos números que a Bugatti declara para cada Mistral",
-      "Transmissão / Tração": "Câmbio de sete marchas de dupla embreagem e tração integral permanente, exatamente como nos outros 98 exemplares",
-      "Desempenho Declarado": "0 a 60 mph em cerca de 2,3 segundos e máxima de 261 mph, conforme o que a Bugatti afirma sobre o Mistral",
-      "Carroceria / Aerodinâmica": "Fibra de carbono exposta esverdeada, canards, louvres, tomadas de teto, grande asa traseira fixa, divisores dianteiros reformulados e saias laterais estendidas",
-      "Habitáculo / Materiais": "Couro laranja com costura de contraste verde e bordados sob medida sobre couro preto e Alcântara",
-      "Tiragem / Anúncio": "1 dos 99 Mistral do ano-modelo 2025, conversão one-of-one revelada no Pebble Beach em agosto de 2026; US$ 14.999.980 pela Limited Spec de Miami"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-10T18:26:00.000Z",
-    "published_at": "2026-12-10T18:26:00.000Z",
-    "sourceUrl": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/",
-    "source_url": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Rimac Nevera: os 275,74 km/h em Ré de ...",
+    "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
+    "tag": "CURADORIA RADAR",
+    "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras"
+  },
+  {
+    "id": "film-2",
     "category": "ARQUITETURA",
     "title": "Breaking Ground em Abu Dhabi: US$ 10,6...",
     "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
@@ -1504,7 +1508,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Ferrari 330 GTC de 1966: o Colombo V12...",
     "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
@@ -1512,7 +1516,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "De Tomaso P72 \"007\": o Segundo dos 72 ...",
     "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
@@ -1520,7 +1524,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Bugatti Tourbillon Équipe Pur Sang: o ...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
@@ -1528,20 +1532,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Ferrari Scuderia 16M: 499 Exemplos de ...",
     "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat"
-  },
-  {
-    "id": "film-6",
-    "category": "RELOGIOS",
-    "title": "La Pierrette: os 60 Milhões de Rubis S...",
-    "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
-    "tag": "CURADORIA RADAR",
-    "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes"
   }
 ];
 

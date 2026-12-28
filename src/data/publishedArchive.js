@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-hipercarros-koenigseggs-51-milli-9739",
+    "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728",
+    "title": "Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition",
+    "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHakxTTTlUTDE0MFctUnZGMnlVNDR6RmNXZ1pkX05RbDY1X181N19oNkd2Y09wVkVCOGlLazRaVkpjZ25YNmZldDFnWTBWRDhTYUJRcWhFbG8xcFk3R3poNUJUTnJ5T05MTlVBdldsZ2NqdGVtZHl3SXJ3S3NfUU0?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-28T15:07:29.738Z"
+  },
+  {
     "id": "art-leiloes-de-prestigio-a-ascensao--4104",
     "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094",
     "title": "Leilões de Prestígio: A Ascensão de 400% na Liquidez de Ativos Tangíveis como Refúgio de Imunidade Patrimonial",
