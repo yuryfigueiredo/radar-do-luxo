@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-christies-o-fechamento-anual-de--2099",
+    "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081",
+    "title": "Christie's: O Fechamento Anual de 8,5 Bilhões de Dólares que Consagrou Três Recordes Absolutos de Pollock, Brancusi e Rothko",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDg4ZVJCdmg3bjhYTUZiaUJTa2pPelJzRW1GeUlVQTVId1ZrOGhBTG5QNERPbjMxYnFDbExHbGt1NUxlbzl1Sk1oNHU5QnQzR19UQTRYMHcwb1MwTHJnRnVxbEJNblVURTZIamNIVjFJbzJUdFlUMlN3TjNZQnh1R2Fxd3JwN1hEYjFtYWRn?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-28T22:14:22.099Z"
+  },
+  {
     "id": "art-scheherazade-os-140-metros-de-ac-5185",
     "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116",
     "title": "Scheherazade: Os 140 Metros de Aço e a Fatura de 50 Milhões de Euros que a Itália Repudiou",

@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-christies-o-fechamento-anual-de--2099",
+    "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081",
+    "title": "Christie's: O Fechamento Anual de 8,5 Bilhões de Dólares que Consagrou Três Recordes Absolutos de Pollock, Brancusi e Rothko",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "28 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A soberania patrimonial reafirma-se na penumbra dos grandes leilões, onde a liquidez global migra para o silêncio mineral de telas históricas e esculturas intemporais.",
+    "contentParagraphs": [
+      "O mercado de arte transita por mutações sísmicas. Enquanto os capitais voláteis buscam refúgios efêmeros, a alta governança dinástica aposta na permanência física de obras-primas insubstituíveis. A temporada de 2026 da Christie's consolidou um volume monumental de 8,5 bilhões de dólares, provando que a escassez absoluta e a imunidade temporal continuam sendo as únicas salvaguardas reais contra a inflação sistêmica.",
+      "Neste ecossistema de custódia fiduciária, três artistas romperam barreiras históricas intransponíveis. Jackson Pollock, Constantin Brancusi e Mark Rothko atingiram patamares de avaliação sem precedentes, registrando recordes absolutos que redefinem o valor intrínseco de ativos culturais. Cada martelada ecoou como um veredito definitivo sobre a supremacia da matéria nobre e da autenticidade atestada em séculos de história.",
+      "A raridade extrema destes ativos não tolera ruído especulativo. Trata-se de transações executadas nos bastidores por family offices e fundações privadas, distantes do escrutínio público e blindadas por acordos de confidencialidade rigorosos. A aquisição de uma escultura em bronze patinado de Brancusi ou de um campo de cor monocromática de Rothko funciona como um monumento à perpetuação familiar, protegendo fortunas multigeracionais com a solidez do travertino romano.",
+      "O balanço financeiro da casa de leilões revela uma verdade incontestável para o investidor de soberania. O dinheiro recente busca a ostentação efêmera, mas o verdadeiro patrimônio busca o silêncio mineral da arte museológica. Quando telas de oitocentos milhões de dólares mudam de mãos, a história econômico-financeira do planeta é reescrita por uma elite que compreende o verdadeiro significado de refúgio de liquidez."
+    ],
+    "content_paragraphs": [
+      "O mercado de arte transita por mutações sísmicas. Enquanto os capitais voláteis buscam refúgios efêmeros, a alta governança dinástica aposta na permanência física de obras-primas insubstituíveis. A temporada de 2026 da Christie's consolidou um volume monumental de 8,5 bilhões de dólares, provando que a escassez absoluta e a imunidade temporal continuam sendo as únicas salvaguardas reais contra a inflação sistêmica.",
+      "Neste ecossistema de custódia fiduciária, três artistas romperam barreiras históricas intransponíveis. Jackson Pollock, Constantin Brancusi e Mark Rothko atingiram patamares de avaliação sem precedentes, registrando recordes absolutos que redefinem o valor intrínseco de ativos culturais. Cada martelada ecoou como um veredito definitivo sobre a supremacia da matéria nobre e da autenticidade atestada em séculos de história.",
+      "A raridade extrema destes ativos não tolera ruído especulativo. Trata-se de transações executadas nos bastidores por family offices e fundações privadas, distantes do escrutínio público e blindadas por acordos de confidencialidade rigorosos. A aquisição de uma escultura em bronze patinado de Brancusi ou de um campo de cor monocromática de Rothko funciona como um monumento à perpetuação familiar, protegendo fortunas multigeracionais com a solidez do travertino romano.",
+      "O balanço financeiro da casa de leilões revela uma verdade incontestável para o investidor de soberania. O dinheiro recente busca a ostentação efêmera, mas o verdadeiro patrimônio busca o silêncio mineral da arte museológica. Quando telas de oitocentos milhões de dólares mudam de mãos, a história econômico-financeira do planeta é reescrita por uma elite que compreende o verdadeiro significado de refúgio de liquidez."
+    ],
+    "specs": {
+      "volume_anual": "8,5 bilhões de dólares",
+      "artistas_recordistas": "Jackson Pollock, Constantin Brancusi e Mark Rothko",
+      "tipo_de_ativo": "Arte de museu e custódia dinástica",
+      "perfil_comprador": "Family offices e fundações de soberania patrimonial",
+      "periodo_referencia": "Temporada 2026"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 93,
+    "ranking_score": 93,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-28T22:14:22.099Z",
+    "published_at": "2026-12-28T22:14:22.099Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDg4ZVJCdmg3bjhYTUZiaUJTa2pPelJzRW1GeUlVQTVId1ZrOGhBTG5QNERPbjMxYnFDbExHbGt1NUxlbzl1Sk1oNHU5QnQzR19UQTRYMHcwb1MwTHJnRnVxbEJNblVURTZIamNIVjFJbzJUdFlUMlN3TjNZQnh1R2Fxd3JwN1hEYjFtYWRn?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDg4ZVJCdmg3bjhYTUZiaUJTa2pPelJzRW1GeUlVQTVId1ZrOGhBTG5QNERPbjMxYnFDbExHbGt1NUxlbzl1Sk1oNHU5QnQzR19UQTRYMHcwb1MwTHJnRnVxbEJNblVURTZIamNIVjFJbzJUdFlUMlN3TjNZQnh1R2Fxd3JwN1hEYjFtYWRn?oc=5"
+  },
+  {
     "id": "art-scheherazade-os-140-metros-de-ac-5185",
     "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116",
     "title": "Scheherazade: Os 140 Metros de Aço e a Fatura de 50 Milhões de Euros que a Itália Repudiou",
@@ -1424,67 +1476,20 @@ export const ARTICLES = [
     "published_at": "2026-12-11T18:38:40.000Z",
     "sourceUrl": "https://www.thesupercarblog.com/bugatti-shows-off-final-tourbillon-validation-prototype-in-glossy-copper/",
     "source_url": "https://www.thesupercarblog.com/bugatti-shows-off-final-tourbillon-validation-prototype-in-glossy-copper/"
-  },
-  {
-    "id": "art-ferrari-scuderia-16m-9054",
-    "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat",
-    "title": "Ferrari Scuderia 16M: 499 Exemplos de V-8 Sem Turbo, 80 Quilos Abaixo da F430, Arrematados por US$ 905.000 em Saadiyat",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "11 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A RM Sotheby's vendeu uma Ferrari Scuderia Spider 16M de 2009, chassi ZFFKW66A090166916, por US$ 905.000 como lote 115 da Abu Dhabi Collectors' Week 2026, realizada em 9 de dezembro em Saadiyat. A série teve 499 exemplares, criados para marcar o 16º título mundial de construtores da Ferrari; este tinha 3.260 milhas no odômetro no momento da catalogação, Rosso Corsa com faixa Tricolore sobre Alcantara preta de costura vermelha e certificação Ferrari Classiche de 2018 com Red Book. O V-8 de 4,3 litros sem sobrealimentação declara 503 hp, sai do lugar em 3,8 segundos até 100 km/h, chega a 315 km/h e o carro pesa 80 quilos menos que a F430 Spider — apesar do reforço estrutural exigido pela ausência de teto.",
-    "contentParagraphs": [
-      "O número que abre a ficha é um peso: 80 quilos abaixo da F430 Spider, retirados de um carro que precisou de reforço estrutural para existir sem teto. A RM Sotheby's fechou a venda de uma 2009 Ferrari Scuderia Spider 16M de chassi ZFFKW66A090166916 em US$ 905.000, lote 115 da Abu Dhabi Collectors' Week 2026, praça aberta em 9 de dezembro em Saadiyat, no segundo ano da semana de colecionadores que a casa montou em Abu Dhabi. O odômetro marcava 3.260 milhas no momento da catalogação — 5.246 quilômetros percorridos desde a entrega, ao longo de quatro proprietários documentados.",
-      "A mecânica é a razão de o modelo existir. É um V-8 de 4,3 litros herdado do 430 Scuderia, com pistões redesenhados e taxa de compressão mais alta, declarado pela Ferrari em 503 hp e entregue ao asfalto por um câmbio F1-SuperFast2 de seis marchas; a marca mede 3,8 segundos de 0 a 100 km/h e 315 km/h de máxima. Não há turbina no caminho: o enchimento dos cilindros vem do ar que o pistão recebe, e a resposta chega junto com o pé, sem o intervalo de carga de um compressor. O 16M foi construído para honrar o décimo sexto título mundial de construtores da Scuderia, conquistado em 2008, e limitado a 499 exemplares — o nome vem daí, não de um código de marketing.",
-      "A dieta é item por item, e a catalogação lista onde ela foi buscada: para-choques dianteiro e traseiro aligeirados, suspensão e direção dianteiras revistas, jantes forjadas exclusivas do modelo, barra de proteção em fibra de carbono e parafusos de roda em titânio. Cada um desses pontos incide sobre a massa não-suspensa, que cobra juro na resposta do volante antes de cobrar na balança; o conjunto devolve os 80 quilos sem que o conversível perca a rigidez que o teto ausente exige. O que sobra é o 430 Scuderia traduzido para céu aberto, com a mesma arquitetura de propulsão e o comando ainda mecânico na mão.",
-      "A custódia é rastreável em papel, não em memória. O carro foi vendido novo pela The Collection, em Coral Gables, Flórida — informação da window sticker arquivada pela sala —, e teve serviços registrados nas instalações dessa concessionária até passar a um proprietário em Pacifica, Califórnia, em agosto de 2014. Esse dono mandou detalhar o carro e instalar um protetor sob o para-choque dianteiro na Ferrari of Silicon Valley; no início de 2016 outro particular o adquiriu e levou a manutenção anual à Continental AutoSports; em 2017 houve nova venda, seguida de importação para os Emirados Árabes Unidos, onde o carro permaneceu desde então. A Ferrari Classiche certificou-o em 2018, e o lote foi oferecido com o Red Book, a window sticker, notas fiscais e um relatório de inspeção da marca.",
-      "A especificação foi montada para espelhar as fotografias de imprensa da estreia de 2008: Rosso Corsa com a faixa Tricolore italiana descendo a linha central, interior em Alcantara preta com costura vermelha opcional e pinças de freio vermelhas. A pintura em três faixas sobre um casco aberto é a única concessão decorativa de uma ficha medida em gramas e décimos de segundo. O dado que fecha a leitura é o preço contra a tiragem: 499 exemplares existem, este acumula 3.260 milhas e tem certificação Classiche, e US$ 905.000 foi o valor que a praça aceitou pagar por um V-8 aspirado de 503 hp — metal que não depende de ciclo químico de bateria para continuar valendo."
-    ],
-    "content_paragraphs": [
-      "O número que abre a ficha é um peso: 80 quilos abaixo da F430 Spider, retirados de um carro que precisou de reforço estrutural para existir sem teto. A RM Sotheby's fechou a venda de uma 2009 Ferrari Scuderia Spider 16M de chassi ZFFKW66A090166916 em US$ 905.000, lote 115 da Abu Dhabi Collectors' Week 2026, praça aberta em 9 de dezembro em Saadiyat, no segundo ano da semana de colecionadores que a casa montou em Abu Dhabi. O odômetro marcava 3.260 milhas no momento da catalogação — 5.246 quilômetros percorridos desde a entrega, ao longo de quatro proprietários documentados.",
-      "A mecânica é a razão de o modelo existir. É um V-8 de 4,3 litros herdado do 430 Scuderia, com pistões redesenhados e taxa de compressão mais alta, declarado pela Ferrari em 503 hp e entregue ao asfalto por um câmbio F1-SuperFast2 de seis marchas; a marca mede 3,8 segundos de 0 a 100 km/h e 315 km/h de máxima. Não há turbina no caminho: o enchimento dos cilindros vem do ar que o pistão recebe, e a resposta chega junto com o pé, sem o intervalo de carga de um compressor. O 16M foi construído para honrar o décimo sexto título mundial de construtores da Scuderia, conquistado em 2008, e limitado a 499 exemplares — o nome vem daí, não de um código de marketing.",
-      "A dieta é item por item, e a catalogação lista onde ela foi buscada: para-choques dianteiro e traseiro aligeirados, suspensão e direção dianteiras revistas, jantes forjadas exclusivas do modelo, barra de proteção em fibra de carbono e parafusos de roda em titânio. Cada um desses pontos incide sobre a massa não-suspensa, que cobra juro na resposta do volante antes de cobrar na balança; o conjunto devolve os 80 quilos sem que o conversível perca a rigidez que o teto ausente exige. O que sobra é o 430 Scuderia traduzido para céu aberto, com a mesma arquitetura de propulsão e o comando ainda mecânico na mão.",
-      "A custódia é rastreável em papel, não em memória. O carro foi vendido novo pela The Collection, em Coral Gables, Flórida — informação da window sticker arquivada pela sala —, e teve serviços registrados nas instalações dessa concessionária até passar a um proprietário em Pacifica, Califórnia, em agosto de 2014. Esse dono mandou detalhar o carro e instalar um protetor sob o para-choque dianteiro na Ferrari of Silicon Valley; no início de 2016 outro particular o adquiriu e levou a manutenção anual à Continental AutoSports; em 2017 houve nova venda, seguida de importação para os Emirados Árabes Unidos, onde o carro permaneceu desde então. A Ferrari Classiche certificou-o em 2018, e o lote foi oferecido com o Red Book, a window sticker, notas fiscais e um relatório de inspeção da marca.",
-      "A especificação foi montada para espelhar as fotografias de imprensa da estreia de 2008: Rosso Corsa com a faixa Tricolore italiana descendo a linha central, interior em Alcantara preta com costura vermelha opcional e pinças de freio vermelhas. A pintura em três faixas sobre um casco aberto é a única concessão decorativa de uma ficha medida em gramas e décimos de segundo. O dado que fecha a leitura é o preço contra a tiragem: 499 exemplares existem, este acumula 3.260 milhas e tem certificação Classiche, e US$ 905.000 foi o valor que a praça aceitou pagar por um V-8 aspirado de 503 hp — metal que não depende de ciclo químico de bateria para continuar valendo."
-    ],
-    "specs": {
-      "Motor / Aspiração": "V-8 de 4,3 litros herdado do 430 Scuderia, pistões redesenhados e taxa de compressão mais alta, 503 hp declarados pela Ferrari, sem sobrealimentação",
-      "Câmbio / Performance": "F1-SuperFast2 de seis marchas; 0 a 100 km/h em 3,8 segundos e máxima de 315 km/h",
-      "Massa / Redução": "80 kg abaixo da F430 Spider, com para-choques aligeirados, suspensão e direção dianteiras revistas, jantes forjadas do modelo, barra de carbono e parafusos de roda em titânio",
-      "Chassi / Odômetro": "ZFFKW66A090166916 com 3.260 milhas (5.246 km) no registro da catalogação",
-      "Tiragem / Origem": "499 exemplares, série criada para marcar o 16º título mundial de construtores da Scuderia, conquistado em 2008",
-      "Venda / Praça": "Lote 115 da Abu Dhabi Collectors' Week 2026, vendida em 9 de dezembro em Saadiyat por US$ 905.000, com certificação Ferrari Classiche de 2018 e Red Book"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-11T11:27:37.000Z",
-    "published_at": "2026-12-11T11:27:37.000Z",
-    "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0007-2009-ferrari-scuderia-spider-16m/",
-    "source_url": "https://rmsothebys.com/auctions/ad26/lots/r0007-2009-ferrari-scuderia-spider-16m/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "RELOGIOS",
+    "title": "Cartier Crash de 1967: os HK$ 15,6 Mil...",
+    "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156"
+  },
+  {
+    "id": "film-2",
     "category": "DESTINOS",
     "title": "Lürssen: os 49% com controle conjunto ...",
     "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
@@ -1492,7 +1497,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Bugatti descapotável: as 199 unidades ...",
     "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
@@ -1500,7 +1505,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Rimac Nevera: os 275,74 km/h em Ré de ...",
     "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
@@ -1508,7 +1513,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ARQUITETURA",
     "title": "Breaking Ground em Abu Dhabi: US$ 10,6...",
     "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
@@ -1516,20 +1521,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Ferrari 330 GTC de 1966: o Colombo V12...",
     "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "De Tomaso P72 \"007\": o Segundo dos 72 ...",
-    "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush"
   }
 ];
 
