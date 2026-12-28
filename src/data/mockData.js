@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-bugatti-eb110-ss-de-michael-schu-6997",
+    "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986",
+    "title": "Bugatti EB110 SS de Michael Schumacher: O Ícone de 612 cv que Define o Valor de Mercado em 8,5 Milhões de Dólares",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "28 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "A unidade única que pertenceu ao heptacampeão mundial retorna ao mercado, consolidando-se como um ativo de liquidez inquestionável e um marco na engenharia de superesportivos dos anos 90.",
+    "contentParagraphs": [
+      "O Bugatti EB110 Super Sport de Michael Schumacher não é apenas um automóvel. É uma cápsula do tempo forjada em alumínio aeronáutico. A carroceria, desenhada para rasgar o ar com precisão cirúrgica, ostenta o tom Giallo Bugatti que contrastava com a sobriedade das pistas. O chassi de fibra de carbono, uma inovação radical para a década de 90, permanece estruturalmente impecável, desafiando a entropia dos anos.",
+      "Sob a tampa traseira, o motor V12 de 3,5 litros respira através de quatro turbocompressores IHI. A resposta é imediata. Com tração integral e uma caixa manual de seis velocidades, o conjunto entrega 612 cavalos de potência, catapultando o ocupante aos 100 km/h em 3,2 segundos. Cada componente mecânico foi ajustado para suportar forças G laterais elevadas, mantendo a estabilidade dinâmica mesmo em pisos de aderência duvidosa.",
+      "A procedência é soberana. Adquirido pelo piloto em 1994, este exemplar não foi apenas uma aquisição, mas uma declaração de intenções de quem dominava a telemetria inercial da Fórmula 1. A ausência de auxílios eletrônicos modernos força uma conexão visceral entre o condutor e o diferencial mecânico, exigindo habilidade técnica pura para extrair o máximo do efeito solo gerado pelo desenho do chassi.",
+      "O leilão, com estimativa de 8,5 milhões de dólares, ignora as oscilações de mercado e foca na escassez matemática. Enquanto o mundo se rende a sistemas autônomos e assistências digitais, este EB110 permanece como o testamento de uma era onde a engenharia exigia respeito. É a definição de um ativo de refúgio, onde a história do automobilismo encontra a precisão mecânica imutável."
+    ],
+    "content_paragraphs": [
+      "O Bugatti EB110 Super Sport de Michael Schumacher não é apenas um automóvel. É uma cápsula do tempo forjada em alumínio aeronáutico. A carroceria, desenhada para rasgar o ar com precisão cirúrgica, ostenta o tom Giallo Bugatti que contrastava com a sobriedade das pistas. O chassi de fibra de carbono, uma inovação radical para a década de 90, permanece estruturalmente impecável, desafiando a entropia dos anos.",
+      "Sob a tampa traseira, o motor V12 de 3,5 litros respira através de quatro turbocompressores IHI. A resposta é imediata. Com tração integral e uma caixa manual de seis velocidades, o conjunto entrega 612 cavalos de potência, catapultando o ocupante aos 100 km/h em 3,2 segundos. Cada componente mecânico foi ajustado para suportar forças G laterais elevadas, mantendo a estabilidade dinâmica mesmo em pisos de aderência duvidosa.",
+      "A procedência é soberana. Adquirido pelo piloto em 1994, este exemplar não foi apenas uma aquisição, mas uma declaração de intenções de quem dominava a telemetria inercial da Fórmula 1. A ausência de auxílios eletrônicos modernos força uma conexão visceral entre o condutor e o diferencial mecânico, exigindo habilidade técnica pura para extrair o máximo do efeito solo gerado pelo desenho do chassi.",
+      "O leilão, com estimativa de 8,5 milhões de dólares, ignora as oscilações de mercado e foca na escassez matemática. Enquanto o mundo se rende a sistemas autônomos e assistências digitais, este EB110 permanece como o testamento de uma era onde a engenharia exigia respeito. É a definição de um ativo de refúgio, onde a história do automobilismo encontra a precisão mecânica imutável."
+    ],
+    "specs": {
+      "motor": "V12 3.5L 60-valve Quad-Turbo",
+      "potencia": "612 cv a 8.250 RPM",
+      "chassi": "Monocoque em fibra de carbono",
+      "transmissao": "Manual de 6 velocidades",
+      "aceleracao_0_100": "3,2 segundos",
+      "estimativa_leilao": "Até 8,5 milhões de dólares"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 95,
+    "ranking_score": 95,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2026-12-28T09:26:06.997Z",
+    "published_at": "2026-12-28T09:26:06.997Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDFLbGJVZEpKejBjUlJUcDZUdXE1R0lyS09qdmZROHJpXzJKNEpKdXIyaTRVWVpCZlRWaXB6SUhSVXNmODZiRnI5Yy1iUVB3a1hzTGxYdkZpVXZRa2NWOHRxaGxfSzVHcm4tamFDaGtvQld2dFhZRzdDYjBFSDY5bFR4bjNzck1zS1ExbE55NVJZQWVPYUtLTEJvekFiMDJOTzQ2UElaQQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDFLbGJVZEpKejBjUlJUcDZUdXE1R0lyS09qdmZROHJpXzJKNEpKdXIyaTRVWVpCZlRWaXB6SUhSVXNmODZiRnI5Yy1iUVB3a1hzTGxYdkZpVXZRa2NWOHRxaGxfSzVHcm4tamFDaGtvQld2dFhZRzdDYjBFSDY5bFR4bjNzck1zS1ExbE55NVJZQWVPYUtLTEJvekFiMDJOTzQ2UElaQQ?oc=5"
+  },
+  {
     "id": "art-superiates-de-100-metros-a-odiss-5198",
     "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130",
     "title": "Superiates de 100 Metros: A Odisseia Náutica de 30 Nós em Aguas Caribenhas para a Virada de 2027",
@@ -1434,61 +1487,6 @@ export const ARTICLES = [
     "published_at": "2026-12-10T15:26:54.000Z",
     "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
     "source_url": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors"
-  },
-  {
-    "id": "art-feadship-hive-colmeia-7341",
-    "slug": "feadship-hive-114-9-metros-atrio-quatro-cubertas-colmeia-monaco-yacht-show",
-    "title": "Feadship HIVE: 114,9 Metros de Eslora e o Atrio de Quatro Cubertas que Abriu o Yate como uma Colmeia",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "category_slug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "10 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://forbes.es/wp-content/uploads/2026/12/Feadship.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Feadship mostrou o HIVE no Monaco Yacht Show: 377 pés (114,9 metros) de eslora, um espaço aberto ao longo de quatro cubertas no lugar do convés convencional e um centro de comando virtual — câmeras, sensores e asas acristaladas retráteis — que devolve a proa ao armador, com piscina de 65 pés (19,8 metros) de fundo de vidro, salão subaquático, mirador de teto retrátil e biblioteca circular aberta a um jardim reservado. Bill Springer registrou a apresentação para a Forbes España em 9 de dezembro de 2026; a casa afirma que o conceptual está pronto para ser construído para um cliente pioneiro.",
-    "contentParagraphs": [
-      "Há conceptuais que se apresentam como promessa e há os que se apresentam como planta. O HIVE, o design conceptual mais recente da Feadship mostrado no Monaco Yacht Show, é do segundo tipo: 377 pés (114,9 metros) de eslora, perfil longo e baixo, criado pelos designers do Studio De Voogt sob direção do designer sênior Jan Schaffers, junto com os arquitetos navais e os especialistas em engenharia da Feadship — e, segundo a própria casa, pronto para ser construído para um cliente pioneiro. Bill Springer registrou a apresentação para a Forbes España em 9 de dezembro de 2026, e o que ele descreve não é um render de vitrine: é uma organização de espaço com medidas e um estúdio assinando cada decisão.",
-      "O princípio organizador é literal: uma colmeia. No coração do HIVE abre-se um espaço vasto que se estende ao longo de quatro cubertas; na cuberta principal ele se converte em salão amplo, palco ou auditório, com terraços abrindo-se nos dois lados do yate. Jan Schaffers afirma que o conceptual foi desenhado em torno da ideia de que as experiências podem mudar as pessoas, e que a pergunta de partida não foi o que um yate sempre foi, mas como as pessoas poderiam querer viver a bordo em um futuro próximo. Lido de perto, o argumento é arquitetônico antes de naval: um átrio público dentro de um ativo privado, com terraços que abrem o convés para fora em vez de fechá-lo.",
-      "A consequência naval é a mudança mais silenciosa de todas. Um centro de comando virtual, situado no interior do yate, substitui a ponte convencional: câmeras e sensores fornecem a informação necessária à navegação, enquanto asas acristaladas retráteis oferecem visão direta do exterior durante as manobras em espaços reduzidos. Com a ponte deslocada, o espaço privilegiado da proa devolve-se ao alojamento do armador e a um mirador — desdobramento que a casa registra nos conceptuais Pure e C, em que replanejar a disposição convencional da ponte já abria novas possibilidades para a arquitetura do yate e para a distribuição dos alojamentos. O silêncio, aqui, é literal: quem comanda o HIVE não depende de uma janela para ver o mar.",
-      "No convés do armador, a matéria registra uma piscina de 65 pés (19,8 metros) de comprimento que se prolonga para dentro como piscina infinita suspensa de fundo de vidro; ao lado, um salão subaquático com ampla vista sob a superfície e, acima, um mirador com teto de vidro retrátil para contemplar o céu noturno sem obstáculos. A popa, de dois níveis, vai além de um beach club simples: um salão de praia de dois níveis conduz a um comedor a nível da água para 24 comensais ou mais. Na proa, uma biblioteca circular acristalada abre-se para um jardim reservado — o recanto de silêncio dentro de um desenho que, no resto, é todo social.",
-      "A autoria, porém, não é só do estúdio. Segundo a Feadship, muitas das ideias que deram forma ao HIVE surgiram da colaboração com o concurso Young Designer of the Year, da Boat International: os finalistas Aleksandra Orescanin, Dimitrios Timagenis, Fabio Peduzzi, Melisa Civlez, Lisandro Nicoletti e Oguzhan Akilli foram convidados a visitar os designers do Studio De Voogt e aportaram suas próprias perspectivas sobre a transformação das expectativas da vida a bordo. O conceptual foi desenvolvido com design, arquitetura naval e engenharia trabalhando juntos desde o início, com tecnologias que já existem ou estão em desenvolvimento ativo. É essa a única certidão de que um conceptual dispõe: a de estar pronto para ser construído. O átrio de quatro cubertas, a ponte que desceu e a piscina de fundo de vidro são hipótese escrita antes do leilão; só a quilha será o martelo."
-    ],
-    "content_paragraphs": [
-      "Há conceptuais que se apresentam como promessa e há os que se apresentam como planta. O HIVE, o design conceptual mais recente da Feadship mostrado no Monaco Yacht Show, é do segundo tipo: 377 pés (114,9 metros) de eslora, perfil longo e baixo, criado pelos designers do Studio De Voogt sob direção do designer sênior Jan Schaffers, junto com os arquitetos navais e os especialistas em engenharia da Feadship — e, segundo a própria casa, pronto para ser construído para um cliente pioneiro. Bill Springer registrou a apresentação para a Forbes España em 9 de dezembro de 2026, e o que ele descreve não é um render de vitrine: é uma organização de espaço com medidas e um estúdio assinando cada decisão.",
-      "O princípio organizador é literal: uma colmeia. No coração do HIVE abre-se um espaço vasto que se estende ao longo de quatro cubertas; na cuberta principal ele se converte em salão amplo, palco ou auditório, com terraços abrindo-se nos dois lados do yate. Jan Schaffers afirma que o conceptual foi desenhado em torno da ideia de que as experiências podem mudar as pessoas, e que a pergunta de partida não foi o que um yate sempre foi, mas como as pessoas poderiam querer viver a bordo em um futuro próximo. Lido de perto, o argumento é arquitetônico antes de naval: um átrio público dentro de um ativo privado, com terraços que abrem o convés para fora em vez de fechá-lo.",
-      "A consequência naval é a mudança mais silenciosa de todas. Um centro de comando virtual, situado no interior do yate, substitui a ponte convencional: câmeras e sensores fornecem a informação necessária à navegação, enquanto asas acristaladas retráteis oferecem visão direta do exterior durante as manobras em espaços reduzidos. Com a ponte deslocada, o espaço privilegiado da proa devolve-se ao alojamento do armador e a um mirador — desdobramento que a casa registra nos conceptuais Pure e C, em que replanejar a disposição convencional da ponte já abria novas possibilidades para a arquitetura do yate e para a distribuição dos alojamentos. O silêncio, aqui, é literal: quem comanda o HIVE não depende de uma janela para ver o mar.",
-      "No convés do armador, a matéria registra uma piscina de 65 pés (19,8 metros) de comprimento que se prolonga para dentro como piscina infinita suspensa de fundo de vidro; ao lado, um salão subaquático com ampla vista sob a superfície e, acima, um mirador com teto de vidro retrátil para contemplar o céu noturno sem obstáculos. A popa, de dois níveis, vai além de um beach club simples: um salão de praia de dois níveis conduz a um comedor a nível da água para 24 comensais ou mais. Na proa, uma biblioteca circular acristalada abre-se para um jardim reservado — o recanto de silêncio dentro de um desenho que, no resto, é todo social.",
-      "A autoria, porém, não é só do estúdio. Segundo a Feadship, muitas das ideias que deram forma ao HIVE surgiram da colaboração com o concurso Young Designer of the Year, da Boat International: os finalistas Aleksandra Orescanin, Dimitrios Timagenis, Fabio Peduzzi, Melisa Civlez, Lisandro Nicoletti e Oguzhan Akilli foram convidados a visitar os designers do Studio De Voogt e aportaram suas próprias perspectivas sobre a transformação das expectativas da vida a bordo. O conceptual foi desenvolvido com design, arquitetura naval e engenharia trabalhando juntos desde o início, com tecnologias que já existem ou estão em desenvolvimento ativo. É essa a única certidão de que um conceptual dispõe: a de estar pronto para ser construído. O átrio de quatro cubertas, a ponte que desceu e a piscina de fundo de vidro são hipótese escrita antes do leilão; só a quilha será o martelo."
-    ],
-    "specs": {
-      "Eslora / Plataforma": "377 pés (114,9 metros) de eslora e perfil longo e baixo, desdobrando ideias dos conceptuais Pure e C; apresentado no Monaco Yacht Show",
-      "Atelier / Autoria": "Studio De Voogt, sob direção do designer sênior Jan Schaffers, com arquitetos navais e especialistas em engenharia da Feadship",
-      "Organização / Atrio": "Espaço aberto ao longo de quatro cubertas; na cuberta principal converte-se em salão amplo, palco ou auditório, com terraços nos dois lados",
-      "Comando / Navegação": "Centro de comando virtual no interior substitui a ponte convencional; câmeras e sensores dão a informação de navegação e asas acristaladas retráteis dão visão direta em manobras em espaços reduzidos",
-      "Convés do Armador": "Piscina de 65 pés (19,8 metros) prolongando-se para dentro como piscina infinita suspensa de fundo de vidro; salão subaquático e mirador com teto de vidro retrátil",
-      "Colaboração / Finalistas": "Concurso Young Designer of the Year da Boat International: Aleksandra Orescanin, Dimitrios Timagenis, Fabio Peduzzi, Melisa Civlez, Lisandro Nicoletti e Oguzhan Akilli visitaram o Studio De Voogt"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-10T11:26:00.000Z",
-    "published_at": "2026-12-10T11:26:00.000Z",
-    "sourceUrl": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/",
-    "source_url": "https://forbes.es/nautik/1084191/feadship-presenta-un-nuevo-diseno-conceptual-de-superyate/"
   }
 ];
 
@@ -1496,13 +1494,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "SUPERCARROS",
+    "title": "Ferrari 330 GTC de 1966: o Colombo V12...",
+    "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil"
+  },
+  {
+    "id": "film-2",
+    "category": "SUPERCARROS",
     "title": "De Tomaso P72 \"007\": o Segundo dos 72 ...",
     "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Bugatti Tourbillon Équipe Pur Sang: o ...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
@@ -1510,7 +1516,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Ferrari Scuderia 16M: 499 Exemplos de ...",
     "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
@@ -1518,7 +1524,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "RELOGIOS",
     "title": "La Pierrette: os 60 Milhões de Rubis S...",
     "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
@@ -1526,20 +1532,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC...",
     "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Mansory Vincerò: os US$ 14.999.980 do ...",
-    "image": "https://cdn.motor1.com/images/mgl/L36nXm/s1/bugatti-mistral-vincero-by-mansory-for-sale.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "mansory-vincero-14-999-980-w16-1578-hp-asa-fixa-cabine-laranja-limited-spec-miami"
   }
 ];
 

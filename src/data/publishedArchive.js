@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-bugatti-eb110-ss-de-michael-schu-6997",
+    "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986",
+    "title": "Bugatti EB110 SS de Michael Schumacher: O Ícone de 612 cv que Define o Valor de Mercado em 8,5 Milhões de Dólares",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDFLbGJVZEpKejBjUlJUcDZUdXE1R0lyS09qdmZROHJpXzJKNEpKdXIyaTRVWVpCZlRWaXB6SUhSVXNmODZiRnI5Yy1iUVB3a1hzTGxYdkZpVXZRa2NWOHRxaGxfSzVHcm4tamFDaGtvQld2dFhZRzdDYjBFSDY5bFR4bjNzck1zS1ExbE55NVJZQWVPYUtLTEJvekFiMDJOTzQ2UElaQQ?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-28T09:26:06.997Z"
+  },
+  {
     "id": "art-superiates-de-100-metros-a-odiss-5198",
     "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130",
     "title": "Superiates de 100 Metros: A Odisseia Náutica de 30 Nós em Aguas Caribenhas para a Virada de 2027",
