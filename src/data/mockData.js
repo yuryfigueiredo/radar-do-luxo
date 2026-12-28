@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-cobertura-de-jon-bon-jovi-em-nov-0963",
+    "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951",
+    "title": "Cobertura de Jon Bon Jovi em Nova York: Os 38 Milhões de Dólares da Arquitetura de Aço e Vidro com Vista para o Hudson",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "28 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A antiga residência vertical do ícone do rock retorna ao mercado imobiliário global. Um ativo imune ancorado nos 38 milhões de dólares, erguido sobre a geometria severa do West Village.",
+    "contentParagraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nas alturas gélidas de Nova York, a antiga cobertura de Jon Bon Jovi ressurge como um monumento de soberania patrimonial. Trinta e oito milhões de dólares não compõem apenas uma cifra de transação; representam um refúgio de liquidez esculpido em proporções monumentais sobre o Rio Hudson.",
+      "As paredes de vidro estrutural desafiam o vento atlântico com tolerâncias de mícrons. A engenharia do edifício prioriza a privacidade absoluta através de acessos fiduciários restritos e elevadores privativos blindados. No interior, pisos em carvalho maciço recuperado absorvem os passos enquanto a luz natural banha os terraços suspensos com vistas panorâmicas de 360 graus para Manhattan.",
+      "Em leilões e transações de prime real estate, ativos com essa proveniência operam acima das flutuações macroeconômicas. A governança dinástica exige propriedades que funcionem simultaneamente como residência de guarda e reserva de valor inegociável. Aqui, cada metro quadrado reflete a solidez exigida por entes de alta renda que tratam o espaço edificado como um cofre arquitetônico.",
+      "O mercado global de ultra-luxo testemunha uma migração silenciosa rumo a ativos tangíveis e irreplicáveis. Esta cobertura não oferece apenas shelter; consolida um testamento de solidez urbana. Henrique Vianna assina a curadoria deste registro, atestando que o verdadeiro valor reside na permanência inalterada da matéria nobre perante o colapso do efêmero."
+    ],
+    "content_paragraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nas alturas gélidas de Nova York, a antiga cobertura de Jon Bon Jovi ressurge como um monumento de soberania patrimonial. Trinta e oito milhões de dólares não compõem apenas uma cifra de transação; representam um refúgio de liquidez esculpido em proporções monumentais sobre o Rio Hudson.",
+      "As paredes de vidro estrutural desafiam o vento atlântico com tolerâncias de mícrons. A engenharia do edifício prioriza a privacidade absoluta através de acessos fiduciários restritos e elevadores privativos blindados. No interior, pisos em carvalho maciço recuperado absorvem os passos enquanto a luz natural banha os terraços suspensos com vistas panorâmicas de 360 graus para Manhattan.",
+      "Em leilões e transações de prime real estate, ativos com essa proveniência operam acima das flutuações macroeconômicas. A governança dinástica exige propriedades que funcionem simultaneamente como residência de guarda e reserva de valor inegociável. Aqui, cada metro quadrado reflete a solidez exigida por entes de alta renda que tratam o espaço edificado como um cofre arquitetônico.",
+      "O mercado global de ultra-luxo testemunha uma migração silenciosa rumo a ativos tangíveis e irreplicáveis. Esta cobertura não oferece apenas shelter; consolida um testamento de solidez urbana. Henrique Vianna assina a curadoria deste registro, atestando que o verdadeiro valor reside na permanência inalterada da matéria nobre perante o colapso do efêmero."
+    ],
+    "specs": {
+      "localizacao": "West Village, Manhattan, Nova York",
+      "valor_patrimonial": "USD 38.000.000",
+      "elementos_estruturais": "Vidro temperado de alta espessura e aço estrutural",
+      "providencia_historica": "Ex-residência de Jon Bon Jovi",
+      "tipo_de_ativo": "Cobertura duplex com terraço privativo"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 83,
+    "ranking_score": 83,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-28T17:09:40.962Z",
+    "published_at": "2026-12-28T17:09:40.962Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnpNLXZUSkRWR0FneVhjLUN1VEw2UWcyOExwSXotbGNNZTBBVld0ZnY2RG5mY2ZhM3ZMSTNfVWV3ZDJ2aURHZVJaS2xNVC04V0JPV2VwSzhGX1RSNXlZRk9Mb2MzTkhaVWlTRDVyRDhkejYtX0d1OU5Mb0dSbGpTOUhtLWNuN3ZXQldaZGpjUUgyMmN5UWZpX3lIaVMxZ2VMbm93MEhhOF9GNDjSAbABQVVfeXFMUEFvWWdOc1MyemlQTTEwaXFZT09oRjBPZ0NtZ1lpQ3BxeVFlNXNTLU1fclBsZjlWRzRicmFKbktLVWdiMlBER0dDaEo3RXFZc19JcVlnSXNIeTJZNGZncVgyRDY0d196TWM1VTFjQV9sMVdXQ2RPMENVdE50RjE2bjBneUtIRGFXNHk3bW1rSldUWlhNY3dJbVdlMzlCeXFfdEVCZUNJelpfb1l4OVJzYkg?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnpNLXZUSkRWR0FneVhjLUN1VEw2UWcyOExwSXotbGNNZTBBVld0ZnY2RG5mY2ZhM3ZMSTNfVWV3ZDJ2aURHZVJaS2xNVC04V0JPV2VwSzhGX1RSNXlZRk9Mb2MzTkhaVWlTRDVyRDhkejYtX0d1OU5Mb0dSbGpTOUhtLWNuN3ZXQldaZGpjUUgyMmN5UWZpX3lIaVMxZ2VMbm93MEhhOF9GNDjSAbABQVVfeXFMUEFvWWdOc1MyemlQTTEwaXFZT09oRjBPZ0NtZ1lpQ3BxeVFlNXNTLU1fclBsZjlWRzRicmFKbktLVWdiMlBER0dDaEo3RXFZc19JcVlnSXNIeTJZNGZncVgyRDY0d196TWM1VTFjQV9sMVdXQ2RPMENVdE50RjE2bjBneUtIRGFXNHk3bW1rSldUWlhNY3dJbVdlMzlCeXFfdEVCZUNJelpfb1l4OVJzYkg?oc=5"
+  },
+  {
     "id": "art-hipercarros-koenigseggs-51-milli-9739",
     "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728",
     "title": "Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition",
@@ -1430,63 +1482,6 @@ export const ARTICLES = [
     "published_at": "2026-12-11T01:32:37.000Z",
     "sourceUrl": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand",
     "source_url": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand"
-  },
-  {
-    "id": "art-ferrari-365-gt-13555-4712",
-    "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace",
-    "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC de 320 cv do chassi 13555, em Azzurro Hyperion, já marcado em US$ 88.000 na Hagerty Marketplace",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "10 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O chassi 13555 é um dos 801 Ferrari 365 GT 2+2 construídos entre 1967 e 1971, entregue novo em 1970 pelo concessionário G. Crepaldi, de Milão, e tem especificação de fábrica confirmada pelo historiador Marcel Massini e pelo Maranello Concessionaires Archive: Azzurro Hyperion, código de pintura 2.443.648, sobre couro Nero VM 8500, com número de motor igual ao do chassi. O Colombo V12 SOHC de 4,4 litros com três Weber de duplo corpo entrega 320 cv por um câmbio manual de cinco marchas e diferencial autoblocante. A Hagerty Marketplace marca US$ 88.000 em dois lances, com leilão encerrando em 21 de dezembro às 19h UTC e um especialista da Broad Arrow Auctions operando a venda em nome do proprietário.",
-    "contentParagraphs": [
-      "US$ 88.000 não compra um hipercarro de nenhuma geração recente; compra um Ferrari 365 GT 2+2 de 1970, chassi 13555, que a Hagerty Marketplace marca hoje em dois lances, com o leilão encerrando em 21 de dezembro às 19h UTC. O número importa menos do que o que ele representa: este é o grand tourer de quatro lugares que Maranello construía para andar rápido sem excluir o banco de trás, e o exemplar à venda carrega uma papelada que a maioria dos carros desse ano não tem — especificação de fábrica confirmada documentalmente, número de motor igual ao do chassi e mais de £ 41.000 em faturas de um restabelecimento feito por um especialista. O carro está em Gladwyne, na Pensilvânia, e um especialista da Broad Arrow Auctions, subsidiária integral da Hagerty, opera a venda em nome do proprietário.",
-      "Sob o capô longo está o Colombo V12 SOHC de 4,4 litros alimentado por três Weber de duplo corpo, avaliado de fábrica em 320 cv, que entrega força por um câmbio manual de cinco marchas e um diferencial autoblocante. São 320 cv movendo uma carroceria fastback da Pininfarina que é uma das mais compridas já feitas em um Ferrari de produção, e o comando é inteiramente mecânico: alavanca, pedais e nenhuma tela entre o pé direito e o virabrequim. O chassi tubular Tipo 591 suporta freios a disco ventilados com pinças de três pistões nas quatro rodas, e a suspensão traseira independente com nivelamento hidroneumático foi a primeira deste tipo num 2+2 de Maranello, com direção assistida e ar-condicionado já de série.",
-      "A papelada é onde este exemplar se separa dos outros. O chassi 13555 é um dos 801 365 GT 2+2 construídos entre 1967 e 1971 e saiu de fábrica em 1970 pelo concessionário G. Crepaldi, de Milão. A pesquisa do historiador Marcel Massini, somada ao Maranello Concessionaires Archive, confirma a especificação original: Azzurro Hyperion — código de pintura 2.443.648 — sobre couro Nero VM 8500, com o número de motor carimbado 13555 e os números dos componentes do trem de força documentados. O vendedor afirma que apenas 18 carros saíram da fábrica nessa cor; trate esse número como afirmação do vendedor, porque a certidão que existe é a da cor correta para o carro, não a da tiragem.",
-      "O carro viveu depois no Reino Unido como VDA 57H, foi repintado no Azzurro Hyperion original em 2013 e passou por um restabelecimento extenso na M.D.S. Services, de Staffordshire, entre 2014 e 2016, com mais de £ 41.000 em faturas anexadas. Os carburadores foram desmontados, limpos por ultrassom e remontados; os dois distribuidores foram reconstruídos; os roladores do comando e os parafusos de tucho foram substituídos; os freios foram revisados e a caixa foi remontada com embreagem nova em 2016. O interior em couro foi restaurado em 2015. Uma venda na Rardley Motors se seguiu em fevereiro de 2017, e o proprietário atual importou o carro para os Estados Unidos em 2025; o odômetro marca 64.100 quilômetros.",
-      "O anúncio não esconde o que foi tocado. Módulos de ignição eletrônica foram instalados nos dois distribuidores em 2014; o ar-condicionado foi convertido para R134a em 2015; as unidades de nivelamento traseiro receberam molas e amortecedores novos com espaçadores de alumínio usinados de 20 mm para ajustar a altura em 2015; um sistema de escapamento em aço inoxidável foi montado em 2016; e há uma chave de partida que escova a bomba de combustível. O vendedor declara ainda desgaste e vincos no couro dos bancos, desgaste na borda do volante e oxidação com riscos de meio-fio nas rodas. Ninguém está vendendo um carro de vitrine, e é essa honestidade que dá crédito ao resto da lista.",
-      "O dossiê que acompanha o carro é o que fecharia a conta: manuais do proprietário e de peças, as faturas da M.D.S. Services e da Furniture Clinic, a correspondência de Marcel Massini, o registro original de Milão de 1970, uma matéria de época da Road & Track — a mesma que cunhou o apelido 'Queen Mother' — e um rolo de ferramentas em couro. A Pininfarina desenhou o fastback apresentado no Salão de Paris de 1967, e o carro chegou ao leilão com título limpo de Montana no nome da LLC do proprietário atual. Para um Colombo V12 aspirado com cinco marchas e banco traseiro, o mercado já deu o veredito dele: US$ 88.000 em dois lances."
-    ],
-    "content_paragraphs": [
-      "US$ 88.000 não compra um hipercarro de nenhuma geração recente; compra um Ferrari 365 GT 2+2 de 1970, chassi 13555, que a Hagerty Marketplace marca hoje em dois lances, com o leilão encerrando em 21 de dezembro às 19h UTC. O número importa menos do que o que ele representa: este é o grand tourer de quatro lugares que Maranello construía para andar rápido sem excluir o banco de trás, e o exemplar à venda carrega uma papelada que a maioria dos carros desse ano não tem — especificação de fábrica confirmada documentalmente, número de motor igual ao do chassi e mais de £ 41.000 em faturas de um restabelecimento feito por um especialista. O carro está em Gladwyne, na Pensilvânia, e um especialista da Broad Arrow Auctions, subsidiária integral da Hagerty, opera a venda em nome do proprietário.",
-      "Sob o capô longo está o Colombo V12 SOHC de 4,4 litros alimentado por três Weber de duplo corpo, avaliado de fábrica em 320 cv, que entrega força por um câmbio manual de cinco marchas e um diferencial autoblocante. São 320 cv movendo uma carroceria fastback da Pininfarina que é uma das mais compridas já feitas em um Ferrari de produção, e o comando é inteiramente mecânico: alavanca, pedais e nenhuma tela entre o pé direito e o virabrequim. O chassi tubular Tipo 591 suporta freios a disco ventilados com pinças de três pistões nas quatro rodas, e a suspensão traseira independente com nivelamento hidroneumático foi a primeira deste tipo num 2+2 de Maranello, com direção assistida e ar-condicionado já de série.",
-      "A papelada é onde este exemplar se separa dos outros. O chassi 13555 é um dos 801 365 GT 2+2 construídos entre 1967 e 1971 e saiu de fábrica em 1970 pelo concessionário G. Crepaldi, de Milão. A pesquisa do historiador Marcel Massini, somada ao Maranello Concessionaires Archive, confirma a especificação original: Azzurro Hyperion — código de pintura 2.443.648 — sobre couro Nero VM 8500, com o número de motor carimbado 13555 e os números dos componentes do trem de força documentados. O vendedor afirma que apenas 18 carros saíram da fábrica nessa cor; trate esse número como afirmação do vendedor, porque a certidão que existe é a da cor correta para o carro, não a da tiragem.",
-      "O carro viveu depois no Reino Unido como VDA 57H, foi repintado no Azzurro Hyperion original em 2013 e passou por um restabelecimento extenso na M.D.S. Services, de Staffordshire, entre 2014 e 2016, com mais de £ 41.000 em faturas anexadas. Os carburadores foram desmontados, limpos por ultrassom e remontados; os dois distribuidores foram reconstruídos; os roladores do comando e os parafusos de tucho foram substituídos; os freios foram revisados e a caixa foi remontada com embreagem nova em 2016. O interior em couro foi restaurado em 2015. Uma venda na Rardley Motors se seguiu em fevereiro de 2017, e o proprietário atual importou o carro para os Estados Unidos em 2025; o odômetro marca 64.100 quilômetros.",
-      "O anúncio não esconde o que foi tocado. Módulos de ignição eletrônica foram instalados nos dois distribuidores em 2014; o ar-condicionado foi convertido para R134a em 2015; as unidades de nivelamento traseiro receberam molas e amortecedores novos com espaçadores de alumínio usinados de 20 mm para ajustar a altura em 2015; um sistema de escapamento em aço inoxidável foi montado em 2016; e há uma chave de partida que escova a bomba de combustível. O vendedor declara ainda desgaste e vincos no couro dos bancos, desgaste na borda do volante e oxidação com riscos de meio-fio nas rodas. Ninguém está vendendo um carro de vitrine, e é essa honestidade que dá crédito ao resto da lista.",
-      "O dossiê que acompanha o carro é o que fecharia a conta: manuais do proprietário e de peças, as faturas da M.D.S. Services e da Furniture Clinic, a correspondência de Marcel Massini, o registro original de Milão de 1970, uma matéria de época da Road & Track — a mesma que cunhou o apelido 'Queen Mother' — e um rolo de ferramentas em couro. A Pininfarina desenhou o fastback apresentado no Salão de Paris de 1967, e o carro chegou ao leilão com título limpo de Montana no nome da LLC do proprietário atual. Para um Colombo V12 aspirado com cinco marchas e banco traseiro, o mercado já deu o veredito dele: US$ 88.000 em dois lances."
-    ],
-    "specs": {
-      "Motor / Potência": "Colombo V12 SOHC de 4,4 litros com três Weber de duplo corpo, avaliado de fábrica em 320 cv",
-      "Transmissão / Tração": "Câmbio manual de cinco marchas com diferencial autoblocante e tração traseira",
-      "Estrutura / Freios": "Chassi tubular Tipo 591, freios a disco ventilados com pinças de três pistões nas quatro rodas",
-      "Proveniência": "Um dos 801 construídos entre 1967 e 1971; entregue novo em 1970 pelo concessionário G. Crepaldi, Milão; número de motor 13555",
-      "Acabamento": "Azzurro Hyperion (código de pintura 2.443.648) sobre couro Nero VM 8500; rodas Cromodora de cinco raios com pneus Michelin XWX 215/70VR15",
-      "Leilão": "US$ 88.000 em dois lances na Hagerty Marketplace; encerra 21 de dezembro às 19h UTC, com especialista da Broad Arrow Auctions como agente do proprietário"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-10T22:24:00.000Z",
-    "published_at": "2026-12-10T22:24:00.000Z",
-    "sourceUrl": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/",
-    "source_url": "https://www.motorious.com/articles/auction/1970-ferrari-365-gt-2-plus-2-azzurro-hyperion-hagerty-marketplace/"
   }
 ];
 
@@ -1494,13 +1489,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "SUPERCARROS",
+    "title": "Bugatti descapotável: as 199 unidades ...",
+    "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341"
+  },
+  {
+    "id": "film-2",
+    "category": "SUPERCARROS",
     "title": "Rimac Nevera: os 275,74 km/h em Ré de ...",
     "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
     "tag": "CURADORIA RADAR",
     "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ARQUITETURA",
     "title": "Breaking Ground em Abu Dhabi: US$ 10,6...",
     "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
@@ -1508,7 +1511,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Ferrari 330 GTC de 1966: o Colombo V12...",
     "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
@@ -1516,7 +1519,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "De Tomaso P72 \"007\": o Segundo dos 72 ...",
     "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
@@ -1524,20 +1527,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Bugatti Tourbillon Équipe Pur Sang: o ...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Ferrari Scuderia 16M: 499 Exemplos de ...",
-    "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat"
   }
 ];
 

@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-cobertura-de-jon-bon-jovi-em-nov-0963",
+    "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951",
+    "title": "Cobertura de Jon Bon Jovi em Nova York: Os 38 Milhões de Dólares da Arquitetura de Aço e Vidro com Vista para o Hudson",
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnpNLXZUSkRWR0FneVhjLUN1VEw2UWcyOExwSXotbGNNZTBBVld0ZnY2RG5mY2ZhM3ZMSTNfVWV3ZDJ2aURHZVJaS2xNVC04V0JPV2VwSzhGX1RSNXlZRk9Mb2MzTkhaVWlTRDVyRDhkejYtX0d1OU5Mb0dSbGpTOUhtLWNuN3ZXQldaZGpjUUgyMmN5UWZpX3lIaVMxZ2VMbm93MEhhOF9GNDjSAbABQVVfeXFMUEFvWWdOc1MyemlQTTEwaXFZT09oRjBPZ0NtZ1lpQ3BxeVFlNXNTLU1fclBsZjlWRzRicmFKbktLVWdiMlBER0dDaEo3RXFZc19JcVlnSXNIeTJZNGZncVgyRDY0d196TWM1VTFjQV9sMVdXQ2RPMENVdE50RjE2bjBneUtIRGFXNHk3bW1rSldUWlhNY3dJbVdlMzlCeXFfdEVCZUNJelpfb1l4OVJzYkg?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-28T17:09:40.962Z"
+  },
+  {
     "id": "art-hipercarros-koenigseggs-51-milli-9739",
     "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728",
     "title": "Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition",
