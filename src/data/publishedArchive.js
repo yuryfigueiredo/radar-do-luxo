@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-scheherazade-os-140-metros-de-ac-5185",
+    "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116",
+    "title": "Scheherazade: Os 140 Metros de Aço e a Fatura de 50 Milhões de Euros que a Itália Repudiou",
+    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlUVk4wakF4NjlHQnFoMUVTbkF0bUpfNWlmYUNwX0JjWjBnZmVIMjJTZ3Z3MWxRanpZUFRFRHJ1VGw0cmE2UFRrU1FLaGR6c25YeE1JZHcxanhONjdaRFk3cm9uaTFFS1FjV2o2S1ltZVpwVGNTR3ZydEs2OE1QaXUteHYzbXp3TkNzcld0OWJKVEhzOU9ndXJnM05udHdqRTVKc2VZMTEya2ZIZkduRVd2MW9xRzdUT3liNFVpVlBrVE1lUl9BSDMySlp6cFlL0gHPAUFVX3lxTE5tVnBzanRvS3pIbThCUEhRZ0dBNjQ4X2I0UWtrSHFjQVlGaHBKYVNodERYTDBqZFY3U09hRmd2Y0RBakFqUlozNGhIcVNxQTlJV2J6ZmVUXzgwYWNpVEIwQlIzZWo0QTMxa1NudWROTWxSSEhTNlRQeHgxdm5mbzJIUU44RVgxNW9LOHpiUldXQUZaM0p5S2hzTng3SEhsNkN5eDcxbnNYSm5fc0tibG9LaE9BYkhYTVBhOTRFamFiTVpxemlzMjhDdlJ1aVIzOA?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-28T18:30:35.184Z"
+  },
+  {
     "id": "art-cobertura-de-jon-bon-jovi-em-nov-0963",
     "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951",
     "title": "Cobertura de Jon Bon Jovi em Nova York: Os 38 Milhões de Dólares da Arquitetura de Aço e Vidro com Vista para o Hudson",

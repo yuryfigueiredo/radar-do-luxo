@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-scheherazade-os-140-metros-de-ac-5185",
+    "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116",
+    "title": "Scheherazade: Os 140 Metros de Aço e a Fatura de 50 Milhões de Euros que a Itália Repudiou",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "28 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A custódia de um superiate de 700 milhões de dólares revelou a fragilidade financeira da manutenção marítima sob sanções geopolíticas e a ineficiência do Estado diante de ativos imobilizados.",
+    "contentParagraphs": [
+      "O Scheherazade não é apenas uma embarcação de lazer. É uma fortaleza flutuante de 140 metros de comprimento, desenhada com tolerâncias de mícrons que desafiam a própria gravidade oceânica. Quando a Itália assumiu a custódia forçada deste monstro de aço, o Estado não herdou apenas uma obra de engenharia naval, mas uma hemorragia de capital. Manter seus sistemas de propulsão, estabilizadores ativos e o complexo sistema de tratamento de águas operando custou ao erário italiano quase 50 milhões de euros em mera inércia.",
+      "A engenharia de um iate desta magnitude exige um regime de manutenção rigoroso, quase um metabolismo artificial. Sem o funcionamento constante dos geradores e a circulação de fluidos nos motores MTU, a corrosão galvânica ataca o casco de aço naval com precisão cirúrgica. O custo de 50 milhões não foi um luxo, mas uma necessidade técnica para impedir que a estrutura entrasse em colapso estrutural. O descarte desse ônus financeiro, através de manobras de liquidação, marca o fim de um experimento onde a burocracia estatal tentou gerir a complexidade de um navio que exige uma equipe técnica de elite e peças sob medida.",
+      "O casco, projetado para enfrentar mares agitados com um deslocamento que exige toneladas de combustível para manter o fluxo de Venturi e a estabilidade, tornou-se um peso morto sem o seu proprietário original. Enquanto o mercado de superiates valoriza a autonomia e a eficiência dos sistemas de propulsão diesel-elétrica, o Estado italiano observou apenas o desgaste acelerado dos componentes eletrônicos expostos à maresia. O custo de manutenção superou a própria depreciação anual do ativo em muitos cenários de mercado.",
+      "A decisão de se livrar deste encargo não foi uma escolha estratégica de portfólio, mas uma capitulação perante a realidade matemática. Manter um objeto de tal complexidade sem um propósito operacional é um erro de gestão que o Radar do Luxo condena com severidade. O Scheherazade agora segue para um novo capítulo, longe dos cofres públicos, enquanto a engenharia naval observa a lição: a soberania de um iate de alto luxo exige mais do que apenas capital; exige um ecossistema de manutenção que o Estado, em sua rigidez, jamais poderá replicar."
+    ],
+    "content_paragraphs": [
+      "O Scheherazade não é apenas uma embarcação de lazer. É uma fortaleza flutuante de 140 metros de comprimento, desenhada com tolerâncias de mícrons que desafiam a própria gravidade oceânica. Quando a Itália assumiu a custódia forçada deste monstro de aço, o Estado não herdou apenas uma obra de engenharia naval, mas uma hemorragia de capital. Manter seus sistemas de propulsão, estabilizadores ativos e o complexo sistema de tratamento de águas operando custou ao erário italiano quase 50 milhões de euros em mera inércia.",
+      "A engenharia de um iate desta magnitude exige um regime de manutenção rigoroso, quase um metabolismo artificial. Sem o funcionamento constante dos geradores e a circulação de fluidos nos motores MTU, a corrosão galvânica ataca o casco de aço naval com precisão cirúrgica. O custo de 50 milhões não foi um luxo, mas uma necessidade técnica para impedir que a estrutura entrasse em colapso estrutural. O descarte desse ônus financeiro, através de manobras de liquidação, marca o fim de um experimento onde a burocracia estatal tentou gerir a complexidade de um navio que exige uma equipe técnica de elite e peças sob medida.",
+      "O casco, projetado para enfrentar mares agitados com um deslocamento que exige toneladas de combustível para manter o fluxo de Venturi e a estabilidade, tornou-se um peso morto sem o seu proprietário original. Enquanto o mercado de superiates valoriza a autonomia e a eficiência dos sistemas de propulsão diesel-elétrica, o Estado italiano observou apenas o desgaste acelerado dos componentes eletrônicos expostos à maresia. O custo de manutenção superou a própria depreciação anual do ativo em muitos cenários de mercado.",
+      "A decisão de se livrar deste encargo não foi uma escolha estratégica de portfólio, mas uma capitulação perante a realidade matemática. Manter um objeto de tal complexidade sem um propósito operacional é um erro de gestão que o Radar do Luxo condena com severidade. O Scheherazade agora segue para um novo capítulo, longe dos cofres públicos, enquanto a engenharia naval observa a lição: a soberania de um iate de alto luxo exige mais do que apenas capital; exige um ecossistema de manutenção que o Estado, em sua rigidez, jamais poderá replicar."
+    ],
+    "specs": {
+      "Comprimento": "140 metros",
+      "Ano de Construção": "2020",
+      "Estaleiro": "Lürssen",
+      "Custo de Manutenção Estimado": "50 milhões de euros",
+      "Propulsão": "Diesel-elétrica"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 88,
+    "ranking_score": 88,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2026-12-28T18:30:35.184Z",
+    "published_at": "2026-12-28T18:30:35.184Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlUVk4wakF4NjlHQnFoMUVTbkF0bUpfNWlmYUNwX0JjWjBnZmVIMjJTZ3Z3MWxRanpZUFRFRHJ1VGw0cmE2UFRrU1FLaGR6c25YeE1JZHcxanhONjdaRFk3cm9uaTFFS1FjV2o2S1ltZVpwVGNTR3ZydEs2OE1QaXUteHYzbXp3TkNzcld0OWJKVEhzOU9ndXJnM05udHdqRTVKc2VZMTEya2ZIZkduRVd2MW9xRzdUT3liNFVpVlBrVE1lUl9BSDMySlp6cFlL0gHPAUFVX3lxTE5tVnBzanRvS3pIbThCUEhRZ0dBNjQ4X2I0UWtrSHFjQVlGaHBKYVNodERYTDBqZFY3U09hRmd2Y0RBakFqUlozNGhIcVNxQTlJV2J6ZmVUXzgwYWNpVEIwQlIzZWo0QTMxa1NudWROTWxSSEhTNlRQeHgxdm5mbzJIUU44RVgxNW9LOHpiUldXQUZaM0p5S2hzTng3SEhsNkN5eDcxbnNYSm5fc0tibG9LaE9BYkhYTVBhOTRFamFiTVpxemlzMjhDdlJ1aVIzOA?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlUVk4wakF4NjlHQnFoMUVTbkF0bUpfNWlmYUNwX0JjWjBnZmVIMjJTZ3Z3MWxRanpZUFRFRHJ1VGw0cmE2UFRrU1FLaGR6c25YeE1JZHcxanhONjdaRFk3cm9uaTFFS1FjV2o2S1ltZVpwVGNTR3ZydEs2OE1QaXUteHYzbXp3TkNzcld0OWJKVEhzOU9ndXJnM05udHdqRTVKc2VZMTEya2ZIZkduRVd2MW9xRzdUT3liNFVpVlBrVE1lUl9BSDMySlp6cFlL0gHPAUFVX3lxTE5tVnBzanRvS3pIbThCUEhRZ0dBNjQ4X2I0UWtrSHFjQVlGaHBKYVNodERYTDBqZFY3U09hRmd2Y0RBakFqUlozNGhIcVNxQTlJV2J6ZmVUXzgwYWNpVEIwQlIzZWo0QTMxa1NudWROTWxSSEhTNlRQeHgxdm5mbzJIUU44RVgxNW9LOHpiUldXQUZaM0p5S2hzTng3SEhsNkN5eDcxbnNYSm5fc0tibG9LaE9BYkhYTVBhOTRFamFiTVpxemlzMjhDdlJ1aVIzOA?oc=5"
+  },
+  {
     "id": "art-cobertura-de-jon-bon-jovi-em-nov-0963",
     "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951",
     "title": "Cobertura de Jon Bon Jovi em Nova York: Os 38 Milhões de Dólares da Arquitetura de Aço e Vidro com Vista para o Hudson",
@@ -333,7 +385,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "27 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -362,10 +414,10 @@ export const ARTICLES = [
       "Estabilização": "Sistema giroscópico ativo Zero-Speed"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 92,
@@ -1427,67 +1479,20 @@ export const ARTICLES = [
     "published_at": "2026-12-11T11:27:37.000Z",
     "sourceUrl": "https://rmsothebys.com/auctions/ad26/lots/r0007-2009-ferrari-scuderia-spider-16m/",
     "source_url": "https://rmsothebys.com/auctions/ad26/lots/r0007-2009-ferrari-scuderia-spider-16m/"
-  },
-  {
-    "id": "art-la-pierrette-rubis-4127",
-    "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes",
-    "title": "La Pierrette: os 60 Milhões de Rubis Sintéticos por Ano em Le Brassus, a Menos de Um Dólar a Peça",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "10 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A La Pierrette produz cerca de 60 milhões de componentes por ano numa planta de 8.000 metros quadrados em Le Brassus, e a Hodinkee registrou em 9 de dezembro de 2026 que a produção anual inteira caberia numa caixa de mão. São rubis sintéticos — joias, pedras, les pierres — feitos desde 1914 pelo método Verneuil, anunciado em 1902: pó de óxido de alumínio atravessa uma chama acima de 2.000 graus Celsius e a boule cresce no ar, com óxido de cromo dando o vermelho. Cada pedra leva entre 35 e 60 operações, é cortada a poucos mícrons e polida com pasta de diamante. Cerca de 250 pessoas, uns 100 clientes, 90% da produção para Suíça e Alemanha, e um produto final que tende a vender por bem menos de um dólar.",
-    "contentParagraphs": [
-      "Há uma fábrica em Le Brassus cujo produto de um ano inteiro cabe numa caixa que se leva sob um braço. A La Pierrette entrega cerca de 60 milhões de componentes de alta precisão por ano às indústrias da relojoaria, da joalheria e do dispositivo médico e, apesar do volume e do tamanho mínimo da peça, Andy Hoffman registrou na Hodinkee em 9 de dezembro de 2026 que a produção anual inteira caberia num volume que se segura com as duas mãos. A casa ocupa 8.000 metros quadrados — cerca de 90.000 pés quadrados — a um passo das manufaturas de marca mais celebradas da região, no mesmo solo onde o ofício aprendeu a medir-se em mícrons.",
-      "O que ela faz são rubis sintéticos: joias, pedras, les pierres em francês. A casa está nisso desde 1914, num ofício que já teve dezenas de fabricantes e hoje conta poucos produtores europeus ainda de pé. São cerca de 100 clientes, e cada pedra exige entre 35 e 60 operações separadas para existir. O material é duríssimo, logo abaixo do diamante na escala de dureza, e de composição quase idêntica à da safira que cobre o mostrador: o que muda é a cor e a forma, não a natureza da pedra.",
-      "Tudo começa num método mais antigo que a própria fábrica. Auguste Verneuil anunciou o seu em 1902: pó de óxido de alumínio atravessa uma chama mais quente que 2.000 graus Celsius, uns 3.600 Fahrenheit, derrete em pleno ar, e as gotas caem e se acumulam num único cristal sintético, a boule. Uma porção pequena de óxido de cromo misturado ao pó é o que traz o vermelho. Daí em diante a La Pierrette assume: o cristal bruto sai cortado a laser em meias-luas, fileiras que lembram unhas postiças em material muito mais pesado, e é dessa mesma meia-lua que nascem os rubis redondos de centro côncavo, as elipses e a forma levée das âncoras e dos escapamentos, cortada a poucos mícrons e polida com pasta de diamante.",
-      "A automatização é franqueza nesta fábrica, mas a mão também é. São cerca de 250 pessoas, e Hoffman anotou que, embora máquinas saibam colocar as pedras nas bandejas redondas com um alojamento para cada joia, os seres humanos costumam ser mais rápidos e melhores para perceber e corrigir inconsistências ou peças faltando; cada pedra passa por controle de qualidade. Os pedidos vão de milhares de unidades do mesmo tamanho, para movimento de série, a encomendas de menos de 100 peças de um independente. Bastien Droz, diretor-geral, é seco sobre o vermelho que virou assinatura da profissão: é puramente estético, porque os óleos pesados de antes não denunciavam a cor; hoje é tradição. E sobre a forma, diz que não é questão só de beleza: é função, conforme o ponto do movimento em que a pedra trabalha.",
-      "Resta o que a casa não discute: quem manda nela. Registros societários suíços mostram que um consórcio de relojoeiros comprou a La Pierrette de um proprietário familiar em 2000, arranque semelhante ao da Incabloc, que em 2024 saiu de dono familiar para um consórcio do qual participam Rolex, Patek Philippe e Richemont. Clientes nominalmente não são declarados, mas a matéria registra Rolex, Patek Philippe e A. Lange & Söhne entre eles, com cerca de 90% da produção seguindo para Suíça e Alemanha. Quanto ao preço, Hoffman escreve que o produto final tende a vender por bem menos de um dólar por unidade, num setor em que os custos de energia subiram forte e os volumes encolhem. Numa platina de três quartos gravada com 29 rubis, são 29 vezes que uma pedra crescida a mais de 2.000 graus evita metal contra metal: peças minúsculas feitas para sobreviver ao dono."
-    ],
-    "content_paragraphs": [
-      "Há uma fábrica em Le Brassus cujo produto de um ano inteiro cabe numa caixa que se leva sob um braço. A La Pierrette entrega cerca de 60 milhões de componentes de alta precisão por ano às indústrias da relojoaria, da joalheria e do dispositivo médico e, apesar do volume e do tamanho mínimo da peça, Andy Hoffman registrou na Hodinkee em 9 de dezembro de 2026 que a produção anual inteira caberia num volume que se segura com as duas mãos. A casa ocupa 8.000 metros quadrados — cerca de 90.000 pés quadrados — a um passo das manufaturas de marca mais celebradas da região, no mesmo solo onde o ofício aprendeu a medir-se em mícrons.",
-      "O que ela faz são rubis sintéticos: joias, pedras, les pierres em francês. A casa está nisso desde 1914, num ofício que já teve dezenas de fabricantes e hoje conta poucos produtores europeus ainda de pé. São cerca de 100 clientes, e cada pedra exige entre 35 e 60 operações separadas para existir. O material é duríssimo, logo abaixo do diamante na escala de dureza, e de composição quase idêntica à da safira que cobre o mostrador: o que muda é a cor e a forma, não a natureza da pedra.",
-      "Tudo começa num método mais antigo que a própria fábrica. Auguste Verneuil anunciou o seu em 1902: pó de óxido de alumínio atravessa uma chama mais quente que 2.000 graus Celsius, uns 3.600 Fahrenheit, derrete em pleno ar, e as gotas caem e se acumulam num único cristal sintético, a boule. Uma porção pequena de óxido de cromo misturado ao pó é o que traz o vermelho. Daí em diante a La Pierrette assume: o cristal bruto sai cortado a laser em meias-luas, fileiras que lembram unhas postiças em material muito mais pesado, e é dessa mesma meia-lua que nascem os rubis redondos de centro côncavo, as elipses e a forma levée das âncoras e dos escapamentos, cortada a poucos mícrons e polida com pasta de diamante.",
-      "A automatização é franqueza nesta fábrica, mas a mão também é. São cerca de 250 pessoas, e Hoffman anotou que, embora máquinas saibam colocar as pedras nas bandejas redondas com um alojamento para cada joia, os seres humanos costumam ser mais rápidos e melhores para perceber e corrigir inconsistências ou peças faltando; cada pedra passa por controle de qualidade. Os pedidos vão de milhares de unidades do mesmo tamanho, para movimento de série, a encomendas de menos de 100 peças de um independente. Bastien Droz, diretor-geral, é seco sobre o vermelho que virou assinatura da profissão: é puramente estético, porque os óleos pesados de antes não denunciavam a cor; hoje é tradição. E sobre a forma, diz que não é questão só de beleza: é função, conforme o ponto do movimento em que a pedra trabalha.",
-      "Resta o que a casa não discute: quem manda nela. Registros societários suíços mostram que um consórcio de relojoeiros comprou a La Pierrette de um proprietário familiar em 2000, arranque semelhante ao da Incabloc, que em 2024 saiu de dono familiar para um consórcio do qual participam Rolex, Patek Philippe e Richemont. Clientes nominalmente não são declarados, mas a matéria registra Rolex, Patek Philippe e A. Lange & Söhne entre eles, com cerca de 90% da produção seguindo para Suíça e Alemanha. Quanto ao preço, Hoffman escreve que o produto final tende a vender por bem menos de um dólar por unidade, num setor em que os custos de energia subiram forte e os volumes encolhem. Numa platina de três quartos gravada com 29 rubis, são 29 vezes que uma pedra crescida a mais de 2.000 graus evita metal contra metal: peças minúsculas feitas para sobreviver ao dono."
-    ],
-    "specs": {
-      "Pedra / Dureza": "Rubi sintético (coríndom), abaixo apenas do diamante na escala de dureza e de composição quase idêntica à da safira do vidro do mostrador",
-      "Cada pedra / Operações": "Entre 35 e 60 operações separadas; depois do primeiro corte, até sessenta processos adicionais de corte, polimento e acabamento",
-      "Crescimento / Método": "Verneuil, anunciado por Auguste Verneuil em 1902: óxido de alumínio acima de 2.000 °C (3.600 °F) até formar a boule, com óxido de cromo para o vermelho",
-      "Manufactura / Planta": "Le Brassus, Suíça — 8.000 m², três andares com oficinas próprias, em atividade desde 1914, com cerca de 250 funcionários",
-      "Volume / Praça": "Cerca de 60 milhões de componentes por ano para uns 100 clientes; 90% da produção segue para Suíça e Alemanha",
-      "Preço / Margem": "Peça final vendida por bem menos de US$ 1; encomendas de milhares de unidades até menos de 100 pedras para independentes, com a energia pressionando a margem"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-11T01:32:37.000Z",
-    "published_at": "2026-12-11T01:32:37.000Z",
-    "sourceUrl": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand",
-    "source_url": "https://www.hodinkee.com/articles/la-pierrette-makes-the-jewels-in-the-crown-and-just-about-every-other-swiss-brand"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "DESTINOS",
+    "title": "Lürssen: os 49% com controle conjunto ...",
+    "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
+    "tag": "CURADORIA RADAR",
+    "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348"
+  },
+  {
+    "id": "film-2",
     "category": "SUPERCARROS",
     "title": "Bugatti descapotável: as 199 unidades ...",
     "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
@@ -1495,7 +1500,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Rimac Nevera: os 275,74 km/h em Ré de ...",
     "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
@@ -1503,7 +1508,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ARQUITETURA",
     "title": "Breaking Ground em Abu Dhabi: US$ 10,6...",
     "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
@@ -1511,7 +1516,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Ferrari 330 GTC de 1966: o Colombo V12...",
     "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
@@ -1519,20 +1524,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "De Tomaso P72 \"007\": o Segundo dos 72 ...",
     "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Bugatti Tourbillon Équipe Pur Sang: o ...",
-    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador"
   }
 ];
 
