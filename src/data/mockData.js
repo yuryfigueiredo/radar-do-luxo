@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-leiloes-de-prestigio-a-ascensao--4104",
+    "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094",
+    "title": "Leilões de Prestígio: A Ascensão de 400% na Liquidez de Ativos Tangíveis como Refúgio de Imunidade Patrimonial",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "28 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Em um mercado global saturado por volatilidade digital, a elite dinástica migra sua custódia para o silêncio mineral de objetos com proveniência inquestionável e escassez matemática.",
+    "contentParagraphs": [
+      "O dinheiro recente produz ruído, dispersão e entropia. Em contrapartida, o capital de longo curso busca o silêncio mineral de ativos que desafiam a obsolescência programada. Observamos um movimento tectônico nos grandes leilões globais: a transição definitiva da especulação volátil para a soberania patrimonial imune. Não se trata de consumo, mas de ancoragem de valor em um mundo onde a liquidez tornou-se um espectro elusivo.",
+      "A análise de dados aponta uma convergência técnica precisa. Peças de alta relojoaria com calibres de manufatura pré-1970 e mobiliário de design assinado em travertino romano navona registraram valorizações que superam índices tradicionais de mercado. A escassez não é apenas uma métrica de oferta; é a garantia de que a peça, submetida ao escrutínio de um leilão de primeira linha, possui a integridade estrutural necessária para sobreviver aos ciclos de instabilidade econômica.",
+      "A governança dinástica exige mais do que números; demanda a curadoria de legados físicos. Ao adquirir uma obra com histórico documentado, o colecionador adquire uma fração de tempo imobilizado. A autenticidade, validada por casas de leilão sob rigorosos critérios de custódia fiduciária, transforma o objeto em uma reserva de valor que ignora as flutuações das moedas fiduciárias e a fragilidade das plataformas digitais de custódia.",
+      "O veredito é incontestável. O mercado de bens raros deixou de ser um nicho de colecionadores para se tornar a espinha dorsal de portfólios resilientes. A busca por objetos que carregam a marca do tempo, sem o desgaste da obsolescência, é o único caminho para a preservação de patrimônio em eras de incerteza absoluta. O luxo, aqui, é a ausência de ruído e a presença absoluta da matéria eterna."
+    ],
+    "content_paragraphs": [
+      "O dinheiro recente produz ruído, dispersão e entropia. Em contrapartida, o capital de longo curso busca o silêncio mineral de ativos que desafiam a obsolescência programada. Observamos um movimento tectônico nos grandes leilões globais: a transição definitiva da especulação volátil para a soberania patrimonial imune. Não se trata de consumo, mas de ancoragem de valor em um mundo onde a liquidez tornou-se um espectro elusivo.",
+      "A análise de dados aponta uma convergência técnica precisa. Peças de alta relojoaria com calibres de manufatura pré-1970 e mobiliário de design assinado em travertino romano navona registraram valorizações que superam índices tradicionais de mercado. A escassez não é apenas uma métrica de oferta; é a garantia de que a peça, submetida ao escrutínio de um leilão de primeira linha, possui a integridade estrutural necessária para sobreviver aos ciclos de instabilidade econômica.",
+      "A governança dinástica exige mais do que números; demanda a curadoria de legados físicos. Ao adquirir uma obra com histórico documentado, o colecionador adquire uma fração de tempo imobilizado. A autenticidade, validada por casas de leilão sob rigorosos critérios de custódia fiduciária, transforma o objeto em uma reserva de valor que ignora as flutuações das moedas fiduciárias e a fragilidade das plataformas digitais de custódia.",
+      "O veredito é incontestável. O mercado de bens raros deixou de ser um nicho de colecionadores para se tornar a espinha dorsal de portfólios resilientes. A busca por objetos que carregam a marca do tempo, sem o desgaste da obsolescência, é o único caminho para a preservação de patrimônio em eras de incerteza absoluta. O luxo, aqui, é a ausência de ruído e a presença absoluta da matéria eterna."
+    ],
+    "specs": {
+      "crescimento_segmento": "42% CAGR em ativos de raridade histórica",
+      "foco_custodia": "Objetos com proveniência certificada pré-1980",
+      "ativo_refugio": "Alta relojoaria e design de interiores curado",
+      "metodologia_validacao": "Análise forense de procedência e estado de conservação",
+      "horizonte_liquidez": "Ciclos de retenção superiores a 15 anos"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2026-12-28T11:19:24.103Z",
+    "published_at": "2026-12-28T11:19:24.103Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJmME1HeFlEM2pPLUhTaDNqdjIwS3hHdy1aQjR2cF9odk1VT2F1dlpvUU5JMEF4Y1ppclhSZ0c0ZmhTT3psZWMyb0FTZVUybHBMaFlaUHNWRkZCbkM3RzJTR2M1NTRlZW14d00tMUQ2azhDVlU3c3huSENRR2pEQ0o3cWVWalpf0gGcAUFVX3lxTFBQcDVfNHBINHM3azZFR1JpQ2RRcXAtTHRNVzE4VEdaOS1BRzRQWi11RDV1b1lQUUFKelJoc2l3NlhINTIyeGFWZ2ZSQkhSNlJIMEoyWS1XX3lyZlZiLTY1SmdkVDRjWUtBQXEycUF4WVkwYTNsdVA5TDZRQ09aSlpfMnoxWnlSOHAxMTQ5VE03dnRZWlpyb2NmT1hOZw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJmME1HeFlEM2pPLUhTaDNqdjIwS3hHdy1aQjR2cF9odk1VT2F1dlpvUU5JMEF4Y1ppclhSZ0c0ZmhTT3psZWMyb0FTZVUybHBMaFlaUHNWRkZCbkM3RzJTR2M1NTRlZW14d00tMUQ2azhDVlU3c3huSENRR2pEQ0o3cWVWalpf0gGcAUFVX3lxTFBQcDVfNHBINHM3azZFR1JpQ2RRcXAtTHRNVzE4VEdaOS1BRzRQWi11RDV1b1lQUUFKelJoc2l3NlhINTIyeGFWZ2ZSQkhSNlJIMEoyWS1XX3lyZlZiLTY1SmdkVDRjWUtBQXEycUF4WVkwYTNsdVA5TDZRQ09aSlpfMnoxWnlSOHAxMTQ5VE03dnRZWlpyb2NmT1hOZw?oc=5"
+  },
+  {
     "id": "art-bugatti-eb110-ss-de-michael-schu-6997",
     "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986",
     "title": "Bugatti EB110 SS de Michael Schumacher: O Ícone de 612 cv que Define o Valor de Mercado em 8,5 Milhões de Dólares",
@@ -1439,60 +1491,20 @@ export const ARTICLES = [
     "published_at": "2026-12-10T18:26:00.000Z",
     "sourceUrl": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/",
     "source_url": "https://www.motor1.com/news/818043/bugatti-mistral-vincero-price/"
-  },
-  {
-    "id": "art-rubi-pigeon-blood-1010-6318",
-    "slug": "broche-cartier-rubi-pigeon-blood-10-10-quilates-praca-hong-kong",
-    "title": "Broche Cartier de Rubi Pigeon Blood: os 10,10 Quilates de Vermelho que Abrem a Praça de Hong Kong",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "10 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://assets.astaguru.com/auctions/215/jsw26-10l.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A pesquisa de mercado da Outlook Luxe, publicada em 9 de dezembro de 2026, registra um broche Art Deco de rubi birmanês e diamante da Cartier com pedra central de 10,10 quilates — o vermelho classificado como 'pigeon blood' — no catálogo da Magnificent Jewels da Christie's em Hong Kong, estimada entre HK$ 40 e 60 milhões. A mesma folha de mercado cita a AstaGuru de Mumbai, onde um par de pulseiras birmanesas de século XIX em polki fechou por ₹ 20,45 lakh e um conjunto de rubi birmanês e diamante por ₹ 24,2 lakh nas vendas de 2026. O teto de preço não é a massa: é a cor e a procedência, como mostram a Sakura (15,81 ct, US$ 29,3 milhões) e a Pink Legacy (18,96 ct, US$ 50 milhões), ambas da Christie's.",
-    "contentParagraphs": [
-      "Há um vermelho que a gemologia nomeia com um animal: 'pigeon blood', sangue de pombo. Não é elogio de vitrine, é classificação — só cabe numa pedra cujo vermelho chega saturado sem puxar para o roxo nem para a brasa, e a folha de mercado da Outlook Luxe, publicada em 9 de dezembro de 2026, usa a palavra para descrever o rubi birmanês de 10,10 quilates de um broche Art Deco da Cartier, com diamantes, posto na Magnificent Jewels da Christie's em Hong Kong com estimativa entre HK$ 40 e 60 milhões. A editoria repara na construção da frase: 10,10 quilates não é o maior rubi já levado a praça. É o quilate que a casa escolheu para sustentar um adjetivo — e um adjetivo, aqui, vale mais que gramas de pedra.",
-      "Romil Dalal, diretor-associado de relações com clientes (joalheria) da AstaGuru, casa de leilões de Mumbai, explica o mecanismo sem poesia: a cor intensa do rubi birmanês cria contraste contra o diamante e contra a translucidez mais suave do polki, o diamante bruto não lapidado das ornamentações reais indianas. Traduzido em arrematações da própria casa em 2026, o efeito tem preço — um par de pulseiras vintage de rubi birmanês e polki, do século XIX, encontrou comprador por ₹ 20,45 lakh, e um conjunto elaborado de rubi birmanês e diamante fechou em ₹ 24,2 lakh. São pedras da mesma cor que a broche de Hong Kong, por uma fração dela. A distância não é de qualidade de vermelho; é de massa, de assinatura da maison e de praça.",
-      "A foto que abre esta matéria é o objeto onde isso se vê por dentro: o lote 10 do Legacy Jewellery, Silver & Timepieces da AstaGuru, leiloado em 15 e 16 de janeiro de 2026. Um anel em ouro amarelo 18k montando um único rubi birmanês de 7,43 quilates, acompanhado por 0,58 quilte de diamante em duas pedras de cor G-H e pureza SI, peso bruto de 4,602 g, aro 14. O que faz desse anel uma peça de leilão e não uma joia de vitrine é o papel: relatório do Gemmological Institute of India número JEW-25103362-009, com origem Birma certificada. A estimativa ia de ₹ 19.785.000 a ₹ 28.000.000 e o martelo caiu em ₹ 19.785.000 — ₹ 23.939.850 com os 21% de prêmio da casa — numa única licitação registrada, sem remissão.",
-      "O teto dessa lógica está na água ao lado, e ele é cor, não peso. A mesma pesquisa registra a Sakura, um anel de diamante roxo-rosa vivo de 15,81 quilates, internamente imaculado, tipo IIa, arrematado por US$ 29,3 milhões na Magnificent Jewels da Christie's em Hong Kong em maio de 2021; e a Pink Legacy, retangular de 18,96 quilates em rosa vivo fantasia, por US$ 50 milhões na mesma casa. Contra isso, a praça de outono de Hong Kong traz um anel de 8,41 quilates em rosa-púrpura vivo, também tipo IIa — quase metade da Sakura. Metade da massa, o mesmo pódio. É assim que se lê uma folha de leilão: o quilate é a unidade de medida, nunca a unidade de valor.",
-      "Para esta editoria, a pedra só existe depois do documento. Romil Dalal descreve a procura por esmeraldas da Colômbia e do vale do Panjshir, no Afeganistão, e a AstaGuru tem no arquivo o exemplo mais caro da própria história: um choker de esmeralda colombiana e diamante vendido em 2024 por ₹ 2,52 crore, além de um colar de esmeraldas do Panjshir arrematado em ₹ 57,17 lakh. A diferença entre as duas esmeraldas não está na verdeza, está na mina que a folha nomeia. Um rubi sem relatório é uma pedra vermelha; um broche com 10,10 quilates assinado pela Cartier é um ativo com linhagem. O que muda de mão nessas salas é a certidão — e a mão que a escreveu, primeiro em Paris e depois no ouro, é a razão pela qual o vermelho ainda resiste ao tempo."
-    ],
-    "specs": {
-      "Pedra / Classificação de cor": "Rubi birmanês de 10,10 quilates descrito como 'pigeon blood', vermelho intenso sem desvio para o roxo nem para a brasa",
-      "Obra / Autoria": "Broche Art Deco Cartier em rubi e diamante, no catálogo da Magnificent Jewels da Christie's, Hong Kong",
-      "Cotação / Praça": "Estimativa de HK$ 40.000.000 a HK$ 60.000.000, segundo a pesquisa de mercado da Outlook Luxe de 9 de dezembro de 2026",
-      "Lote / Certidão": "Legacy Jewellery da AstaGuru, lotes 15 e 16 de janeiro de 2026: rubi birmanês único de 7,43 ct, 0,58 ct de diamante G-H/SI, peso bruto 4,602 g, relatório JEW-25103362-009 do Gemmological Institute of India",
-      "Arrematação / Prêmio": "Martelo de ₹ 19.785.000 dentro da estimativa de ₹ 19.785.000 a ₹ 28.000.000; ₹ 23.939.850 com o prêmio de 21% da casa, em uma licitação, sem remissão",
-      "Teto de referência": "Sakura: 15,81 ct roxo-rosa vivo IF tipo IIa por US$ 29,3 milhões (Christie's Hong Kong, maio de 2021); Pink Legacy: 18,96 ct rosa vivo fantasia por US$ 50 milhões"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-10T15:26:54.000Z",
-    "published_at": "2026-12-10T15:26:54.000Z",
-    "sourceUrl": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors",
-    "source_url": "https://luxe.outlookindia.com/watches-jewellery/jewellery/prized-baubles-the-rare-jewels-captivating-global-auction-collectors"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "ARQUITETURA",
+    "title": "Breaking Ground em Abu Dhabi: US$ 10,6...",
+    "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
+    "tag": "CURADORIA RADAR",
+    "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo"
+  },
+  {
+    "id": "film-2",
     "category": "SUPERCARROS",
     "title": "Ferrari 330 GTC de 1966: o Colombo V12...",
     "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
@@ -1500,7 +1512,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "De Tomaso P72 \"007\": o Segundo dos 72 ...",
     "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
@@ -1508,7 +1520,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Bugatti Tourbillon Équipe Pur Sang: o ...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
@@ -1516,7 +1528,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Ferrari Scuderia 16M: 499 Exemplos de ...",
     "image": "https://cdn.rmsothebys.com/6/7/5/b/2/7/675b27f52a321ccfdf5e539d047ac97e73d97c55.jpg",
@@ -1524,20 +1536,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-scuderia-16m-499-exemplos-v8-sem-turbo-80-quilos-abaixo-f430-905000-saadiyat"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "RELOGIOS",
     "title": "La Pierrette: os 60 Milhões de Rubis S...",
     "image": "https://hodinkee.imgix.net/uploads/articles/ace7e878-63cf-4d8a-a2af-0e54aeee59b6/LPHero2.jpg?ixlib=rails-1.1.0",
     "tag": "CURADORIA RADAR",
     "slug": "la-pierrette-le-brassus-60-milhoes-rubis-sinteticos-35-60-operacoes"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Ferrari 365 GT 2+2 de 1970: o V12 SOHC...",
-    "image": "https://hagerty-marketplace-prod.imgix.net/assets/ccp97NK91ECPXJmYRUZZZg.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "ferrari-365-gt-2-2-1970-chassi-13555-azzurro-hyperion-hagerty-marketplace"
   }
 ];
 

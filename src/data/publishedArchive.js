@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-leiloes-de-prestigio-a-ascensao--4104",
+    "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094",
+    "title": "Leilões de Prestígio: A Ascensão de 400% na Liquidez de Ativos Tangíveis como Refúgio de Imunidade Patrimonial",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJmME1HeFlEM2pPLUhTaDNqdjIwS3hHdy1aQjR2cF9odk1VT2F1dlpvUU5JMEF4Y1ppclhSZ0c0ZmhTT3psZWMyb0FTZVUybHBMaFlaUHNWRkZCbkM3RzJTR2M1NTRlZW14d00tMUQ2azhDVlU3c3huSENRR2pEQ0o3cWVWalpf0gGcAUFVX3lxTFBQcDVfNHBINHM3azZFR1JpQ2RRcXAtTHRNVzE4VEdaOS1BRzRQWi11RDV1b1lQUUFKelJoc2l3NlhINTIyeGFWZ2ZSQkhSNlJIMEoyWS1XX3lyZlZiLTY1SmdkVDRjWUtBQXEycUF4WVkwYTNsdVA5TDZRQ09aSlpfMnoxWnlSOHAxMTQ5VE03dnRZWlpyb2NmT1hOZw?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-28T11:19:24.103Z"
+  },
+  {
     "id": "art-bugatti-eb110-ss-de-michael-schu-6997",
     "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986",
     "title": "Bugatti EB110 SS de Michael Schumacher: O Ícone de 612 cv que Define o Valor de Mercado em 8,5 Milhões de Dólares",
