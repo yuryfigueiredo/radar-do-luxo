@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-megaiate-o-custo-operacional-de--5486",
+    "slug": "megaiate-o-custo-operacional-de-10-do-valor-de-aquisicao-e-a-fisica-do-deslocamento-em-aco-naval-5477",
+    "title": "Megaiate: O Custo Operacional de 10% do Valor de Aquisição e a Física do Deslocamento em Aço Naval",
+    "image": "https://images.unsplash.com/photo-1621277224630-81d9af65e40c?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmdweHRUcFJpTVlpakYxWUJvZk9DTEtyam5tRUZGVTk4R3o3SEdqNUxjakR3a3FVQWw1YkZzVkZVWmlrM2J5YUNWTlRqTVlnazZ1MWRqY1lDWUtmYnRzMzdRUEJrVGpSNE9aY1doTUl5NUJ3cm5GTUpVOGtmR3N3bVliYzZCOXlFNkQzZWxYZGJrWGlteUVPY2JOLTU?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-29T22:06:35.485Z"
+  },
+  {
     "id": "art-ferrari-312-t4-de-jody-scheckter-6738",
     "slug": "ferrari-312-t4-de-jody-scheckter-o-campeao-v12-de-efeito-solo-que-multiplicou-seu-preco-historico-por-cem-6670",
     "title": "Ferrari 312 T4 de Jody Scheckter: O Campeão V12 de Efeito Solo que Multiplicou seu Preço Histórico por Cem",

@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-megaiate-o-custo-operacional-de--5486",
+    "slug": "megaiate-o-custo-operacional-de-10-do-valor-de-aquisicao-e-a-fisica-do-deslocamento-em-aco-naval-5477",
+    "title": "Megaiate: O Custo Operacional de 10% do Valor de Aquisição e a Física do Deslocamento em Aço Naval",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1621277224630-81d9af65e40c?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A posse de um megaiate transcende a transação comercial, consolidando-se como uma operação logística de alta complexidade regida pelas leis inegociáveis da hidrodinâmica e da depreciação técnica.",
+    "contentParagraphs": [
+      "A soberania sobre o oceano possui uma métrica fria. A manutenção de uma embarcação de grande porte exige um aporte anual de aproximadamente 10% do valor venal do casco. O custo não reside apenas na tripulação ou no combustível, mas na preservação de sistemas críticos sob a corrosão galvânica constante. Manter um sistema de estabilização giroscópica em operação é, essencialmente, lutar contra a entropia do salitre.",
+      "A telemetria de um megaiate revela números severos. O coeficiente de arrasto, embora secundário em relação à massa, dita o consumo de combustível em regimes de cruzeiro de longa distância. Motores diesel-elétricos operando em ciclos de carga parcial exigem monitoramento constante de pressão de óleo e temperatura de exaustão em Inconel. A estrutura precisa de monitoramento de fadiga em soldas de casco, onde a força G lateral, embora sutil, exerce ciclos de estresse contínuos sobre a superestrutura de alumínio.",
+      "A liquidez de um ativo naval é inversamente proporcional à sua complexidade técnica. O mercado secundário pune severamente embarcações com histórico de manutenção incompleto ou sistemas eletrônicos obsoletos. Enquanto um motor de combustão interna bem conservado retém valor, a obsolescência de sistemas de navegação e automação de bordo acelera a desvalorização patrimonial. A gestão de um megaiate é, portanto, um exercício de engenharia financeira aplicada à preservação da integridade estrutural.",
+      "O veredito é matemático. A propriedade de um megaiate não é um investimento de retorno financeiro, mas um compromisso com a excelência operacional. Aquele que ignora a necessidade de docagens preventivas ou a atualização sistemática de seus componentes de propulsão incorre no erro fatal de transformar um refúgio de mobilidade em um passivo estático. No Radar do Luxo, entendemos que a verdadeira liberdade náutica é sustentada pela precisão absoluta da manutenção preventiva."
+    ],
+    "content_paragraphs": [
+      "A soberania sobre o oceano possui uma métrica fria. A manutenção de uma embarcação de grande porte exige um aporte anual de aproximadamente 10% do valor venal do casco. O custo não reside apenas na tripulação ou no combustível, mas na preservação de sistemas críticos sob a corrosão galvânica constante. Manter um sistema de estabilização giroscópica em operação é, essencialmente, lutar contra a entropia do salitre.",
+      "A telemetria de um megaiate revela números severos. O coeficiente de arrasto, embora secundário em relação à massa, dita o consumo de combustível em regimes de cruzeiro de longa distância. Motores diesel-elétricos operando em ciclos de carga parcial exigem monitoramento constante de pressão de óleo e temperatura de exaustão em Inconel. A estrutura precisa de monitoramento de fadiga em soldas de casco, onde a força G lateral, embora sutil, exerce ciclos de estresse contínuos sobre a superestrutura de alumínio.",
+      "A liquidez de um ativo naval é inversamente proporcional à sua complexidade técnica. O mercado secundário pune severamente embarcações com histórico de manutenção incompleto ou sistemas eletrônicos obsoletos. Enquanto um motor de combustão interna bem conservado retém valor, a obsolescência de sistemas de navegação e automação de bordo acelera a desvalorização patrimonial. A gestão de um megaiate é, portanto, um exercício de engenharia financeira aplicada à preservação da integridade estrutural.",
+      "O veredito é matemático. A propriedade de um megaiate não é um investimento de retorno financeiro, mas um compromisso com a excelência operacional. Aquele que ignora a necessidade de docagens preventivas ou a atualização sistemática de seus componentes de propulsão incorre no erro fatal de transformar um refúgio de mobilidade em um passivo estático. No Radar do Luxo, entendemos que a verdadeira liberdade náutica é sustentada pela precisão absoluta da manutenção preventiva."
+    ],
+    "specs": {
+      "Custo_Manutencao_Anual": "10% do valor de mercado",
+      "Degradacao_Corrosiva": "Oxidação galvânica acelerada",
+      "Sistemas_Criticos": "Estabilizadores giroscópicos e propulsão diesel-elétrica",
+      "Fator_Depreciacao": "Obsolescência de sistemas eletrônicos",
+      "Exigencia_Estrutural": "Monitoramento de fadiga em soldas de alumínio"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2026-12-29T22:06:35.485Z",
+    "published_at": "2026-12-29T22:06:35.485Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmdweHRUcFJpTVlpakYxWUJvZk9DTEtyam5tRUZGVTk4R3o3SEdqNUxjakR3a3FVQWw1YkZzVkZVWmlrM2J5YUNWTlRqTVlnazZ1MWRqY1lDWUtmYnRzMzdRUEJrVGpSNE9aY1doTUl5NUJ3cm5GTUpVOGtmR3N3bVliYzZCOXlFNkQzZWxYZGJrWGlteUVPY2JOLTU?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORmdweHRUcFJpTVlpakYxWUJvZk9DTEtyam5tRUZGVTk4R3o3SEdqNUxjakR3a3FVQWw1YkZzVkZVWmlrM2J5YUNWTlRqTVlnazZ1MWRqY1lDWUtmYnRzMzdRUEJrVGpSNE9aY1doTUl5NUJ3cm5GTUpVOGtmR3N3bVliYzZCOXlFNkQzZWxYZGJrWGlteUVPY2JOLTU?oc=5"
+  },
+  {
     "id": "art-ferrari-312-t4-de-jody-scheckter-6738",
     "slug": "ferrari-312-t4-de-jody-scheckter-o-campeao-v12-de-efeito-solo-que-multiplicou-seu-preco-historico-por-cem-6670",
     "title": "Ferrari 312 T4 de Jody Scheckter: O Campeão V12 de Efeito Solo que Multiplicou seu Preço Histórico por Cem",
@@ -1397,67 +1449,20 @@ export const ARTICLES = [
     "published_at": "2026-12-13T18:24:00.000Z",
     "sourceUrl": "https://www.thesupercarblog.com/exclusive-paganis-next-hypercar-could-be-a-zonda-inspired-utopia-f/",
     "source_url": "https://www.thesupercarblog.com/exclusive-paganis-next-hypercar-could-be-a-zonda-inspired-utopia-f/"
-  },
-  {
-    "id": "art-cartier-crash-1967-7156",
-    "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156",
-    "title": "Cartier Crash de 1967: os HK$ 15,6 Milhões e os Três Exemplares de Londres que Valeram um Recorde Mundial",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "13 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O Cartier Crash de cerca de 1967 vendido na Important Watches da Sotheby's em abril abriu a HK$ 3 milhões (£ 289 mil), foi disputado por oito arrematantes durante nove minutos e fechou em HK$ 15,6 milhões (aproximadamente £ 1,5 milhão) — novo recorde mundial para qualquer relógio de pulso da maison, e um de apenas três exemplares daquele ano saídos da filial londrina sob Jean-Jacques Cartier. Os números vêm do relatório de Joshua Hendren para a 10 Magazine: em maio, a Phillips em Genebra somou £ 73 milhões e 43 recordes em dois dias, com arrematantes de 74 países; um Patek Philippe Ref. 2523 World Time passou de £ 7,7 milhões (US$ 10,2 milhões), o dobro da estimativa; e um Akrivia AK-06 em aço, um de 25, bateu £ 2,95 milhões. Sam Hines, da Sotheby's, e Remi Guillemin, da Christie's, descrevem a mesma virada demográfica: há vinte anos 85% dos compradores eram dealers; hoje são colecionadores privados, parte deles no início dos trinta.",
-    "contentParagraphs": [
-      "O martelo levou nove minutos para cair, e o número que ficou foi HK$ 15,6 milhões — cerca de £ 1,5 milhão — pelo Cartier Crash de por volta de 1967 posto à venda na Important Watches da Sotheby's em abril, com abertura em HK$ 3 milhões (£ 289 mil). Oito arrematantes empurraram a caixa oval deformada para além de HK$ 7 milhões; os dois últimos, um colecionador japonês e um comprador recém-chegado do Oriente Médio, ficaram sozinhos até o alto do pavão. Sam Hines, chairman global de relógios da casa, descreveu o instante como “uma onda de emoções mistas — alegria, excitação e ansiedade, todas ao mesmo tempo”, e uma das maiores sensações do mundo. O resultado virou o novo recorde mundial para qualquer relógio de pulso da Cartier.",
-      "A escassez explica esse preço melhor que a moda. Naquele ano, a filial londrina da Cartier — então dirigida por Jean-Jacques Cartier, bisneto do fundador Louis-François — produziu três exemplares do Crash. Três caixas curvadas em ouro, num ateliê que trabalhava em tiragens tão pequenas que os sobreviventes de 1967 hoje ocupam o degrau mais alto da coleção, aquele que nenhum catálogo de novidade alcança. É a lição que o mercado acabou de aprender a pagar: há formas que só existem porque uma mão decidiu a curva, e dinheiro nenhum recompra o tempo que aquela decisão levou.",
-      "O Crash não foi exceção, foi sintoma com calendário. Em maio, a praça da Phillips em Genebra se tornou o leilão de relógios mais lucrativo já realizado: £ 73 milhões somados, 43 recordes mundiais em dois dias e arrematantes de 74 países. O lote líder foi um Patek Philippe Ref. 2523 World Time, acima de £ 7,7 milhões (US$ 10,2 milhões) — o dobro da estimativa e apenas o terceiro relógio de pulso vintage a passar de dez milhões de dólares numa sala. Nove relógios de F.P. Journe produziram seis recordes mundiais entre si, e um AK-06 da Akrivia, microbrand de Genebra, um dos só 25 exemplares em aço, bateu £ 2,95 milhões: a manufatura independente, a que vive de buril e não de linha de montagem, assumiu o topo da tabela.",
-      "Mudou o número, mudou sobretudo quem senta na sala. Hines fala de um contingente crescente de fortunas chegando à coleção “a um ritmo nunca visto”, com o Oriente Médio entre as regiões que mais crescem e a Ucrânia emergindo como fonte nova de compradores ricos. “Durante décadas a idade média de um colecionador era 50. Hoje, alguns dos compradores mais importantes do mundo estão no início dos trinta”, diz ele, e nota que o desenho da caixa passou a pesar tanto quanto a complicação dentro dela. Remi Guillemin, chefe de relógios para Europa e Américas na Christie's, descreve um público tão bem instruído que o trabalho da casa deixou de ser explicar e virou surpreender: “o difícil, e o interessante, é conseguir surpreender os colecionadores quando abrem o catálogo a cada seis meses”. Vinte anos atrás, 85% dos compradores da Sotheby's eram dealers que conheciam o mercado por dentro; hoje a mesma proporção é de colecionadores privados, igualmente preparados e mais silenciosos — escondem o que vão arrematar por medo de que a informação vaze, a concorrência apareça e o preço suba.",
-      "A escada de valores é o argumento mais frio dessa história, e ela sobe depressa. Um Patek Philippe Ref. 2499 em ouro rosa, um dos quatro exemplares conhecidos, foi arrematado neste ano por mais de £ 7,5 milhões; o mesmo relógio havia feito cerca de £ 3,2 milhões em 2014 e £ 1,7 milhão em 2008. Hines marca o ponto de virada em 2014, quando o Henry Graves Jr Supercomplication bateu £ 15 milhões na Sotheby's de Genebra, e afirma que os leilões de relógios já caminham no mesmo patamar de algumas categorias de belas-artes em valor por lote. O que ainda não foi precificado está um degrau abaixo: os primeiros Roger Dubuis, montados sobre movimentos de Le Brassus, giram em torno de £ 19 mil, e Franck Muller antigos e Reverso da Jaeger-LeCoultre começam a buscar dinheiro sério. Para quem mede luxo em horas de mão e não em unidades por ano, a conta está fechada — o mercado descobriu, com atraso e com recorde, que não se fabrica mais o que já foi feito."
-    ],
-    "content_paragraphs": [
-      "O martelo levou nove minutos para cair, e o número que ficou foi HK$ 15,6 milhões — cerca de £ 1,5 milhão — pelo Cartier Crash de por volta de 1967 posto à venda na Important Watches da Sotheby's em abril, com abertura em HK$ 3 milhões (£ 289 mil). Oito arrematantes empurraram a caixa oval deformada para além de HK$ 7 milhões; os dois últimos, um colecionador japonês e um comprador recém-chegado do Oriente Médio, ficaram sozinhos até o alto do pavão. Sam Hines, chairman global de relógios da casa, descreveu o instante como “uma onda de emoções mistas — alegria, excitação e ansiedade, todas ao mesmo tempo”, e uma das maiores sensações do mundo. O resultado virou o novo recorde mundial para qualquer relógio de pulso da Cartier.",
-      "A escassez explica esse preço melhor que a moda. Naquele ano, a filial londrina da Cartier — então dirigida por Jean-Jacques Cartier, bisneto do fundador Louis-François — produziu três exemplares do Crash. Três caixas curvadas em ouro, num ateliê que trabalhava em tiragens tão pequenas que os sobreviventes de 1967 hoje ocupam o degrau mais alto da coleção, aquele que nenhum catálogo de novidade alcança. É a lição que o mercado acabou de aprender a pagar: há formas que só existem porque uma mão decidiu a curva, e dinheiro nenhum recompra o tempo que aquela decisão levou.",
-      "O Crash não foi exceção, foi sintoma com calendário. Em maio, a praça da Phillips em Genebra se tornou o leilão de relógios mais lucrativo já realizado: £ 73 milhões somados, 43 recordes mundiais em dois dias e arrematantes de 74 países. O lote líder foi um Patek Philippe Ref. 2523 World Time, acima de £ 7,7 milhões (US$ 10,2 milhões) — o dobro da estimativa e apenas o terceiro relógio de pulso vintage a passar de dez milhões de dólares numa sala. Nove relógios de F.P. Journe produziram seis recordes mundiais entre si, e um AK-06 da Akrivia, microbrand de Genebra, um dos só 25 exemplares em aço, bateu £ 2,95 milhões: a manufatura independente, a que vive de buril e não de linha de montagem, assumiu o topo da tabela.",
-      "Mudou o número, mudou sobretudo quem senta na sala. Hines fala de um contingente crescente de fortunas chegando à coleção “a um ritmo nunca visto”, com o Oriente Médio entre as regiões que mais crescem e a Ucrânia emergindo como fonte nova de compradores ricos. “Durante décadas a idade média de um colecionador era 50. Hoje, alguns dos compradores mais importantes do mundo estão no início dos trinta”, diz ele, e nota que o desenho da caixa passou a pesar tanto quanto a complicação dentro dela. Remi Guillemin, chefe de relógios para Europa e Américas na Christie's, descreve um público tão bem instruído que o trabalho da casa deixou de ser explicar e virou surpreender: “o difícil, e o interessante, é conseguir surpreender os colecionadores quando abrem o catálogo a cada seis meses”. Vinte anos atrás, 85% dos compradores da Sotheby's eram dealers que conheciam o mercado por dentro; hoje a mesma proporção é de colecionadores privados, igualmente preparados e mais silenciosos — escondem o que vão arrematar por medo de que a informação vaze, a concorrência apareça e o preço suba.",
-      "A escada de valores é o argumento mais frio dessa história, e ela sobe depressa. Um Patek Philippe Ref. 2499 em ouro rosa, um dos quatro exemplares conhecidos, foi arrematado neste ano por mais de £ 7,5 milhões; o mesmo relógio havia feito cerca de £ 3,2 milhões em 2014 e £ 1,7 milhão em 2008. Hines marca o ponto de virada em 2014, quando o Henry Graves Jr Supercomplication bateu £ 15 milhões na Sotheby's de Genebra, e afirma que os leilões de relógios já caminham no mesmo patamar de algumas categorias de belas-artes em valor por lote. O que ainda não foi precificado está um degrau abaixo: os primeiros Roger Dubuis, montados sobre movimentos de Le Brassus, giram em torno de £ 19 mil, e Franck Muller antigos e Reverso da Jaeger-LeCoultre começam a buscar dinheiro sério. Para quem mede luxo em horas de mão e não em unidades por ano, a conta está fechada — o mercado descobriu, com atraso e com recorde, que não se fabrica mais o que já foi feito."
-    ],
-    "specs": {
-      "Recorde estabelecido": "Cartier Crash c.1967 arrematado por HK$ 15,6 milhões (~£ 1,5 milhão) na Important Watches da Sotheby's em abril, após nove minutos e oito arrematantes; abertura em HK$ 3 milhões (£ 289 mil)",
-      "Procedência": "Um de apenas três exemplares daquele ano saídos da filial londrina da Cartier, então dirigida por Jean-Jacques Cartier, bisneto do fundador Louis-François",
-      "Praça de referência": "Phillips Genebra, maio: £ 73 milhões no total, 43 recordes mundiais em dois dias, arrematantes de 74 países",
-      "Lote líder": "Patek Philippe Ref. 2523 World Time acima de £ 7,7 milhões (US$ 10,2 milhões) — o dobro da estimativa e só o terceiro relógio de pulso vintage a passar de US$ 10 milhões",
-      "Escadinha de valor": "Patek Philippe Ref. 2499 em ouro rosa, um de quatro conhecidos: £ 1,7 milhão em 2008, cerca de £ 3,2 milhões em 2014, mais de £ 7,5 milhões em 2026",
-      "Próxima onda": "Primeiros Roger Dubuis sobre movimentos de Le Brassus ainda em torno de £ 19 mil; Franck Muller antigos e Jaeger-LeCoultre Reverso em reprecificação"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 86,
-    "ranking_score": 86,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-13T15:23:26.000Z",
-    "published_at": "2026-12-13T15:23:26.000Z",
-    "sourceUrl": "https://10magazine.com/precious-time-tw77/",
-    "source_url": "https://10magazine.com/precious-time-tw77/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "DESTINOS",
+    "title": "Superiates: O Déficit Crítico de 50.00...",
+    "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406"
+  },
+  {
+    "id": "film-2",
     "category": "ESTILO",
     "title": "A Parure de Safiras de 1932: O Rei Car...",
     "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
@@ -1465,7 +1470,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "RELOGIOS",
     "title": "C by Romain Gauthier Red Gold Edition:...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
@@ -1473,7 +1478,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Ferrari 250 Testa Rossa 0744: o V12 de...",
     "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
@@ -1481,7 +1486,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "RELOGIOS",
     "title": "Czapek Mount Erebus Aurum: os 10 Exemp...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
@@ -1489,20 +1494,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "RELOGIOS",
     "title": "Singer Reimagined Sayyid: os 15 Exempl...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo"
-  },
-  {
-    "id": "film-6",
-    "category": "RELOGIOS",
-    "title": "Anel de Rubi Birmanês na Christie's No...",
-    "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima"
   }
 ];
 
