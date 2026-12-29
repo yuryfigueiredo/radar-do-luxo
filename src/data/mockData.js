@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-312-t4-de-jody-scheckter-6738",
+    "slug": "ferrari-312-t4-de-jody-scheckter-o-campeao-v12-de-efeito-solo-que-multiplicou-seu-preco-historico-por-cem-6670",
+    "title": "Ferrari 312 T4 de Jody Scheckter: O Campeão V12 de Efeito Solo que Multiplicou seu Preço Histórico por Cem",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "A máquina que garantiu o último título mundial de pilotos da Scuderia no século XX retorna ao asfalto não como relíquia estática, mas como um manifesto mecânico de alumínio e titânio.",
+    "contentParagraphs": [
+      "A gravidade cede diante do aço e do alumínio estressado. O motor boxer de 12 cilindros opostos respira fundo através de trombetas individuais de admissão enquanto o chassi tubular e monocoque absorve as cargas G laterais mais brutais já registradas na era áurea da Fórmula 1. Cada componente desta Ferrari 312 T4 foi forjado sob a exigência matemática de Maranello em 1979.",
+      "O propulsor Tipo 015 entrega potência de forma visceral a 12.000 RPM, exigindo tolerâncias de mícrons em suas camisas de cilindro e bielas de titânio. Sob a carenagem vermelha, o fluxo de Venturi gerado pelos túneis de efeito solo cola o monolugar ao asfalto com uma força hidrodinâmica implacável, desafiando a física pura a cada inserção em curvas de alta velocidade.",
+      "Cem vezes o valor nominal pago em 1982 não reflete apenas especulação financeira, mas a raridade inegociável de um chassi que cruzou a linha de chegada na frente sob o comando de um piloto campeão. É a valorização implacável do patrimônio de competição, onde o metal operado em ateliê se transforma em ativo de custódia inestimável.",
+      "Enquanto o mercado automotivo cede à esterilização digital e à eletrificação silenciosa, este V12 aspirado permanece como uma estátua de fogo e ruído. O veredito do asfalto é definitivo: certas obras de engenharia mecânica não apenas resistem ao tempo, mas devoram as décadas em rotação máxima."
+    ],
+    "content_paragraphs": [
+      "A gravidade cede diante do aço e do alumínio estressado. O motor boxer de 12 cilindros opostos respira fundo através de trombetas individuais de admissão enquanto o chassi tubular e monocoque absorve as cargas G laterais mais brutais já registradas na era áurea da Fórmula 1. Cada componente desta Ferrari 312 T4 foi forjado sob a exigência matemática de Maranello em 1979.",
+      "O propulsor Tipo 015 entrega potência de forma visceral a 12.000 RPM, exigindo tolerâncias de mícrons em suas camisas de cilindro e bielas de titânio. Sob a carenagem vermelha, o fluxo de Venturi gerado pelos túneis de efeito solo cola o monolugar ao asfalto com uma força hidrodinâmica implacável, desafiando a física pura a cada inserção em curvas de alta velocidade.",
+      "Cem vezes o valor nominal pago em 1982 não reflete apenas especulação financeira, mas a raridade inegociável de um chassi que cruzou a linha de chegada na frente sob o comando de um piloto campeão. É a valorização implacável do patrimônio de competição, onde o metal operado em ateliê se transforma em ativo de custódia inestimável.",
+      "Enquanto o mercado automotivo cede à esterilização digital e à eletrificação silenciosa, este V12 aspirado permanece como uma estátua de fogo e ruído. O veredito do asfalto é definitivo: certas obras de engenharia mecânica não apenas resistem ao tempo, mas devoram as décadas em rotação máxima."
+    ],
+    "specs": {
+      "motor": "V12 boxer a 180 graus, 2.992 cc, aspirado",
+      "potencia": "515 cv a 12.000 RPM",
+      "transmissao": "Transmissão transversal manual de 5 velocidades",
+      "chassi": "Monocoque em alumínio com painéis estruturais honeycombed",
+      "tiragem": "Chassi 041, exemplar único pilotado por Jody Scheckter",
+      "avaliacao": "Multiplicador de 100x sobre o valor de aquisição de 1982"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 90,
+    "ranking_score": 90,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-29T18:37:26.738Z",
+    "published_at": "2026-12-29T18:37:26.738Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUZjUkxGTnpUWGZMWjZtYTFoUTc0ZHZfLUh6Y192MEJrX1RRMEFYd1BGay16VUFSUzdEaXlhakRBczhkNUQ2dFB3Q3NDaWNUUEpJSDVsNjBqOURDel9tMHk1aXNkcGIxRWVQOEttOWhhVWNFV0phSUZScDZWTm9qZWZCaHY?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUZjUkxGTnpUWGZMWjZtYTFoUTc0ZHZfLUh6Y192MEJrX1RRMEFYd1BGay16VUFSUzdEaXlhakRBczhkNUQ2dFB3Q3NDaWNUUEpJSDVsNjBqOURDel9tMHk1aXNkcGIxRWVQOEttOWhhVWNFV0phSUZScDZWTm9qZWZCaHY?oc=5"
+  },
+  {
     "id": "art-rolex-daytona-os-4-exemplares-de-3119",
     "slug": "rolex-daytona-os-4-exemplares-de-leilao-com-martelos-acima-de-17-milhoes-de-dolares-e-a-proveniencia-de-aco-inoxidavel-3101",
     "title": "Rolex Daytona: Os 4 Exemplares de Leilão com Martelos Acima de 17 Milhões de Dólares e a Proveniência de Aço Inoxidável",
@@ -1399,67 +1452,20 @@ export const ARTICLES = [
     "published_at": "2026-12-13T15:23:26.000Z",
     "sourceUrl": "https://10magazine.com/precious-time-tw77/",
     "source_url": "https://10magazine.com/precious-time-tw77/"
-  },
-  {
-    "id": "art-lurssen-49-por-cento-royal-group-7348",
-    "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348",
-    "title": "Lürssen: os 49% com controle conjunto que um veículo de Cayman pediu a um estaleiro de 1875",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "13 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O Bundeskartellamt publicou em 4 de dezembro de 2026 a notificação B11-110/26, registrada em 1º de dezembro: a Jupiter Special Opportunities I (Cayman) Ltd — veículo da Royal Group, de Abu Dhabi, presidida por Sheikh Tahnoon bin Zayed Al Nahyan — pede 49% das cotas e controle conjunto de duas sociedades, a Lürssen Werft Bremen GmbH & Co. KG e a Global Shipyard B.V. Pela inteligência de construção do YachtBuyer, a casa tem 11 superyachts ativos para entregar entre 2027 e 2032, oito acima de 100 metros, com mais de 1,2 quilômetro de casco em construção. O valor não foi divulgado, e a primeira fase da revisão alemã vence no início de janeiro de 2027.",
-    "contentParagraphs": [
-      "O Bundeskartellamt publicou em 4 de dezembro de 2026 uma notificação de controle de concentrações registrada três dias antes, em 1º de dezembro, sob o número B11-110/26. No documento, a compradora tem nome e endereço: Jupiter Special Opportunities I (Cayman) Ltd, de George Town, nas Ilhas Cayman, veículo que o próprio registro identifica como da Royal Group. O alvo são 49% das cotas de duas sociedades, com controle conjunto sobre as duas — a Lürssen Werft Bremen GmbH & Co. KG, de Bremen, e a Global Shipyard B.V., de Aerdenhout, na Holanda. Foi por esse formulário que se soube que o grupo de Abu Dhabi quer sentar à mesa de um estaleiro que a mesma família conduz desde 1875.",
-      "A escolha das duas sociedades não é burocracia, é alavanca. Registros comerciais alemães citados pelo Powerboat News colocam a Global Shipyard B.V. como sócia-general da LBG 2-KG, registrada em fevereiro de 2016 como sócia-general da Lürssen Werft Bremen; e o Lürssen Maritime Beteiligungen — holding das famílias dos primos Peter e Friedrich Lürssen — figura como único sócio-limitado do estaleiro de Bremen. Entrar no topo dessa cadeia, e não em cada galpão, é o que faz um pacote de duas empresas cobrir a operação inteira: o Yacht Style acrescenta, lendo os mesmos registros, que as unidades de Hamburgo e Rendsburg estão direta ou indiretamente sob a unidade de Bremen. Controle conjunto, num desenho assim, não é assento consultivo — é veto sobre decisão estratégica.",
-      "O que esse veto alcança tem metro linear. A notificação lista como mercados afetados a construção e a venda de megaiates, o projeto e a construção de iates e embarcações de apoio, componentes e equipamento offshore, e o reparo, a manutenção, a conversão e a modernização de navios. A carteira medida pela inteligência de construção do YachtBuyer em dezembro de 2026 dá 11 superyachts ativos com entrega entre 2027 e 2032, oito deles acima de 100 metros, comprimento médio de 115 metros, maior projeto em 165 metros e mais de 1,2 quilômetro de casco em construção. No ano que fechou, a casa entregou seis iates acima de 75 metros, anunciou € 50 milhões em obras em Rendsburg e abriu centro de serviços no Port Tarraco, na Espanha.",
-      "A relação entre as partes não começa num formulário. O topo da tonelagem construída em Bremen tem sotaque emiradense: o Azzam, 180,61 metros lançados em Bremen-Vegesack em 2013 e reportado como encomenda do falecido Sheikh Khalifa bin Zayed, e o Blue, 160 metros entregues em julho de 2022 e apontados como de Sheikh Mansour bin Zayed. Ao lado deles, o A+ de 147,25 metros e o Opera de 146,35 metros — os três administrados pela Al Seer Marine, subsidiária listada da International Holding Company, segundo o Yacht Style. A mesma teia sobe até o comprador: o Powerboat News registra que a Royal Group é acionista majoritária da Pal Group of Companies, que detém a maior parte da IHC, e a casa é presidida por Sheikh Tahnoon bin Zayed Al Nahyan, Deputy Ruler de Abu Dhabi, conselheiro nacional de segurança dos Emirados e irmão do presidente. Um comprador que já é armador do estaleiro não precisa ser convencido do produto; precisa de preço, de governança e de regulador.",
-      "Restam as três coisas que a notificação ainda não responde, e uma que ela responde com data. O valor do pacote não foi divulgado — nem neste negócio nem no anterior: a venda da Naval Vessels Lürssen à Rheinmetall, concluída em 1º de março de 2026, também saiu sem preço e deixou a casa construindo apenas iates. A Lürssen confirmou que a família aceitou uma parceria estratégica com a Royal Group, condicionada à aprovação regulatória. E o calendário é duro: sob as regras alemãs, o Bundeskartellamt tem um mês a partir da notificação para fechar a primeira fase, o que põe a decisão no início de janeiro de 2027, salvo abertura de investigação aprofundada. 49% é minoria no papel. O que muda o jogo é a segunda metade da frase — o controle conjunto sobre 1,2 quilômetro de cascos em construção, num estaleiro que nunca teve sócio externo em 151 anos."
-    ],
-    "content_paragraphs": [
-      "O Bundeskartellamt publicou em 4 de dezembro de 2026 uma notificação de controle de concentrações registrada três dias antes, em 1º de dezembro, sob o número B11-110/26. No documento, a compradora tem nome e endereço: Jupiter Special Opportunities I (Cayman) Ltd, de George Town, nas Ilhas Cayman, veículo que o próprio registro identifica como da Royal Group. O alvo são 49% das cotas de duas sociedades, com controle conjunto sobre as duas — a Lürssen Werft Bremen GmbH & Co. KG, de Bremen, e a Global Shipyard B.V., de Aerdenhout, na Holanda. Foi por esse formulário que se soube que o grupo de Abu Dhabi quer sentar à mesa de um estaleiro que a mesma família conduz desde 1875.",
-      "A escolha das duas sociedades não é burocracia, é alavanca. Registros comerciais alemães citados pelo Powerboat News colocam a Global Shipyard B.V. como sócia-general da LBG 2-KG, registrada em fevereiro de 2016 como sócia-general da Lürssen Werft Bremen; e o Lürssen Maritime Beteiligungen — holding das famílias dos primos Peter e Friedrich Lürssen — figura como único sócio-limitado do estaleiro de Bremen. Entrar no topo dessa cadeia, e não em cada galpão, é o que faz um pacote de duas empresas cobrir a operação inteira: o Yacht Style acrescenta, lendo os mesmos registros, que as unidades de Hamburgo e Rendsburg estão direta ou indiretamente sob a unidade de Bremen. Controle conjunto, num desenho assim, não é assento consultivo — é veto sobre decisão estratégica.",
-      "O que esse veto alcança tem metro linear. A notificação lista como mercados afetados a construção e a venda de megaiates, o projeto e a construção de iates e embarcações de apoio, componentes e equipamento offshore, e o reparo, a manutenção, a conversão e a modernização de navios. A carteira medida pela inteligência de construção do YachtBuyer em dezembro de 2026 dá 11 superyachts ativos com entrega entre 2027 e 2032, oito deles acima de 100 metros, comprimento médio de 115 metros, maior projeto em 165 metros e mais de 1,2 quilômetro de casco em construção. No ano que fechou, a casa entregou seis iates acima de 75 metros, anunciou € 50 milhões em obras em Rendsburg e abriu centro de serviços no Port Tarraco, na Espanha.",
-      "A relação entre as partes não começa num formulário. O topo da tonelagem construída em Bremen tem sotaque emiradense: o Azzam, 180,61 metros lançados em Bremen-Vegesack em 2013 e reportado como encomenda do falecido Sheikh Khalifa bin Zayed, e o Blue, 160 metros entregues em julho de 2022 e apontados como de Sheikh Mansour bin Zayed. Ao lado deles, o A+ de 147,25 metros e o Opera de 146,35 metros — os três administrados pela Al Seer Marine, subsidiária listada da International Holding Company, segundo o Yacht Style. A mesma teia sobe até o comprador: o Powerboat News registra que a Royal Group é acionista majoritária da Pal Group of Companies, que detém a maior parte da IHC, e a casa é presidida por Sheikh Tahnoon bin Zayed Al Nahyan, Deputy Ruler de Abu Dhabi, conselheiro nacional de segurança dos Emirados e irmão do presidente. Um comprador que já é armador do estaleiro não precisa ser convencido do produto; precisa de preço, de governança e de regulador.",
-      "Restam as três coisas que a notificação ainda não responde, e uma que ela responde com data. O valor do pacote não foi divulgado — nem neste negócio nem no anterior: a venda da Naval Vessels Lürssen à Rheinmetall, concluída em 1º de março de 2026, também saiu sem preço e deixou a casa construindo apenas iates. A Lürssen confirmou que a família aceitou uma parceria estratégica com a Royal Group, condicionada à aprovação regulatória. E o calendário é duro: sob as regras alemãs, o Bundeskartellamt tem um mês a partir da notificação para fechar a primeira fase, o que põe a decisão no início de janeiro de 2027, salvo abertura de investigação aprofundada. 49% é minoria no papel. O que muda o jogo é a segunda metade da frase — o controle conjunto sobre 1,2 quilômetro de cascos em construção, num estaleiro que nunca teve sócio externo em 151 anos."
-    ],
-    "specs": {
-      "Registro regulatório": "Bundeskartellamt, processo B11-110/26 — notificação registrada em 1º de dezembro de 2026 e publicada em 4 de dezembro de 2026",
-      "Estrutura da compra": "49% das cotas e controle conjunto de duas sociedades: Lürssen Werft Bremen GmbH & Co. KG (Bremen) e Global Shipyard B.V. (Aerdenhout, Holanda)",
-      "Comprador": "Jupiter Special Opportunities I (Cayman) Ltd, de George Town, veículo identificado como da Royal Group, presidida por Sheikh Tahnoon bin Zayed Al Nahyan",
-      "Carteira do estaleiro": "11 superyachts ativos para entrega entre 2027 e 2032, oito acima de 100 m, comprimento médio de 115 m e maior projeto em 165 m (YachtBuyer construction intelligence, dezembro de 2026)",
-      "Precedente societário": "Naval Vessels Lürssen vendida à Rheinmetall em 1º de março de 2026 sem preço divulgado; a casa constrói apenas iates desde então",
-      "Prazo da revisão": "Fase 1 do controle de concentrações alemão tem um mês a partir da notificação — decisão esperada para o início de janeiro de 2027"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-13T11:25:02.000Z",
-    "published_at": "2026-12-13T11:25:02.000Z",
-    "sourceUrl": "https://powerboat.news/royal-group-seeks-49-percent-stake-in-lurssen/",
-    "source_url": "https://powerboat.news/royal-group-seeks-49-percent-stake-in-lurssen/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "ESTILO",
+    "title": "A Parure de Safiras de 1932: O Rei Car...",
+    "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
+    "tag": "CURADORIA RADAR",
+    "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932"
+  },
+  {
+    "id": "film-2",
     "category": "RELOGIOS",
     "title": "C by Romain Gauthier Red Gold Edition:...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
@@ -1467,7 +1473,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Ferrari 250 Testa Rossa 0744: o V12 de...",
     "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
@@ -1475,7 +1481,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "RELOGIOS",
     "title": "Czapek Mount Erebus Aurum: os 10 Exemp...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
@@ -1483,7 +1489,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "RELOGIOS",
     "title": "Singer Reimagined Sayyid: os 15 Exempl...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
@@ -1491,20 +1497,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "RELOGIOS",
     "title": "Anel de Rubi Birmanês na Christie's No...",
     "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Pagani Utopia F: os 160 carros do rumo...",
-    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv"
   }
 ];
 

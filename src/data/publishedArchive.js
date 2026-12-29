@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-ferrari-312-t4-de-jody-scheckter-6738",
+    "slug": "ferrari-312-t4-de-jody-scheckter-o-campeao-v12-de-efeito-solo-que-multiplicou-seu-preco-historico-por-cem-6670",
+    "title": "Ferrari 312 T4 de Jody Scheckter: O Campeão V12 de Efeito Solo que Multiplicou seu Preço Histórico por Cem",
+    "image": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWUZjUkxGTnpUWGZMWjZtYTFoUTc0ZHZfLUh6Y192MEJrX1RRMEFYd1BGay16VUFSUzdEaXlhakRBczhkNUQ2dFB3Q3NDaWNUUEpJSDVsNjBqOURDel9tMHk1aXNkcGIxRWVQOEttOWhhVWNFV0phSUZScDZWTm9qZWZCaHY?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-29T18:37:26.738Z"
+  },
+  {
     "id": "art-rolex-daytona-os-4-exemplares-de-3119",
     "slug": "rolex-daytona-os-4-exemplares-de-leilao-com-martelos-acima-de-17-milhoes-de-dolares-e-a-proveniencia-de-aco-inoxidavel-3101",
     "title": "Rolex Daytona: Os 4 Exemplares de Leilão com Martelos Acima de 17 Milhões de Dólares e a Proveniência de Aço Inoxidável",
