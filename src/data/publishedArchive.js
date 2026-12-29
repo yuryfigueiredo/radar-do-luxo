@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-dubai-sothebys-international-rea-8045",
+    "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035",
+    "title": "Dubai Sotheby’s International Realty: A Estadia de 45 Dias a Bordo do Superiate Dinástico nas Águas do Golfo Pérsico",
+    "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb1dlNktWT1FjcGhKdkxPU2h4cjg2cmgyX3NQUm15ZlZ0RHJ0OU1YUTdYUmxPNi1hSEJ2TGJCYm9faFZzX1A5U01lcmUtZERucU9oNk1SdFo1bHk5TFhKaUhpaXE2bFdVbjRDTXc3dw?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-29T01:23:28.045Z"
+  },
+  {
     "id": "art-christies-o-fechamento-anual-de--2099",
     "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081",
     "title": "Christie's: O Fechamento Anual de 8,5 Bilhões de Dólares que Consagrou Três Recordes Absolutos de Pollock, Brancusi e Rothko",

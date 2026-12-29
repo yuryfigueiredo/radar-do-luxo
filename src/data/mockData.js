@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-dubai-sothebys-international-rea-8045",
+    "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035",
+    "title": "Dubai Sotheby’s International Realty: A Estadia de 45 Dias a Bordo do Superiate Dinástico nas Águas do Golfo Pérsico",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "28 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Uma análise balística da temporada náutica em Dubai, onde cascos de deslocamento rápido em alumínio naval ancoram a soberania de fortunas transnacionais.",
+    "contentParagraphs": [
+      "O Golfo Pérsico exige respeito estrutural. Enquanto o mercado massificado consome embarcações descartáveis de fibra plástica sob o sol de 45 graus, a elite global adota uma abordagem cirúrgica: alugar ou posicionar superiates de 60 metros com constelações de estabilizadores giroscópicos e tripulações treinadas sob rigor militar. As marinas de Dubai não servem para contemplação passiva; operam como docas secas de transações fiduciárias onde contratos multibilionários são assinados sobre mesas de teca birmanesa polida à mão.",
+      "A engenharia naval aplicada a estas embarcações redefine a física dos oceanos quentes. Motores MTU de doze cilindros em V geram propulsão contínua enquanto sistemas avançados de dessalinização a vácuo garantem autonomia hídrica absoluta para semanas em alto-mar. O casco, estruturado em ligas metálicas de alta resistência curadas com tolerâncias de mícrons, corta a ondulação curta e agressiva do estreito sem transmitir vibração alguma aos salões revestidos em carvalho fumê e mármore Calacatta.",
+      "A temporada a bordo não tolera improvisos logísticos. Helipontos com certificação comercial recebem bimotores corporativos diretamente dos hangares do Al Maktoum, enquanto garagens submersas abrigam tenders customizados e submersíveis de bolso para exploração dos recifes artificiais de Palm Jebel Ali. Cada detalhe operacional é monitorado por telemetria inercial via satélite, garantindo que o microclima interno permaneça rigorosamente estável, independentemente da umidade sufocante do exterior.",
+      "No tabuleiro geopolítico da riqueza contemporânea, passar a estação a bordo nas águas emiradenses é um manifesto de imunidade temporal. A arquitetura naval de alto luxo aqui descrita não busca aplausos nas redes sociais; ela sela acordos de governança dinástica longe dos olhos curiosos, navegando em silêncio absoluto sobre uma almofada de cavitação controlada por inteligência artificial."
+    ],
+    "content_paragraphs": [
+      "O Golfo Pérsico exige respeito estrutural. Enquanto o mercado massificado consome embarcações descartáveis de fibra plástica sob o sol de 45 graus, a elite global adota uma abordagem cirúrgica: alugar ou posicionar superiates de 60 metros com constelações de estabilizadores giroscópicos e tripulações treinadas sob rigor militar. As marinas de Dubai não servem para contemplação passiva; operam como docas secas de transações fiduciárias onde contratos multibilionários são assinados sobre mesas de teca birmanesa polida à mão.",
+      "A engenharia naval aplicada a estas embarcações redefine a física dos oceanos quentes. Motores MTU de doze cilindros em V geram propulsão contínua enquanto sistemas avançados de dessalinização a vácuo garantem autonomia hídrica absoluta para semanas em alto-mar. O casco, estruturado em ligas metálicas de alta resistência curadas com tolerâncias de mícrons, corta a ondulação curta e agressiva do estreito sem transmitir vibração alguma aos salões revestidos em carvalho fumê e mármore Calacatta.",
+      "A temporada a bordo não tolera improvisos logísticos. Helipontos com certificação comercial recebem bimotores corporativos diretamente dos hangares do Al Maktoum, enquanto garagens submersas abrigam tenders customizados e submersíveis de bolso para exploração dos recifes artificiais de Palm Jebel Ali. Cada detalhe operacional é monitorado por telemetria inercial via satélite, garantindo que o microclima interno permaneça rigorosamente estável, independentemente da umidade sufocante do exterior.",
+      "No tabuleiro geopolítico da riqueza contemporânea, passar a estação a bordo nas águas emiradenses é um manifesto de imunidade temporal. A arquitetura naval de alto luxo aqui descrita não busca aplausos nas redes sociais; ela sela acordos de governança dinástica longe dos olhos curiosos, navegando em silêncio absoluto sobre uma almofada de cavitação controlada por inteligência artificial."
+    ],
+    "specs": {
+      "Comprimento Total": "62 Metros",
+      "Propulsão": "2x Motores MTU 16V 4000 M73",
+      "Casco": "Alumínio Naval com Reforço em Titânio",
+      "Autonomia": "4.500 Milhas Náuticas a 12 nós",
+      "Capacidade de Convidados": "12 passageiros em 6 suítes master"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 83,
+    "ranking_score": 83,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-29T01:23:28.045Z",
+    "published_at": "2026-12-29T01:23:28.045Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb1dlNktWT1FjcGhKdkxPU2h4cjg2cmgyX3NQUm15ZlZ0RHJ0OU1YUTdYUmxPNi1hSEJ2TGJCYm9faFZzX1A5U01lcmUtZERucU9oNk1SdFo1bHk5TFhKaUhpaXE2bFdVbjRDTXc3dw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xb1dlNktWT1FjcGhKdkxPU2h4cjg2cmgyX3NQUm15ZlZ0RHJ0OU1YUTdYUmxPNi1hSEJ2TGJCYm9faFZzX1A5U01lcmUtZERucU9oNk1SdFo1bHk5TFhKaUhpaXE2bFdVbjRDTXc3dw?oc=5"
+  },
+  {
     "id": "art-christies-o-fechamento-anual-de--2099",
     "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081",
     "title": "Christie's: O Fechamento Anual de 8,5 Bilhões de Dólares que Consagrou Três Recordes Absolutos de Pollock, Brancusi e Rothko",
@@ -1419,69 +1471,20 @@ export const ARTICLES = [
     "published_at": "2026-12-11T22:22:30.000Z",
     "sourceUrl": "https://www.motor1.com/news/818349/de-tomaso-p72-mexico-delivery/",
     "source_url": "https://www.motor1.com/news/818349/de-tomaso-p72-mexico-delivery/"
-  },
-  {
-    "id": "art-bugatti-tourbillon-pur-sang-7318",
-    "slug": "bugatti-tourbillon-equipe-pur-sang-prototipo-final-validacao-cobre-rodas-20-21-polegadas-radiador",
-    "title": "Bugatti Tourbillon Équipe Pur Sang: o Protótipo Final de Validação em Cobre com Rodas de 20 e 21 Polegadas que Dão 8% Mais Ar ao Radiador",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "11 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Bugatti-Tourbillon-final-prototype-6.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Bugatti revelou em 8 de dezembro de 2026 o Tourbillon Final Validation Prototype em Glossy Copper, montado com o pacote Équipe Pur Sang: rodas direcionais de 20 polegadas na frente e 21 atrás, que a própria casa mede entregando até 8% mais ar ao radiador traseiro, além de splitter dedicado, asa com endplates, difusor específico e escapamento de oito ponteiras. O V16 8,3 litros aspirado declara 1.000 cv a 9.000 rpm, os três motores elétricos somam 800 cv, e a série tem 250 exemplares a partir de € 3.800.000. O protótipo de validação não está à venda.",
-    "contentParagraphs": [
-      "A Bugatti mostrou em 8 de dezembro de 2026, pelos próprios canais, o Tourbillon Final Validation Prototype acabado em Glossy Copper. É o último carro do programa de validação antes da série, e a demonstração mais franca que a casa já fez do pacote Équipe Pur Sang: dianteira em cobre metálico, terço traseiro em carbono exposto com tinta marrom, teto de vidro e oito ponteiras de escape. O exemplar não está à venda — existe para que os 250 compradores vejam o pacote montado sobre um chassi que ainda roda teste.",
-      "O dado mais duro do pacote está na roda. São aros direcionais de 20 polegadas na frente e 21 atrás, de raios longos e finos, construídos de maneira distinta para o lado esquerdo e o direito. A geometria existe para mexer no fluxo: a Bugatti mede até 8% de ar adicional no radiador traseiro. Num V16 de 8,3 litros que precisa girar a 9.000 rpm para entregar os 1.000 cv declarados, refrigeração não é detalhe de catálogo — é a janela de operação do motor.",
-      "O resto do Équipe Pur Sang é aerodinâmica declarada peça por peça: splitter dianteiro dedicado, asa traseira sob medida com pequenas endplates, inserções de fibra de carbono na tampa do motor, difusor traseiro específico e o escapamento de oito ponteiras. A casa descreve o conjunto como ganho de eficiência aerodinâmica e de força descendente. O nome vem da divisão histórica de competição da marca, e a assinatura aparece bordada na face inferior da asa, sobre o letreiro BUGATTI iluminado da lanterna que atravessa a traseira inteira.",
-      "A plataforma é a mesma anunciada em 20 de março de 2025, quando as configurações começaram no Château Saint Jean, em Molsheim: 8,3 litros de V16 aspirado entregando 1.000 cv, três motores elétricos somando 800 cv, 1.800 cv combinados. A tiragem é de 250 exemplares, cada um a partir de € 3.800.000. A imprensa especializada calcula o pacote em cerca de US$ 240.000 — número que a Bugatti nunca publicou, e que por isso vale como ordem de grandeza, não como tabela.",
-      "Dentro, o cobre desce para o couro cognac com acentos Terre d'Or e inserções marrom-chocolate nos bancos Performance, incluídos no pacote em Alcantara integral, com costura branca Équipe Pur Sang nos encostos de cabeça. O painel segue sendo o gesto mais teimoso do projeto: um conjunto de inspiração relojoeira suíça fixo à estrutura, que não gira com o volante — é o aro que gira em torno dele. Console, miolo e aro ficam em carbono exposto, com comandos em metal polido.",
-      "O programa que este carro encerra foi desenhado em extremos: pista sob calor alto no sul da Espanha, frio ártico e neve, com Mate Rimac ao volante de um protótipo em estrada gelada. O Tourbillon foi revelado em junho de 2024 como sucessor do Chiron, o primeiro Bugatti sem o W16. O cobre deste exemplar é a última vez que a casa abre o capô do teste diante do público — e a vez em que admite, em milímetros de aro, que o gargalo de um aspirado de 9.000 rpm é arrefecimento."
-    ],
-    "content_paragraphs": [
-      "A Bugatti mostrou em 8 de dezembro de 2026, pelos próprios canais, o Tourbillon Final Validation Prototype acabado em Glossy Copper. É o último carro do programa de validação antes da série, e a demonstração mais franca que a casa já fez do pacote Équipe Pur Sang: dianteira em cobre metálico, terço traseiro em carbono exposto com tinta marrom, teto de vidro e oito ponteiras de escape. O exemplar não está à venda — existe para que os 250 compradores vejam o pacote montado sobre um chassi que ainda roda teste.",
-      "O dado mais duro do pacote está na roda. São aros direcionais de 20 polegadas na frente e 21 atrás, de raios longos e finos, construídos de maneira distinta para o lado esquerdo e o direito. A geometria existe para mexer no fluxo: a Bugatti mede até 8% de ar adicional no radiador traseiro. Num V16 de 8,3 litros que precisa girar a 9.000 rpm para entregar os 1.000 cv declarados, refrigeração não é detalhe de catálogo — é a janela de operação do motor.",
-      "O resto do Équipe Pur Sang é aerodinâmica declarada peça por peça: splitter dianteiro dedicado, asa traseira sob medida com pequenas endplates, inserções de fibra de carbono na tampa do motor, difusor traseiro específico e o escapamento de oito ponteiras. A casa descreve o conjunto como ganho de eficiência aerodinâmica e de força descendente. O nome vem da divisão histórica de competição da marca, e a assinatura aparece bordada na face inferior da asa, sobre o letreiro BUGATTI iluminado da lanterna que atravessa a traseira inteira.",
-      "A plataforma é a mesma anunciada em 20 de março de 2025, quando as configurações começaram no Château Saint Jean, em Molsheim: 8,3 litros de V16 aspirado entregando 1.000 cv, três motores elétricos somando 800 cv, 1.800 cv combinados. A tiragem é de 250 exemplares, cada um a partir de € 3.800.000. A imprensa especializada calcula o pacote em cerca de US$ 240.000 — número que a Bugatti nunca publicou, e que por isso vale como ordem de grandeza, não como tabela.",
-      "Dentro, o cobre desce para o couro cognac com acentos Terre d'Or e inserções marrom-chocolate nos bancos Performance, incluídos no pacote em Alcantara integral, com costura branca Équipe Pur Sang nos encostos de cabeça. O painel segue sendo o gesto mais teimoso do projeto: um conjunto de inspiração relojoeira suíça fixo à estrutura, que não gira com o volante — é o aro que gira em torno dele. Console, miolo e aro ficam em carbono exposto, com comandos em metal polido.",
-      "O programa que este carro encerra foi desenhado em extremos: pista sob calor alto no sul da Espanha, frio ártico e neve, com Mate Rimac ao volante de um protótipo em estrada gelada. O Tourbillon foi revelado em junho de 2024 como sucessor do Chiron, o primeiro Bugatti sem o W16. O cobre deste exemplar é a última vez que a casa abre o capô do teste diante do público — e a vez em que admite, em milímetros de aro, que o gargalo de um aspirado de 9.000 rpm é arrefecimento."
-    ],
-    "specs": {
-      "Propulsão / Calibre": "V16 aspirado de 8,3 litros com 1.000 cv a 9.000 rpm, mais três motores elétricos de 800 cv — 1.800 cv combinados",
-      "Rodas / Fluxo de arrefecimento": "Aros direcionais de 20 polegadas na frente e 21 atrás, raios longos e construção distinta por lado; até 8% mais ar no radiador traseiro",
-      "Aerodinâmica / Pacote": "Splitter dianteiro dedicado, asa traseira sob medida com endplates, difusor específico, inserções de carbono na tampa do motor e escapamento de oito ponteiras",
-      "Acabamento / Procedência": "Glossy Copper na dianteira e carbono exposto com tinta marrom na traseira, teto de vidro; interior em couro cognac com acentos Terre d'Or",
-      "Tiragem / Cotação": "250 exemplares a partir de € 3.800.000; o Équipe Pur Sang é calculado pela imprensa em cerca de US$ 240.000, valor não publicado pela casa",
-      "Programa / Validação": "Calor alto no sul da Espanha, frio ártico e neve com Mate Rimac ao volante; o protótipo mostrado em 8 de dezembro de 2026 não está à venda"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-11T18:38:40.000Z",
-    "published_at": "2026-12-11T18:38:40.000Z",
-    "sourceUrl": "https://www.thesupercarblog.com/bugatti-shows-off-final-tourbillon-validation-prototype-in-glossy-copper/",
-    "source_url": "https://www.thesupercarblog.com/bugatti-shows-off-final-tourbillon-validation-prototype-in-glossy-copper/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Pagani Utopia F: os 160 carros do rumo...",
+    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv"
+  },
+  {
+    "id": "film-2",
     "category": "RELOGIOS",
     "title": "Cartier Crash de 1967: os HK$ 15,6 Mil...",
     "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
@@ -1489,7 +1492,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "DESTINOS",
     "title": "Lürssen: os 49% com controle conjunto ...",
     "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
@@ -1497,7 +1500,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Bugatti descapotável: as 199 unidades ...",
     "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
@@ -1505,7 +1508,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Rimac Nevera: os 275,74 km/h em Ré de ...",
     "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
@@ -1513,20 +1516,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ARQUITETURA",
     "title": "Breaking Ground em Abu Dhabi: US$ 10,6...",
     "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
     "tag": "CURADORIA RADAR",
     "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Ferrari 330 GTC de 1966: o Colombo V12...",
-    "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil"
   }
 ];
 
