@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-the-william-a-richardson-collect-5822",
+    "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740",
+    "title": "The William A. Richardson Collection: 1.200 Garrafas de Destilados Raros que Desafiam a Liquidez do Mercado Global",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A coleção de William A. Richardson não é apenas um inventário de destilados, mas um ativo de soberania patrimonial cujas estimativas de arremate prometem redefinir o teto de valor do whisky americano em leilões de alta governança.",
+    "contentParagraphs": [
+      "O silêncio mineral que envolve as adegas onde repousa o acervo de William A. Richardson é a prova definitiva de que o tempo, quando engarrafado, torna-se a moeda mais estável do mercado de luxo. Não falamos aqui de consumo, mas de custódia fiduciária de ativos líquidos que, por sua escassez, transcendem a volatilidade das bolsas de valores. Cada lote é um fragmento de história americana, preservado em vidro e selado com a precisão de um ativo de reserva de valor.",
+      "A análise técnica deste portfólio revela uma tolerância de conservação de nível museológico, com garrafas que mantêm o nível de preenchimento original, selos de chumbo intactos e uma proveniência documentada que elimina qualquer ruído de dúvida sobre a autenticidade. Estamos diante de 1.200 unidades que, em conjunto, operam como uma carteira de investimentos diversificada em barris de carvalho carbonizado, cujas notas de degustação — baunilha, couro, tabaco úmido — são apenas subprodutos sensoriais de um valor intrínseco calculado em milhões de dólares.",
+      "Ao observar a cronologia destas destilarias, percebe-se a construção de um patrimônio imune às modas passageiras e aos ciclos de euforia coletiva. O mercado de whisky americano tem demonstrado uma resiliência matemática invejável, com taxas de valorização que superam ativos tangíveis tradicionais, como imóveis de alto padrão ou arte contemporânea de segunda linha. A liquidez aqui é imediata, mas a sabedoria dinástica dita que a retenção é o único caminho para a preservação de capital em longo prazo.",
+      "O veredito do Radar do Luxo é claro: esta coleção representa o ápice da curadoria privada. Enquanto investidores casuais buscam retornos rápidos em ativos de descarte, o verdadeiro colecionador entende que o leilão de Richardson é uma oportunidade única de aquisição de um legado. É, essencialmente, a consolidação de uma soberania patrimonial que se recusa a ser diluída pela inflação ou pela incerteza geopolítica, mantendo-se firme como um pilar de opulência discreta e inabalável."
+    ],
+    "content_paragraphs": [
+      "O silêncio mineral que envolve as adegas onde repousa o acervo de William A. Richardson é a prova definitiva de que o tempo, quando engarrafado, torna-se a moeda mais estável do mercado de luxo. Não falamos aqui de consumo, mas de custódia fiduciária de ativos líquidos que, por sua escassez, transcendem a volatilidade das bolsas de valores. Cada lote é um fragmento de história americana, preservado em vidro e selado com a precisão de um ativo de reserva de valor.",
+      "A análise técnica deste portfólio revela uma tolerância de conservação de nível museológico, com garrafas que mantêm o nível de preenchimento original, selos de chumbo intactos e uma proveniência documentada que elimina qualquer ruído de dúvida sobre a autenticidade. Estamos diante de 1.200 unidades que, em conjunto, operam como uma carteira de investimentos diversificada em barris de carvalho carbonizado, cujas notas de degustação — baunilha, couro, tabaco úmido — são apenas subprodutos sensoriais de um valor intrínseco calculado em milhões de dólares.",
+      "Ao observar a cronologia destas destilarias, percebe-se a construção de um patrimônio imune às modas passageiras e aos ciclos de euforia coletiva. O mercado de whisky americano tem demonstrado uma resiliência matemática invejável, com taxas de valorização que superam ativos tangíveis tradicionais, como imóveis de alto padrão ou arte contemporânea de segunda linha. A liquidez aqui é imediata, mas a sabedoria dinástica dita que a retenção é o único caminho para a preservação de capital em longo prazo.",
+      "O veredito do Radar do Luxo é claro: esta coleção representa o ápice da curadoria privada. Enquanto investidores casuais buscam retornos rápidos em ativos de descarte, o verdadeiro colecionador entende que o leilão de Richardson é uma oportunidade única de aquisição de um legado. É, essencialmente, a consolidação de uma soberania patrimonial que se recusa a ser diluída pela inflação ou pela incerteza geopolítica, mantendo-se firme como um pilar de opulência discreta e inabalável."
+    ],
+    "specs": {
+      "volume_total": "1.200 garrafas raras",
+      "foco_geografico": "Kentucky e Tennessee, USA",
+      "estado_conservacao": "Nível de preenchimento original (High Fill)",
+      "natureza_do_ativo": "Reserva de valor em destilados de coleção",
+      "estimativa_de_mercado": "Recorde histórico para categoria americana"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 86,
+    "ranking_score": 86,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2026-12-29T09:20:15.822Z",
+    "published_at": "2026-12-29T09:20:15.822Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSW9BNGplcTF3ZE1KZFlmLXZ1S05pMV9WS1VCQW9WZWZqc3h5YTBJM3luc0FYU1N3cXZyOWpEZWNYVWZVcWRSbmF3VWpRYmprVkJPbm5WVFRHcWtUaXdnZG5UaFVZYVZ1SFl3SlNqUC1zRGJqNEVTSEVzdkVsdXpUYk9idnlvWHBZdUpnek5pRXV2cVQtZHRzWHhTdU1JZ3pUZS1wa04xcGlqT0E5T1NRU08xRXVOTm8?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSW9BNGplcTF3ZE1KZFlmLXZ1S05pMV9WS1VCQW9WZWZqc3h5YTBJM3luc0FYU1N3cXZyOWpEZWNYVWZVcWRSbmF3VWpRYmprVkJPbm5WVFRHcWtUaXdnZG5UaFVZYVZ1SFl3SlNqUC1zRGJqNEVTSEVzdkVsdXpUYk9idnlvWHBZdUpnek5pRXV2cVQtZHRzWHhTdU1JZ3pUZS1wa04xcGlqT0E5T1NRU08xRXVOTm8?oc=5"
+  },
+  {
     "id": "art-top-ships-a-negociacao-de-us-31--6076",
     "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034",
     "title": "Top Ships: A Negociação de US$ 31 Milhões do Suezmax M/T Eco Oceano CA e a Liquidez em Aço Naval de Alta Densidade",
@@ -1411,61 +1463,6 @@ export const ARTICLES = [
     "published_at": "2026-12-12T15:29:00.000Z",
     "sourceUrl": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/",
     "source_url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/"
-  },
-  {
-    "id": "art-ferrari-330-gtc-weber-4517",
-    "slug": "ferrari-330-gtc-1966-08963-colombo-v12-triplo-weber-426-mil-a-100-mil",
-    "title": "Ferrari 330 GTC de 1966: o Colombo V12 de triplo Weber que caiu de US$ 426.000 a US$ 100.000 em cinco meses sobre o mesmo número 08963",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "12 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://bringatrailer.com/wp-content/uploads/2026/11/Edits-5440-scaled-62251-lnOPLQ-1-copy-2026-12-01-dn0-8b274823226f4e5488f47b51d31a6e57.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O Ferrari 330 GTC de 1966 de chassi 08963 voltou à Bring a Trailer em consignação de dealer em Berkeley, California: lance atual de US$ 100.000, três lances e arremate marcado para 22 de dezembro de 2026 às 10h10 (horário do Pacífico). Em 23 de julho daquele mesmo ano o mesmo carro abriu 34 lances e parou em US$ 426.000 com reserva não atingida. Sob a carroceria Pininfarina está o Colombo Tipo 209, V12 de 4,0 litros com comando no cabeçote, três Webers e duas velas Marelli, enviado às rodas traseiras por torque tube até um câmbio manual de cinco marchas montado atrás.",
-    "contentParagraphs": [
-      "O número 08963 voltou à praça. O Ferrari 330 GTC de 1966 está oferecido em consignação de dealer em Berkeley, California, com lance atual de US$ 100.000 e arremate marcado para 22 de dezembro de 2026 às 10h10 no horário do Pacífico, na Bring a Trailer. Cinco meses antes, em 23 de julho de 2026, o mesmo carro abriu 34 lances e parou em US$ 426.000 com reserva não atingida, somando 21.386 visualizações e 1.748 observadores. Agora são três lances e 4.400 visualizações. A distância entre os dois números não é oscilação de mercado: é o mesmo metal, com o mesmo número estampado no bloco do motor.",
-      "Sob o capô dianteiro mora o Colombo Tipo 209: 4,0 litros, comando de válvulas no cabeçote, três Webers, duas velas de ignição Marelli e dois radiadores de óleo. A força sai por um torque tube até um câmbio manual de cinco marchas montado atrás do eixo — sem conversor de torque, sem dupla embreagem, sem nada entre o pé direito e o virabrequim. A frenagem é a disco assistido nas quatro rodas, com pinças de três pistões em cada canto, e a suspensão é independente com braços dublados, molas helicoidais e amortecedores tubulares. Rodas Campagnolo de 14 polegadas com fixação central e porcas de três orelhas, calçadas em Michelin XWX de 205 de largura. É um conjunto que se lê inteiro com as mãos, e nada nele depende de um mapa gravado.",
-      "A genealogia do modelo foi registrada em Genebra. O 330 GTC foi apresentado no Salón de 1966 com carroceria Pininfarina, que pegou a dianteira do 500 Superfast e a traseira arredondada do 275 GTS, sobre a entre-eixos de 2.400 mm do 275 GTB. Os detalhes de leitura são os de sempre daquela escola: para-choques dianteiro e traseiro divididos, saídas de ar nas abas, respiradouros circulares nas colunas e quatro pontas de escape. Foram construídos cerca de 600 exemplares. Este 08963 saiu de fábrica na cor Grigio Fumo e foi entregue novo ao dealer milanês M. Gaston Crepaldi Automobili em 14 de outubro de 1966, sendo vendido em 2 de novembro de 1966 ao primeiro proprietário, em Como.",
-      "A vida americana é datável linha por linha. O carro entrou nos Estados Unidos em 1973, passou por Virgínia e chegou à California nos anos 1980, quando trocou o cinza-fumaça pelo vermelho em que aparece hoje. No fim dos anos 2000 o trabalho mecânico ficou a cargo da Gran Touring Classics, de Long Beach, com Norbert Hofer à frente; o proprietário atual o comprou em 2010 e o levou ao Copperstate 1000 em 2011. A revisão de junho de 2024, executada pela Bill Attaway Restorations, de La Mesa, reconstruiu carburadores, linkage do acelerador e bomba mecânica de combustível, limpou tanques e distribuidores, trocou bomba elétrica, mangueiras e cilindro-mestre da embreagem, purgou o fluido de freio e montou os Michelin novos. O odômetro marca 53 mil milhas, cerca de 3 mil delas percorridas sob o dono atual.",
-      "O que o primeiro leilão provou é que a reserva estava acima do apetite do mercado em julho; o que o segundo mostra é que esse apetite não voltou. Entre as duas telas corre um ônus declarado: há lien sobre o carro, e o credor do proprietário precisa ser pago antes de o título mudar de mão, enquanto o registro venceu em 30 de junho de 2026 e descreve o veículo como modelo 1967. Acompanham o lote um relatório Marcel Massini, com cores originais, números de componentes e datas de montagem, e documentação do Automobile Club d'Italia. Para quem compra, o argumento não é a economia sobre os US$ 426.000 de julho: é que o Colombo de triplo Weber, a alavanca presa no gate metálico e as Campagnolo de fixação central seguem intactos — e a papelada que os acompanha é a mesma."
-    ],
-    "content_paragraphs": [
-      "O número 08963 voltou à praça. O Ferrari 330 GTC de 1966 está oferecido em consignação de dealer em Berkeley, California, com lance atual de US$ 100.000 e arremate marcado para 22 de dezembro de 2026 às 10h10 no horário do Pacífico, na Bring a Trailer. Cinco meses antes, em 23 de julho de 2026, o mesmo carro abriu 34 lances e parou em US$ 426.000 com reserva não atingida, somando 21.386 visualizações e 1.748 observadores. Agora são três lances e 4.400 visualizações. A distância entre os dois números não é oscilação de mercado: é o mesmo metal, com o mesmo número estampado no bloco do motor.",
-      "Sob o capô dianteiro mora o Colombo Tipo 209: 4,0 litros, comando de válvulas no cabeçote, três Webers, duas velas de ignição Marelli e dois radiadores de óleo. A força sai por um torque tube até um câmbio manual de cinco marchas montado atrás do eixo — sem conversor de torque, sem dupla embreagem, sem nada entre o pé direito e o virabrequim. A frenagem é a disco assistido nas quatro rodas, com pinças de três pistões em cada canto, e a suspensão é independente com braços dublados, molas helicoidais e amortecedores tubulares. Rodas Campagnolo de 14 polegadas com fixação central e porcas de três orelhas, calçadas em Michelin XWX de 205 de largura. É um conjunto que se lê inteiro com as mãos, e nada nele depende de um mapa gravado.",
-      "A genealogia do modelo foi registrada em Genebra. O 330 GTC foi apresentado no Salón de 1966 com carroceria Pininfarina, que pegou a dianteira do 500 Superfast e a traseira arredondada do 275 GTS, sobre a entre-eixos de 2.400 mm do 275 GTB. Os detalhes de leitura são os de sempre daquela escola: para-choques dianteiro e traseiro divididos, saídas de ar nas abas, respiradouros circulares nas colunas e quatro pontas de escape. Foram construídos cerca de 600 exemplares. Este 08963 saiu de fábrica na cor Grigio Fumo e foi entregue novo ao dealer milanês M. Gaston Crepaldi Automobili em 14 de outubro de 1966, sendo vendido em 2 de novembro de 1966 ao primeiro proprietário, em Como.",
-      "A vida americana é datável linha por linha. O carro entrou nos Estados Unidos em 1973, passou por Virgínia e chegou à California nos anos 1980, quando trocou o cinza-fumaça pelo vermelho em que aparece hoje. No fim dos anos 2000 o trabalho mecânico ficou a cargo da Gran Touring Classics, de Long Beach, com Norbert Hofer à frente; o proprietário atual o comprou em 2010 e o levou ao Copperstate 1000 em 2011. A revisão de junho de 2024, executada pela Bill Attaway Restorations, de La Mesa, reconstruiu carburadores, linkage do acelerador e bomba mecânica de combustível, limpou tanques e distribuidores, trocou bomba elétrica, mangueiras e cilindro-mestre da embreagem, purgou o fluido de freio e montou os Michelin novos. O odômetro marca 53 mil milhas, cerca de 3 mil delas percorridas sob o dono atual.",
-      "O que o primeiro leilão provou é que a reserva estava acima do apetite do mercado em julho; o que o segundo mostra é que esse apetite não voltou. Entre as duas telas corre um ônus declarado: há lien sobre o carro, e o credor do proprietário precisa ser pago antes de o título mudar de mão, enquanto o registro venceu em 30 de junho de 2026 e descreve o veículo como modelo 1967. Acompanham o lote um relatório Marcel Massini, com cores originais, números de componentes e datas de montagem, e documentação do Automobile Club d'Italia. Para quem compra, o argumento não é a economia sobre os US$ 426.000 de julho: é que o Colombo de triplo Weber, a alavanca presa no gate metálico e as Campagnolo de fixação central seguem intactos — e a papelada que os acompanha é a mesma."
-    ],
-    "specs": {
-      "Propulsão": "Colombo Tipo 209, V12 de 4,0 litros com comando de válvulas no cabeçote, três Weber, duas velas Marelli e dois radiadores de óleo",
-      "Transmissão": "Câmbio manual de cinco marchas montado atrás, acionado por torque tube, com alavanca presa a um gate metálico",
-      "Estrutura / Materiais": "Carroceria Pininfarina sobre entre-eixos de 2.400 mm; para-choques divididos, respiradouros circulares nas colunas e quatro pontas de escape; interior em couro preto para dois lugares",
-      "Chassi / Rodagem": "Suspensão independente com braços dublados e amortecedores tubulares nas quatro rodas; disco assistido com pinças de três pistões; rodas Campagnolo de 14 polegadas com fixação central",
-      "Procedência / História": "Entregue novo ao dealer M. Gaston Crepaldi Automobili, Milão, em 14 de outubro de 1966; nos Estados Unidos desde 1973; revisão de junho de 2024 pela Bill Attaway Restorations, de La Mesa",
-      "Leilão / Documentação": "Bring a Trailer, consignação de dealer em Berkeley, California; lance atual de US$ 100.000 e arremate em 22 de dezembro de 2026 às 10h10 PT; relatório Marcel Massini e documentação ACI"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-12T11:23:51.000Z",
-    "published_at": "2026-12-12T11:23:51.000Z",
-    "sourceUrl": "https://bringatrailer.com/listing/1966-ferrari-330-17-2/",
-    "source_url": "https://bringatrailer.com/listing/1966-ferrari-330-17-2/"
   }
 ];
 
@@ -1473,13 +1470,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "RELOGIOS",
+    "title": "Singer Reimagined Sayyid: os 15 Exempl...",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo"
+  },
+  {
+    "id": "film-2",
+    "category": "RELOGIOS",
     "title": "Anel de Rubi Birmanês na Christie's No...",
     "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Pagani Utopia F: os 160 carros do rumo...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
@@ -1487,7 +1492,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "RELOGIOS",
     "title": "Cartier Crash de 1967: os HK$ 15,6 Mil...",
     "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
@@ -1495,7 +1500,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "DESTINOS",
     "title": "Lürssen: os 49% com controle conjunto ...",
     "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
@@ -1503,20 +1508,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Bugatti descapotável: as 199 unidades ...",
     "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Rimac Nevera: os 275,74 km/h em Ré de ...",
-    "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
-    "tag": "CURADORIA RADAR",
-    "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras"
   }
 ];
 

@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-the-william-a-richardson-collect-5822",
+    "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740",
+    "title": "The William A. Richardson Collection: 1.200 Garrafas de Destilados Raros que Desafiam a Liquidez do Mercado Global",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSW9BNGplcTF3ZE1KZFlmLXZ1S05pMV9WS1VCQW9WZWZqc3h5YTBJM3luc0FYU1N3cXZyOWpEZWNYVWZVcWRSbmF3VWpRYmprVkJPbm5WVFRHcWtUaXdnZG5UaFVZYVZ1SFl3SlNqUC1zRGJqNEVTSEVzdkVsdXpUYk9idnlvWHBZdUpnek5pRXV2cVQtZHRzWHhTdU1JZ3pUZS1wa04xcGlqT0E5T1NRU08xRXVOTm8?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-29T09:20:15.822Z"
+  },
+  {
     "id": "art-top-ships-a-negociacao-de-us-31--6076",
     "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034",
     "title": "Top Ships: A Negociação de US$ 31 Milhões do Suezmax M/T Eco Oceano CA e a Liquidez em Aço Naval de Alta Densidade",
