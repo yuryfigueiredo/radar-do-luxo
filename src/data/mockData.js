@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-rolex-daytona-os-4-exemplares-de-3119",
+    "slug": "rolex-daytona-os-4-exemplares-de-leilao-com-martelos-acima-de-17-milhoes-de-dolares-e-a-proveniencia-de-aco-inoxidavel-3101",
+    "title": "Rolex Daytona: Os 4 Exemplares de Leilão com Martelos Acima de 17 Milhões de Dólares e a Proveniência de Aço Inoxidável",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A intersecção entre a precisão cronográfica e a escassez absoluta transforma o Daytona em um ativo de soberania patrimonial, onde cada variação de mostrador dita o valor de mercado.",
+    "contentParagraphs": [
+      "A história do Rolex Daytona nos leilões não é sobre o tempo, mas sobre a raridade mineral. O mostrador 'Paul Newman' não é apenas uma estética, é um documento de resistência física contra a obsolescência. O mercado de alta relojoaria observa, em silêncio, a conversão de aço inoxidável em liquidez absoluta. A luz incide sobre o acrílico abaulado, revelando a alma de uma era onde a manufatura era feita por mãos humanas, sem auxílio de algoritmos.",
+      "O calibre Valjoux 72, modificado pela Rolex, permanece como o coração pulsante desses exemplares de leilão. A precisão do escape, aliada à complexidade da cronografia manual, exige uma manutenção cirúrgica para preservar a integridade dos componentes originais. Cada parafuso retificado e cada ponte com anglage executada manualmente contam uma crônica de tolerâncias de mícrons que desafiam a degradação temporal. Não há aqui espaço para o erro ou para a modernização intrusiva.",
+      "A proveniência define a soberania. O Daytona de Paul Newman, arrematado por 17,8 milhões de dólares, estabeleceu uma métrica de valor que redefiniu o horizonte das grandes casas de leilão. O mercado não busca apenas o relógio; busca o vínculo histórico com a iconografia do século XX. É um jogo de paciência, onde a escassez de exemplares em estado original atua como uma barreira natural contra a inflação, mantendo o ativo em um refúgio de liquidez perpétua.",
+      "Ao analisar os resultados, percebemos que o valor reside na autenticidade das falhas de fabricação e na pátina do mostrador. O Daytona é a prova de que a engenharia suíça, quando desprovida de artifícios digitais, atinge a imunidade temporal. Estes cronógrafos não marcam horas; eles ancoram patrimônios. O veredito é matemático: o objeto de desejo tornou-se a própria definição de valor em uma economia volátil."
+    ],
+    "content_paragraphs": [
+      "A história do Rolex Daytona nos leilões não é sobre o tempo, mas sobre a raridade mineral. O mostrador 'Paul Newman' não é apenas uma estética, é um documento de resistência física contra a obsolescência. O mercado de alta relojoaria observa, em silêncio, a conversão de aço inoxidável em liquidez absoluta. A luz incide sobre o acrílico abaulado, revelando a alma de uma era onde a manufatura era feita por mãos humanas, sem auxílio de algoritmos.",
+      "O calibre Valjoux 72, modificado pela Rolex, permanece como o coração pulsante desses exemplares de leilão. A precisão do escape, aliada à complexidade da cronografia manual, exige uma manutenção cirúrgica para preservar a integridade dos componentes originais. Cada parafuso retificado e cada ponte com anglage executada manualmente contam uma crônica de tolerâncias de mícrons que desafiam a degradação temporal. Não há aqui espaço para o erro ou para a modernização intrusiva.",
+      "A proveniência define a soberania. O Daytona de Paul Newman, arrematado por 17,8 milhões de dólares, estabeleceu uma métrica de valor que redefiniu o horizonte das grandes casas de leilão. O mercado não busca apenas o relógio; busca o vínculo histórico com a iconografia do século XX. É um jogo de paciência, onde a escassez de exemplares em estado original atua como uma barreira natural contra a inflação, mantendo o ativo em um refúgio de liquidez perpétua.",
+      "Ao analisar os resultados, percebemos que o valor reside na autenticidade das falhas de fabricação e na pátina do mostrador. O Daytona é a prova de que a engenharia suíça, quando desprovida de artifícios digitais, atinge a imunidade temporal. Estes cronógrafos não marcam horas; eles ancoram patrimônios. O veredito é matemático: o objeto de desejo tornou-se a própria definição de valor em uma economia volátil."
+    ],
+    "specs": {
+      "calibre": "Valjoux 72 (modificado pela Rolex)",
+      "material": "Aço inoxidável 904L",
+      "frequencia": "18.000 vph",
+      "recorde_historico": "17.752.500 USD (Daytona Paul Newman Ref. 6239)",
+      "autenticidade": "Certificado de proveniência e histórico de leilão"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2026-12-29T17:10:33.119Z",
+    "published_at": "2026-12-29T17:10:33.119Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHp3WFVRWTk5M1k0dlFxQjhwZkU2bTBkZlVvaDJvcklKZnMtNldHc3JZMy0wYUFIbWgxZzdkMlMzT1pkOFJaY0xUTWdtcUlPM3N6SFNzOHQ3N2lsLWlaS2laNTFodk5WbE54VXhSbFFBYmt3SDBmZ1dYZ21PbTVXOElQOXFLTXNfa3NUajN5NUFMUWR2QzlYMnZGNmtNVGl1amcwcXdhLVpXZ3A3bXBJ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHp3WFVRWTk5M1k0dlFxQjhwZkU2bTBkZlVvaDJvcklKZnMtNldHc3JZMy0wYUFIbWgxZzdkMlMzT1pkOFJaY0xUTWdtcUlPM3N6SFNzOHQ3N2lsLWlaS2laNTFodk5WbE54VXhSbFFBYmt3SDBmZ1dYZ21PbTVXOElQOXFLTXNfa3NUajN5NUFMUWR2QzlYMnZGNmtNVGl1amcwcXdhLVpXZ3A3bXBJ?oc=5"
+  },
+  {
     "id": "art-saint-barthelemy-60-megaiates-co-4622",
     "slug": "saint-barthelemy-60-megaiates-confinados-e-a-colapso-energetico-do-eden-do-caribe-4510",
     "title": "Saint-Barthélemy: 60 Megaiates Confinados e a Colapso Energético do Éden do Caribe",
@@ -281,7 +333,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "29 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -309,10 +361,10 @@ export const ARTICLES = [
       "classe_naval": "Suezmax"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 83,
@@ -1402,67 +1454,20 @@ export const ARTICLES = [
     "published_at": "2026-12-13T11:25:02.000Z",
     "sourceUrl": "https://powerboat.news/royal-group-seeks-49-percent-stake-in-lurssen/",
     "source_url": "https://powerboat.news/royal-group-seeks-49-percent-stake-in-lurssen/"
-  },
-  {
-    "id": "art-bugatti-descapotavel-rumor-199-7341",
-    "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341",
-    "title": "Bugatti descapotável: as 199 unidades sem teto que o rumor dá ao V16 aspirado de 1.800 cv",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "12 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "The Supercar Blog escreveu em 9 de dezembro de 2026 que a Bugatti desenvolve um Tourbillon descapotável, possivelmente chamado Grand Sport, com revelação entre o segundo e o terceiro trimestre de 2027 e tiragem de 199 unidades — 51 a menos que os 250 cupês. O CarBuzz repassou o boato em 12 de dezembro com a ressalva que manda: a fábrica não confirmou nada. O resto é verificável na ficha que já existe: portas borboleta que carregam parte do teto e deixam uma espinha central, V16 8,3 litros aspirado da Cosworth com 1.000 cv a 9.000 rpm e 664 lb-ft, três motores elétricos, bateria de 25 kWh e 1.800 cv combinados.",
-    "contentParagraphs": [
-      "O Tourbillon ainda não entregou um chassi sequer a cliente, e a imprensa especializada já discute a versão sem teto. The Supercar Blog publicou em 9 de dezembro de 2026 que a Bugatti trabalha num descapotável do hipercarro — nome provável: Grand Sport — com revelação prevista entre o segundo e o terceiro trimestre de 2027 e produção limitada a 199 unidades. O cupê tem 250. O CarBuzz repassou o rumor em 12 de dezembro carregando a ressalva que importa: nenhuma palavra da fábrica confirma a existência do carro. Antes de qualquer número, essa é a régua do que segue — 199 é hipótese de mercado, não folha de pedido.",
-      "Tirar o teto de um monocoque de fibra de carbono é problema de estrutura, não de estilo. As portas borboleta do Tourbillon carregam parte do teto quando abrem e deixam uma espinha central na cobertura, segundo o CarScoops escreveu em 10 de dezembro de 2026; abrir a cabine significa remover essa peça e devolver rigidez torcional por outro caminho, com reforço em outro ponto do casco e a massa que esse reforço custa. A casa já fez o movimento inverso com manual: o Veyron Grand Sport recebeu teto rígido removível, não capota dobrável, e um guarda-chuva de lona para chuva leve — solução reaproveitada no Mistral W16 montado sobre a base Chiron. Da Chiron em si, a Bugatti nunca entregou um Grand Sport.",
-      "O que não muda é o que empurra. O bloco é o V16 de 8,3 litros aspirado desenvolvido com a Cosworth: 1.000 cv a 9.000 rpm e 664 lb-ft de torque, sem um turbo na equação. Três motores elétricos e uma bateria de 25 kWh entram no conjunto, com câmbio de oito marchas de dupla embreagem, e a soma declarada é 1.800 cv. A casa afirma 0 a 100 km/h em 2,0 segundos, 200 km/h em menos de 5, 300 km/h em menos de 10 e 400 km/h em menos de 25. São marcas de reta, colhidas com a cabine fechada. Num carro aberto, o fluxo que passa acima do capacete — e do crânio — deixa de ser o que o túnel de vento calculou no cupê, e é exatamente aí que um rumor desse tamanho vira programa de validação.",
-      "Existe evidência contra, e ela vem de dentro. O CarBuzz registra que comentários recentes de Mate Rimac apontam noutra direção: um Bugatti leve, despido de assistência híbrida, em vez de um descapotável de 1.800 cv. A favor do boato há duas coisas. A primeira é comercial: o cupê está esgotado há meses, e uma variante mais curta que a série é a alavanca óbvia para manter a fila acesa enquanto as entregas começam. A segunda é um relato concreto: Ahmed Amwell, empresário de Dubai que tem um Tourbillon encomendado, disse num vídeo de YouTube ter recebido convite privado para ver o carro aberto num lançamento reservado — o procedimento de costume da casa com seus clientes antes de qualquer anúncio público.",
-      "O que a diferença entre 199 e 250 revela não é o carro, é a aritmética da escassez: cortar 51 unidades e abrir o teto transforma um hipercarro em ativo de coleção antes de a primeira chave de roda tocar o asfalto. A física é mais seca que o marketing. Um monocoque desenhado com espinha central não recupera rigidez de graça quando a espinha sai, e 1.800 cv num casco reescrito pedem revalidação em pista, não em comunicado. Se o Grand Sport existir, ele chega depois de o cupê rodar. Se não existir, sobe o que já é medível: um aspirado de 8,3 litros que precisa de 9.000 rpm para entregar os 1.000 cv, sem turbo e sem simulador de som — número que nenhum boato de descapotável consegue desmentir."
-    ],
-    "content_paragraphs": [
-      "O Tourbillon ainda não entregou um chassi sequer a cliente, e a imprensa especializada já discute a versão sem teto. The Supercar Blog publicou em 9 de dezembro de 2026 que a Bugatti trabalha num descapotável do hipercarro — nome provável: Grand Sport — com revelação prevista entre o segundo e o terceiro trimestre de 2027 e produção limitada a 199 unidades. O cupê tem 250. O CarBuzz repassou o rumor em 12 de dezembro carregando a ressalva que importa: nenhuma palavra da fábrica confirma a existência do carro. Antes de qualquer número, essa é a régua do que segue — 199 é hipótese de mercado, não folha de pedido.",
-      "Tirar o teto de um monocoque de fibra de carbono é problema de estrutura, não de estilo. As portas borboleta do Tourbillon carregam parte do teto quando abrem e deixam uma espinha central na cobertura, segundo o CarScoops escreveu em 10 de dezembro de 2026; abrir a cabine significa remover essa peça e devolver rigidez torcional por outro caminho, com reforço em outro ponto do casco e a massa que esse reforço custa. A casa já fez o movimento inverso com manual: o Veyron Grand Sport recebeu teto rígido removível, não capota dobrável, e um guarda-chuva de lona para chuva leve — solução reaproveitada no Mistral W16 montado sobre a base Chiron. Da Chiron em si, a Bugatti nunca entregou um Grand Sport.",
-      "O que não muda é o que empurra. O bloco é o V16 de 8,3 litros aspirado desenvolvido com a Cosworth: 1.000 cv a 9.000 rpm e 664 lb-ft de torque, sem um turbo na equação. Três motores elétricos e uma bateria de 25 kWh entram no conjunto, com câmbio de oito marchas de dupla embreagem, e a soma declarada é 1.800 cv. A casa afirma 0 a 100 km/h em 2,0 segundos, 200 km/h em menos de 5, 300 km/h em menos de 10 e 400 km/h em menos de 25. São marcas de reta, colhidas com a cabine fechada. Num carro aberto, o fluxo que passa acima do capacete — e do crânio — deixa de ser o que o túnel de vento calculou no cupê, e é exatamente aí que um rumor desse tamanho vira programa de validação.",
-      "Existe evidência contra, e ela vem de dentro. O CarBuzz registra que comentários recentes de Mate Rimac apontam noutra direção: um Bugatti leve, despido de assistência híbrida, em vez de um descapotável de 1.800 cv. A favor do boato há duas coisas. A primeira é comercial: o cupê está esgotado há meses, e uma variante mais curta que a série é a alavanca óbvia para manter a fila acesa enquanto as entregas começam. A segunda é um relato concreto: Ahmed Amwell, empresário de Dubai que tem um Tourbillon encomendado, disse num vídeo de YouTube ter recebido convite privado para ver o carro aberto num lançamento reservado — o procedimento de costume da casa com seus clientes antes de qualquer anúncio público.",
-      "O que a diferença entre 199 e 250 revela não é o carro, é a aritmética da escassez: cortar 51 unidades e abrir o teto transforma um hipercarro em ativo de coleção antes de a primeira chave de roda tocar o asfalto. A física é mais seca que o marketing. Um monocoque desenhado com espinha central não recupera rigidez de graça quando a espinha sai, e 1.800 cv num casco reescrito pedem revalidação em pista, não em comunicado. Se o Grand Sport existir, ele chega depois de o cupê rodar. Se não existir, sobe o que já é medível: um aspirado de 8,3 litros que precisa de 9.000 rpm para entregar os 1.000 cv, sem turbo e sem simulador de som — número que nenhum boato de descapotável consegue desmentir."
-    ],
-    "specs": {
-      "Propulsão": "V16 8,3 litros aspirado desenvolvido com a Cosworth: 1.000 cv a 9.000 rpm e 664 lb-ft, sem turbo; três motores elétricos e bateria de 25 kWh fecham os 1.800 cv combinados",
-      "Transmissão / Declarações": "Câmbio de oito marchas de dupla embreagem; a casa afirma 0 a 100 km/h em 2,0 s, 200 km/h em menos de 5, 300 km/h em menos de 10 e 400 km/h em menos de 25",
-      "Tiragem em rumor": "199 unidades abertas contra 250 cupês — 51 a menos, se o boato publicado em 9 de dezembro de 2026 se confirmar",
-      "Janela de revelação": "Segundo ou terceiro trimestre de 2027, segundo The Supercar Blog; nenhuma confirmação da Bugatti até 12 de dezembro de 2026",
-      "Precedente estrutural": "Veyron Grand Sport com teto rígido removível e guarda-chuva de lona; Mistral W16 sobre a base Chiron; da Chiron, a casa nunca fez Grand Sport",
-      "Contraponto": "Comentários recentes de Mate Rimac, citados pelo CarBuzz, apontam para um Bugatti leve sem assistência híbrida — e não para um descapotável de 1.800 cv"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-13T01:25:00.000Z",
-    "published_at": "2026-12-13T01:25:00.000Z",
-    "sourceUrl": "https://carbuzz.com/convertible-bugatti-tourbillon-rumor/",
-    "source_url": "https://carbuzz.com/convertible-bugatti-tourbillon-rumor/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "RELOGIOS",
+    "title": "C by Romain Gauthier Red Gold Edition:...",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g"
+  },
+  {
+    "id": "film-2",
     "category": "SUPERCARROS",
     "title": "Ferrari 250 Testa Rossa 0744: o V12 de...",
     "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
@@ -1470,7 +1475,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "RELOGIOS",
     "title": "Czapek Mount Erebus Aurum: os 10 Exemp...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
@@ -1478,7 +1483,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "RELOGIOS",
     "title": "Singer Reimagined Sayyid: os 15 Exempl...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
@@ -1486,7 +1491,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "RELOGIOS",
     "title": "Anel de Rubi Birmanês na Christie's No...",
     "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
@@ -1494,20 +1499,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Pagani Utopia F: os 160 carros do rumo...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv"
-  },
-  {
-    "id": "film-6",
-    "category": "RELOGIOS",
-    "title": "Cartier Crash de 1967: os HK$ 15,6 Mil...",
-    "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156"
   }
 ];
 

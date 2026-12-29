@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-rolex-daytona-os-4-exemplares-de-3119",
+    "slug": "rolex-daytona-os-4-exemplares-de-leilao-com-martelos-acima-de-17-milhoes-de-dolares-e-a-proveniencia-de-aco-inoxidavel-3101",
+    "title": "Rolex Daytona: Os 4 Exemplares de Leilão com Martelos Acima de 17 Milhões de Dólares e a Proveniência de Aço Inoxidável",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHp3WFVRWTk5M1k0dlFxQjhwZkU2bTBkZlVvaDJvcklKZnMtNldHc3JZMy0wYUFIbWgxZzdkMlMzT1pkOFJaY0xUTWdtcUlPM3N6SFNzOHQ3N2lsLWlaS2laNTFodk5WbE54VXhSbFFBYmt3SDBmZ1dYZ21PbTVXOElQOXFLTXNfa3NUajN5NUFMUWR2QzlYMnZGNmtNVGl1amcwcXdhLVpXZ3A3bXBJ?oc=5",
+    "categorySlug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "publishedAt": "2026-12-29T17:10:33.119Z"
+  },
+  {
     "id": "art-saint-barthelemy-60-megaiates-co-4622",
     "slug": "saint-barthelemy-60-megaiates-confinados-e-a-colapso-energetico-do-eden-do-caribe-4510",
     "title": "Saint-Barthélemy: 60 Megaiates Confinados e a Colapso Energético do Éden do Caribe",
