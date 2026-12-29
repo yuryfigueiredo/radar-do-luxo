@@ -116,6 +116,57 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-saint-barthelemy-60-megaiates-co-4622",
+    "slug": "saint-barthelemy-60-megaiates-confinados-e-a-colapso-energetico-do-eden-do-caribe-4510",
+    "title": "Saint-Barthélemy: 60 Megaiates Confinados e a Colapso Energético do Éden do Caribe",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A saturação náutica nas Antilhas Francesas atinge o limite termodinâmico: quando 400 pés de aço e alumínio drenam a rede elétrica de Gustavia e desafiam a infraestrutura insular.",
+    "contentParagraphs": [
+      "O porto de Gustavia atingiu o ponto de ruptura. Lâminas d'água de cor esmeralda agora sustentam uma concentração inédita de cascos superiores a 250 pés, gerando filas de espera onde a primazia do ancoradouro não é ditada por soberania geopolítica, mas por quem dispõe de capital líquido para subornar o gerenciamento portuário. O espaço físico esgotou-se por completo nas boias de amarração e nos berços de concreto.",
+      "Enquanto isso, a infraestrutura elétrica local implodiu sob a demanda brutal de geradores de bordo operando em carga máxima. Cada megaiate ancorado funciona como uma pequena usina termelétrica flutuante, sugando megawatt-hora de uma ilha vulcânica cuja rede de distribuição jamais foi dimensionada para alimentar o luxo ocioso de bilionários isolados em seus salões revestidos em teca.",
+      "A matriz energética do enclave caribenho colapsou em blecautes sucessivos nas vilas de Lurin e Pointe Milou. A demanda simultânea por ar-condicionado central, dessalinizadores de alta vazão e sistemas de entretenimento a bordo superou a capacidade dos alternadores locais em mais de quarenta por cento, transformando o retiro tropical em um teste involuntário de resistência urbana.",
+      "A soberania marítima encontra agora seu limite térmico e logístico nas Antilhas. O excesso de oferta de riqueza líquida colidiu frontalmente com a finitude física da matéria insular, provando que nem mesmo a mais avançada engenharia naval é capaz de sustentar a arrogância flutuante quando falta energia para manter as luzes acesas nos conveses principais."
+    ],
+    "content_paragraphs": [
+      "O porto de Gustavia atingiu o ponto de ruptura. Lâminas d'água de cor esmeralda agora sustentam uma concentração inédita de cascos superiores a 250 pés, gerando filas de espera onde a primazia do ancoradouro não é ditada por soberania geopolítica, mas por quem dispõe de capital líquido para subornar o gerenciamento portuário. O espaço físico esgotou-se por completo nas boias de amarração e nos berços de concreto.",
+      "Enquanto isso, a infraestrutura elétrica local implodiu sob a demanda brutal de geradores de bordo operando em carga máxima. Cada megaiate ancorado funciona como uma pequena usina termelétrica flutuante, sugando megawatt-hora de uma ilha vulcânica cuja rede de distribuição jamais foi dimensionada para alimentar o luxo ocioso de bilionários isolados em seus salões revestidos em teca.",
+      "A matriz energética do enclave caribenho colapsou em blecautes sucessivos nas vilas de Lurin e Pointe Milou. A demanda simultânea por ar-condicionado central, dessalinizadores de alta vazão e sistemas de entretenimento a bordo superou a capacidade dos alternadores locais em mais de quarenta por cento, transformando o retiro tropical em um teste involuntário de resistência urbana.",
+      "A soberania marítima encontra agora seu limite térmico e logístico nas Antilhas. O excesso de oferta de riqueza líquida colidiu frontalmente com a finitude física da matéria insular, provando que nem mesmo a mais avançada engenharia naval é capaz de sustentar a arrogância flutuante quando falta energia para manter as luzes acesas nos conveses principais."
+    ],
+    "specs": {
+      "comprimento_medio_frota": "85 metros",
+      "demanda_energetica_pico": "4.5 MW por embarcação",
+      "capacidade_portuaria": "60 berços profundos",
+      "deficit_energetico_insular": "35 por cento"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-29T15:05:44.621Z",
+    "published_at": "2026-12-29T15:05:44.621Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fQVZUS0N3Q3RxUTBlZWNKbktsY2pFbmpoUG1RbEZMNzdoc1BRdUlYSVZhVEMyb1pLZjM2V2JHTWxGelU0TlZETG9VOF8?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fQVZUS0N3Q3RxUTBlZWNKbktsY2pFbmpoUG1RbEZMNzdoc1BRdUlYSVZhVEMyb1pLZjM2V2JHTWxGelU0TlZETG9VOF8?oc=5"
+  },
+  {
     "id": "art-bugatti-bolide-o-monstro-track-o-2738",
     "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647",
     "title": "Bugatti Bolide: O Monstro Track-Only de 4,8 Milhões de Dólares Submetido ao Gelo Ártico com Telemetria Extrema",
@@ -1406,67 +1457,20 @@ export const ARTICLES = [
     "published_at": "2026-12-13T01:25:00.000Z",
     "sourceUrl": "https://carbuzz.com/convertible-bugatti-tourbillon-rumor/",
     "source_url": "https://carbuzz.com/convertible-bugatti-tourbillon-rumor/"
-  },
-  {
-    "id": "art-rimac-nevera-re-4417",
-    "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras",
-    "title": "Rimac Nevera: os 275,74 km/h em Ré de Goran Drndak em Papenburg e os Quatro Motores que Giram nos Dois Sentidos",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "12 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "Em 7 de outubro de 2023, na ATP Automotive Testing de Papenburg, na Alemanha, o piloto de testes Goran Drndak levou o Rimac Nevera a 275,74 km/h (171,34 mph) marcha à ré — recorde Guinness World Records para a maior velocidade já feita em ré. A marca anterior era de Darren Manning, 102,58 mph com uma Caterham 7 Fireblade em 2001, e durou 22 anos. Não há marcha-atrás no Nevera: quatro motores elétricos independentes, um por roda, 1.914 cv e 1.740 lb-ft de torque, com caixa de velocidade única em cada eixo, invertem o sentido de rotação em vez de engrenar uma roda dentada de ré.",
-    "contentParagraphs": [
-      "Em 7 de outubro de 2023, no complexo de ensaios da ATP Automotive Testing em Papenburg, na Alemanha, Goran Drndak — piloto de testes da Rimac — levou o Nevera a 275,74 km/h, ou 171,34 mph, marcha à ré. O Guinness World Records registrou os dois números juntos: o carro mais rápido já visto em ré e o piloto mais rápido já visto em ré. A referência que caiu era de Darren Manning, que em 2001 alcançou 102,58 mph com uma Caterham 7 Fireblade e segurou o título por 22 anos. A diferença não é margem, é multiplicação: 68,76 mph a mais num gesto que a engenharia trata como manobra de estacionamento. Vale ler o número ao contrário também — 171 mph é velocidade de reta rápida mesmo olhando para frente; feito de costas, com a paisagem correndo na direção do piloto, é outra coisa.",
-      "O que permitiu a manobra não é uma peça de ré. O Nevera não tem marcha-atrás dedicada: seus quatro motores elétricos são independentes, um por roda, e entregam 1.914 cv combinados e 1.740 lb-ft de torque, com uma caixa de velocidade única no eixo dianteiro e outra no traseiro. Num carro de combustão, a ré passa por uma engrenagem de ré no câmbio — um par de dentes que inverte o sentido e impõe uma relação fixa, com o custo de ruído e tolerância que todo treinador de transmissão conhece. Aqui a inversão é de sentido de rotação do próprio motor: o software comanda o sentido, e cada roda recebe o seu torque separadamente. Não há folga de engrenagem, não há sincro a procurar, não há o estalo metálico de um dente batendo — há comando elétrico de sentido, roda a roda.",
-      "O gargalo do recorde não foi potência, foi estabilidade. As simulações da Rimac indicavam aptidão acima de 150 mph em ré, e isso bastou para valer a pena investigar — mas aerodinâmica, arrefecimento e comportamento de estabilização nunca foram desenvolvidos para rodar a 275 km/h de ré. Drndak descreveu a sensação como algo não natural: a paisagem parecendo correr em sua direção e o corpo registrando o que parece uma freada pesada. A direção em ré a alta velocidade exige outro conjunto de reações, e a correção mínima de esterço numa superfície de ensaio a essa velocidade tem consequência direta no curso do carro. O Nevera completou a corrida, mas o feito foi feito em ambiente controlado, com piloto profissional e equipe dedicada — não é demonstração de uso.",
-      "O livro de records do carro já era cheio antes da ré. No mesmo complexo de Papenburg, o Nevera estabeleceu mais de vinte marcas de aceleração e frenagem ao longo de 2023, e a soma de records de aceleração, frenagem e desempenho de carro elétrico de produção passa de duas dúzias. A casa cita 0 a 60 mph em 1,74 segundo e velocidade máxima de 256 mph para frente. O contraste com a record anterior é a lição de engenharia: a Caterham 7 Fireblade era uma versão descarnada da fórmula Lotus Seven, leve e sem eletrônica de torque, boa de pilotar e sem qualquer semelhança com 1.914 cv de tração individual por roda. Duas décadas separam as duas marcas porque uma delas media o prazer de pilotar um carro leve e a outra media a capacidade de um trem de força elétrico fazer o que uma transmissão nunca foi desenhada para fazer.",
-      "A ré agora entra no arquivo num momento em que o próprio carro sai de linha: a Rimac está encerrando a produção do Nevera no fim de 2026, e o recorde fica como a linha mais estranha de um programa fechado. O que não se encerra com a produção é a física que o feito registrou — quatro motores comandados individualmente, um par de caixas de velocidade única e a capacidade de inverter o sentido da rotação sem tocar em nenhuma engrenagem. Quem medir o Nevera pelo 1,74 segundo vai ver um carro rápido. Quem medir pela ré vai ver o mesmo trem de força fazendo algo para que nenhuma transmissão foi projetada. É essa a diferença entre um número de catálogo e um número de livro de records."
-    ],
-    "content_paragraphs": [
-      "Em 7 de outubro de 2023, no complexo de ensaios da ATP Automotive Testing em Papenburg, na Alemanha, Goran Drndak — piloto de testes da Rimac — levou o Nevera a 275,74 km/h, ou 171,34 mph, marcha à ré. O Guinness World Records registrou os dois números juntos: o carro mais rápido já visto em ré e o piloto mais rápido já visto em ré. A referência que caiu era de Darren Manning, que em 2001 alcançou 102,58 mph com uma Caterham 7 Fireblade e segurou o título por 22 anos. A diferença não é margem, é multiplicação: 68,76 mph a mais num gesto que a engenharia trata como manobra de estacionamento. Vale ler o número ao contrário também — 171 mph é velocidade de reta rápida mesmo olhando para frente; feito de costas, com a paisagem correndo na direção do piloto, é outra coisa.",
-      "O que permitiu a manobra não é uma peça de ré. O Nevera não tem marcha-atrás dedicada: seus quatro motores elétricos são independentes, um por roda, e entregam 1.914 cv combinados e 1.740 lb-ft de torque, com uma caixa de velocidade única no eixo dianteiro e outra no traseiro. Num carro de combustão, a ré passa por uma engrenagem de ré no câmbio — um par de dentes que inverte o sentido e impõe uma relação fixa, com o custo de ruído e tolerância que todo treinador de transmissão conhece. Aqui a inversão é de sentido de rotação do próprio motor: o software comanda o sentido, e cada roda recebe o seu torque separadamente. Não há folga de engrenagem, não há sincro a procurar, não há o estalo metálico de um dente batendo — há comando elétrico de sentido, roda a roda.",
-      "O gargalo do recorde não foi potência, foi estabilidade. As simulações da Rimac indicavam aptidão acima de 150 mph em ré, e isso bastou para valer a pena investigar — mas aerodinâmica, arrefecimento e comportamento de estabilização nunca foram desenvolvidos para rodar a 275 km/h de ré. Drndak descreveu a sensação como algo não natural: a paisagem parecendo correr em sua direção e o corpo registrando o que parece uma freada pesada. A direção em ré a alta velocidade exige outro conjunto de reações, e a correção mínima de esterço numa superfície de ensaio a essa velocidade tem consequência direta no curso do carro. O Nevera completou a corrida, mas o feito foi feito em ambiente controlado, com piloto profissional e equipe dedicada — não é demonstração de uso.",
-      "O livro de records do carro já era cheio antes da ré. No mesmo complexo de Papenburg, o Nevera estabeleceu mais de vinte marcas de aceleração e frenagem ao longo de 2023, e a soma de records de aceleração, frenagem e desempenho de carro elétrico de produção passa de duas dúzias. A casa cita 0 a 60 mph em 1,74 segundo e velocidade máxima de 256 mph para frente. O contraste com a record anterior é a lição de engenharia: a Caterham 7 Fireblade era uma versão descarnada da fórmula Lotus Seven, leve e sem eletrônica de torque, boa de pilotar e sem qualquer semelhança com 1.914 cv de tração individual por roda. Duas décadas separam as duas marcas porque uma delas media o prazer de pilotar um carro leve e a outra media a capacidade de um trem de força elétrico fazer o que uma transmissão nunca foi desenhada para fazer.",
-      "A ré agora entra no arquivo num momento em que o próprio carro sai de linha: a Rimac está encerrando a produção do Nevera no fim de 2026, e o recorde fica como a linha mais estranha de um programa fechado. O que não se encerra com a produção é a física que o feito registrou — quatro motores comandados individualmente, um par de caixas de velocidade única e a capacidade de inverter o sentido da rotação sem tocar em nenhuma engrenagem. Quem medir o Nevera pelo 1,74 segundo vai ver um carro rápido. Quem medir pela ré vai ver o mesmo trem de força fazendo algo para que nenhuma transmissão foi projetada. É essa a diferença entre um número de catálogo e um número de livro de records."
-    ],
-    "specs": {
-      "Propulsão": "Quatro motores elétricos independentes, um por roda, sem marcha-atrás dedicada: a ré vem da inversão do sentido de rotação, com caixa de velocidade única no eixo dianteiro e no traseiro",
-      "Potência / Torque": "1.914 cv combinados e 1.740 lb-ft de torque; a casa cita 0 a 60 mph em 1,74 segundo e 256 mph de velocidade máxima para frente",
-      "Recorde em Ré": "275,74 km/h (171,34 mph), Guinness World Records, alcançados em 7 de outubro de 2023 no complexo ATP Automotive Testing, em Papenburg, Alemanha",
-      "Marca Anterior": "102,58 mph de Darren Manning com uma Caterham 7 Fireblade em 2001 — 22 anos de vigência e 68,76 mph abaixo da nova marca",
-      "Condução": "Goran Drndak (Croácia), piloto de testes da Rimac; as simulações anteriores à tentativa indicavam aptidão acima de 150 mph em ré",
-      "Procedência / Situação": "Engenharia e fabricação da Rimac na Croácia; mais de vinte marcas de aceleração e frenagem estabelecidas no mesmo complexo em 2023, com a produção do modelo encerrada no fim de 2026"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-12T22:21:42.000Z",
-    "published_at": "2026-12-12T22:21:42.000Z",
-    "sourceUrl": "https://www.motor1.com/features/818462/fastest-car-ever-driven-in-reverse-rimac-nevera/",
-    "source_url": "https://www.motor1.com/features/818462/fastest-car-ever-driven-in-reverse-rimac-nevera/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Ferrari 250 Testa Rossa 0744: o V12 de...",
+    "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
+    "tag": "CURADORIA RADAR",
+    "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv"
+  },
+  {
+    "id": "film-2",
     "category": "RELOGIOS",
     "title": "Czapek Mount Erebus Aurum: os 10 Exemp...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
@@ -1474,7 +1478,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "RELOGIOS",
     "title": "Singer Reimagined Sayyid: os 15 Exempl...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
@@ -1482,7 +1486,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "RELOGIOS",
     "title": "Anel de Rubi Birmanês na Christie's No...",
     "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
@@ -1490,7 +1494,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Pagani Utopia F: os 160 carros do rumo...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
@@ -1498,20 +1502,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "RELOGIOS",
     "title": "Cartier Crash de 1967: os HK$ 15,6 Mil...",
     "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156"
-  },
-  {
-    "id": "film-6",
-    "category": "DESTINOS",
-    "title": "Lürssen: os 49% com controle conjunto ...",
-    "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
-    "tag": "CURADORIA RADAR",
-    "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348"
   }
 ];
 

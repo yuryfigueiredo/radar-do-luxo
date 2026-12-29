@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-saint-barthelemy-60-megaiates-co-4622",
+    "slug": "saint-barthelemy-60-megaiates-confinados-e-a-colapso-energetico-do-eden-do-caribe-4510",
+    "title": "Saint-Barthélemy: 60 Megaiates Confinados e a Colapso Energético do Éden do Caribe",
+    "image": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5fQVZUS0N3Q3RxUTBlZWNKbktsY2pFbmpoUG1RbEZMNzdoc1BRdUlYSVZhVEMyb1pLZjM2V2JHTWxGelU0TlZETG9VOF8?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-29T15:05:44.621Z"
+  },
+  {
     "id": "art-bugatti-bolide-o-monstro-track-o-2738",
     "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647",
     "title": "Bugatti Bolide: O Monstro Track-Only de 4,8 Milhões de Dólares Submetido ao Gelo Ártico com Telemetria Extrema",
