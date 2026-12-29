@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-top-ships-a-negociacao-de-us-31--6076",
+    "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034",
+    "title": "Top Ships: A Negociação de US$ 31 Milhões do Suezmax M/T Eco Oceano CA e a Liquidez em Aço Naval de Alta Densidade",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A transação monumental do gigante Suezmax revela o pulso implacável do mercado marítimo internacional, onde cada milímetro de calado e tonelada de porte bruto determinam o fluxo de capitais em moeda forte.",
+    "contentParagraphs": [
+      "O mercado marítimo global opera sob uma lógica matemática implacável, onde ativos colossais de aço naval são negociados como instrumentos de precisão cirúrgica. A desmobilização estratégica do Suezmax M/T Eco Oceano CA pela Top Ships injetou aproximadamente 31 milhões de dólares em liquidez imediata nos cofres corporativos. Trata-se de uma movimentação calculada nos mínimos detalhes de balanço patrimonial, refletindo a volatilidade e a alta rentabilidade inerentes ao transporte transoceânico de hidrocarbonetos pesados.",
+      "Com capacidade para transitar pelas restrições dimensionais do Canal de Suez com margens milimétricas de segurança, cascos desta magnitude exigem engenharia naval de ponta. A arquitetura hidrodinâmica do Eco Oceano CA foi concebida para minimizar coeficientes de arrasto hidrostático em rotas intercontinentais de longo curso. Suas matrizes estruturais em chapas de aço naval de alta resistência suportam esforços cíclicos severos gerados por vagas oceânicas monumentais, operando sob pressões operacionais extremas sem comprometer a integridade do monocoque flutuante.",
+      "A transação evidencia o apetite voraz de fundos e armadores internacionais por tonelagem de grande porte em condições de pronto emprego operacional. Enquanto o capital especulativo derrete em ativos digitais voláteis, a frota global de petroleiros Suezmax e VLCC permanece como um ativo tangível de refúgio e geração de caixa previsível. Cada embarcação representa um complexo industrial flutuante, movido por propulsores diesel de dois tempos de baixa rotação e centenas de metros cúbicos de tanques compartimentados sob rigorosa inspeção de caldeiraria.",
+      "No tabuleiro implacável da navegação comercial de alto padrão, a liquidez de US$ 31 milhões obtida pela Top Ships não constitui apenas uma mera transação de balanço contábil. É a reafirmação de que o valor real reside na posse soberana de ativos físicos capazes de desafiar tempestades atlânticas e movimentar a economia global. O aço naval pesado continua a ditar o ritmo financeiro do planeta com precisão inabalável."
+    ],
+    "content_paragraphs": [
+      "O mercado marítimo global opera sob uma lógica matemática implacável, onde ativos colossais de aço naval são negociados como instrumentos de precisão cirúrgica. A desmobilização estratégica do Suezmax M/T Eco Oceano CA pela Top Ships injetou aproximadamente 31 milhões de dólares em liquidez imediata nos cofres corporativos. Trata-se de uma movimentação calculada nos mínimos detalhes de balanço patrimonial, refletindo a volatilidade e a alta rentabilidade inerentes ao transporte transoceânico de hidrocarbonetos pesados.",
+      "Com capacidade para transitar pelas restrições dimensionais do Canal de Suez com margens milimétricas de segurança, cascos desta magnitude exigem engenharia naval de ponta. A arquitetura hidrodinâmica do Eco Oceano CA foi concebida para minimizar coeficientes de arrasto hidrostático em rotas intercontinentais de longo curso. Suas matrizes estruturais em chapas de aço naval de alta resistência suportam esforços cíclicos severos gerados por vagas oceânicas monumentais, operando sob pressões operacionais extremas sem comprometer a integridade do monocoque flutuante.",
+      "A transação evidencia o apetite voraz de fundos e armadores internacionais por tonelagem de grande porte em condições de pronto emprego operacional. Enquanto o capital especulativo derrete em ativos digitais voláteis, a frota global de petroleiros Suezmax e VLCC permanece como um ativo tangível de refúgio e geração de caixa previsível. Cada embarcação representa um complexo industrial flutuante, movido por propulsores diesel de dois tempos de baixa rotação e centenas de metros cúbicos de tanques compartimentados sob rigorosa inspeção de caldeiraria.",
+      "No tabuleiro implacável da navegação comercial de alto padrão, a liquidez de US$ 31 milhões obtida pela Top Ships não constitui apenas uma mera transação de balanço contábil. É a reafirmação de que o valor real reside na posse soberana de ativos físicos capazes de desafiar tempestades atlânticas e movimentar a economia global. O aço naval pesado continua a ditar o ritmo financeiro do planeta com precisão inabalável."
+    ],
+    "specs": {
+      "ativo_negociado": "M/T Eco Oceano CA (Suezmax Tanker)",
+      "receita_liquida": "Aproximadamente US$ 31 Milhões",
+      "armador": "Top Ships Inc.",
+      "segmento": "Transporte Marítimo de Hidrocarbonetos",
+      "classe_naval": "Suezmax"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 83,
+    "ranking_score": 83,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-29T03:11:26.076Z",
+    "published_at": "2026-12-29T03:11:26.076Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWTZ3cEFRdnRqSzU4eU91SFVSSFdVLThjOE9fZWhKMUItU0EtVU1wZm1hY182UEJRd3lfY1huWEZCM2FjeHR3VHVqUWtSX1phd29ZTlhPWnlHcURYcW1xbFkyZFk3QzZFNXVtbjRBa2ZkVVJ2TXNldWo1LUZJYVVxYkNRbDJPdHZFVHluSFZzNE9HeWJUMjZFS0tzMDZLaTFPVnRoSHBqYkF3QzdGTFFoYnZBV2ZQVkZoUXpaRXRUaW9pbTVmalRENnpsQXlmc2g3TDladGZqLXVaNFFxdTdXWTR1VVE5QWdKT2JJV1EzV0l5ZDI2RlkwMzZrdnB0YmNFY3FXZ1oxVlA?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWTZ3cEFRdnRqSzU4eU91SFVSSFdVLThjOE9fZWhKMUItU0EtVU1wZm1hY182UEJRd3lfY1huWEZCM2FjeHR3VHVqUWtSX1phd29ZTlhPWnlHcURYcW1xbFkyZFk3QzZFNXVtbjRBa2ZkVVJ2TXNldWo1LUZJYVVxYkNRbDJPdHZFVHluSFZzNE9HeWJUMjZFS0tzMDZLaTFPVnRoSHBqYkF3QzdGTFFoYnZBV2ZQVkZoUXpaRXRUaW9pbTVmalRENnpsQXlmc2g3TDladGZqLXVaNFFxdTdXWTR1VVE5QWdKT2JJV1EzV0l5ZDI2RlkwMzZrdnB0YmNFY3FXZ1oxVlA?oc=5"
+  },
+  {
     "id": "art-dubai-sothebys-international-rea-8045",
     "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035",
     "title": "Dubai Sotheby’s International Realty: A Estadia de 45 Dias a Bordo do Superiate Dinástico nas Águas do Golfo Pérsico",
@@ -229,7 +281,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "28 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -257,10 +309,10 @@ export const ARTICLES = [
       "Propulsão": "Diesel-elétrica"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 88,
@@ -1414,69 +1466,20 @@ export const ARTICLES = [
     "published_at": "2026-12-12T11:23:51.000Z",
     "sourceUrl": "https://bringatrailer.com/listing/1966-ferrari-330-17-2/",
     "source_url": "https://bringatrailer.com/listing/1966-ferrari-330-17-2/"
-  },
-  {
-    "id": "art-de-tomaso-p72-007-2841",
-    "slug": "de-tomaso-p72-007-segundo-exemplar-entregue-mexico-sete-anos-pedido-v8-sobrealimentado-roush",
-    "title": "De Tomaso P72 \"007\": o Segundo dos 72 Exemplares entregue no México sete anos após o pedido com o V8 sobrealimentado de 5,0 litros e 700 cv da Roush",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "11 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://cdn.motor1.com/images/mgl/lE4BEg/s1/de-tomaso-p72-007-arrive-au-mexique-apres-7-ans-dattente.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O segundo De Tomaso P72 de série trocou de dono: um colecionador mexicano recebeu o exemplar batizado \"007\" no Pastejé Automotive Invitational, no México, no fim de outubro de 2026, sete anos depois de ter feito o pedido — e com Norman Choi, fundador do OIO Group, dono da De Tomaso e da Apollo Automobil, presente na entrega. A série é limitada a 72 unidades. Sob a carroceria e o monocoque de fibra de carbono está um V8 Ford de 5,0 litros sobrealimentado, modificado pela Roush Performance, com cerca de 700 cv e mais de 590 lb-ft de torque, enviados às rodas traseiras por um câmbio manual de seis marchas; a suspensão usa barra pushrod e amortecedores de três vias de ajuste manual.",
-    "contentParagraphs": [
-      "O segundo De Tomaso P72 de série trocou de dono em outubro. O colecionador mexicano recebeu o carro no Pastejé Automotive Invitational, encontro automotivo realizado no México no fim daquele mês, e o exemplar carrega a assinatura \"007\", sete anos depois de o pedido ter sido feito. Norman Choi, fundador do OIO Group, empresa que é dona tanto da De Tomaso quanto da Apollo Automobil, esteve presente na cerimônia. É o segundo exemplar de uma série limitada a 72 unidades a chegar ao comprador, e o dado que importa não é a data da festa: é que este pedido virou metal entregue sete anos depois.",
-      "A linha do tempo explica a raridade melhor do que qualquer comunicado. O P72 apareceu primeiro como conceito no Goodwood Festival of Speed de 2019; as especificações de produção foram reveladas em maio de 2025; e os primeiros carros de clientes só começaram a chegar em 2026. Entre o primeiro anúncio e esta entrega passaram-se sete anos, e o próprio ritmo de montagem é lento o bastante para que o segundo exemplar da série seja notícia. Outro carro da linha, batizado \"Aurelian Night\", foi visto em Dubai no fim de novembro, ao lado de um segundo exemplar vermelho registrado localmente — ou seja, a tiragem anda, mas em passos de meses.",
-      "Sob a carroceria de fibra de carbono, apoiada em monocoque também de carbono, está um V8 Ford de 5,0 litros sobrealimentado, modificado a fundo pela Roush Performance. A casa prepara o conjunto em torno de 700 cv e mais de 590 lb-ft de torque, e envia essa força às rodas traseiras por um câmbio manual de seis marchas. Não há caixa automática no caminho, nem conversão de torque intermediando o pé e o virabrequim: o que o motorista pede é o que o motor faz, no eixo do pedal. É a combinação que se recusa a trocar a resposta imediata por um intervalo de cálculo, e que mantém o estalo de uma engrenagem no lugar de um som sintético reproduzido em cabine.",
-      "A suspensão é a parte que denuncia a intenção do projeto. São barras pushrod com amortecedores de três vias de ajuste manual — arquitetura associada aos esportivos de tração central mais sérios do mercado, onde a geometria se acerta com chave e macaco, não com um menu. A escolha é consistente com um monocoque de carbono construído para ser rígido: sem servo e sem malha eletrônica entre o comando e a roda, a janela de ajuste depende do mecânico e do asfalto, não de um mapa gravado. O carro se apresenta como interlocutor dos hipercarros de referência, inclusive do futuro topo de linha da Porsche previsto acima do 911, cujos detalhes de geometria e acerto de chassi a marca ainda não divulgou.",
-      "O exemplar \"007\" tem carroceria preta com acentos em ouro rosé nas rodas, nos retrovisores e em vários elementos aerodinâmicos. O interior sai em couro de cor clara, visível através do para-brisa panorâmico, e as portas abrem verticalmente — gesto que transforma a entrada no carro em parte da experiência, não em formalidade. Ouro rosé sobre preto é a assinatura visual deste exemplar numerado: o metal claro corta a carroceria escura nas peças que o olho encontra primeiro, e o conjunto lê-se como marcador de série, e não como opção de catálogo.",
-      "Com tiragem de 72 unidades e um V8 sobrealimentado de comando mecânico, o P72 se alinha aos raros hipercarros que tratam a entrega como evento — como o mais recente Huayra da Pagani, com V12 manual e detalhamento com pó de diamante. O preço publicado coloca o carro na faixa dos US$ 2 milhões, e a escassez é o que sustenta esse número: 72 exemplares em sete anos de espera não é lista de espera, é fila medida em capítulos. Para quem compra, o que se adquire não é um objeto de tela e atualizações, e sim um monocoque de carbono, um Ford V8 reescrito pela Roush e três vias de ajuste na suspensão — peças de um carro que continua sendo lido com as mãos."
-    ],
-    "content_paragraphs": [
-      "O segundo De Tomaso P72 de série trocou de dono em outubro. O colecionador mexicano recebeu o carro no Pastejé Automotive Invitational, encontro automotivo realizado no México no fim daquele mês, e o exemplar carrega a assinatura \"007\", sete anos depois de o pedido ter sido feito. Norman Choi, fundador do OIO Group, empresa que é dona tanto da De Tomaso quanto da Apollo Automobil, esteve presente na cerimônia. É o segundo exemplar de uma série limitada a 72 unidades a chegar ao comprador, e o dado que importa não é a data da festa: é que este pedido virou metal entregue sete anos depois.",
-      "A linha do tempo explica a raridade melhor do que qualquer comunicado. O P72 apareceu primeiro como conceito no Goodwood Festival of Speed de 2019; as especificações de produção foram reveladas em maio de 2025; e os primeiros carros de clientes só começaram a chegar em 2026. Entre o primeiro anúncio e esta entrega passaram-se sete anos, e o próprio ritmo de montagem é lento o bastante para que o segundo exemplar da série seja notícia. Outro carro da linha, batizado \"Aurelian Night\", foi visto em Dubai no fim de novembro, ao lado de um segundo exemplar vermelho registrado localmente — ou seja, a tiragem anda, mas em passos de meses.",
-      "Sob a carroceria de fibra de carbono, apoiada em monocoque também de carbono, está um V8 Ford de 5,0 litros sobrealimentado, modificado a fundo pela Roush Performance. A casa prepara o conjunto em torno de 700 cv e mais de 590 lb-ft de torque, e envia essa força às rodas traseiras por um câmbio manual de seis marchas. Não há caixa automática no caminho, nem conversão de torque intermediando o pé e o virabrequim: o que o motorista pede é o que o motor faz, no eixo do pedal. É a combinação que se recusa a trocar a resposta imediata por um intervalo de cálculo, e que mantém o estalo de uma engrenagem no lugar de um som sintético reproduzido em cabine.",
-      "A suspensão é a parte que denuncia a intenção do projeto. São barras pushrod com amortecedores de três vias de ajuste manual — arquitetura associada aos esportivos de tração central mais sérios do mercado, onde a geometria se acerta com chave e macaco, não com um menu. A escolha é consistente com um monocoque de carbono construído para ser rígido: sem servo e sem malha eletrônica entre o comando e a roda, a janela de ajuste depende do mecânico e do asfalto, não de um mapa gravado. O carro se apresenta como interlocutor dos hipercarros de referência, inclusive do futuro topo de linha da Porsche previsto acima do 911, cujos detalhes de geometria e acerto de chassi a marca ainda não divulgou.",
-      "O exemplar \"007\" tem carroceria preta com acentos em ouro rosé nas rodas, nos retrovisores e em vários elementos aerodinâmicos. O interior sai em couro de cor clara, visível através do para-brisa panorâmico, e as portas abrem verticalmente — gesto que transforma a entrada no carro em parte da experiência, não em formalidade. Ouro rosé sobre preto é a assinatura visual deste exemplar numerado: o metal claro corta a carroceria escura nas peças que o olho encontra primeiro, e o conjunto lê-se como marcador de série, e não como opção de catálogo.",
-      "Com tiragem de 72 unidades e um V8 sobrealimentado de comando mecânico, o P72 se alinha aos raros hipercarros que tratam a entrega como evento — como o mais recente Huayra da Pagani, com V12 manual e detalhamento com pó de diamante. O preço publicado coloca o carro na faixa dos US$ 2 milhões, e a escassez é o que sustenta esse número: 72 exemplares em sete anos de espera não é lista de espera, é fila medida em capítulos. Para quem compra, o que se adquire não é um objeto de tela e atualizações, e sim um monocoque de carbono, um Ford V8 reescrito pela Roush e três vias de ajuste na suspensão — peças de um carro que continua sendo lido com as mãos."
-    ],
-    "specs": {
-      "Propulsão": "V8 Ford de 5,0 litros sobrealimentado, modificado a fundo pela Roush Performance, com cerca de 700 cv e mais de 590 lb-ft de torque",
-      "Transmissão": "Câmbio manual de seis marchas enviando a força às rodas traseiras, sem conversor intermediando o comando",
-      "Estrutura / Materiais": "Carroceria e monocoque em fibra de carbono; portas com abertura vertical e para-brisa panorâmico",
-      "Suspensão": "Barras pushrod com amortecedores de três vias de ajuste manual",
-      "Tiragem / Procedência": "Série limitada a 72 exemplares; conceito debutado no Goodwood Festival of Speed de 2019, especificações de produção reveladas em maio de 2025",
-      "Entrega / Acabamento": "Segundo exemplar de série, batizado \"007\", entregue no México no fim de outubro de 2026; carroceria preta com acentos em ouro rosé e interior em couro claro"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-11T22:22:30.000Z",
-    "published_at": "2026-12-11T22:22:30.000Z",
-    "sourceUrl": "https://www.motor1.com/news/818349/de-tomaso-p72-mexico-delivery/",
-    "source_url": "https://www.motor1.com/news/818349/de-tomaso-p72-mexico-delivery/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "RELOGIOS",
+    "title": "Anel de Rubi Birmanês na Christie's No...",
+    "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima"
+  },
+  {
+    "id": "film-2",
     "category": "SUPERCARROS",
     "title": "Pagani Utopia F: os 160 carros do rumo...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
@@ -1484,7 +1487,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "RELOGIOS",
     "title": "Cartier Crash de 1967: os HK$ 15,6 Mil...",
     "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
@@ -1492,7 +1495,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "DESTINOS",
     "title": "Lürssen: os 49% com controle conjunto ...",
     "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
@@ -1500,7 +1503,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Bugatti descapotável: as 199 unidades ...",
     "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
@@ -1508,20 +1511,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Rimac Nevera: os 275,74 km/h em Ré de ...",
     "image": "https://cdn.motor1.com/images/mgl/AkgZqx/s1/rimac-nevera-reverse-record.webp",
     "tag": "CURADORIA RADAR",
     "slug": "rimac-nevera-recorde-re-275-74-km-h-drndak-papenburg-sem-marcha-atras"
-  },
-  {
-    "id": "film-6",
-    "category": "ARQUITETURA",
-    "title": "Breaking Ground em Abu Dhabi: US$ 10,6...",
-    "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
-    "tag": "CURADORIA RADAR",
-    "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo"
   }
 ];
 

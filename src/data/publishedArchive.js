@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-top-ships-a-negociacao-de-us-31--6076",
+    "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034",
+    "title": "Top Ships: A Negociação de US$ 31 Milhões do Suezmax M/T Eco Oceano CA e a Liquidez em Aço Naval de Alta Densidade",
+    "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOWTZ3cEFRdnRqSzU4eU91SFVSSFdVLThjOE9fZWhKMUItU0EtVU1wZm1hY182UEJRd3lfY1huWEZCM2FjeHR3VHVqUWtSX1phd29ZTlhPWnlHcURYcW1xbFkyZFk3QzZFNXVtbjRBa2ZkVVJ2TXNldWo1LUZJYVVxYkNRbDJPdHZFVHluSFZzNE9HeWJUMjZFS0tzMDZLaTFPVnRoSHBqYkF3QzdGTFFoYnZBV2ZQVkZoUXpaRXRUaW9pbTVmalRENnpsQXlmc2g3TDladGZqLXVaNFFxdTdXWTR1VVE5QWdKT2JJV1EzV0l5ZDI2RlkwMzZrdnB0YmNFY3FXZ1oxVlA?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-29T03:11:26.076Z"
+  },
+  {
     "id": "art-dubai-sothebys-international-rea-8045",
     "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035",
     "title": "Dubai Sotheby’s International Realty: A Estadia de 45 Dias a Bordo do Superiate Dinástico nas Águas do Golfo Pérsico",
