@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-bugatti-bolide-o-monstro-track-o-2738",
+    "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647",
+    "title": "Bugatti Bolide: O Monstro Track-Only de 4,8 Milhões de Dólares Submetido ao Gelo Ártico com Telemetria Extrema",
+    "image": "https://images.unsplash.com/photo-1660326040484-fc0cb33d0b23?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1d4OW9MQThIcEpKR2dYY3JuNDdZbjF4OWV3aEJrWkpPMDhmS0JaQU1TNkdnZXBZeEVyRTFpTHhBQXc0eGZaNGhscEhIUklERWFLODlSd0VrYzVnSWVkM1g5YXlqalptbm9aQWEtbHpORFdGSkhta0d0a3NSbUNUTjNjQ09idU5DWVNyNG5yTUlCcGVUQ1JmazI1T0p5dmxzelE?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-29T11:12:32.737Z"
+  },
+  {
     "id": "art-the-william-a-richardson-collect-5822",
     "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740",
     "title": "The William A. Richardson Collection: 1.200 Garrafas de Destilados Raros que Desafiam a Liquidez do Mercado Global",

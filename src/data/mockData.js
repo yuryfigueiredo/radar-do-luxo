@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-bugatti-bolide-o-monstro-track-o-2738",
+    "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647",
+    "title": "Bugatti Bolide: O Monstro Track-Only de 4,8 Milhões de Dólares Submetido ao Gelo Ártico com Telemetria Extrema",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1660326040484-fc0cb33d0b23?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "A soberania mecânica do motor W16 quadriturbo é desafiada em superfícies de baixa aderência, onde 1.850 cavalos de potência encontram o limite térmico e a física cinemática pura.",
+    "contentParagraphs": [
+      "O assoalho em carbo-titânio esculpido para gerar efeito solo vira um arado de alta performance. Sobre a neve compactada de uma pista alpina isolada, os 1.850 cavalos de potência do motor W16 quadriturbo de 8,0 litros deixam de buscar o tempo de volta perfeito na pista seca. A aerodinâmica ativa e os túneis de Venturi perdem momentaneamente a função primária de colar o monocoque ao asfalto. O chassi sofre torções controladas enquanto o torque brutal de 1.850 Nm é despejado diretamente nas quatro rodas sem concessões eletrônicas para conforto.",
+      "A cabine abriga apenas a estrutura tubular de aço cromo-molibdênio e os assentos moldados diretamente à anatomia do piloto. Não há isolamento acústico. O silêncio da paisagem branca é rasgado pelo estridor mecânico dos turbocompressores trabalhando em ciclos térmicos extremos, contrastando o metal incandescente com o frio glacial do ambiente. Cada correção no volante de fibra de carbono exige leitura milimétrica da força G lateral, registrando derrapagens controladas em ângulos que desafiam a rigidez estrutural de um bólido concebido exclusivamente para circuitos fechados.",
+      "Engenheiros da marca acompanham os registros em servidores dedicados, medindo a dilatação dos dutos de escape em Inconel 625 sob temperaturas negativas severas. A suspensão push-rod com amortecedores Öhlins ajustados em bancada absorve o impacto irregular das placas de gelo, traduzindo o atrito precário em telemetria inercial bruta. O peso a seco de apenas 1.450 kg garante que a relação peso-potência permaneça letal, mesmo quando a aderência mecânica cede lugar à inércia pura sobre o lago congelado.",
+      "Esta incursão ao extremo norte não valida utilidade comercial, tampouco busca a condescendência do uso diário. Trata-se da demonstração intransigente de que a engenharia de alta performance não se curva aos limites climáticos. Enquanto o mercado de hipercarros se rende à esterilidade das baterias, a combustão pura e visceral do Bolide reafirma sua supremacia mecânica, transformando a força bruta da termodinâmica em arte cinemática pura."
+    ],
+    "content_paragraphs": [
+      "O assoalho em carbo-titânio esculpido para gerar efeito solo vira um arado de alta performance. Sobre a neve compactada de uma pista alpina isolada, os 1.850 cavalos de potência do motor W16 quadriturbo de 8,0 litros deixam de buscar o tempo de volta perfeito na pista seca. A aerodinâmica ativa e os túneis de Venturi perdem momentaneamente a função primária de colar o monocoque ao asfalto. O chassi sofre torções controladas enquanto o torque brutal de 1.850 Nm é despejado diretamente nas quatro rodas sem concessões eletrônicas para conforto.",
+      "A cabine abriga apenas a estrutura tubular de aço cromo-molibdênio e os assentos moldados diretamente à anatomia do piloto. Não há isolamento acústico. O silêncio da paisagem branca é rasgado pelo estridor mecânico dos turbocompressores trabalhando em ciclos térmicos extremos, contrastando o metal incandescente com o frio glacial do ambiente. Cada correção no volante de fibra de carbono exige leitura milimétrica da força G lateral, registrando derrapagens controladas em ângulos que desafiam a rigidez estrutural de um bólido concebido exclusivamente para circuitos fechados.",
+      "Engenheiros da marca acompanham os registros em servidores dedicados, medindo a dilatação dos dutos de escape em Inconel 625 sob temperaturas negativas severas. A suspensão push-rod com amortecedores Öhlins ajustados em bancada absorve o impacto irregular das placas de gelo, traduzindo o atrito precário em telemetria inercial bruta. O peso a seco de apenas 1.450 kg garante que a relação peso-potência permaneça letal, mesmo quando a aderência mecânica cede lugar à inércia pura sobre o lago congelado.",
+      "Esta incursão ao extremo norte não valida utilidade comercial, tampouco busca a condescendência do uso diário. Trata-se da demonstração intransigente de que a engenharia de alta performance não se curva aos limites climáticos. Enquanto o mercado de hipercarros se rende à esterilidade das baterias, a combustão pura e visceral do Bolide reafirma sua supremacia mecânica, transformando a força bruta da termodinâmica em arte cinemática pura."
+    ],
+    "specs": {
+      "motorização": "W16 de 8,0 litros com quatro turbocompressores",
+      "potência máxima": "1.850 cv com combustível de competição 110 Octane",
+      "torque": "1.850 Nm a 2.000-7.025 rpm",
+      "relação peso-potência": "0,67 kg/cv",
+      "monocoque": "Carbo-titânio curado em autoclave a 6 bar",
+      "avaliação patrimonial": "US$ 4.800.000 (Tiragem estritamente limitada)"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 95,
+    "ranking_score": 95,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-29T11:12:32.737Z",
+    "published_at": "2026-12-29T11:12:32.737Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1d4OW9MQThIcEpKR2dYY3JuNDdZbjF4OWV3aEJrWkpPMDhmS0JaQU1TNkdnZXBZeEVyRTFpTHhBQXc0eGZaNGhscEhIUklERWFLODlSd0VrYzVnSWVkM1g5YXlqalptbm9aQWEtbHpORFdGSkhta0d0a3NSbUNUTjNjQ09idU5DWVNyNG5yTUlCcGVUQ1JmazI1T0p5dmxzelE?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1d4OW9MQThIcEpKR2dYY3JuNDdZbjF4OWV3aEJrWkpPMDhmS0JaQU1TNkdnZXBZeEVyRTFpTHhBQXc0eGZaNGhscEhIUklERWFLODlSd0VrYzVnSWVkM1g5YXlqalptbm9aQWEtbHpORFdGSkhta0d0a3NSbUNUTjNjQ09idU5DWVNyNG5yTUlCcGVUQ1JmazI1T0p5dmxzelE?oc=5"
+  },
+  {
     "id": "art-the-william-a-richardson-collect-5822",
     "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740",
     "title": "The William A. Richardson Collection: 1.200 Garrafas de Destilados Raros que Desafiam a Liquidez do Mercado Global",
@@ -1408,61 +1461,6 @@ export const ARTICLES = [
     "published_at": "2026-12-12T22:21:42.000Z",
     "sourceUrl": "https://www.motor1.com/features/818462/fastest-car-ever-driven-in-reverse-rimac-nevera/",
     "source_url": "https://www.motor1.com/features/818462/fastest-car-ever-driven-in-reverse-rimac-nevera/"
-  },
-  {
-    "id": "art-breaking-ground-abu-dhabi-7142",
-    "slug": "breaking-ground-abu-dhabi-10-67-milhoes-primeira-praca-belas-artes-picasso-1964-anonimo",
-    "title": "Breaking Ground em Abu Dhabi: US$ 10,67 Milhões na Primeira Praça de Belas-Artes do Emirado e o Picasso de 1964 Arrematado em Silêncio",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "category_slug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "12 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://www.artnews.com/wp-content/uploads/2026/12/CR1_3127.jpg?w=1600",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Sotheby's encerrou em 11 de dezembro de 2026 a segunda edição da Abu Dhabi Collectors' Week: US$ 58 milhões em sete praças, acima do piso somado de US$ 55,68 milhões. O Breaking Ground — primeiro leilão internacional de belas-artes realizado no emirado, disputado na véspera do fechamento no novo Saadiyat Grove Experience Center — respondeu por US$ 10,67 milhões com prêmio de comprador, contra alta estimativa de US$ 9,04 milhões. O lote líder foi Pablo Picasso, Femme au chat assise, de 1964, arrematado por US$ 4,6 milhões por um colecionador privado asiático cujo nome a casa não divulgou, acima do piso de US$ 4 milhões. Seis dos 40 lotes voltaram para casa sem vendedor, entre eles uma escultura de Fernando Botero e uma tela de Yayoi Kusama.",
-    "contentParagraphs": [
-      "Há uma assimetria que só aparece quando se lê a folha inteira, e não o comunicado. A Sotheby's fechou em 11 de dezembro de 2026 a segunda edição da sua Abu Dhabi Collectors' Week com US$ 58 milhões realizados em sete praças, superando o piso somado de US$ 55,68 milhões — e ainda assim as belas-artes entraram com apenas US$ 10,67 milhões desse total. O peso da semana ficou no asfalto: a RM Sotheby's Driven by Design arrematou US$ 32,93 milhões, sozinha mais que o triplo da praça de arte, e foi também a única das sete a terminar abaixo do próprio piso, que era de US$ 35,68 milhões. O emirado ainda compra máquinas antes de comprar paredes. Quem alocar capital neste mercado precisa ler os dois números juntos, porque eles não descrevem o mesmo comprador.",
-      "O Breaking Ground foi à praça na véspera do encerramento, no novo Saadiyat Grove Experience Center, e fechou em US$ 10,67 milhões com prêmio de comprador contra uma alta estimativa de US$ 9,04 milhões. O lote líder foi Pablo Picasso — Femme au chat assise, de 1964 — vendido por US$ 4,6 milhões a um colecionador privado asiático, acima do piso de US$ 4 milhões, e o nome do arrematante não foi divulgado. Andy Warhol veio em seguida: o conjunto completo de Ads, de 1985, realizou US$ 2,68 milhões também acima do piso de US$ 2 milhões, depois de disputa travada entre telefone e sala. A régua que interesta aqui não é o martelo, é a borda: nas duas vendas o comprador pagou acima do número que a casa se comprometeu por escrito a aceitar, e o fez sem aparecer na lista. O silêncio continua sendo a mais alta expressão de riqueza, inclusive quando o objeto é uma tela assinada.",
-      "O que a praça estreou de fato foi um registro documental regional, e é esse o ativo com valor fiduciário. Sayed Haider Raza trouxe Bindu, de 1997, por US$ 665.600 — mais que o dobro da alta estimativa de US$ 250.000. Mohammed Ahmed Ibrahim, um dos pioneiros vivos dos Emirados, marcou o maior resultado da noite para um artista local: Untitled, de 1991, tela de camadas amarelo-ouro que remete à paisagem nativa, vendido por US$ 108.800, pouco abaixo da alta estimativa de US$ 120.000, estabelecendo recorde pessoal. Najat Makki, primeira artista dos Emirados a receber uma individual, entrou com duas obras: A'alaqa (Emotions), de 1987, por US$ 40.960 contra alta de US$ 30.000, e Haalat Imra'a (A Woman's State of Being), de 1988, por US$ 51.200 contra US$ 50.000. Uma pintura sem histórico de custódia é decor; uma pintura cujo preço entra no arquivo da casa é documento — e foi o arquivo que se abriu em Saadiyat.",
-      "As outras praças da semana desenham a forma exata do apetite, com as duas bordas visíveis. Shapes of Cartier: Watches realizou US$ 6,76 milhões contra alta de US$ 5,59 milhões, com um London-retailed Taxi Jump Hour a US$ 742.400 (alta de US$ 500.000) e um Tortue Minute Repeater a US$ 640.000, abaixo do piso de US$ 1 milhão — ou seja, a assinatura sustenta o relógio exótico e não sustenta a complicação cara. Mechanical Masterpieces: Watches fechou em US$ 2,73 milhões contra piso de US$ 1,79 milhão, liderada por um F.P. Journe Vagabondage a US$ 1,02 milhão sobre estimativa de US$ 600.000. Nos extremos, Color & Splendor: Jewelry ficou em US$ 4,94 milhões contra piso de US$ 5,49 milhões e Icons of Elegance: Handbags em US$ 140.800 contra piso de US$ 226.000, enquanto Colnago – The Pogačar Vault: Bikes alcançou US$ 147.200, quase o dobro da alta de US$ 80.000, com a C68 de 97 vitórias a US$ 25.600 contra alta de US$ 20.000. Pedra e couro cederam; papel de procedência e mérito esportivo verificável, não.",
-      "Restam as ausências, que em leilão dizem tanto quanto os martelos. Seis dos 40 lotes de Breaking Ground não venderam, entre eles a escultura Donna con Ombrello, de 2008, de Fernando Botero, e Nets, de 1997, de Yayoi Kusama — obras de nome fácil cujo preço pedido não encontrou custódia disposta. Na mesma semana em que o Guggenheim Abu Dhabi abriu ao público, cerca de vinte anos depois do cronograma original, e num ano em que a casa acumula perto de US$ 85 milhões no Oriente Médio, o dado que sobra para quem aloca não é o entusiasmo: é a diferença entre uma praça que bate o próprio teto e uma que não alcança o próprio chão. A praça de belas-artes estreou acima da alta estimativa e perdeu quinze por cento dos lotes; a de automóveis faturou o triplo e ficou abaixo do piso. Nenhuma das duas folhas traz o nome do comprador mais importante da semana."
-    ],
-    "content_paragraphs": [
-      "Há uma assimetria que só aparece quando se lê a folha inteira, e não o comunicado. A Sotheby's fechou em 11 de dezembro de 2026 a segunda edição da sua Abu Dhabi Collectors' Week com US$ 58 milhões realizados em sete praças, superando o piso somado de US$ 55,68 milhões — e ainda assim as belas-artes entraram com apenas US$ 10,67 milhões desse total. O peso da semana ficou no asfalto: a RM Sotheby's Driven by Design arrematou US$ 32,93 milhões, sozinha mais que o triplo da praça de arte, e foi também a única das sete a terminar abaixo do próprio piso, que era de US$ 35,68 milhões. O emirado ainda compra máquinas antes de comprar paredes. Quem alocar capital neste mercado precisa ler os dois números juntos, porque eles não descrevem o mesmo comprador.",
-      "O Breaking Ground foi à praça na véspera do encerramento, no novo Saadiyat Grove Experience Center, e fechou em US$ 10,67 milhões com prêmio de comprador contra uma alta estimativa de US$ 9,04 milhões. O lote líder foi Pablo Picasso — Femme au chat assise, de 1964 — vendido por US$ 4,6 milhões a um colecionador privado asiático, acima do piso de US$ 4 milhões, e o nome do arrematante não foi divulgado. Andy Warhol veio em seguida: o conjunto completo de Ads, de 1985, realizou US$ 2,68 milhões também acima do piso de US$ 2 milhões, depois de disputa travada entre telefone e sala. A régua que interesta aqui não é o martelo, é a borda: nas duas vendas o comprador pagou acima do número que a casa se comprometeu por escrito a aceitar, e o fez sem aparecer na lista. O silêncio continua sendo a mais alta expressão de riqueza, inclusive quando o objeto é uma tela assinada.",
-      "O que a praça estreou de fato foi um registro documental regional, e é esse o ativo com valor fiduciário. Sayed Haider Raza trouxe Bindu, de 1997, por US$ 665.600 — mais que o dobro da alta estimativa de US$ 250.000. Mohammed Ahmed Ibrahim, um dos pioneiros vivos dos Emirados, marcou o maior resultado da noite para um artista local: Untitled, de 1991, tela de camadas amarelo-ouro que remete à paisagem nativa, vendido por US$ 108.800, pouco abaixo da alta estimativa de US$ 120.000, estabelecendo recorde pessoal. Najat Makki, primeira artista dos Emirados a receber uma individual, entrou com duas obras: A'alaqa (Emotions), de 1987, por US$ 40.960 contra alta de US$ 30.000, e Haalat Imra'a (A Woman's State of Being), de 1988, por US$ 51.200 contra US$ 50.000. Uma pintura sem histórico de custódia é decor; uma pintura cujo preço entra no arquivo da casa é documento — e foi o arquivo que se abriu em Saadiyat.",
-      "As outras praças da semana desenham a forma exata do apetite, com as duas bordas visíveis. Shapes of Cartier: Watches realizou US$ 6,76 milhões contra alta de US$ 5,59 milhões, com um London-retailed Taxi Jump Hour a US$ 742.400 (alta de US$ 500.000) e um Tortue Minute Repeater a US$ 640.000, abaixo do piso de US$ 1 milhão — ou seja, a assinatura sustenta o relógio exótico e não sustenta a complicação cara. Mechanical Masterpieces: Watches fechou em US$ 2,73 milhões contra piso de US$ 1,79 milhão, liderada por um F.P. Journe Vagabondage a US$ 1,02 milhão sobre estimativa de US$ 600.000. Nos extremos, Color & Splendor: Jewelry ficou em US$ 4,94 milhões contra piso de US$ 5,49 milhões e Icons of Elegance: Handbags em US$ 140.800 contra piso de US$ 226.000, enquanto Colnago – The Pogačar Vault: Bikes alcançou US$ 147.200, quase o dobro da alta de US$ 80.000, com a C68 de 97 vitórias a US$ 25.600 contra alta de US$ 20.000. Pedra e couro cederam; papel de procedência e mérito esportivo verificável, não.",
-      "Restam as ausências, que em leilão dizem tanto quanto os martelos. Seis dos 40 lotes de Breaking Ground não venderam, entre eles a escultura Donna con Ombrello, de 2008, de Fernando Botero, e Nets, de 1997, de Yayoi Kusama — obras de nome fácil cujo preço pedido não encontrou custódia disposta. Na mesma semana em que o Guggenheim Abu Dhabi abriu ao público, cerca de vinte anos depois do cronograma original, e num ano em que a casa acumula perto de US$ 85 milhões no Oriente Médio, o dado que sobra para quem aloca não é o entusiasmo: é a diferença entre uma praça que bate o próprio teto e uma que não alcança o próprio chão. A praça de belas-artes estreou acima da alta estimativa e perdeu quinze por cento dos lotes; a de automóveis faturou o triplo e ficou abaixo do piso. Nenhuma das duas folhas traz o nome do comprador mais importante da semana."
-    ],
-    "specs": {
-      "Praça / Arrecadação": "Breaking Ground, primeiro leilão internacional de belas-artes de Abu Dhabi, US$ 10,67 milhões com prêmio contra alta estimativa de US$ 9,04 milhões; semana totalizou US$ 58 milhões em sete praças",
-      "Lote Líder": "Pablo Picasso, Femme au chat assise (1964), US$ 4,6 milhões para um colecionador privado asiático não identificado, acima do piso de US$ 4 milhões",
-      "Reservas / Retiradas": "Seis dos 40 lotes sem venda, incluindo Donna con Ombrello (2008) de Fernando Botero e Nets (1997) de Yayoi Kusama",
-      "Registro Regional": "Recorde para Mohammed Ahmed Ibrahim com Untitled (1991) a US$ 108.800; Raza, Bindu (1997), a US$ 665.600 contra alta de US$ 250.000; duas obras de Najat Makki a US$ 40.960 e US$ 51.200",
-      "Outras Praças": "Shapes of Cartier US$ 6,76 mi; Mechanical Masterpieces US$ 2,73 mi com F.P. Journe Vagabondage a US$ 1,02 mi; joias US$ 4,94 mi abaixo do piso; bolsas US$ 140.800; RM Sotheby's Driven by Design US$ 32,93 mi abaixo do piso",
-      "Instituição / Contexto": "Semana encerrada em 11 de dezembro de 2026 no distrito cultural de Saadiyat, na mesma semana da abertura do Guggenheim Abu Dhabi; perto de US$ 85 milhões da casa no Oriente Médio em 2026"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 86,
-    "ranking_score": 86,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-12T15:29:00.000Z",
-    "published_at": "2026-12-12T15:29:00.000Z",
-    "sourceUrl": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/",
-    "source_url": "https://www.artnews.com/art-news/market/sothebys-brought-in-58-million-seven-auction-abu-dhabi-1234810440/"
   }
 ];
 
@@ -1470,13 +1468,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "RELOGIOS",
+    "title": "Czapek Mount Erebus Aurum: os 10 Exemp...",
+    "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
+    "tag": "CURADORIA RADAR",
+    "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem"
+  },
+  {
+    "id": "film-2",
+    "category": "RELOGIOS",
     "title": "Singer Reimagined Sayyid: os 15 Exempl...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "RELOGIOS",
     "title": "Anel de Rubi Birmanês na Christie's No...",
     "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
@@ -1484,7 +1490,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Pagani Utopia F: os 160 carros do rumo...",
     "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
@@ -1492,7 +1498,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "RELOGIOS",
     "title": "Cartier Crash de 1967: os HK$ 15,6 Mil...",
     "image": "https://10magazine.com/wp-content/uploads/2026/12/TW77_Jewellery_Read_WatchAuction_JoshuaHendren_01.jpg",
@@ -1500,20 +1506,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cartier-crash-1967-hk-15-6-milhoes-tres-exemplares-londres-recorde-mundial-7156"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "DESTINOS",
     "title": "Lürssen: os 49% com controle conjunto ...",
     "image": "https://powerboat.news/wp-content/uploads/2026/12/luerssen-superyacht-aerial-bremen.webp",
     "tag": "CURADORIA RADAR",
     "slug": "lurssen-49-por-cento-controle-conjunto-royal-group-bundeskartellamt-b11-110-26-7348"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Bugatti descapotável: as 199 unidades ...",
-    "image": "https://static0.carbuzzimages.com/wordpress/wp-content/uploads/2026/11/bugatti-world-premiere-presskit-images-07-1.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "bugatti-descapotavel-199-unidades-sem-teto-rumor-v16-aspirado-1800-cv-7341"
   }
 ];
 
