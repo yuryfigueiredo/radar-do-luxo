@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-250-gto-o-monstro-de-us--5698",
+    "slug": "ferrari-250-gto-o-monstro-de-us-40-milhoes-cedido-por-favor-pessoal-para-o-desfile-nupcial-em-monaco-5686",
+    "title": "Ferrari 250 GTO: O Monstro de US$ 40 Milhões Cedido por Favor Pessoal para o Desfile Nupcial em Mônaco",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "30 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1661311928884-7e36f478109f?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "A soberania mecânica raramente obedece a contratos bancários; ela se curva apenas à lealdade nas pistas e à engenharia intocável de Maranello.",
+    "contentParagraphs": [
+      "O asfalto de Mônaco suportou o peso histórico de uma das relíquias mais inacessíveis do planeta. Charles Leclerc garantiu a custódia temporária de um monstro avaliado em 40 milhões de dólares através de um favor estritamente pessoal. Nenhum fundo de investimento ou leilão de alta sociedade intermediou a operação. Apenas o capital moral acumulado nas curvas de Spa e Monza abriu as portas da garagem para a carruagem mecânica definitiva.",
+      "Sob o capô longilíneo pulsa um motor Colombo V12 aspirado, respirando por carburadores Weber duplos que transformam gasolina em pura adrenalina cinética. Cada mudança de marcha exige precisão cirúrgica no câmbio manual de grade exposta. O monocoque tubular de aço e a carroceria em alumínio batido à mão desafiam as leis da física moderna, oferecendo uma relação peso-potência que faz qualquer hipercarro contemporâneo eletrificado parecer pesado e redundante.",
+      "Em uma era de telemetria digital e assistências de condução invasivas, pilotar este patrimônio móvel requer coragem visceral e respeito absoluto pela inércia. A força G lateral nas curvas sinuosas do Principado testa a coluna vertebral, enquanto o escape em aço inoxidável ecoa uma sinfonia mecânica intocada por filtros acústicos. Não há isolamento acústico. Não há concessões ao conforto. Apenas metal puro, tolerâncias centesimais e a combustão crua de um motor projetado para vencer.",
+      "A presença desta obra-prima da engenharia italiana nas ruas estreitas valida a tese de que o verdadeiro prestígio não se compra com liquidez instantânea. Ele pertence àqueles que compreendem o peso da herança mecânica. Enquanto o mundo se rende à obsolescência programada das telas táteis, Maranello e seus guardiões lembram que a eternidade ainda possui pistuns, bielas e um ronco inconfundível ecoando entre os iates do Mediterrâneo."
+    ],
+    "content_paragraphs": [
+      "O asfalto de Mônaco suportou o peso histórico de uma das relíquias mais inacessíveis do planeta. Charles Leclerc garantiu a custódia temporária de um monstro avaliado em 40 milhões de dólares através de um favor estritamente pessoal. Nenhum fundo de investimento ou leilão de alta sociedade intermediou a operação. Apenas o capital moral acumulado nas curvas de Spa e Monza abriu as portas da garagem para a carruagem mecânica definitiva.",
+      "Sob o capô longilíneo pulsa um motor Colombo V12 aspirado, respirando por carburadores Weber duplos que transformam gasolina em pura adrenalina cinética. Cada mudança de marcha exige precisão cirúrgica no câmbio manual de grade exposta. O monocoque tubular de aço e a carroceria em alumínio batido à mão desafiam as leis da física moderna, oferecendo uma relação peso-potência que faz qualquer hipercarro contemporâneo eletrificado parecer pesado e redundante.",
+      "Em uma era de telemetria digital e assistências de condução invasivas, pilotar este patrimônio móvel requer coragem visceral e respeito absoluto pela inércia. A força G lateral nas curvas sinuosas do Principado testa a coluna vertebral, enquanto o escape em aço inoxidável ecoa uma sinfonia mecânica intocada por filtros acústicos. Não há isolamento acústico. Não há concessões ao conforto. Apenas metal puro, tolerâncias centesimais e a combustão crua de um motor projetado para vencer.",
+      "A presença desta obra-prima da engenharia italiana nas ruas estreitas valida a tese de que o verdadeiro prestígio não se compra com liquidez instantânea. Ele pertence àqueles que compreendem o peso da herança mecânica. Enquanto o mundo se rende à obsolescência programada das telas táteis, Maranello e seus guardiões lembram que a eternidade ainda possui pistuns, bielas e um ronco inconfundível ecoando entre os iates do Mediterrâneo."
+    ],
+    "specs": {
+      "motorizacao": "Colombo V12 aspirado de 3.0 litros",
+      "transmissao": "Câmbio manual de 5 marchas com grade exposta",
+      "chassi": "Estrutura tubular de aço com painéis em alumínio",
+      "potencia": "Aproximadamente 300 cv a 7.500 RPM",
+      "valor_mercado": "Estimado em US$ 40.000.000+",
+      "atelie": "Scuderia Ferrari / Scaglietti, Maranello"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-30T18:32:45.698Z",
+    "published_at": "2026-12-30T18:32:45.698Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWUzUzVMWUplLXhCUlB4U0pYSUJiVGFvRFV1dmNoc2FCTy0wc2R3SkFEaXlLUUFnRTZOR05EbXpKYTVuWTlNejNaTWRkS1ZuN0p4TmVlYUx0YmR1SkNwUlJJSUQyR1BLYjA0elZKSnpxMUFIanlwcHZXbjJaNTJ4M2ZmdWF2M0w5RVY4UW5BelE1Z240V0Q4amFjaVF1MlJpclpJdUt5WE5DUQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWUzUzVMWUplLXhCUlB4U0pYSUJiVGFvRFV1dmNoc2FCTy0wc2R3SkFEaXlLUUFnRTZOR05EbXpKYTVuWTlNejNaTWRkS1ZuN0p4TmVlYUx0YmR1SkNwUlJJSUQyR1BLYjA0elZKSnpxMUFIanlwcHZXbjJaNTJ4M2ZmdWF2M0w5RVY4UW5BelE1Z240V0Q4amFjaVF1MlJpclpJdUt5WE5DUQ?oc=5"
+  },
+  {
     "id": "art-nautica-elite-superiate-charter--0226",
     "slug": "nautica-elite-superiate-charter-management-now-o-bolido-de-engenharia-pura-que-pulverizou-limites-com-telemetria-e-tolerancia-de-microns-0166",
     "title": "Náutica Elite Superiate Charter Management Now: O Bólido de Engenharia Pura que Pulverizou Limites com Telemetria e Tolerância de Mícrons",
@@ -1378,69 +1431,20 @@ export const ARTICLES = [
     "published_at": "2026-12-14T18:23:47.000Z",
     "sourceUrl": "https://supercarblondie.com/ferrari-250-testa-rossa-restored-modern-tribute/",
     "source_url": "https://supercarblondie.com/ferrari-250-testa-rossa-restored-modern-tribute/"
-  },
-  {
-    "id": "art-czapek-aurum-lame-7312",
-    "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem",
-    "title": "Czapek Mount Erebus Aurum: os 10 Exemplares em Ouro 5N e o Último Mostrador lamê Puxado a Pente por Metalem",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "14 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Czapek encomendou a Metalem, fabricante de mostradores de Le Locle que a técnica do lamê acompanha desde os quatro Terre Adélie de 2020, uma última série de dez mostradores: a Mount Erebus Aurum tem caixa, bracelet e mostrador em ouro 18k 5N maciço, 40,5 mm por 10,6 mm, calibre SXH5 de micro-rotor de platina e 60 horas de reserva, sem janela de data para não interromper o acetinado riscado à mão. Dez peças numeradas, CHF 73.000 sem imposto.",
-    "contentParagraphs": [
-      "Um mostrador lamê é feito passando um instrumento em forma de pente sobre a superfície lisa do disco, e é justamente aí que mora a coisa inteira: puxado à mão, o riscado não sai uniforme. As linhas finas e paralelas variam de profundidade, e a luz encontra cada faixa num ângulo diferente quando o pulso gira. Metalem, oficina de Le Locle que desenvolveu essa técnica artesanal nos anos 1990, fez os quatro mostradores do lançamento da Czapek em maio de 2020 e nunca deixou de assinar os lamês da casa. Agora faz os últimos. A Czapek anunciou a Mount Erebus Aurum como a peça que encerra a série — dez mostradores, e depois nenhum outro.",
-      "Não é nostalgia de catálogo: é capacidade. A marca diz que os lamês da Metalem ficaram exigentes demais para sustentar, e que a saída foi encomendar uma última série sobre um disco maciço de ouro 18k 5N, em vez do latão que costuma receber a textura. Caixa, bracelet e mostrador em ouro maciço formam uma massa contínua, sem emenda de material, e a leitura que a casa propõe é a de um sports de ouro de outra década — o relatório cita o Piaget Polo 79 e o Vacheron Historiques 222. A janela de data foi suprimida, como já ocorrera nas edições de mostrador pétreo do Mount Erebus, para que nada rasgue o acetinado; os índices aplicados e os ponteiros em forma de espada recebem banho de ouro e material luminescente.",
-      "A genealogia da peça explica por que a técnica era estrutural e não decorativa. O Antarctique nasceu em maio de 2020 como resposta a acionistas e amigos da marca que pediam um sports elegante com personalidade própria de Czapek — o nome do modelo foi proposto por um acionista, e a casa veio de uma campanha de financiamento coletivo que convidou entusiastas a virar sócios, com Xavier de Roquemaurel tocando uma manufactura que se descreve como horizontal, feita lado a lado com parceiros antigos. Quatro anos depois, de novo por pedido de amigos, veio a linha Mount Erebus, só em ouro amarelo e rosa maciço, batizada com o vulcão ativo da Antártica que expele partículas microscópicas de ouro na coluna de erupção. O primeiro deles, em 2024, trazia um lamê azul-aqua.",
-      "O corpo mede 40,5 mm de diâmetro por 10,6 mm de altura, e é um caso em que a cota conta a história: um sports integrado de ouro maciço com bracelete do mesmo metal raramente fica tão fino. A caixa tem meio-casco tonelético facetado com alças integradas e protetores arredondados sobre a coroa de rosca, safira dos dois lados, estanqueidade de 120 metros. Os acabamentos são os mesmos das outras caixas Mount Erebus — acetinado e espelhado — mas numa peça quase monocromática eles são a única informação visual, e é isso que segura o olhar. A bracelete de ouro 18k maciço alterna elos externos largos e planos acetinados com elos centrais em C espelhados, fecha em fivela de ouro com ajuste fino integrado, operável no pulso sem ferramenta, e sistema Easy Release para trocar por borracha ou jacaré comprados separadamente.",
-      "Dentro, o calibre SXH5 próprio é alimentado por um micro-rotor de platina — platina dentro de um relógio de ouro não é ostentação, é densidade: um rotor mais pesado corda melhor num movimento fino. São sete pontes, entre elas a transversal vazada que segura o volante de inércia variável, 28.800 alternâncias por hora e 60 horas de reserva tiradas de um único barril. Um sports integrado sem calendário e sem submenu não tem nada a exibir além do acabamento e da regularidade; é esse o contrato que o calibre fecha com a caixa de 10,6 mm.",
-      "Dez peças numeradas, CHF 73.000 fora de imposto. O que se encerra aqui não é um modelo, é um gesto: uma técnica que depende de uma mão, de um pente e de um disco de metal mole o bastante para ser riscado sem quebrar. Quando a oficina considera o custo humano insustentável, a escolha honesta não é mecanizar o riscado — é parar. Esses dez mostradores são a última vez que a luz vai cair em ângulos irregulares sobre um Czapek, e é isso que os torna mais difíceis de encontrar do que qualquer complicação do mesmo preço."
-    ],
-    "content_paragraphs": [
-      "Um mostrador lamê é feito passando um instrumento em forma de pente sobre a superfície lisa do disco, e é justamente aí que mora a coisa inteira: puxado à mão, o riscado não sai uniforme. As linhas finas e paralelas variam de profundidade, e a luz encontra cada faixa num ângulo diferente quando o pulso gira. Metalem, oficina de Le Locle que desenvolveu essa técnica artesanal nos anos 1990, fez os quatro mostradores do lançamento da Czapek em maio de 2020 e nunca deixou de assinar os lamês da casa. Agora faz os últimos. A Czapek anunciou a Mount Erebus Aurum como a peça que encerra a série — dez mostradores, e depois nenhum outro.",
-      "Não é nostalgia de catálogo: é capacidade. A marca diz que os lamês da Metalem ficaram exigentes demais para sustentar, e que a saída foi encomendar uma última série sobre um disco maciço de ouro 18k 5N, em vez do latão que costuma receber a textura. Caixa, bracelet e mostrador em ouro maciço formam uma massa contínua, sem emenda de material, e a leitura que a casa propõe é a de um sports de ouro de outra década — o relatório cita o Piaget Polo 79 e o Vacheron Historiques 222. A janela de data foi suprimida, como já ocorrera nas edições de mostrador pétreo do Mount Erebus, para que nada rasgue o acetinado; os índices aplicados e os ponteiros em forma de espada recebem banho de ouro e material luminescente.",
-      "A genealogia da peça explica por que a técnica era estrutural e não decorativa. O Antarctique nasceu em maio de 2020 como resposta a acionistas e amigos da marca que pediam um sports elegante com personalidade própria de Czapek — o nome do modelo foi proposto por um acionista, e a casa veio de uma campanha de financiamento coletivo que convidou entusiastas a virar sócios, com Xavier de Roquemaurel tocando uma manufactura que se descreve como horizontal, feita lado a lado com parceiros antigos. Quatro anos depois, de novo por pedido de amigos, veio a linha Mount Erebus, só em ouro amarelo e rosa maciço, batizada com o vulcão ativo da Antártica que expele partículas microscópicas de ouro na coluna de erupção. O primeiro deles, em 2024, trazia um lamê azul-aqua.",
-      "O corpo mede 40,5 mm de diâmetro por 10,6 mm de altura, e é um caso em que a cota conta a história: um sports integrado de ouro maciço com bracelete do mesmo metal raramente fica tão fino. A caixa tem meio-casco tonelético facetado com alças integradas e protetores arredondados sobre a coroa de rosca, safira dos dois lados, estanqueidade de 120 metros. Os acabamentos são os mesmos das outras caixas Mount Erebus — acetinado e espelhado — mas numa peça quase monocromática eles são a única informação visual, e é isso que segura o olhar. A bracelete de ouro 18k maciço alterna elos externos largos e planos acetinados com elos centrais em C espelhados, fecha em fivela de ouro com ajuste fino integrado, operável no pulso sem ferramenta, e sistema Easy Release para trocar por borracha ou jacaré comprados separadamente.",
-      "Dentro, o calibre SXH5 próprio é alimentado por um micro-rotor de platina — platina dentro de um relógio de ouro não é ostentação, é densidade: um rotor mais pesado corda melhor num movimento fino. São sete pontes, entre elas a transversal vazada que segura o volante de inércia variável, 28.800 alternâncias por hora e 60 horas de reserva tiradas de um único barril. Um sports integrado sem calendário e sem submenu não tem nada a exibir além do acabamento e da regularidade; é esse o contrato que o calibre fecha com a caixa de 10,6 mm.",
-      "Dez peças numeradas, CHF 73.000 fora de imposto. O que se encerra aqui não é um modelo, é um gesto: uma técnica que depende de uma mão, de um pente e de um disco de metal mole o bastante para ser riscado sem quebrar. Quando a oficina considera o custo humano insustentável, a escolha honesta não é mecanizar o riscado — é parar. Esses dez mostradores são a última vez que a luz vai cair em ângulos irregulares sobre um Czapek, e é isso que os torna mais difíceis de encontrar do que qualquer complicação do mesmo preço."
-    ],
-    "specs": {
-      "Calibre": "SXH5 próprio com micro-rotor de platina, sete pontes, ponte transversal vazada sobre o volante de inércia variável, 28.800 alternâncias por hora e 60 horas de reserva em um só barril",
-      "Caixa": "Ouro 18k 5N maciço, 40,5 mm de diâmetro por 10,6 mm de altura, meio-casco tonelético facetado, coroa de rosca com protetores, safira dianteira e traseira, estanque a 120 m",
-      "Mostrador": "Última série de lamês da Metalem puxados a pente sobre disco macio de ouro 18k 5N, sem janela de data, índices aplicados e ponteiros em espada banhados a ouro com luminescência",
-      "Bracelete": "Ouro 18k maciço com elos externos largos acetinados e centrais em C espelhados, fivela de ouro com ajuste fino sem ferramenta e Easy Release para correia de borracha ou jacaré",
-      "Procedência": "Genebra, Czapek; mostradores de Le Locle, Metalem, oficina que desenvolveu a técnica do lamê nos anos 1990",
-      "Tiragem e cotação": "10 exemplares numerados, CHF 73.000 fora de imposto"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 85,
-    "ranking_score": 85,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-14T15:23:31.000Z",
-    "published_at": "2026-12-14T15:23:31.000Z",
-    "sourceUrl": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/",
-    "source_url": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Bugatti EB110 SS de Michael Schumacher...",
+    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986"
+  },
+  {
+    "id": "film-2",
     "category": "DESTINOS",
     "title": "Superiates de 100 Metros: A Odisseia N...",
     "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
@@ -1448,7 +1452,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ARQUITETURA",
     "title": "Mansão em Nova York: US$ 136,25 Milhõe...",
     "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
@@ -1456,7 +1460,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ARQUITETURA",
     "title": "St. Barts: O Refúgio de 40 Megaiates e...",
     "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
@@ -1464,7 +1468,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "DESTINOS",
     "title": "Superiates: O Déficit Crítico de 50.00...",
     "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
@@ -1472,20 +1476,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ESTILO",
     "title": "A Parure de Safiras de 1932: O Rei Car...",
     "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
     "tag": "CURADORIA RADAR",
     "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932"
-  },
-  {
-    "id": "film-6",
-    "category": "RELOGIOS",
-    "title": "C by Romain Gauthier Red Gold Edition:...",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g"
   }
 ];
 

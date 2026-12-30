@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-ferrari-250-gto-o-monstro-de-us--5698",
+    "slug": "ferrari-250-gto-o-monstro-de-us-40-milhoes-cedido-por-favor-pessoal-para-o-desfile-nupcial-em-monaco-5686",
+    "title": "Ferrari 250 GTO: O Monstro de US$ 40 Milhões Cedido por Favor Pessoal para o Desfile Nupcial em Mônaco",
+    "image": "https://images.unsplash.com/photo-1661311928884-7e36f478109f?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdWUzUzVMWUplLXhCUlB4U0pYSUJiVGFvRFV1dmNoc2FCTy0wc2R3SkFEaXlLUUFnRTZOR05EbXpKYTVuWTlNejNaTWRkS1ZuN0p4TmVlYUx0YmR1SkNwUlJJSUQyR1BLYjA0elZKSnpxMUFIanlwcHZXbjJaNTJ4M2ZmdWF2M0w5RVY4UW5BelE1Z240V0Q4amFjaVF1MlJpclpJdUt5WE5DUQ?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-30T18:32:45.698Z"
+  },
+  {
     "id": "art-nautica-elite-superiate-charter--0226",
     "slug": "nautica-elite-superiate-charter-management-now-o-bolido-de-engenharia-pura-que-pulverizou-limites-com-telemetria-e-tolerancia-de-microns-0166",
     "title": "Náutica Elite Superiate Charter Management Now: O Bólido de Engenharia Pura que Pulverizou Limites com Telemetria e Tolerância de Mícrons",
