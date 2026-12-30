@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-nautica-elite-superiate-charter--0226",
+    "slug": "nautica-elite-superiate-charter-management-now-o-bolido-de-engenharia-pura-que-pulverizou-limites-com-telemetria-e-tolerancia-de-microns-0166",
+    "title": "Náutica Elite Superiate Charter Management Now: O Bólido de Engenharia Pura que Pulverizou Limites com Telemetria e Tolerância de Mícrons",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONDVES2ktRTFlTFJWNDF4dW5zMUhnbm1QVmpTcEg0Q0dvb0toSVdqbmd6cTZyVHlsRFFXRndTQVdjN215M0VSSFJ6ZmotV1NXRjNseEpOa19jTTA3dVNHOS1fVVdrYUpJN2RCT2dmblpZNEFTQ1YxbHBEdXVmSHRDNkUwTFl0X0dZeHZGbVR0Z0U4dzc3OEJCY0dmREdwYUlHTmJHMjR4WFZBeWxNOExQVG13RnVvaS1aU2hlSGFTLXpfbXc?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-30T18:18:10.225Z"
+  },
+  {
     "id": "art-arquipelagos-privados-e-mega-iat-8290",
     "slug": "arquipelagos-privados-e-mega-iates-a-soberania-dos-100-anos-em-cascos-de-aco-e-inconel-para-2027-8233",
     "title": "Arquipélagos Privados e Mega-Iates: A Soberania dos 100 Anos em Cascos de Aço e Inconel para 2027",

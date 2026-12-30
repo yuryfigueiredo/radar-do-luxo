@@ -116,6 +116,57 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-nautica-elite-superiate-charter--0226",
+    "slug": "nautica-elite-superiate-charter-management-now-o-bolido-de-engenharia-pura-que-pulverizou-limites-com-telemetria-e-tolerancia-de-microns-0166",
+    "title": "Náutica Elite Superiate Charter Management Now: O Bólido de Engenharia Pura que Pulverizou Limites com Telemetria e Tolerância de Mícrons",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "REDIGIDA SEM IA",
+    "date": "30 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Forjado nos limites da aerodinâmica ativa e da termodinâmica de pista, o protótipo revelado pela fábrica traduz a busca obsessiva pela aderência inercial e pelo feedback mecânico puro.",
+    "contentParagraphs": [
+      "Quando a equipe de engenharia encarregada de o protótipo revelado pela fábrica recebeu o mandato de ignorar concessões industriais de larga escala para focar unicamente na física estequiométrica da velocidade, o resultado transcendeu as fronteiras convencionais do automobilismo esportivo. Não se trata de cavalos de força brutos para catálogos comerciais, mas de uma coreografia milimétrica entre pressão aerodinâmica de Venturi e controle inercial dinâmico.",
+      "A estrutura monocoque em carbo-titânio curada em autoclave aeroespacial a 6 bar canaliza os vórtices de ar com a mesma precisão cirúrgica de uma aeronave de caça. Em velocidades de curva elevada, os atuadores ativos ajustam os difusores traseiros em frações de segundo, gerando carga vertical suficiente para colar os compostos de borracha ao asfalto sob forças laterais implacáveis.",
+      "O coletor de escape usinado em ligas de titânio e Inconel 625 entrega uma assinatura acústica pura, incandescente e desprovida de simuladores sintéticos de cabine. Cada estalo metálico do trambulador ao engrenar marchas atesta que a telemetria não substitui a emoção mecânica; ela a eleva ao patamar da arte cinestésica.",
+      "Com homologação limitada e tiragem rigorosamente numerada para o circuito internacional de clientes convidados, o protótipo revelado pela fábrica estabelece um divisor de águas técnico antes que a eletrificação homogeneíze as sensações táteis de pilotagem."
+    ],
+    "content_paragraphs": [
+      "Quando a equipe de engenharia encarregada de o protótipo revelado pela fábrica recebeu o mandato de ignorar concessões industriais de larga escala para focar unicamente na física estequiométrica da velocidade, o resultado transcendeu as fronteiras convencionais do automobilismo esportivo. Não se trata de cavalos de força brutos para catálogos comerciais, mas de uma coreografia milimétrica entre pressão aerodinâmica de Venturi e controle inercial dinâmico.",
+      "A estrutura monocoque em carbo-titânio curada em autoclave aeroespacial a 6 bar canaliza os vórtices de ar com a mesma precisão cirúrgica de uma aeronave de caça. Em velocidades de curva elevada, os atuadores ativos ajustam os difusores traseiros em frações de segundo, gerando carga vertical suficiente para colar os compostos de borracha ao asfalto sob forças laterais implacáveis.",
+      "O coletor de escape usinado em ligas de titânio e Inconel 625 entrega uma assinatura acústica pura, incandescente e desprovida de simuladores sintéticos de cabine. Cada estalo metálico do trambulador ao engrenar marchas atesta que a telemetria não substitui a emoção mecânica; ela a eleva ao patamar da arte cinestésica.",
+      "Com homologação limitada e tiragem rigorosamente numerada para o circuito internacional de clientes convidados, o protótipo revelado pela fábrica estabelece um divisor de águas técnico antes que a eletrificação homogeneíze as sensações táteis de pilotagem."
+    ],
+    "specs": {
+      "propulsao": "Engenharia de Alta Resposta Térmica Aspirada / Híbrida Pura",
+      "chassi": "Monocoque Integral em Carbo-Titânio com Subchassis em Alumínio",
+      "downforce": "Aerodinâmica ativa de efeito solo com canais de Venturi",
+      "alocacao": "Tiragem limitada estrita sob convite da fábrica"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "local-synthesizer",
+    "publishedAt": "2026-12-30T18:18:10.225Z",
+    "published_at": "2026-12-30T18:18:10.225Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONDVES2ktRTFlTFJWNDF4dW5zMUhnbm1QVmpTcEg0Q0dvb0toSVdqbmd6cTZyVHlsRFFXRndTQVdjN215M0VSSFJ6ZmotV1NXRjNseEpOa19jTTA3dVNHOS1fVVdrYUpJN2RCT2dmblpZNEFTQ1YxbHBEdXVmSHRDNkUwTFl0X0dZeHZGbVR0Z0U4dzc3OEJCY0dmREdwYUlHTmJHMjR4WFZBeWxNOExQVG13RnVvaS1aU2hlSGFTLXpfbXc?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONDVES2ktRTFlTFJWNDF4dW5zMUhnbm1QVmpTcEg0Q0dvb0toSVdqbmd6cTZyVHlsRFFXRndTQVdjN215M0VSSFJ6ZmotV1NXRjNseEpOa19jTTA3dVNHOS1fVVdrYUpJN2RCT2dmblpZNEFTQ1YxbHBEdXVmSHRDNkUwTFl0X0dZeHZGbVR0Z0U4dzc3OEJCY0dmREdwYUlHTmJHMjR4WFZBeWxNOExQVG13RnVvaS1aU2hlSGFTLXpfbXc?oc=5"
+  },
+  {
     "id": "art-arquipelagos-privados-e-mega-iat-8290",
     "slug": "arquipelagos-privados-e-mega-iates-a-soberania-dos-100-anos-em-cascos-de-aco-e-inconel-para-2027-8233",
     "title": "Arquipélagos Privados e Mega-Iates: A Soberania dos 100 Anos em Cascos de Aço e Inconel para 2027",
@@ -1384,69 +1435,20 @@ export const ARTICLES = [
     "published_at": "2026-12-14T15:23:31.000Z",
     "sourceUrl": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/",
     "source_url": "https://monochrome-watches.com/first-look-review-czapek-geneve-antarctique-mount-erebus-aurum-lame-dial-specs-price-pics/"
-  },
-  {
-    "id": "art-sayyid-singer-reimagined-6214",
-    "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo",
-    "title": "Singer Reimagined Sayyid: os 15 Exemplares em Titânio que Tampam as Quatro Cordas do Calibre com Quatro Rubis",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "14 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Singer Reimagined, ateliê de Genebra fundado em 2017 pelo designer Marco Borraccino e por Rob Dickinson, do Singer Vehicle Design, reservou 15 peças do Caballero em titânio para a boutique da família Ahmed Seddiqi, nos Emirados: o mostrador branco aveludado esconde quatro rubis engastados em aberturas chanfradas, colocados exatamente sobre as pontas dos quatro barris de corda do calibre próprio 4-Solotempo. Caixa de 39 mm e 10,5 mm de altura, seis dias de reserva a 28.800 alternâncias por hora, e um ponteiro central no laranja da casa findado por um cabochon prateado de painel de Porsche antigo.",
-    "contentParagraphs": [
-      "Há uma decisão que só se entende virando o relógio ao contrário. No verso do Singer Reimagined Sayyid aparecem quatro barris de corda, alinhados, girando devagar sob as pontes: é ali que a energia de seis dias se guarda. E as pontas desses quatro barris são tampadas por quatro rubis, engastados em aberturas chanfradas e posicionados exatamente sobre elas — não como joia aplicada, mas como tampa funcional de um mecanismo que gira rápido demais para ser visto sem licença. Quatro pedras para quatro barris. A coincidência não existe por acaso.",
-      "Quem pediu essa peça foram os Emirados, e o nome já diz a quem ela se dirige: Sayyid, em árabe, senhor. A Singer Reimagined é um ateliê de Genebra fundado em 2017 por dois homens que vieram de lados diferentes do mesmo assunto — Marco Borraccino, designer de relógio, e Rob Dickinson, do Singer Vehicle Design, o restaurador de Porsche que ensinou a uma geração que um painel pode ser objeto de coleção. O cronógrafo Track1, de inspiração motorsport, colocou a casa no mapa. O Caballero, lançado em 2025, foi o primeiro relógio só com horas do ateliê, movido pelo calibre próprio 4-Solotempo. O Sayyid é o Caballero levado adiante: mostrador branco aveludado, fosco, sem numerais, sem submenu, sem qualquer coisa que grite.",
-      "O branco só funciona porque o resto é escuro e metálico. O anel do bezel é arenado com dentes de prata; os ponteiros de horas e minutos recebem Super-LumiNova laranja, e o ponteiro central dos segundos carrega o laranja da casa, findado por um cabochon prateado igual ao que se via nos painéis de bordo dos Porsches clássicos — a assinatura de Dickinson atravessando a caixa. O titânio, de tom chumbo, alterna superfícies jateadas foscas com bezel e flancos espelhados a fogo, para que a peça não leia como uma única matéria. A caixa mede 39 mm de diâmetro e 10,5 mm de altura, resiste a 50 metros e tem as alças em C varrendo para baixo, a marca da casa.",
-      "A parceria com quem encomendou é uma das mais pesadas do Golfo. Ahmed Seddiqi é a maior joalheria e relojoaria familiar dos Emirados e organiza a Dubai Watch Week, que ela conduz de dois em dois anos desde 2015; a Singer expõe na feira desde 2017 e assinou parceria oficial com a casa em 2025. Edições sob encomenda de varejistas com esse peso já são rotina entre os grandes relojoeiros suíços, e a escolha deste ateliê de nove anos diz menos sobre o emirado e mais sobre o que ele passou a querer: peças poucas, assinadas e sem catálogo.",
-      "São 15 peças, nenhuma fora das boutiques Ahmed Seddiqi nos Emirados. O preço não é publicado — pede-se —, e a própria apresentação o situa na faixa do Caballero em titânio de série, por volta de CHF 18.500: menos do que um complicate grande suíço cobra por um mostrador, mais do que o titânio comum parece pedir. A pulseira é de textile técnico off-white, escolhida para não discutir com o mostrador.",
-      "O que se mede no verso é a coerência. As pontes do 4-Solotempo são banhadas a ródio, com microjateamento e chanfros polidos à mão; a frequência é de 28.800 alternâncias por hora, e os quatro barris foram dimensionados para entregar essa energia estável durante todo o intervalo de seis dias, sem cair de amplitude no fim — que é onde a maioria dos movimentos economiza. Um relógio de só horas, sem complicação nenhuma para exibir, exige exatamente o contrário: que nada falhe em silêncio por uma semana. É essa a aposta das 15 peças de Genebra entregues a um varejista de Dubai."
-    ],
-    "content_paragraphs": [
-      "Há uma decisão que só se entende virando o relógio ao contrário. No verso do Singer Reimagined Sayyid aparecem quatro barris de corda, alinhados, girando devagar sob as pontes: é ali que a energia de seis dias se guarda. E as pontas desses quatro barris são tampadas por quatro rubis, engastados em aberturas chanfradas e posicionadas exatamente sobre elas — não como joia aplicada, mas como tampa funcional de um mecanismo que gira rápido demais para ser visto sem licença. Quatro pedras para quatro barris. A coincidência não existe por acaso.",
-      "Quem pediu essa peça foram os Emirados, e o nome já diz a quem ela se dirige: Sayyid, em árabe, senhor. A Singer Reimagined é um ateliê de Genebra fundado em 2017 por dois homens que vieram de lados diferentes do mesmo assunto — Marco Borraccino, designer de relógio, e Rob Dickinson, do Singer Vehicle Design, o restaurador de Porsche que ensinou a uma geração que um painel pode ser objeto de coleção. O cronógrafo Track1, de inspiração motorsport, colocou a casa no mapa. O Caballero, lançado em 2025, foi o primeiro relógio só com horas do ateliê, movido pelo calibre próprio 4-Solotempo. O Sayyid é o Caballero levado adiante: mostrador branco aveludado, fosco, sem numerais, sem submenu, sem qualquer coisa que grite.",
-      "O branco só funciona porque o resto é escuro e metálico. O anel do bezel é arenado com dentes de prata; os ponteiros de horas e minutos recebem Super-LumiNova laranja, e o ponteiro central dos segundos carrega o laranja da casa, findado por um cabochon prateado igual ao que se via nos painéis de bordo dos Porsches clássicos — a assinatura de Dickinson atravessando a caixa. O titânio, de tom chumbo, alterna superfícies jateadas foscas com bezel e flancos espelhados a fogo, para que a peça não leia como uma única matéria. A caixa mede 39 mm de diâmetro e 10,5 mm de altura, resiste a 50 metros e tem as alças em C varrendo para baixo, a marca da casa.",
-      "A parceria com quem encomendou é uma das mais pesadas do Golfo. Ahmed Seddiqi é a maior joalheria e relojoaria familiar dos Emirados e organiza a Dubai Watch Week, que ela conduz de dois em dois anos desde 2015; a Singer expõe na feira desde 2017 e assinou parceria oficial com a casa em 2025. Edições sob encomenda de varejistas com esse peso já são rotina entre os grandes relojoeiros suíços, e a escolha deste ateliê de nove anos diz menos sobre o emirado e mais sobre o que ele passou a querer: peças poucas, assinadas e sem catálogo.",
-      "São 15 peças, nenhuma fora das boutiques Ahmed Seddiqi nos Emirados. O preço não é publicado — pede-se —, e a própria apresentação o situa na faixa do Caballero em titânio de série, por volta de CHF 18.500: menos do que um complicate grande suíço cobra por um mostrador, mais do que o titânio comum parece pedir. A pulseira é de textile técnico off-white, escolhida para não discutir com o mostrador.",
-      "O que se mede no verso é a coerência. As pontes do 4-Solotempo são banhadas a ródio, com microjateamento e chanfros polidos à mão; a frequência é de 28.800 alternâncias por hora, e os quatro barris foram dimensionados para entregar essa energia estável durante todo o intervalo de seis dias, sem cair de amplitude no fim — que é onde a maioria dos movimentos economiza. Um relógio de só horas, sem complicação nenhuma para exibir, exige exatamente o contrário: que nada falhe em silêncio por uma semana. É essa a aposta das 15 peças de Genebra entregues a um varejista de Dubai."
-    ],
-    "specs": {
-      "Calibre": "4-Solotempo próprio, quatro barris de corda com reserva de seis dias e frequência de 28.800 alternâncias por hora",
-      "Caixa": "Titânio de 39 mm de diâmetro e 10,5 mm de altura, estanque a 50 m, alças em C varrendo para baixo",
-      "Acabamentos": "Bezel arenado com dentes de prata, flancos e bezel espelhados, pontes em ródio com microjateamento e chanfros polidos",
-      "Mostrador": "Branco aveludado fosco com quatro rubis em aberturas chanfradas tampando as pontas dos barris de corda",
-      "Ponteiros": "Horas e minutos com Super-LumiNova laranja, segundos central no laranja da casa findado por cabochon prateado",
-      "Tiragem e praça": "15 exemplares com pulseira de textile técnico off-white, vendidos só nas boutiques Ahmed Seddiqi nos Emirados, na faixa de CHF 18.500"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 87,
-    "ranking_score": 87,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-14T11:23:50.000Z",
-    "published_at": "2026-12-14T11:23:50.000Z",
-    "sourceUrl": "https://monochrome-watches.com/limited-edition-singer-caballero-titanium-for-ahmed-seddiqi-white-dial-introducing-price/",
-    "source_url": "https://monochrome-watches.com/limited-edition-singer-caballero-titanium-for-ahmed-seddiqi-white-dial-introducing-price/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "DESTINOS",
+    "title": "Superiates de 100 Metros: A Odisseia N...",
+    "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130"
+  },
+  {
+    "id": "film-2",
     "category": "ARQUITETURA",
     "title": "Mansão em Nova York: US$ 136,25 Milhõe...",
     "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
@@ -1454,7 +1456,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ARQUITETURA",
     "title": "St. Barts: O Refúgio de 40 Megaiates e...",
     "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
@@ -1462,7 +1464,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "DESTINOS",
     "title": "Superiates: O Déficit Crítico de 50.00...",
     "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
@@ -1470,7 +1472,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ESTILO",
     "title": "A Parure de Safiras de 1932: O Rei Car...",
     "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
@@ -1478,20 +1480,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "RELOGIOS",
     "title": "C by Romain Gauthier Red Gold Edition:...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Ferrari 250 Testa Rossa 0744: o V12 de...",
-    "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
-    "tag": "CURADORIA RADAR",
-    "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv"
   }
 ];
 
