@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-arquipelagos-privados-e-mega-iat-8290",
+    "slug": "arquipelagos-privados-e-mega-iates-a-soberania-dos-100-anos-em-cascos-de-aco-e-inconel-para-2027-8233",
+    "title": "Arquipélagos Privados e Mega-Iates: A Soberania dos 100 Anos em Cascos de Aço e Inconel para 2027",
+    "image": "https://images.unsplash.com/photo-1604737637145-48cc31d160eb?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TSkU0YkhfN1llR3dackh1YVNLT3hidHZGZ0VoWGhxVDNQUUlYUDV6WHhUdlUyR2JaZDQ2NDNkVklhVWlfWjJMV1NjeHM?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-30T11:13:38.290Z"
+  },
+  {
     "id": "art-west-village-mansion-os-us-136-m-8629",
     "slug": "west-village-mansion-os-us-136-milhoes-em-estrutura-bruta-que-destruiram-o-recorde-imobiliario-de-manhattan-8619",
     "title": "West Village Mansion: Os US$ 136 Milhões em Estrutura Bruta que Destruíram o Recorde Imobiliário de Manhattan",

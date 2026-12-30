@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-arquipelagos-privados-e-mega-iat-8290",
+    "slug": "arquipelagos-privados-e-mega-iates-a-soberania-dos-100-anos-em-cascos-de-aco-e-inconel-para-2027-8233",
+    "title": "Arquipélagos Privados e Mega-Iates: A Soberania dos 100 Anos em Cascos de Aço e Inconel para 2027",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "30 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1604737637145-48cc31d160eb?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A cartografia do capital ultra-soberano abandona os portos convencionais para redefinir a longevidade humana através de cascos navais de deslocamento total e bastiões insulares autossustentáveis.",
+    "contentParagraphs": [
+      "O dinheiro bruto perdeu o interesse por portos estelares previsíveis. Em 2027, a arquitetura do refúgio físico exige isolamento geográfico absoluto e imunidade biológica contra a entropia. Estamos falando de ilhas privadas dotadas de microredes energéticas geotérmicas e sistemas avançados de criopreservação celular, onde o tempo biológico é deliberadamente contido por protocolos médicos de ponta.",
+      "Os estaleiros de Wolgast e Kiel já cortam as primeiras chapas de ligas de alumínio-magnésio para atender a esta classe emergente de superiates. Estes cascos não buscam apenas a velocidade hidrodinâmica; eles operam como fortalezas flutuantes de 120 metros com propulsão diesel-elétrica azimutal, tanques de lastro estabilizados por giroscópios de inércia ativa e garagens submersas para submersíveis de exploração profunda.",
+      "Sob a linha d'água, o casco duplo em aço naval resiste a pressões de impacto severas enquanto os motores principais rugem em silêncio absoluto. A telemetria destes leviatãs náuticos relata autonomias transoceânicas superiores a 8.000 milhas náuticas sem escalas, garantindo que o proprietário permaneça fora do alcance regulatório de qualquer jurisdição terrestre enquanto monitora seus biomarcadores vitais em tempo real.",
+      "A transição para a década seguinte pertence aos construtores que tratam a biologia e a engenharia naval como frentes idênticas de combate à mortalidade. A posse definitiva de um atol isolado e de um casco com certificação polar não é mero capricho de magnata; é a arquitetura fria e calculada de quem pretende governar o próprio relógio biológico até o centésimo aniversário."
+    ],
+    "content_paragraphs": [
+      "O dinheiro bruto perdeu o interesse por portos estelares previsíveis. Em 2027, a arquitetura do refúgio físico exige isolamento geográfico absoluto e imunidade biológica contra a entropia. Estamos falando de ilhas privadas dotadas de microredes energéticas geotérmicas e sistemas avançados de criopreservação celular, onde o tempo biológico é deliberadamente contido por protocolos médicos de ponta.",
+      "Os estaleiros de Wolgast e Kiel já cortam as primeiras chapas de ligas de alumínio-magnésio para atender a esta classe emergente de superiates. Estes cascos não buscam apenas a velocidade hidrodinâmica; eles operam como fortalezas flutuantes de 120 metros com propulsão diesel-elétrica azimutal, tanques de lastro estabilizados por giroscópios de inércia ativa e garagens submersas para submersíveis de exploração profunda.",
+      "Sob a linha d'água, o casco duplo em aço naval resiste a pressões de impacto severas enquanto os motores principais rugem em silêncio absoluto. A telemetria destes leviatãs náuticos relata autonomias transoceânicas superiores a 8.000 milhas náuticas sem escalas, garantindo que o proprietário permaneça fora do alcance regulatório de qualquer jurisdição terrestre enquanto monitora seus biomarcadores vitais em tempo real.",
+      "A transição para a década seguinte pertence aos construtores que tratam a biologia e a engenharia naval como frentes idênticas de combate à mortalidade. A posse definitiva de um atol isolado e de um casco com certificação polar não é mero capricho de magnata; é a arquitetura fria e calculada de quem pretende governar o próprio relógio biológico até o centésimo aniversário."
+    ],
+    "specs": {
+      "Arquitetura Naval": "Casco de deslocamento total em aço e superestrutura em carbo-titânio",
+      "Autonomia Náutica": "8.500 milhas náuticas em velocidade de cruzeiro econômica",
+      "Propulsão": "Sistema híbrido diesel-elétrico com propulsores azimutais",
+      "Autossuficiência Insular": "Microredes de dessalinização por osmose reversa e energia solar-geotérmica",
+      "Previsão de Entrega": "Q4 2027"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-30T11:13:38.290Z",
+    "published_at": "2026-12-30T11:13:38.290Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TSkU0YkhfN1llR3dackh1YVNLT3hidHZGZ0VoWGhxVDNQUUlYUDV6WHhUdlUyR2JaZDQ2NDNkVklhVWlfWjJMV1NjeHM?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TSkU0YkhfN1llR3dackh1YVNLT3hidHZGZ0VoWGhxVDNQUUlYUDV6WHhUdlUyR2JaZDQ2NDNkVklhVWlfWjJMV1NjeHM?oc=5"
+  },
+  {
     "id": "art-west-village-mansion-os-us-136-m-8629",
     "slug": "west-village-mansion-os-us-136-milhoes-em-estrutura-bruta-que-destruiram-o-recorde-imobiliario-de-manhattan-8619",
     "title": "West Village Mansion: Os US$ 136 Milhões em Estrutura Bruta que Destruíram o Recorde Imobiliário de Manhattan",
@@ -282,7 +334,7 @@ export const ARTICLES = [
     "authorSlug": "clara-meirelles",
     "author_slug": "clara-meirelles",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "29 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -310,10 +362,10 @@ export const ARTICLES = [
       "autenticidade": "Certificado de proveniência e histórico de leilão"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 92,
@@ -1389,63 +1441,6 @@ export const ARTICLES = [
     "published_at": "2026-12-14T11:23:50.000Z",
     "sourceUrl": "https://monochrome-watches.com/limited-edition-singer-caballero-titanium-for-ahmed-seddiqi-white-dial-introducing-price/",
     "source_url": "https://monochrome-watches.com/limited-edition-singer-caballero-titanium-for-ahmed-seddiqi-white-dial-introducing-price/"
-  },
-  {
-    "id": "art-anel-rubi-birmanes-christies-ny-7361",
-    "slug": "anel-rubi-birmanes-christies-nova-york-1856000-martelo-estimativa-minima",
-    "title": "Anel de Rubi Birmanês na Christie's Nova York: US$ 1.856.000 no Martelo, Mais que o Dobro da Estimativa Mínima",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "13 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://static.toiimg.com/thumb/msid-136678398,imgsize-189964,width-1920,resizemode-4/photo.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Christie's arrematou em 8 de dezembro de 2026, no Rockefeller Center, um anel com rubi birmanês não aquecido de 4,26 quilates descrito como 'pigeon blood' pelos laboratórios gemológicos citados pela casa: US$ 1.856.000 contra uma estimativa de US$ 800.000 a US$ 1.200.000 — lote de topo de uma Magnificent Jewels que fechou em US$ 43.475.200, com 90% dos lotes vendidos e martelo a 148% da estimativa mínima. Nove peças passaram de US$ 1 milhão, e um anel de opal negro australiano de 22,68 quilates chegou a US$ 23.000 por quilate.",
-    "contentParagraphs": [
-      "Existe uma cor que a terra só entrega quando cede pouco: o vermelho de um rubi birmanês que nenhum forno foi chamado a melhorar. Foi essa pedra — 4,26 quilates não aquecidos, descritos como 'pigeon blood' pelos laboratórios gemológicos citados pela casa, cercados de diamantes — que a Christie's levou ao martelo em 8 de dezembro de 2026 no Rockefeller Center, em Nova York. Saiu por US$ 1.856.000. A estimativa pedia entre US$ 800.000 e US$ 1.200.000: o martelo passou em mais do dobro o piso e ficou 54% acima do teto. O anel era o lote de topo da Magnificent Jewels.",
-      "A venda inteira, dentro da Luxury Week de dezembro da casa, fechou em US$ 43.475.200, com 90% dos lotes vendidos e martelo somado a 148% da estimativa mínima. Nove peças ultrapassaram US$ 1 milhão. É esse o número que interessa a quem guarda patrimônio em pedra: não o capricho de um único arremate, mas a largura de uma praça onde nove objetos diferentes — de cores, casas e épocas distintas — encontraram comprador acima dos sete dígitos na mesma tarde.",
-      "As gemas coloridas fizeram o trabalho pesado. Um anel de opal negro australiano clássico, com uma gema oval de 22,68 quilates, foi a US$ 537.600: mais de sete vezes e meia a estimativa mínima, o que dá US$ 23.000 por quilate e marca nova para a variedade. Um colar da Tiffany & Co. montado sobre uma turmalina Paraíba brasileira de 6,49 quilates, pedida entre US$ 600.000 e US$ 800.000, realizou US$ 1.792.000. Um anel de diamante fancy intense blue de 2,10 quilates, estimado entre US$ 700.000 e US$ 900.000, fez US$ 1.280.000. E um par de brincos de safira colorida e granada multiplicou por sete o piso da casa: US$ 281.600.",
-      "Havia uma coleção inteira em jogo. As 26 joias da Sra. Tom May renderam US$ 7.585.280, lideradas por um anel Van Cleef & Arpels com diamante de 25,52 quilates, cor D, pureza VVS2, tipo IIa — arrematado a US$ 1.510.400 dentro da faixa pedida de US$ 1,3 milhão a US$ 2,3 milhões. O conjunto trazia seis peças em Mystery Set, a engastação em que as garras desaparecem sob o metal, entre elas um broche-flor de rubi e diamantes, e três Harry Winston: um colar convertible de 1956 que fez US$ 755.200 e um pendente-broche destacável com esmeralda colombiana de 30,42 quilates, de clareza apenas levemente aprimorada pelo método tradicional, vendido a US$ 1.152.000 — perto de quatro vezes o piso.",
-      "A proveniência mais disputada cabia em duas peças Van Cleef & Arpels de Jacqueline Kennedy Onassis. A minaudière de ouro, pedida entre US$ 120.000 e US$ 180.000, foi a US$ 153.600. O colar de esmeralda talhada, rubi e diamantes — desenhado para ser usado em várias configurações, estimado entre US$ 80.000 e US$ 120.000 — subiu a US$ 230.400, quase o triplo do piso. Somadas, US$ 384.000 por dois objetos que uma mulher abriu e fechou com a mão, e que agora mudam de custódia sem perder o gesto.",
-      "O resto da noite confirma o que a casa havia anunciado na apresentação: a mão continua sendo o ativo. Duas criações Cartier fizeram US$ 1.344.000 cada, uma delas mais de seis vezes a estimativa mínima. Jean Schlumberger para a Tiffany & Co. trouxe um conjunto de esmeralda e diamantes a US$ 1.152.000 e um broche 'Flame' a US$ 204.800, ambos acima de cinco vezes o piso. Um anel de safira e diamantes da Boucheron realizou US$ 883.200, e quatro joias de JAR somaram US$ 1.523.200 — entre elas brincos que tinham estado na mostra 'Jewels by JAR' de Somerset House, em Londres, em 2002-2003. Claibourne Poindexter, head de joalheria das Américas da Christie's, falou em resultados que falam da força de uma venda cuidadosamente curada. Um rubi que nenhum forno tocou pagou essa conta sozinho."
-    ],
-    "content_paragraphs": [
-      "Existe uma cor que a terra só entrega quando cede pouco: o vermelho de um rubi birmanês que nenhum forno foi chamado a melhorar. Foi essa pedra — 4,26 quilates não aquecidos, descritos como 'pigeon blood' pelos laboratórios gemológicos citados pela casa, cercados de diamantes — que a Christie's levou ao martelo em 8 de dezembro de 2026 no Rockefeller Center, em Nova York. Saiu por US$ 1.856.000. A estimativa pedia entre US$ 800.000 e US$ 1.200.000: o martelo passou em mais do dobro o piso e ficou 54% acima do teto. O anel era o lote de topo da Magnificent Jewels.",
-      "A venda inteira, dentro da Luxury Week de dezembro da casa, fechou em US$ 43.475.200, com 90% dos lotes vendidos e martelo somado a 148% da estimativa mínima. Nove peças ultrapassaram US$ 1 milhão. É esse o número que interessa a quem guarda patrimônio em pedra: não o capricho de um único arremate, mas a largura de uma praça onde nove objetos diferentes — de cores, casas e épocas distintas — encontraram comprador acima dos sete dígitos na mesma tarde.",
-      "As gemas coloridas fizeram o trabalho pesado. Um anel de opal negro australiano clássico, com uma gema oval de 22,68 quilates, foi a US$ 537.600: mais de sete vezes e meia a estimativa mínima, o que dá US$ 23.000 por quilate e marca nova para a variedade. Um colar da Tiffany & Co. montado sobre uma turmalina Paraíba brasileira de 6,49 quilates, pedida entre US$ 600.000 e US$ 800.000, realizou US$ 1.792.000. Um anel de diamante fancy intense blue de 2,10 quilates, estimado entre US$ 700.000 e US$ 900.000, fez US$ 1.280.000. E um par de brincos de safira colorida e granada multiplicou por sete o piso da casa: US$ 281.600.",
-      "Havia uma coleção inteira em jogo. As 26 joias da Sra. Tom May renderam US$ 7.585.280, lideradas por um anel Van Cleef & Arpels com diamante de 25,52 quilates, cor D, pureza VVS2, tipo IIa — arrematado a US$ 1.510.400 dentro da faixa pedida de US$ 1,3 milhão a US$ 2,3 milhões. O conjunto trazia seis peças em Mystery Set, a engastação em que as garras desaparecem sob o metal, entre elas um broche-flor de rubi e diamantes, e três Harry Winston: um colar convertible de 1956 que fez US$ 755.200 e um pendente-broche destacável com esmeralda colombiana de 30,42 quilates, de clareza apenas levemente aprimorada pelo método tradicional, vendido a US$ 1.152.000 — perto de quatro vezes o piso.",
-      "A proveniência mais disputada cabia em duas peças Van Cleef & Arpels de Jacqueline Kennedy Onassis. A minaudière de ouro, pedida entre US$ 120.000 e US$ 180.000, foi a US$ 153.600. O colar de esmeralda talhada, rubi e diamantes — desenhado para ser usado em várias configurações, estimado entre US$ 80.000 e US$ 120.000 — subiu a US$ 230.400, quase o triplo do piso. Somadas, US$ 384.000 por dois objetos que uma mulher abriu e fechou com a mão, e que agora mudam de custódia sem perder o gesto.",
-      "O resto da noite confirma o que a casa havia anunciado na apresentação: a mão continua sendo o ativo. Duas criações Cartier fizeram US$ 1.344.000 cada, uma delas mais de seis vezes a estimativa mínima. Jean Schlumberger para a Tiffany & Co. trouxe um conjunto de esmeralda e diamantes a US$ 1.152.000 e um broche 'Flame' a US$ 204.800, ambos acima de cinco vezes o piso. Um anel de safira e diamantes da Boucheron realizou US$ 883.200, e quatro joias de JAR somaram US$ 1.523.200 — entre elas brincos que tinham estado na mostra 'Jewels by JAR' de Somerset House, em Londres, em 2002-2003. Claibourne Poindexter, head de joalheria das Américas da Christie's, falou em resultados que falam da força de uma venda cuidadosamente curada. Um rubi que nenhum forno tocou pagou essa conta sozinho."
-    ],
-    "specs": {
-      "Pedra central": "Rubi birmanês não aquecido de 4,26 quilates, cor 'pigeon blood' segundo os laboratórios gemológicos citados pela Christie's",
-      "Arremate": "US$ 1.856.000 contra estimativa de US$ 800.000–1.200.000 — lote de topo da Magnificent Jewels",
-      "Fatura da praça": "US$ 43.475.200 no total, 90% dos lotes vendidos, martelo a 148% da estimativa mínima e nove peças acima de US$ 1 milhão",
-      "Outro extremo medido": "Anel de opal negro australiano clássico: gema oval de 22,68 quilates por US$ 537.600, ou US$ 23.000 por quilate",
-      "Proveniência": "Duas joias Van Cleef & Arpels de Jacqueline Kennedy Onassis: minaudière de ouro a US$ 153.600 e colar de esmeralda talhada a US$ 230.400",
-      "Praça e data": "Rockefeller Center, Nova York, 8 de dezembro de 2026 — Luxury Week de dezembro da Christie's"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 86,
-    "ranking_score": 86,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-14T01:34:00.000Z",
-    "published_at": "2026-12-14T01:34:00.000Z",
-    "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms",
-    "source_url": "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms"
   }
 ];
 
@@ -1453,13 +1448,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "ARQUITETURA",
+    "title": "Mansão em Nova York: US$ 136,25 Milhõe...",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
+    "tag": "CURADORIA RADAR",
+    "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757"
+  },
+  {
+    "id": "film-2",
+    "category": "ARQUITETURA",
     "title": "St. Barts: O Refúgio de 40 Megaiates e...",
     "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
     "tag": "CURADORIA RADAR",
     "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "DESTINOS",
     "title": "Superiates: O Déficit Crítico de 50.00...",
     "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
@@ -1467,7 +1470,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ESTILO",
     "title": "A Parure de Safiras de 1932: O Rei Car...",
     "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
@@ -1475,7 +1478,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "RELOGIOS",
     "title": "C by Romain Gauthier Red Gold Edition:...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
@@ -1483,20 +1486,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Ferrari 250 Testa Rossa 0744: o V12 de...",
     "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
     "tag": "CURADORIA RADAR",
     "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv"
-  },
-  {
-    "id": "film-6",
-    "category": "RELOGIOS",
-    "title": "Czapek Mount Erebus Aurum: os 10 Exemp...",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem"
   }
 ];
 
