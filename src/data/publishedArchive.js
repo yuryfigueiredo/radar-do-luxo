@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-salas-de-leilao-o-fenomeno-de-us-8460",
+    "slug": "salas-de-leilao-o-fenomeno-de-us-18-bilhoes-onde-a-tela-e-apenas-um-instrumento-de-soberania-patrimonial-8447",
+    "title": "Salas de Leilão: O Fenômeno de US$ 18 Bilhões Onde a Tela É Apenas um Instrumento de Soberania Patrimonial",
+    "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rMEN2YmM2UnR6bHBYcDRLSDloTy1EZFZGSFlLdURuZTNmT05LelBRN0hBQ19RQVh2emF2QkZZSERRZFlXanNJcDl3VWZEd2c1dVdXTkIwUUltVTd1N1pGa1F4N0lUNzBYSGtoX3hHYXpzTnJ6dEgtWkhsaw?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-30T22:11:38.459Z"
+  },
+  {
     "id": "art-ferrari-250-gto-o-monstro-de-us--5698",
     "slug": "ferrari-250-gto-o-monstro-de-us-40-milhoes-cedido-por-favor-pessoal-para-o-desfile-nupcial-em-monaco-5686",
     "title": "Ferrari 250 GTO: O Monstro de US$ 40 Milhões Cedido por Favor Pessoal para o Desfile Nupcial em Mônaco",

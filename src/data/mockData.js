@@ -116,6 +116,57 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-salas-de-leilao-o-fenomeno-de-us-8460",
+    "slug": "salas-de-leilao-o-fenomeno-de-us-18-bilhoes-onde-a-tela-e-apenas-um-instrumento-de-soberania-patrimonial-8447",
+    "title": "Salas de Leilão: O Fenômeno de US$ 18 Bilhões Onde a Tela É Apenas um Instrumento de Soberania Patrimonial",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "30 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A liquidez global migra para o silêncio mineral das coleções museológicas privadas, transformando galerias em cofres de alta soberania dinástica.",
+    "contentParagraphs": [
+      "O dinheiro recente faz ruído nos mercados de balcão. O verdadeiro patrimônio dinástico busca o refúgio de liquidez tangível nas paredes opacas de fundações privadas. Vistos de perto, os leilões de nove dígitos não celebram a estética ou a efemeridade do belo. Eles operam como transações de custódia fiduciária onde a tela funciona como um título ao portador de inflação zero.",
+      "A engenharia financeira por trás de US$ 18 bilhões em ativos transacionados revela uma arquitetura implacable. Famílias multigeracionais utilizam cavaletes e molduras do século XX não para contemplação, mas como garantias cruzadas em portfólios globais de family offices. Cada martelada sela a transferência de uma reserva de valor imune aos ciclos cambiais e à volatilidade dos bancos centrais.",
+      "Enquanto os mercados tradicionais cambaleiam sob pressões macroeconômicas, o mercado primário de espólios raros mantém uma rigidez matemática admirável. As obras de grande porte circulam raramente. Quando emergem, encontram cofres blindados dispostos a imobilizar dezenas de milhões em troca de imunidade temporal perpétua.",
+      "No final, o colecionador contemporâneo de alta estirpe não compra pigmento sobre linho. Ele adquire o silêncio mineral de um ativo que atravessará séculos sem perder um centavo de seu peso soberano."
+    ],
+    "content_paragraphs": [
+      "O dinheiro recente faz ruído nos mercados de balcão. O verdadeiro patrimônio dinástico busca o refúgio de liquidez tangível nas paredes opacas de fundações privadas. Vistos de perto, os leilões de nove dígitos não celebram a estética ou a efemeridade do belo. Eles operam como transações de custódia fiduciária onde a tela funciona como um título ao portador de inflação zero.",
+      "A engenharia financeira por trás de US$ 18 bilhões em ativos transacionados revela uma arquitetura implacable. Famílias multigeracionais utilizam cavaletes e molduras do século XX não para contemplação, mas como garantias cruzadas em portfólios globais de family offices. Cada martelada sela a transferência de uma reserva de valor imune aos ciclos cambiais e à volatilidade dos bancos centrais.",
+      "Enquanto os mercados tradicionais cambaleiam sob pressões macroeconômicas, o mercado primário de espólios raros mantém uma rigidez matemática admirável. As obras de grande porte circulam raramente. Quando emergem, encontram cofres blindados dispostos a imobilizar dezenas de milhões em troca de imunidade temporal perpétua.",
+      "No final, o colecionador contemporâneo de alta estirpe não compra pigmento sobre linho. Ele adquire o silêncio mineral de um ativo que atravessará séculos sem perder um centavo de seu peso soberano."
+    ],
+    "specs": {
+      "Volume Transacionado": "US$ 18 Bilhões",
+      "Natureza do Ativo": "Ativo de Reserva Fiduciária",
+      "Custódia": "Family Offices & Fundações Privadas",
+      "Horizonte Temporal": "Perpétuo Dinástico"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-30T22:11:38.459Z",
+    "published_at": "2026-12-30T22:11:38.459Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rMEN2YmM2UnR6bHBYcDRLSDloTy1EZFZGSFlLdURuZTNmT05LelBRN0hBQ19RQVh2emF2QkZZSERRZFlXanNJcDl3VWZEd2c1dVdXTkIwUUltVTd1N1pGa1F4N0lUNzBYSGtoX3hHYXpzTnJ6dEgtWkhsaw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rMEN2YmM2UnR6bHBYcDRLSDloTy1EZFZGSFlLdURuZTNmT05LelBRN0hBQ19RQVh2emF2QkZZSERRZFlXanNJcDl3VWZEd2c1dVdXTkIwUUltVTd1N1pGa1F4N0lUNzBYSGtoX3hHYXpzTnJ6dEgtWkhsaw?oc=5"
+  },
+  {
     "id": "art-ferrari-250-gto-o-monstro-de-us--5698",
     "slug": "ferrari-250-gto-o-monstro-de-us-40-milhoes-cedido-por-favor-pessoal-para-o-desfile-nupcial-em-monaco-5686",
     "title": "Ferrari 250 GTO: O Monstro de US$ 40 Milhões Cedido por Favor Pessoal para o Desfile Nupcial em Mônaco",
@@ -229,7 +280,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "30 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -257,10 +308,10 @@ export const ARTICLES = [
       "Previsão de Entrega": "Q4 2027"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 89,
@@ -1374,69 +1425,20 @@ export const ARTICLES = [
     "published_at": "2026-12-14T22:22:00.000Z",
     "sourceUrl": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
     "source_url": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/"
-  },
-  {
-    "id": "art-ferrari-testa-rossa-0744-6412",
-    "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv",
-    "title": "Ferrari 250 Testa Rossa 0744: o V12 de dois eixos de cames por bancada que voltou à prata e farda o 849 de 1.036 cv",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "14 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A Ferrari Classiche abriu em 2024 o chassi 0744 — o único 250 Testa Rossa Competizione/335 do mundo e o único da série nascido com o V12 experimental de dois eixos de cames por bancada — e o devolveu à prata com faixa preta que Richie Ginther usou na vitória de Riverside em 1959. O resultado foi um segundo lugar de classe no Pebble Beach Concours d'Elegance 2026 para Chris e Ann Cox. Depois a casa tirou o fardamento do arquivo e o montou no 849 Testarossa de 1.036 cv, sem abrir ficha, tiragem nem preço.",
-    "contentParagraphs": [
-      "A Ferrari abriu em 2024, na Classiche de Maranello, o chassi 0744 — um 250 Testa Rossa Competizione/335 de exemplar único no mundo — e o devolveu à configuração exata com que Richie Ginther correu em 1959: prata com faixa preta. O carro restaurado foi ao Pebble Beach Concours d'Elegance de 2026, na Califórnia, onde ficou em segundo lugar de classe para seus donos, Chris e Ann Cox. O que faz o 0744 justificar a operação inteira, porém, não é a tinta: é o cabeçote.",
-      "A própria Ferrari afirma que o 0744 é o único 250 Testa Rossa construído desde o início com o V12 experimental de dois eixos de cames por bancada, um a mais que o desenho da série. A casa produziu o modelo de 1957 a 1961, e o nome significa cabeça vermelha, por causa das tampas de comando pintadas de vermelho. A estreia em corrida foi em Spa, na Bélgica, em maio de 1958 — e durou quatro voltas, até um problema de câmbio encerrar a prova.",
-      "Ainda naquele ano o carro recebeu o bloco maior: 4,0 litros com mais de 420 cv. Foi assim que John von Neumann, concessionário Ferrari na Califórnia, o adquiriu — tendo pago, segundo o relato, o dobro do preço de um 250 Testa Rossa comum, porque queria algo capaz de bater os Scarabs americanos. Phil Hill, futuro campeão do mundo de Fórmula 1, andou com ele primeiro; a vitória solitária da ficha veio com Ginther, no Kiwanis Grand Prix de Riverside, em 1959.",
-      "Foi esse fardamento que a Ferrari resgatou para vestir o 849 Testarossa, que substitui o SF90 Stradale como topo de linha híbrido da marca. Os números: V8 biturbo somado a três motores elétricos, 1.036 cv, 0 a 62 mph (100 km/h) em 2,3 segundos e ponta acima de 205 mph. No post em que mostrou o carro, a casa disse apenas que o 849 reinterpreta o esquema clássico por meio da personalização, sem divulgar nenhum outro detalhe técnico.",
-      "Convém separar as palavras, porque o mercado as troca: o Testa Rossa é o carro de corrida dos anos 1950; o Testarossa é o estradeiro fabricado entre 1984 e 1996, e é sobre o sobrenome deste que o 849 se escreve. E o segundo eixo de came por bancada não é adorno — é geometria de distribuição, que permite comandar a válvula com mais autoridade sem esticar a mola até o limite. É exatamente por isso que a Ferrari rotula o bloco de experimental, num modelo que saiu de série com um só.",
-      "Fica de pé o que é medível: um chassi único, dois eixos de cames onde a série tinha um, 4,0 litros com mais de 420 cv declarados, uma vitória — Riverside, 1959 — e um segundo lugar de classe em Pebble Beach 2026. O 849 prateado é arquivo montado sobre um carro novo, e a casa não divulgou dele nem tiragem nem preço. Do lado do 0744 há número de chassi estampado e resultado de corrida. É a distância entre um restauro e um lançamento."
-    ],
-    "content_paragraphs": [
-      "A Ferrari abriu em 2024, na Classiche de Maranello, o chassi 0744 — um 250 Testa Rossa Competizione/335 de exemplar único no mundo — e o devolveu à configuração exata com que Richie Ginther correu em 1959: prata com faixa preta. O carro restaurado foi ao Pebble Beach Concours d'Elegance de 2026, na Califórnia, onde ficou em segundo lugar de classe para seus donos, Chris e Ann Cox. O que faz o 0744 justificar a operação inteira, porém, não é a tinta: é o cabeçote.",
-      "A própria Ferrari afirma que o 0744 é o único 250 Testa Rossa construído desde o início com o V12 experimental de dois eixos de cames por bancada, um a mais que o desenho da série. A casa produziu o modelo de 1957 a 1961, e o nome significa cabeça vermelha, por causa das tampas de comando pintadas de vermelho. A estreia em corrida foi em Spa, na Bélgica, em maio de 1958 — e durou quatro voltas, até um problema de câmbio encerrar a prova.",
-      "Ainda naquele ano o carro recebeu o bloco maior: 4,0 litros com mais de 420 cv. Foi assim que John von Neumann, concessionário Ferrari na Califórnia, o adquiriu — tendo pago, segundo o relato, o dobro do preço de um 250 Testa Rossa comum, porque queria algo capaz de bater os Scarabs americanos. Phil Hill, futuro campeão do mundo de Fórmula 1, andou com ele primeiro; a vitória solitária da ficha veio com Ginther, no Kiwanis Grand Prix de Riverside, em 1959.",
-      "Foi esse fardamento que a Ferrari resgatou para vestir o 849 Testarossa, que substitui o SF90 Stradale como topo de linha híbrido da marca. Os números: V8 biturbo somado a três motores elétricos, 1.036 cv, 0 a 62 mph (100 km/h) em 2,3 segundos e ponta acima de 205 mph. No post em que mostrou o carro, a casa disse apenas que o 849 reinterpreta o esquema clássico por meio da personalização, sem divulgar nenhum outro detalhe técnico.",
-      "Convém separar as palavras, porque o mercado as troca: o Testa Rossa é o carro de corrida dos anos 1950; o Testarossa é o estradeiro fabricado entre 1984 e 1996, e é sobre o sobrenome deste que o 849 se escreve. E o segundo eixo de came por bancada não é adorno — é geometria de distribuição, que permite comandar a válvula com mais autoridade sem esticar a mola até o limite. É exatamente por isso que a Ferrari rotula o bloco de experimental, num modelo que saiu de série com um só.",
-      "Fica de pé o que é medível: um chassi único, dois eixos de cames onde a série tinha um, 4,0 litros com mais de 420 cv declarados, uma vitória — Riverside, 1959 — e um segundo lugar de classe em Pebble Beach 2026. O 849 prateado é arquivo montado sobre um carro novo, e a casa não divulgou dele nem tiragem nem preço. Do lado do 0744 há número de chassi estampado e resultado de corrida. É a distância entre um restauro e um lançamento."
-    ],
-    "specs": {
-      "Motor": "V12 com dois eixos de cames por bancada, que a Ferrari descreve como experimental e como exclusivo do chassi 0744 desde a origem; ainda em 1958 o carro recebeu bloco de 4,0 litros com mais de 420 cv",
-      "Registro de pista": "Estreia em Spa, Bélgica, maio de 1958, encerrada na quarta volta por problema de câmbio; Phil Hill primeiro a correr, vitória única com Richie Ginther no Kiwanis Grand Prix de Riverside, 1959",
-      "Restauro": "Ferrari Classiche, Maranello, com obra iniciada em 2024 para devolver o carro à configuração exata de corrida de 1959 — prata com faixa preta",
-      "Concours": "Segundo lugar na classe no Pebble Beach Concours d'Elegance 2026, Califórnia, sob custódia de Chris e Ann Cox",
-      "Tributo moderno": "Ferrari 849 Testarossa, topo de linha híbrido no lugar do SF90 Stradale: V8 biturbo mais três motores elétricos, 1.036 cv, 0-62 mph em 2,3 s e ponta acima de 205 mph",
-      "Produção da série": "250 Testa Rossa fabricado de 1957 a 1961; o nome vem das tampas de comando vermelhas. Von Neumann pagou o dobro de um exemplar comum para enfrentar os Scarabs"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 86,
-    "ranking_score": 86,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-14T18:23:47.000Z",
-    "published_at": "2026-12-14T18:23:47.000Z",
-    "sourceUrl": "https://supercarblondie.com/ferrari-250-testa-rossa-restored-modern-tribute/",
-    "source_url": "https://supercarblondie.com/ferrari-250-testa-rossa-restored-modern-tribute/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "ARQUITETURA",
+    "title": "Leilões de Prestígio: A Ascensão de 40...",
+    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
+    "tag": "CURADORIA RADAR",
+    "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094"
+  },
+  {
+    "id": "film-2",
     "category": "SUPERCARROS",
     "title": "Bugatti EB110 SS de Michael Schumacher...",
     "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
@@ -1444,7 +1446,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "DESTINOS",
     "title": "Superiates de 100 Metros: A Odisseia N...",
     "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
@@ -1452,7 +1454,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ARQUITETURA",
     "title": "Mansão em Nova York: US$ 136,25 Milhõe...",
     "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
@@ -1460,7 +1462,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ARQUITETURA",
     "title": "St. Barts: O Refúgio de 40 Megaiates e...",
     "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
@@ -1468,20 +1470,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "DESTINOS",
     "title": "Superiates: O Déficit Crítico de 50.00...",
     "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
     "tag": "CURADORIA RADAR",
     "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406"
-  },
-  {
-    "id": "film-6",
-    "category": "ESTILO",
-    "title": "A Parure de Safiras de 1932: O Rei Car...",
-    "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
-    "tag": "CURADORIA RADAR",
-    "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932"
   }
 ];
 
