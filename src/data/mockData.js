@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-west-village-mansion-os-us-136-m-8629",
+    "slug": "west-village-mansion-os-us-136-milhoes-em-estrutura-bruta-que-destruiram-o-recorde-imobiliario-de-manhattan-8619",
+    "title": "West Village Mansion: Os US$ 136 Milhões em Estrutura Bruta que Destruíram o Recorde Imobiliário de Manhattan",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "29 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A aquisição de um ativo incompleto por uma cifra astronômica redefine a soberania patrimonial nas ruas de paralelepípedos de Nova York, provando que a escassez de espaço supera o acabamento.",
+    "contentParagraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nas margens do Hudson, onde a história urbana se funde com a densidade financeira mais implacável do planeta, uma propriedade inacabada acabou de reescrever as métricas de avaliação de Manhattan. Por US$ 136 milhões, um comprador anônimo garantiu não uma mansão pronta para habitação, mas um monólito de concreto e vigas de aço que aguarda a mão de obra artesanal mais cara do hemisfério norte. A transação ignora as convenções do mercado imobiliário convencional, estabelecendo um novo patamar para ativos de refúgio de liquidez.",
+      "A estrutura, situada no coração do West Village, opera sob uma lógica matemática estrita de metro quadrado útil e restrição absoluta de solo em zonas tombadas. Cada centímetro desta carcaça arquitetônica representa uma barreira intransponível contra a volatilidade inflacionária, funcionando como um cofre de concreto armado ancorado em uma das geografias mais cobiçadas do globo. Enquanto fundos especulativos sangram em ativos digitais efêmeros, os portadores de capitais perenes compram a raridade física de uma fachada intocável e o privilégio absoluto da custódia fiduciária sobre o solo neiorquino.",
+      "O projeto estrutural exige agora um aporte monumental em acabamentos que honrem a linhagem do endereço. Mármores raros extraídos de pedreiras italianas esgotadas, marcenaria sob medida executada por ateliês centenários da Europa Central e sistemas de engenharia ambiental invisíveis serão integrados à carcaça sem pressa, respeitando o tempo geológico da construção de alto padrão. Não há concessões ao design efêmero; cada elemento decorativo e estrutural é escolhido para durar séculos, blindando o investimento contra as modas passageiras que assolam o mercado residencial global.",
+      "Este recorde não coroa apenas uma transação comercial, mas consolida a imunidade temporal do patrimônio imobiliário primário diante de qualquer cenário macroeconômico adverso. Ao transformar uma obra inacabada no ativo mais caro da história de Manhattan, o mercado envia uma mensagem inequívoca aos herdeiros de grandes fortunas. A verdadeira soberania reside na posse irrestrita de metros quadrados escassos, onde o valor não reside no que está pintado nas paredes, mas na impossibilidade física de duplicar o terreno."
+    ],
+    "content_paragraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nas margens do Hudson, onde a história urbana se funde com a densidade financeira mais implacável do planeta, uma propriedade inacabada acabou de reescrever as métricas de avaliação de Manhattan. Por US$ 136 milhões, um comprador anônimo garantiu não uma mansão pronta para habitação, mas um monólito de concreto e vigas de aço que aguarda a mão de obra artesanal mais cara do hemisfério norte. A transação ignora as convenções do mercado imobiliário convencional, estabelecendo um novo patamar para ativos de refúgio de liquidez.",
+      "A estrutura, situada no coração do West Village, opera sob uma lógica matemática estrita de metro quadrado útil e restrição absoluta de solo em zonas tombadas. Cada centímetro desta carcaça arquitetônica representa uma barreira intransponível contra a volatilidade inflacionária, funcionando como um cofre de concreto armado ancorado em uma das geografias mais cobiçadas do globo. Enquanto fundos especulativos sangram em ativos digitais efêmeros, os portadores de capitais perenes compram a raridade física de uma fachada intocável e o privilégio absoluto da custódia fiduciária sobre o solo neiorquino.",
+      "O projeto estrutural exige agora um aporte monumental em acabamentos que honrem a linhagem do endereço. Mármores raros extraídos de pedreiras italianas esgotadas, marcenaria sob medida executada por ateliês centenários da Europa Central e sistemas de engenharia ambiental invisíveis serão integrados à carcaça sem pressa, respeitando o tempo geológico da construção de alto padrão. Não há concessões ao design efêmero; cada elemento decorativo e estrutural é escolhido para durar séculos, blindando o investimento contra as modas passageiras que assolam o mercado residencial global.",
+      "Este recorde não coroa apenas uma transação comercial, mas consolida a imunidade temporal do patrimônio imobiliário primário diante de qualquer cenário macroeconômico adverso. Ao transformar uma obra inacabada no ativo mais caro da história de Manhattan, o mercado envia uma mensagem inequívoca aos herdeiros de grandes fortunas. A verdadeira soberania reside na posse irrestrita de metros quadrados escassos, onde o valor não reside no que está pintado nas paredes, mas na impossibilidade física de duplicar o terreno."
+    ],
+    "specs": {
+      "Localização": "West Village, Manhattan, Nova York",
+      "Valor da Transação": "US$ 136.000.000",
+      "Estado do Ativo": "Estrutura bruta inacabada (Shell and Core)",
+      "Perfil do Investidor": "Family Office / Custódia Fiduciária de Longo Prazo",
+      "Significado de Mercado": "Recorde histórico absoluto para residência unifamiliar em Manhattan"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 87,
+    "ranking_score": 87,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-30T01:15:38.628Z",
+    "published_at": "2026-12-30T01:15:38.628Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVZGRmUtM1BrcWZkc2l2STlkaFJBSEJoSWZHU3BLaEYzRWJhcmxtZHAyT1UwQXNDNFdKWkFxQWtPWlVFdXhIcnBSb21CcEFrTW1hU2JGWGZpVllrejk1ck05TlJVWGdYRVdneVV6SXd4bUh0NjhmN2ppUWt0cUZyemlyS3RVamFuVHlNMU1B?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVZGRmUtM1BrcWZkc2l2STlkaFJBSEJoSWZHU3BLaEYzRWJhcmxtZHAyT1UwQXNDNFdKWkFxQWtPWlVFdXhIcnBSb21CcEFrTW1hU2JGWGZpVllrejk1ck05TlJVWGdYRVdneVV6SXd4bUh0NjhmN2ppUWt0cUZyemlyS3RVamFuVHlNMU1B?oc=5"
+  },
+  {
     "id": "art-megaiate-o-custo-operacional-de--5486",
     "slug": "megaiate-o-custo-operacional-de-10-do-valor-de-aquisicao-e-a-fisica-do-deslocamento-em-aco-naval-5477",
     "title": "Megaiate: O Custo Operacional de 10% do Valor de Aquisição e a Física do Deslocamento em Aço Naval",
@@ -1394,67 +1446,20 @@ export const ARTICLES = [
     "published_at": "2026-12-14T01:34:00.000Z",
     "sourceUrl": "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms",
     "source_url": "https://timesofindia.indiatimes.com/world/us/a-ring-holding-a-4-26-carat-unheated-burmese-ruby-of-the-rare-pigeons-blood-shade-was-expected-to-fetch-up-to-1-2-million-at-christies-new-york-but-it-sold-for-1-86-million-the-top-lot-of-a-43-5-million-sale/articleshow/136678365.cms"
-  },
-  {
-    "id": "art-pagani-utopia-f-160-rumor-5273",
-    "slug": "pagani-utopia-f-rumor-160-farois-quadruplos-descobertos-teto-de-vidro-v12-biturbo-864-cv",
-    "title": "Pagani Utopia F: os 160 carros do rumor que trocam o farol extra do Zonda F por quádruplos descobertos e teto de vidro",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "13 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://www.thesupercarblog.com/wp-content/uploads/2026/12/Pagani-Zonda-F-1.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "The Supercar Blog escreveu em 13 de dezembro de 2026 que a Pagani trabalha num Utopia F, homenagem ao Zonda F montada sobre a base do Utopia: faróis quádruplos descobertos, concha dianteira nova, teto de vidro inteiramente novo e lanternas traseiras redesenhadas, com tiragem possivelmente limitada a 80 cupês e 80 roadsters e primeiras entregas previstas para o fim de 2028. A fábrica não confirmou nada — e o rumor não precisa confirmar para que a ficha herdada seja medida: o V12 60° de 5.980 cc biturbo desenvolvido pela Mercedes-AMG entrega 864 cv a 6.000 rpm e 1.100 Nm, enquanto o Zonda F de 2005 fez 602 cv com um 7,3 litros aspirado em 25 unidades.",
-    "contentParagraphs": [
-      "The Supercar Blog escreveu em 13 de dezembro de 2026 que a Pagani trabalha num modelo chamado Utopia F — homenagem ao Zonda F montada sobre a base do Utopia — com faróis quádruplos descobertos, concha dianteira e abas novas, teto de vidro inteiramente novo e lanternas traseiras redesenhadas. A tiragem poderia se limitar a 80 cupês e 80 roadsters, 160 no total, com primeiras entregas previstas para o fim de 2028. O texto não traz uma palavra da fábrica, e essa é a régua do que segue: o programa é rumor; a ficha que ele herda é medida.",
-      "O carro que empresta o nome é verificável até o parafuso. O Zonda F estreou no Salão de Genebra de 2005 e é chamado também de Zonda Fangio — homenagem ao piloto Juan Manuel Fangio; a linha inteira, apresentada em Genebra em 1999 com o C12, tinha o nome previsto de 'Fangio F1' e foi rebatizada para o vento Zonda, corrente de ar quente sobre a Argentina, depois da morte do piloto em 1995. O F trouxe o V12 7,3 litros Mercedes-AMG M297 com admissão, escapamento e ECU revistos: 602 cv (594 hp) a 6.150 rpm e 760 Nm a 4.000 rpm, 345 km/h de ponta e 0 a 100 km/h em 3,6 segundos, com 1.230 kg. A produção foi limitada a 25 carros.",
-      "O detalhe que o rumor quer trocar está na frente. O Zonda F saiu de fábrica com um farol a mais e configuração nova de neblina na grelha inferior, além de dianteira revisada, spoiler traseiro novo e freios de carbono-cerâmica de 380 mm com a Brembo, escapamento em Inconel e plenum de admissão em alumínio hidroformado. O Utopia F é descrito com quádruplos faróis descobertos e concha dianteira nova — a assinatura óptica do F de 2005 lida por quem desenha em 2026. O que não muda é o bloco: o rumor mantém o V12 60° de 5.980 cc com dois turbos desenvolvido pela Mercedes-AMG para a Pagani, 864 cv (635 kW) a 6.000 rpm e 1.100 Nm entre 2.800 e 5.900 rpm — os 811 lb-ft citados na fonte — com caixa Xtrac de sete marchas, em manual puro ou automatizada, e diferencial eletromecânico.",
-      "A aritmética da escassez é onde o rumor pesa mais. O Utopia foi apresentado em 12 de setembro de 2022 no Teatro Lirico, em Milão, sob o código interno C10 — o terceiro modelo da casa, depois do C8 Zonda e do C9 Huayra — e sua produção de cupê foi desenhada em 99 exemplares, todos já atribuídos a clientes desde a primeira entrega, em outubro de 2023, com base a partir de US$ 2,19 milhões. O roadster chegou em 30 de julho de 2024, limitado a 130 unidades e preço inicial de € 3,1 milhões. Sobre um cupê esgotado, o rumor soma mais 80: são 179 cupês de um modelo cuja série inteira ficou em 99 — e 160 Utopia F superariam, em número, os 140 Zondas que a casa havia construído em vinte anos de linha, conta feita em 2019.",
-      "O que se pode afirmar hoje é o que se mede: monocoque em carbo-titânio HP62 G2 e Carbo-Triax HP62 com subchassi tubulares dianteiro e traseiro em aço CrMo, discos de carbono-cerâmica Brembo de 410×38 mm à frente com pinças monolíticas de seis pistões e 390×34 mm atrás, aros de liga forjada de 21 polegadas na frente e 22 atrás, tudo montado em San Cesario sul Panaro, na Itália. O Utopia F não tem data, não tem chassi e não tem confirmação da fábrica — tem um nome emprestado de um carro de 25 unidades que precisava de um farol a mais para caber na regra. Se ele existir, o que se compra não é o futuro da Pagani: é um F de 2026 escrito sobre a ficha de 2005."
-    ],
-    "content_paragraphs": [
-      "The Supercar Blog escreveu em 13 de dezembro de 2026 que a Pagani trabalha num modelo chamado Utopia F — homenagem ao Zonda F montada sobre a base do Utopia — com faróis quádruplos descobertos, concha dianteira e abas novas, teto de vidro inteiramente novo e lanternas traseiras redesenhadas. A tiragem poderia se limitar a 80 cupês e 80 roadsters, 160 no total, com primeiras entregas previstas para o fim de 2028. O texto não traz uma palavra da fábrica, e essa é a régua do que segue: o programa é rumor; a ficha que ele herda é medida.",
-      "O carro que empresta o nome é verificável até o parafuso. O Zonda F estreou no Salão de Genebra de 2005 e é chamado também de Zonda Fangio — homenagem ao piloto Juan Manuel Fangio; a linha inteira, apresentada em Genebra em 1999 com o C12, tinha o nome previsto de 'Fangio F1' e foi rebatizada para o vento Zonda, corrente de ar quente sobre a Argentina, depois da morte do piloto em 1995. O F trouxe o V12 7,3 litros Mercedes-AMG M297 com admissão, escapamento e ECU revistos: 602 cv (594 hp) a 6.150 rpm e 760 Nm a 4.000 rpm, 345 km/h de ponta e 0 a 100 km/h em 3,6 segundos, com 1.230 kg. A produção foi limitada a 25 carros.",
-      "O detalhe que o rumor quer trocar está na frente. O Zonda F saiu de fábrica com um farol a mais e configuração nova de neblina na grelha inferior, além de dianteira revisada, spoiler traseiro novo e freios de carbono-cerâmica de 380 mm com a Brembo, escapamento em Inconel e plenum de admissão em alumínio hidroformado. O Utopia F é descrito com quádruplos faróis descobertos e concha dianteira nova — a assinatura óptica do F de 2005 lida por quem desenha em 2026. O que não muda é o bloco: o rumor mantém o V12 60° de 5.980 cc com dois turbos desenvolvido pela Mercedes-AMG para a Pagani, 864 cv (635 kW) a 6.000 rpm e 1.100 Nm entre 2.800 e 5.900 rpm — os 811 lb-ft citados na fonte — com caixa Xtrac de sete marchas, em manual puro ou automatizada, e diferencial eletromecânico.",
-      "A aritmética da escassez é onde o rumor pesa mais. O Utopia foi apresentado em 12 de setembro de 2022 no Teatro Lirico, em Milão, sob o código interno C10 — o terceiro modelo da casa, depois do C8 Zonda e do C9 Huayra — e sua produção de cupê foi desenhada em 99 exemplares, todos já atribuídos a clientes desde a primeira entrega, em outubro de 2023, com base a partir de US$ 2,19 milhões. O roadster chegou em 30 de julho de 2024, limitado a 130 unidades e preço inicial de € 3,1 milhões. Sobre um cupê esgotado, o rumor soma mais 80: são 179 cupês de um modelo cuja série inteira ficou em 99 — e 160 Utopia F superariam, em número, os 140 Zondas que a casa havia construído em vinte anos de linha, conta feita em 2019.",
-      "O que se pode afirmar hoje é o que se mede: monocoque em carbo-titânio HP62 G2 e Carbo-Triax HP62 com subchassi tubulares dianteiro e traseiro em aço CrMo, discos de carbono-cerâmica Brembo de 410×38 mm à frente com pinças monolíticas de seis pistões e 390×34 mm atrás, aros de liga forjada de 21 polegadas na frente e 22 atrás, tudo montado em San Cesario sul Panaro, na Itália. O Utopia F não tem data, não tem chassi e não tem confirmação da fábrica — tem um nome emprestado de um carro de 25 unidades que precisava de um farol a mais para caber na regra. Se ele existir, o que se compra não é o futuro da Pagani: é um F de 2026 escrito sobre a ficha de 2005."
-    ],
-    "specs": {
-      "Propulsão herdada": "Pagani V12 60° de 5.980 cc com dois turbos, desenvolvido pela Mercedes-AMG: 864 cv (635 kW) a 6.000 rpm e 1.100 Nm de 2.800 a 5.900 rpm",
-      "Transmissão": "Caixa Pagani by Xtrac de sete marchas, em manual puro ou automatizada, com diferencial eletromecânico — a mesma do Utopia, mantida pelo rumor",
-      "Estrutura / Freios": "Monocoque em carbo-titânio HP62 G2 e Carbo-Triax HP62 com subchassi tubulares em aço CrMo; discos Brembo de carbono-cerâmica de 410×38 mm na frente e 390×34 mm atrás",
-      "Tiragem em rumor": "80 cupês e 80 roadsters, 160 no total — contra os 99 cupês do Utopia já atribuídos a clientes e os 130 roadsters de 2024",
-      "Janela de entregas": "Primeiras entregas previstas para o fim de 2028 segundo The Supercar Blog; nenhuma confirmação da fábrica até 13 de dezembro de 2026",
-      "Precedente medido": "Zonda F de 2005: V12 7,3 litros M297 com 602 cv a 6.150 rpm, 345 km/h de ponta, 1.230 kg e 25 unidades com um farol a mais na dianteira"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 86,
-    "ranking_score": 86,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-13T18:24:00.000Z",
-    "published_at": "2026-12-13T18:24:00.000Z",
-    "sourceUrl": "https://www.thesupercarblog.com/exclusive-paganis-next-hypercar-could-be-a-zonda-inspired-utopia-f/",
-    "source_url": "https://www.thesupercarblog.com/exclusive-paganis-next-hypercar-could-be-a-zonda-inspired-utopia-f/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "ARQUITETURA",
+    "title": "St. Barts: O Refúgio de 40 Megaiates e...",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
+    "tag": "CURADORIA RADAR",
+    "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498"
+  },
+  {
+    "id": "film-2",
     "category": "DESTINOS",
     "title": "Superiates: O Déficit Crítico de 50.00...",
     "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
@@ -1462,7 +1467,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ESTILO",
     "title": "A Parure de Safiras de 1932: O Rei Car...",
     "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
@@ -1470,7 +1475,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "RELOGIOS",
     "title": "C by Romain Gauthier Red Gold Edition:...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
@@ -1478,7 +1483,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Ferrari 250 Testa Rossa 0744: o V12 de...",
     "image": "https://img.supercarblondie.com/wp-content/uploads/Testarossa-Testa-Rossa-featured.webp",
@@ -1486,20 +1491,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "ferrari-250-testa-rossa-0744-dois-eixos-cames-classiche-849-1036-cv"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "RELOGIOS",
     "title": "Czapek Mount Erebus Aurum: os 10 Exemp...",
     "image": "https://monochrome-watches.com/app/uploads/2026/12/Czapek-Antarctique-Mount-Erebus-Aurum-Featured.jpg",
     "tag": "CURADORIA RADAR",
     "slug": "czapek-mount-erebus-aurum-10-exemplares-ouro-5n-ultimo-lame-metalem"
-  },
-  {
-    "id": "film-6",
-    "category": "RELOGIOS",
-    "title": "Singer Reimagined Sayyid: os 15 Exempl...",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/Singre-Caballero-Sayyid-Titanium-UAE-Limited-Edition-for-Seddiqi-Featured.jpg",
-    "tag": "CURADORIA RADAR",
-    "slug": "sayyid-singer-reimagined-15-exemplares-titanio-quatro-rubis-tampam-barris-calibre-4-solotempo"
   }
 ];
 

@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-west-village-mansion-os-us-136-m-8629",
+    "slug": "west-village-mansion-os-us-136-milhoes-em-estrutura-bruta-que-destruiram-o-recorde-imobiliario-de-manhattan-8619",
+    "title": "West Village Mansion: Os US$ 136 Milhões em Estrutura Bruta que Destruíram o Recorde Imobiliário de Manhattan",
+    "image": "https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTVZGRmUtM1BrcWZkc2l2STlkaFJBSEJoSWZHU3BLaEYzRWJhcmxtZHAyT1UwQXNDNFdKWkFxQWtPWlVFdXhIcnBSb21CcEFrTW1hU2JGWGZpVllrejk1ck05TlJVWGdYRVdneVV6SXd4bUh0NjhmN2ppUWt0cUZyemlyS3RVamFuVHlNMU1B?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-30T01:15:38.628Z"
+  },
+  {
     "id": "art-megaiate-o-custo-operacional-de--5486",
     "slug": "megaiate-o-custo-operacional-de-10-do-valor-de-aquisicao-e-a-fisica-do-deslocamento-em-aco-naval-5477",
     "title": "Megaiate: O Custo Operacional de 10% do Valor de Aquisição e a Física do Deslocamento em Aço Naval",
