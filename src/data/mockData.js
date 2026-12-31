@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-leiloes-internacionais-2026-4-re-2693",
+    "slug": "leiloes-internacionais-2026-4-recordes-historicos-de-faturamento-em-alta-relojoaria-e-alta-costura-2608",
+    "title": "Leilões Internacionais 2026: 4 Recordes Históricos de Faturamento em Alta Relojoaria e Alta-Costura",
+    "category": "Alta Relojoaria",
+    "categorySlug": "relogios",
+    "category_slug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "author_slug": "clara-meirelles",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "30 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O mercado secundário de excelência redefine seus parâmetros em 2026. Peças de herança mecânica e alta-costura alcançam avaliações astronômicas em Genebra e Paris.",
+    "contentParagraphs": [
+      "O martelo despenca sobre o mogno com a violência sutil de um decreto soberano. Em Genebra e Paris, o calendário de leilões de 2026 não apenas comercializa bens; o mercado cataloga a preservação da raridade absoluta. Colecionadores de pulso firme disputam lotes cuja materialidade resiste à volatilidade fiduciária. Cada batida coroa a supremacia da matéria rara sobre o efêmero digital.",
+      "Na alta relojoaria, calibres de manufatura com complicações astronômicas e acabamento em anglage com sabugueiro silvestre ultrapassam barreiras de sete dígitos. Relógios de pulso com esmalte Grand Feu curado a oitocentos e vinte graus Celsius estabelecem novos patamares de liquidez. A precisão micrométrica atrai fundos soberanos e family offices em busca de imunidade temporal absoluta.",
+      "Em paralelo, a alta-costura de arquivo e as bolsas de coleções especiais em couro Box Calf reafirmam o valor do tempo humano investido na manufatura. Vestidos bordados com fio de ouro e milhares de horas de ateliê transformam-se em ativos tangíveis de herança. A agulha e o linho encerado em cera virgem competem em igualdade de prestígio com a alta mecânica suíça.",
+      "O veredito do mercado em 2026 é inequívoco e definitivo. O dinheiro recente busca o ruído da ostentação; o patrimônio dinástico, contudo, adquire o silêncio mineral destas relíquias. O leilão contemporâneo não recompensa a novidade, mas coroa a permanência da obra humana irreprodutível."
+    ],
+    "content_paragraphs": [
+      "O martelo despenca sobre o mogno com a violência sutil de um decreto soberano. Em Genebra e Paris, o calendário de leilões de 2026 não apenas comercializa bens; o mercado cataloga a preservação da raridade absoluta. Colecionadores de pulso firme disputam lotes cuja materialidade resiste à volatilidade fiduciária. Cada batida coroa a supremacia da matéria rara sobre o efêmero digital.",
+      "Na alta relojoaria, calibres de manufatura com complicações astronômicas e acabamento em anglage com sabugueiro silvestre ultrapassam barreiras de sete dígitos. Relógios de pulso com esmalte Grand Feu curado a oitocentos e vinte graus Celsius estabelecem novos patamares de liquidez. A precisão micrométrica atrai fundos soberanos e family offices em busca de imunidade temporal absoluta.",
+      "Em paralelo, a alta-costura de arquivo e as bolsas de coleções especiais em couro Box Calf reafirmam o valor do tempo humano investido na manufatura. Vestidos bordados com fio de ouro e milhares de horas de ateliê transformam-se em ativos tangíveis de herança. A agulha e o linho encerado em cera virgem competem em igualdade de prestígio com a alta mecânica suíça.",
+      "O veredito do mercado em 2026 é inequívoco e definitivo. O dinheiro recente busca o ruído da ostentação; o patrimônio dinástico, contudo, adquire o silêncio mineral destas relíquias. O leilão contemporâneo não recompensa a novidade, mas coroa a permanência da obra humana irreprodutível."
+    ],
+    "specs": {
+      "Temporada de Leilões": "Outono-Inverno 2026",
+      "Praça Principal": "Genebra & Paris",
+      "Classe de Ativo": "Alta Relojoaria & Alta-Costura Histórica",
+      "Moeda de Liquidação": "Franco Suíço (CHF) / Euro (EUR)",
+      "Perfil de Comprador": "Family Offices & Colecionadores Dinásticos"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-31T01:20:22.693Z",
+    "published_at": "2026-12-31T01:20:22.693Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZOThwT3QzU2xVLUQzZ2hTcl9fdk1sdUlieHR0QkE5OE9jX2NtS3RZbXpianBwYUhtQ1VwR1NIQXBScU4tcnZpQTVrdjhZTFVsdFVXM3pWWUpqeEIzeVBTdVdiM3RicTJ2VGxwRmZWNnJHUQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZOThwT3QzU2xVLUQzZ2hTcl9fdk1sdUlieHR0QkE5OE9jX2NtS3RZbXpianBwYUhtQ1VwR1NIQXBScU4tcnZpQTVrdjhZTFVsdFVXM3pWWUpqeEIzeVBTdVdiM3RicTJ2VGxwRmZWNnJHUQ?oc=5"
+  },
+  {
     "id": "art-salas-de-leilao-o-fenomeno-de-us-8460",
     "slug": "salas-de-leilao-o-fenomeno-de-us-18-bilhoes-onde-a-tela-e-apenas-um-instrumento-de-soberania-patrimonial-8447",
     "title": "Salas de Leilão: O Fenômeno de US$ 18 Bilhões Onde a Tela É Apenas um Instrumento de Soberania Patrimonial",
@@ -1368,69 +1420,20 @@ export const ARTICLES = [
     "published_at": "2026-12-15T01:25:00.000Z",
     "sourceUrl": "https://www.nine.com.au/lifestyle/royals/swedens-king-buys-back-royal-jewels-sold-at-auction-20261215-p61mi6.html",
     "source_url": "https://www.nine.com.au/lifestyle/royals/swedens-king-buys-back-royal-jewels-sold-at-auction-20261215-p61mi6.html"
-  },
-  {
-    "id": "art-c-romain-gauthier-red-gold-7421",
-    "slug": "c-romain-gauthier-red-gold-cinco-pontes-ouro-18k-bouchard-120g",
-    "title": "C by Romain Gauthier Red Gold Edition: as Cinco Pontes-Dedo em Ouro 18k Maciço e o Mostrador Batido à Mão num Corpo de 120 Gramas",
-    "category": "Alta Relojoaria",
-    "categorySlug": "relogios",
-    "category_slug": "relogios",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "14 de dezembro de 2026",
-    "readTime": "6 min de leitura",
-    "read_time": "6 min de leitura",
-    "image": "https://monochrome-watches.com/app/uploads/2026/12/C-by-Romain-Gauthier-Red-Gold-Edition-11.jpg",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O sports integrado que Romain Gauthier estreou em 2021 como Continuum ganha sua edição em ouro vermelho 18k: caixa de 39,5 mm por 9,45 mm, mostrador de safira defumada sobre base de ouro batida à mão em bouchardé e — o detalhe raro — as cinco pontes-dedo do calibre manual também feitas do mesmo ouro maciço. São 120 gramas no pulso contra os 51 g do titânio, 4 Hz, 60 horas de reserva, CHF 85.000 sem imposto.",
-    "contentParagraphs": [
-      "Existe um instante, quando o relógio pousa no pulso, em que o metal se anuncia antes de qualquer ponteiro. O C by Romain Gauthier Red Gold Edition pesa 120 gramas com a pulseira e a fivela montadas, quase o triplo dos 51 gramas da versão em titânio que a casa lançou no começo deste ano. Quem gostou do C compacto e sentiu falta de chumbo encontra aqui a resposta: o mesmo corpo de 39,5 mm, agora inteiro em ouro vermelho 18k. A linhagem vem de longe — o modelo nasceu em 2021 como Continuum, primeira incursão do independentista na relojoaria esportiva, com bracelete integrada e um desenho mais solto que a casa nunca tivera, sem abrir mão da arquitetura de movimento e do acabamento à mão que o definem.",
-      "A caixa conta a história em facetas. São 9,45 mm de altura e 46 mm de lug-to-lug, com um bisel geométrico de seis faces polidas contra superfícies acetinadas; as asas e a lateral alternam espelhado e fosco em sulcos esculpidos, e o mesmo motivo de seis facetas reaparece no fundo de safira. A coroa mudou de lugar — senta às 2 horas, gesto que desloca o ponto de contato e muda a forma como a mão cobre o relógio ao acertar a hora. Estanque a 30 metros, o que diz sem rodeios para onde a peça foi desenhada: para o pulso de quem escreve, não para o fundo do mar.",
-      "O mostrador é onde a mão aparece. Sob uma camada de safira defumada há uma base de ouro vermelho 18k trabalhada pela técnica bouchardé — o ourives percute e grava o disco até render uma textura de covinhas miúdas, irregular de caso a caso, que nenhuma fresagem reproduz igual. As horas e os minutos ficam deslocados do centro, e os segundos pequenos moram às 7 horas, marcados em intervalos de cinco segundos por traços pretos que afinam. Ponteiros em ouro com Super-LumiNova e numerais romanos aplicados sobre a safira fecham uma leitura que prefere o ofício visível à simetria fácil.",
-      "Mas o que separa esta edição das anteriores está por trás do vidro. O calibre é o mesmo manual, feito em casa — 24 rubis, 28.800 alternâncias por hora (4 Hz) e 60 horas de reserva — porém suas cinco pontes-dedo dispostas na horizontal, de herança declarada da Vallée de Joux, são agora feitas do mesmo ouro vermelho 18k: a ponte, e não só a caixa, saiu do metal comum. Cada uma recebe bordas duplamente chanfradas e contornos levantados e foscos à mão, emoldurando as faces planas e as joias, com a textura bouchardé gravada na superfície. Há ainda um acréscimo reservado a esta série: uma decoração gravada à mão nas faces internas das pontes que nenhuma outra versão do C traz.",
-      "Essa decisão pesa porque o C é onde um independentista se expõe por inteiro. A casa da Vallée de Joux trata o acabamento manual quase como contrato com quem compra, e não há atalho possível: um chanfro duplo, um fosco de borda e uma covinha bouchardé são tempo humano que nenhum orçamento encurta. Trocar o titânio leve pelo ouro denso é, nessa chave, menos aposta de material do que recusa — o relógio deixa de perseguir a leveza da estação para aceitar o peso da matéria, justamente o que sobra quando a moda passa.",
-      "O C by Romain Gauthier Red Gold Edition entra na coleção permanente, sem tiragem limitada, mas cada exemplar sai numerado individualmente no verso do movimento — referência MON00545 — e vem com pulseira intercambiável de borracha branca e fivela de pino em ouro vermelho 18k. O preço é CHF 85.000 fora de imposto. Numa peça em que caixa, mostrador e pontes concordam em ser ouro trabalhado à mão, a escassez não vem de um número de série artificial: vem das horas que alguém levou para dar textura a um metal mole — e essas não saem de uma segunda rodada."
-    ],
-    "content_paragraphs": [
-      "Existe um instante, quando o relógio pousa no pulso, em que o metal se anuncia antes de qualquer ponteiro. O C by Romain Gauthier Red Gold Edition pesa 120 gramas com a pulseira e a fivela montadas, quase o triplo dos 51 gramas da versão em titânio que a casa lançou no começo deste ano. Quem gostou do C compacto e sentiu falta de chumbo encontra aqui a resposta: o mesmo corpo de 39,5 mm, agora inteiro em ouro vermelho 18k. A linhagem vem de longe — o modelo nasceu em 2021 como Continuum, primeira incursão do independentista na relojoaria esportiva, com bracelete integrada e um desenho mais solto que a casa nunca tivera, sem abrir mão da arquitetura de movimento e do acabamento à mão que o definem.",
-      "A caixa conta a história em facetas. São 9,45 mm de altura e 46 mm de lug-to-lug, com um bisel geométrico de seis faces polidas contra superfícies acetinadas; as asas e a lateral alternam espelhado e fosco em sulcos esculpidos, e o mesmo motivo de seis facetas reaparece no fundo de safira. A coroa mudou de lugar — senta às 2 horas, gesto que desloca o ponto de contato e muda a forma como a mão cobre o relógio ao acertar a hora. Estanque a 30 metros, o que diz sem rodeios para onde a peça foi desenhada: para o pulso de quem escreve, não para o fundo do mar.",
-      "O mostrador é onde a mão aparece. Sob uma camada de safira defumada há uma base de ouro vermelho 18k trabalhada pela técnica bouchardé — o ourives percute e grava o disco até render uma textura de covinhas miúdas, irregular de caso a caso, que nenhuma fresagem reproduz igual. As horas e os minutos ficam deslocados do centro, e os segundos pequenos moram às 7 horas, marcados em intervalos de cinco segundos por traços pretos que afinam. Ponteiros em ouro com Super-LumiNova e numerais romanos aplicados sobre a safira fecham uma leitura que prefere o ofício visível à simetria fácil.",
-      "Mas o que separa esta edição das anteriores está por trás do vidro. O calibre é o mesmo manual, feito em casa — 24 rubis, 28.800 alternâncias por hora (4 Hz) e 60 horas de reserva — porém suas cinco pontes-dedo dispostas na horizontal, de herança declarada da Vallée de Joux, são agora feitas do mesmo ouro vermelho 18k: a ponte, e não só a caixa, saiu do metal comum. Cada uma recebe bordas duplamente chanfradas e contornos levantados e foscos à mão, emoldurando as faces planas e as joias, com a textura bouchardé gravada na superfície. Há ainda um acréscimo reservado a esta série: uma decoração gravada à mão nas faces internas das pontes que nenhuma outra versão do C traz.",
-      "Essa decisão pesa porque o C é onde um independentista se expõe por inteiro. A casa da Vallée de Joux trata o acabamento manual quase como contrato com quem compra, e não há atalho possível: um chanfro duplo, um fosco de borda e uma covinha bouchardé são tempo humano que nenhum orçamento encurta. Trocar o titânio leve pelo ouro denso é, nessa chave, menos aposta de material do que recusa — o relógio deixa de perseguir a leveza da estação para aceitar o peso da matéria, justamente o que sobra quando a moda passa.",
-      "O C by Romain Gauthier Red Gold Edition entra na coleção permanente, sem tiragem limitada, mas cada exemplar sai numerado individualmente no verso do movimento — referência MON00545 — e vem com pulseira intercambiável de borracha branca e fivela de pino em ouro vermelho 18k. O preço é CHF 85.000 fora de imposto. Numa peça em que caixa, mostrador e pontes concordam em ser ouro trabalhado à mão, a escassez não vem de um número de série artificial: vem das horas que alguém levou para dar textura a um metal mole — e essas não saem de uma segunda rodada."
-    ],
-    "specs": {
-      "Calibre": "Manual, feito em casa: 24 rubis, 28.800 alternâncias por hora (4 Hz), 60 horas de reserva e cinco pontes-dedo horizontais em ouro vermelho 18k, de herança da Vallée de Joux, com chanfro duplo e bordas fosqueadas à mão",
-      "Caixa": "Ouro vermelho 18k, 39,5 mm de diâmetro por 9,45 mm de altura e 46 mm de lug-to-lug, bisel geométrico de seis faces polidas sobre acetinado, coroa às 2 h, fundo de safira de seis facetas, estanque a 30 m",
-      "Mostrador": "Safira defumada sobre base de ouro vermelho 18k batida à mão em bouchardé, horas e minutos descentrados, pequenos segundos às 7 h em intervalos de cinco segundos, ponteiros de ouro com Super-LumiNova e numerais romanos aplicados",
-      "Acabamento": "Faces internas das pontes gravadas à mão — decoração exclusiva desta edição — com textura bouchardé obtida por técnica manual de gravação, não por fresagem",
-      "Procedência": "Manufatura independente na Vallée de Joux, Suíça; linhagem do modelo iniciada em 2021 como Continuum, referência MON00545",
-      "Tiragem e cotação": "Coleção permanente sem tiragem limitada, cada exemplar numerado no verso do movimento; pulseira de borracha branca intercambiável e fivela de pino em ouro 18k; CHF 85.000 fora de imposto"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 86,
-    "ranking_score": 86,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-14T22:22:00.000Z",
-    "published_at": "2026-12-14T22:22:00.000Z",
-    "sourceUrl": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/",
-    "source_url": "https://monochrome-watches.com/c-by-romain-gauthier-red-gold-edition-luxury-sports-watch-independent-watchmaking-introducing-price/"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Hipercarros: Koenigsegg's $5.1 Million...",
+    "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
+    "tag": "REDIGIDA SEM IA",
+    "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728"
+  },
+  {
+    "id": "film-2",
     "category": "ARQUITETURA",
     "title": "Leilões de Prestígio: A Ascensão de 40...",
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
@@ -1438,7 +1441,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Bugatti EB110 SS de Michael Schumacher...",
     "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
@@ -1446,7 +1449,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "DESTINOS",
     "title": "Superiates de 100 Metros: A Odisseia N...",
     "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
@@ -1454,7 +1457,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ARQUITETURA",
     "title": "Mansão em Nova York: US$ 136,25 Milhõe...",
     "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
@@ -1462,20 +1465,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ARQUITETURA",
     "title": "St. Barts: O Refúgio de 40 Megaiates e...",
     "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
     "tag": "CURADORIA RADAR",
     "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498"
-  },
-  {
-    "id": "film-6",
-    "category": "DESTINOS",
-    "title": "Superiates: O Déficit Crítico de 50.00...",
-    "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
-    "tag": "CURADORIA RADAR",
-    "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406"
   }
 ];
 

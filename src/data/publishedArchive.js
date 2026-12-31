@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-leiloes-internacionais-2026-4-re-2693",
+    "slug": "leiloes-internacionais-2026-4-recordes-historicos-de-faturamento-em-alta-relojoaria-e-alta-costura-2608",
+    "title": "Leilões Internacionais 2026: 4 Recordes Históricos de Faturamento em Alta Relojoaria e Alta-Costura",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZOThwT3QzU2xVLUQzZ2hTcl9fdk1sdUlieHR0QkE5OE9jX2NtS3RZbXpianBwYUhtQ1VwR1NIQXBScU4tcnZpQTVrdjhZTFVsdFVXM3pWWUpqeEIzeVBTdVdiM3RicTJ2VGxwRmZWNnJHUQ?oc=5",
+    "categorySlug": "relogios",
+    "authorSlug": "clara-meirelles",
+    "publishedAt": "2026-12-31T01:20:22.693Z"
+  },
+  {
     "id": "art-salas-de-leilao-o-fenomeno-de-us-8460",
     "slug": "salas-de-leilao-o-fenomeno-de-us-18-bilhoes-onde-a-tela-e-apenas-um-instrumento-de-soberania-patrimonial-8447",
     "title": "Salas de Leilão: O Fenômeno de US$ 18 Bilhões Onde a Tela É Apenas um Instrumento de Soberania Patrimonial",
