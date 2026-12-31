@@ -116,6 +116,57 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-vestido-da-vinganca-de-princesa--3500",
+    "slug": "vestido-da-vinganca-de-princesa-diana-us-72-milhoes-e-24-vezes-a-estimativa-com-seda-duquesa-de-alta-costura-3410",
+    "title": "Vestido da Vingança de Princesa Diana: US$ 7,2 Milhões e 24 Vezes a Estimativa com Seda Duquesa de Alta-Costura",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "31 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "O leilão monumental do veludo preto que desafiou a coroa reescreve os parâmetros da custódia fiduciária e da soberania patrimonial em leilões de alta curadoria.",
+    "contentParagraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nenhuma peça na história recente da alfaiataria britânica encapsula tanto essa máxima quanto o célebre vestido da Princesa Diana, arrematado por estratosféricos US$ 7,2 milhões em um leilão de alta liquidez. O valor final pulverizou a estimativa máxima inicial em vinte e quatro vezes, provando que a imunidade temporal de um ícone supera qualquer flutuação de mercado em moedas fiduciárias.",
+      "Confeccionado em seda duquesa e veludo de caimento impecável, o modelo desenhado por Christina Stambolian não representava apenas uma rebeldia estética contra o protocolo rígido da Coroa. Trata-se de um manifesto tangível de soberania pessoal, cuja engenharia têxtil foi estruturada para resistir ao escrutínio implacável das lentes sem perder um único micron de sua densidade visual.",
+      "Em um ecossistema onde fundos soberanos e family offices disputam refúgios de liquidez tangíveis, este artefato histórico transcende a categoria de vestuário para ocupar o posto de ativo de reserva cultural. A custódia fiduciária de tal peça exige cofres climatizados com controle absoluto de umidade e temperatura, garantindo que o tecido permaneça intocado pelas décadas subsequentes.",
+      "O veredito do mercado é definitivo. Enquanto colecionadores efêmeros buscam o barulho do consumo imediato, os verdadeiros guardiões da história consolidam seu patrimônio em relíquias de valor intrínseco intransigível, onde cada dólar investido é um testamento à permanência e ao poder absoluto da elegância imune."
+    ],
+    "content_paragraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nenhuma peça na história recente da alfaiataria britânica encapsula tanto essa máxima quanto o célebre vestido da Princesa Diana, arrematado por estratosféricos US$ 7,2 milhões em um leilão de alta liquidez. O valor final pulverizou a estimativa máxima inicial em vinte e quatro vezes, provando que a imunidade temporal de um ícone supera qualquer flutuação de mercado em moedas fiduciárias.",
+      "Confeccionado em seda duquesa e veludo de caimento impecável, o modelo desenhado por Christina Stambolian não representava apenas uma rebeldia estética contra o protocolo rígido da Coroa. Trata-se de um manifesto tangível de soberania pessoal, cuja engenharia têxtil foi estruturada para resistir ao escrutínio implacável das lentes sem perder um único micron de sua densidade visual.",
+      "Em um ecossistema onde fundos soberanos e family offices disputam refúgios de liquidez tangíveis, este artefato histórico transcende a categoria de vestuário para ocupar o posto de ativo de reserva cultural. A custódia fiduciária de tal peça exige cofres climatizados com controle absoluto de umidade e temperatura, garantindo que o tecido permaneça intocado pelas décadas subsequentes.",
+      "O veredito do mercado é definitivo. Enquanto colecionadores efêmeros buscam o barulho do consumo imediato, os verdadeiros guardiões da história consolidam seu patrimônio em relíquias de valor intrínseco intransigível, onde cada dólar investido é um testamento à permanência e ao poder absoluto da elegância imune."
+    ],
+    "specs": {
+      "material": "Veludo de seda duquesa preta",
+      "ateliê": "Christina Stambolian",
+      "transação": "US$ 7,2 milhões (24x acima do teto)",
+      "custódia": "Cofre fiduciário de alta segurança"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 83,
+    "ranking_score": 83,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-31T15:15:23.500Z",
+    "published_at": "2026-12-31T15:15:23.500Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPZDNIS002dlB0TVhuWlUtNjJyTjdZUUZoMmRYUTVQMkVkdlJocU04NzNGZTFScnBUV0VVWWU3Yk1iQXprT08xR2pSRW92SVVZRUVvOTdqLWNKamZCTVd2NkEyU3Z3clhzZmRhWDBjd1NUdjF6QzZCS2tBLU9TMDBtT0l0UWE1eXd1OXgyNjZISzkyenZwZlZJYlYyd016bUZKXzhLbkJqOUhkaTRNZHdmZTkyUjdSWXdMazQwUzJEanRNdXA3bGVEc1NuTW1fVnpSd014U3RWbkdMczd0Rm5kVnNjeHVqcGJ0R1FIZGMxR1pNLWMzdWxkVzNKOHlsUWI5c0tZRUtSM2M1TjlhbEdXUHlsTFMzN0FkTXdoODdhcmpRdFNZMWVTWldmc1NWcGtNWHdKbUk4MUc0VlN1YkkyMlFWVjc3al9ZbnJTelBWbktaLTJ5blJTNGVpc0w1T0NFYmtSSHRWSThhbzA3WFRZZEZuTDdDdTZwWHRkOUI0TUl6dUVZcGtvbGdNMkd4VlowYXlV0gGYA0FVX3lxTE5iUHlGbEpXeERoQnFodTBlNFdPQmdxLVFQOFRtSWxuNXhmem01RldSVzdQZWlIVUZzQVBKdmtjMUNBcEtYSEt0NGhoTWVINC1OcHRhenZVdkx0UHlrWmkwMm16NmpBeUV2SEpfSndRaTJ2OVpHT2s3X3E5ZWh0LUxBVzR2Um1YaVR2WGJEdDVpbUtVZ0VGUUVSTE1hR0FxTzBZWkpsOWMtcGxvc1BtVEI2T0tJZUkyRWR6UDdWTVlFZzVDYUNieUF0YVd3YUZBZVVHYkdaM1FzSDhhNy1EQ3JMUGNObVVKNlkyS2k2M0FPajUxTGhaV0ZEZ0h5S1pvOGFCRDU0emFvYng5N2dQR0V1eUx5RjU2SGdGQ0o3a083NXZReHVHc3BuY1pFRjQtQjFxWWZoOXhJVUJxRkF1WGtUR1FYVlRKYjdzNlJuQWlydUxxSWlZa0ZzNTB2SkdwWl8ySUNkQVF6WDU5dUlPbXhLbENrUG5tWEZEdHl3MTRxTW03d2dWbHZvV0NTWDRBMWJ2Q0YyV2RPeQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPZDNIS002dlB0TVhuWlUtNjJyTjdZUUZoMmRYUTVQMkVkdlJocU04NzNGZTFScnBUV0VVWWU3Yk1iQXprT08xR2pSRW92SVVZRUVvOTdqLWNKamZCTVd2NkEyU3Z3clhzZmRhWDBjd1NUdjF6QzZCS2tBLU9TMDBtT0l0UWE1eXd1OXgyNjZISzkyenZwZlZJYlYyd016bUZKXzhLbkJqOUhkaTRNZHdmZTkyUjdSWXdMazQwUzJEanRNdXA3bGVEc1NuTW1fVnpSd014U3RWbkdMczd0Rm5kVnNjeHVqcGJ0R1FIZGMxR1pNLWMzdWxkVzNKOHlsUWI5c0tZRUtSM2M1TjlhbEdXUHlsTFMzN0FkTXdoODdhcmpRdFNZMWVTWldmc1NWcGtNWHdKbUk4MUc0VlN1YkkyMlFWVjc3al9ZbnJTelBWbktaLTJ5blJTNGVpc0w1T0NFYmtSSHRWSThhbzA3WFRZZEZuTDdDdTZwWHRkOUI0TUl6dUVZcGtvbGdNMkd4VlowYXlV0gGYA0FVX3lxTE5iUHlGbEpXeERoQnFodTBlNFdPQmdxLVFQOFRtSWxuNXhmem01RldSVzdQZWlIVUZzQVBKdmtjMUNBcEtYSEt0NGhoTWVINC1OcHRhenZVdkx0UHlrWmkwMm16NmpBeUV2SEpfSndRaTJ2OVpHT2s3X3E5ZWh0LUxBVzR2Um1YaVR2WGJEdDVpbUtVZ0VGUUVSTE1hR0FxTzBZWkpsOWMtcGxvc1BtVEI2T0tJZUkyRWR6UDdWTVlFZzVDYUNieUF0YVd3YUZBZVVHYkdaM1FzSDhhNy1EQ3JMUGNObVVKNlkyS2k2M0FPajUxTGhaV0ZEZ0h5S1pvOGFCRDU0emFvYng5N2dQR0V1eUx5RjU2SGdGQ0o3a083NXZReHVHc3BuY1pFRjQtQjFxWWZoOXhJVUJxRkF1WGtUR1FYVlRKYjdzNlJuQWlydUxxSWlZa0ZzNTB2SkdwWl8ySUNkQVF6WDU5dUlPbXhLbENrUG5tWEZEdHl3MTRxTW03d2dWbHZvV0NTWDRBMWJ2Q0YyV2RPeQ?oc=5"
+  },
+  {
     "id": "art-manhattan-palm-beach-os-ativos-d-6095",
     "slug": "manhattan-palm-beach-os-ativos-de-us-400-milhoes-que-redefinem-a-soberania-patrimonial-em-familias-globais-6078",
     "title": "Manhattan & Palm Beach: Os Ativos de US$ 400 Milhões que Redefinem a Soberania Patrimonial em Famílias Globais",
@@ -1362,64 +1413,20 @@ export const ARTICLES = [
     "published_at": "2026-12-27T11:09:52.506Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR20tZEw2N3VIZFBYVXd0ZXF1Z1JyWHZaRWVMcGxMNTRSbkM2V0VMLVoxRzZ1VkNNNmVRV3RTREZhWFNhZEVBLTVKMVo1eXNmZFBDemp5TVVxVDZqY21Vdmk1a1FUQmdqbDVoNlNmYU9xRmpQdHVVVUpHUXJPUmw1emdtYmRBd01WZnRRZ2IxT3V1TDdyWkxzWVBtUDNWZU1iOGZIaU4yMTFiaGZnM0IzZEl0emMtWjBXT0t5Nm5MTm1DeVd3YmxOVk9PSV9EYlB2UGfSAdcBQVVfeXFMT2Z0Q3FaZjlmbEowbGZ5aV9LcE1KNEFySnB3NUVJTmhydVYwTzBjY2JrTzNINGJBU2syWC1lc0gyaHc5Vk11aTY2bHpBOFFrdGFjVzhYRENaRVkyWnFwRXgyMEdUU3kxdXF2WXZaYTdlcHdpOGRLRGtfdzB0TUIwNFc2OXZBZDFzNHhGdWRQbF9waFV3VVIwd2JBOWQ4MkRrVU82SnNlZXhfN3NLTHc1eDkzS0pBeDRpTEV1eHhaVFc4QXowZmJOQ18zOHRhX09EYkU1ZXpPSlE?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR20tZEw2N3VIZFBYVXd0ZXF1Z1JyWHZaRWVMcGxMNTRSbkM2V0VMLVoxRzZ1VkNNNmVRV3RTREZhWFNhZEVBLTVKMVo1eXNmZFBDemp5TVVxVDZqY21Vdmk1a1FUQmdqbDVoNlNmYU9xRmpQdHVVVUpHUXJPUmw1emdtYmRBd01WZnRRZ2IxT3V1TDdyWkxzWVBtUDNWZU1iOGZIaU4yMTFiaGZnM0IzZEl0emMtWjBXT0t5Nm5MTm1DeVd3YmxOVk9PSV9EYlB2UGfSAdcBQVVfeXFMT2Z0Q3FaZjlmbEowbGZ5aV9LcE1KNEFySnB3NUVJTmhydVYwTzBjY2JrTzNINGJBU2syWC1lc0gyaHc5Vk11aTY2bHpBOFFrdGFjVzhYRENaRVkyWnFwRXgyMEdUU3kxdXF2WXZaYTdlcHdpOGRLRGtfdzB0TUIwNFc2OXZBZDFzNHhGdWRQbF9waFV3VVIwd2JBOWQ4MkRrVU82SnNlZXhfN3NLTHc1eDkzS0pBeDRpTEV1eHhaVFc4QXowZmJOQ18zOHRhX09EYkU1ZXpPSlE?oc=5"
-  },
-  {
-    "id": "art-superiates-o-deficit-critico-de--2416",
-    "slug": "superiates-o-deficit-critico-de-50000-vagas-que-atraiu-bilhoes-de-fundos-globais-para-a-infraestrutura-naval-2406",
-    "title": "Superiates: O Déficit Crítico de 50.000 Vagas que Atraiu Bilhões de Fundos Globais para a Infraestrutura Naval",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "27 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1614350391736-ed8619d63c06?auto=format&fit=max&q=80&w=1400",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "Com uma frota global que alcança 210.000 embarcações de alto luxo e um suprimento estagnado de apenas 160.000 berços homologados, o mercado naval enfrenta uma escassez estrutural que movimenta os maiores players de private equity do mundo.",
-    "contentParagraphs": [
-      "A geometria dos oceanos mudou. Os cascos cresceram exponencialmente. O calado aumentou para além dos limites históricos das marinas tradicionais do Mediterrâneo e do Caribe. Enquanto estaleiros entregam plataformas flutuantes colossais com propulsão híbrida e superestruturas em compósitos avançados, a infraestrutura portuária permaneceu estática. Faltam 50.000 berços capazes de ancorar essas obras-primas da engenharia naval moderna.",
-      "Fundos de private equity como Blackstone e InfraVia não ignoram essa assimetria matemática. Bilhões de dólares são injetados na aquisição e expansão de docas profundas, dotadas de sistemas de recarga elétrica de alta voltagem e telemetria de atracação milimétrica. O investimento não visa apenas o turismo náutico. Trata-se de assegurar a custódia física de ativos cujos cascos em liga de alumínio e titânio exigem condições atmosféricas e correntes controladas para preservar suas tolerâncias estruturais de mícrons.",
-      "O impacto físico inercial dessas embarcações exige berços com amortecedores hidráulicos e estações de tratamento de efluentes de alta capacidade. Quando um superiate de oitenta metros manobra em bacias de evolução estreitas, cada centímetro de margem é calculado por sensores inerciais de alta precisão. A falta de espaço adequado condena armadores a manterem seus cascos em rotações contínuas ou ancorados ao largo, vulneráveis à corrosão salina acelerada e ao desgaste prematuro dos estabilizadores giroscópicos.",
-      "A escassez de vagas redefiniu a soberania náutica global. Quem controla o berço, dita as regras do mercado de grandes iates. No ecossistema implacável da naval de alto padrão, o verdadeiro luxo não reside apenas na potência dos motores diesel-elétricos, mas na garantia absoluta de um porto seguro para estruturas multimilionárias."
-    ],
-    "content_paragraphs": [
-      "A geometria dos oceanos mudou. Os cascos cresceram exponencialmente. O calado aumentou para além dos limites históricos das marinas tradicionais do Mediterrâneo e do Caribe. Enquanto estaleiros entregam plataformas flutuantes colossais com propulsão híbrida e superestruturas em compósitos avançados, a infraestrutura portuária permaneceu estática. Faltam 50.000 berços capazes de ancorar essas obras-primas da engenharia naval moderna.",
-      "Fundos de private equity como Blackstone e InfraVia não ignoram essa assimetria matemática. Bilhões de dólares são injetados na aquisição e expansão de docas profundas, dotadas de sistemas de recarga elétrica de alta voltagem e telemetria de atracação milimétrica. O investimento não visa apenas o turismo náutico. Trata-se de assegurar a custódia física de ativos cujos cascos em liga de alumínio e titânio exigem condições atmosféricas e correntes controladas para preservar suas tolerâncias estruturais de mícrons.",
-      "O impacto físico inercial dessas embarcações exige berços com amortecedores hidráulicos e estações de tratamento de efluentes de alta capacidade. Quando um superiate de oitenta metros manobra em bacias de evolução estreitas, cada centímetro de margem é calculado por sensores inerciais de alta precisão. A falta de espaço adequado condena armadores a manterem seus cascos em rotações contínuas ou ancorados ao largo, vulneráveis à corrosão salina acelerada e ao desgaste prematuro dos estabilizadores giroscópicos.",
-      "A escassez de vagas redefiniu a soberania náutica global. Quem controla o berço, dita as regras do mercado de grandes iates. No ecossistema implacável da naval de alto padrão, o verdadeiro luxo não reside apenas na potência dos motores diesel-elétricos, mas na garantia absoluta de um porto seguro para estruturas multimilionárias."
-    ],
-    "specs": {
-      "frota_global": "210.000 superiates",
-      "bercos_existentes": "160.000 unidades",
-      "deficit_estrutural": "50.000 vagas",
-      "principais_investidores": "Blackstone e InfraVia",
-      "foco_infraestrutura": "Docas de grande calado e alta voltagem"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": true,
-    "is_hero_secondary": true,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 95,
-    "ranking_score": 95,
-    "engineSource": "gemini:gemini-flash-lite-latest",
-    "publishedAt": "2026-12-27T09:24:52.416Z",
-    "published_at": "2026-12-27T09:24:52.416Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTBET2hEazc5QTdXckUyTFFKZnQzVHNIdGhENVdvRXA1SjZLRmVVcEJzeFhhZWtHTmhhTUhOYXVZYTR1SXNhZmdnS3J4NEh3bURfOGNhVFNXeEY1YTZMRUJkX2E2VjdnVDdiU19DNmhkeFc5Qzc0MHUwWHNFbVFLTTBDQ3ZycWlRMFlPM2VKUFc?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTBET2hEazc5QTdXckUyTFFKZnQzVHNIdGhENVdvRXA1SjZLRmVVcEJzeFhhZWtHTmhhTUhOYXVZYTR1SXNhZmdnS3J4NEh3bURfOGNhVFNXeEY1YTZMRUJkX2E2VjdnVDdiU19DNmhkeFc5Qzc0MHUwWHNFbVFLTTBDQ3ZycWlRMFlPM2VKUFc?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "DESTINOS",
+    "title": "Scheherazade: Os 140 Metros de Aço e a...",
+    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116"
+  },
+  {
+    "id": "film-2",
     "category": "ARQUITETURA",
     "title": "Cobertura de Jon Bon Jovi em Nova York...",
     "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
@@ -1427,7 +1434,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Hipercarros: Koenigsegg's $5.1 Million...",
     "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
@@ -1435,7 +1442,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ARQUITETURA",
     "title": "Leilões de Prestígio: A Ascensão de 40...",
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
@@ -1443,7 +1450,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Bugatti EB110 SS de Michael Schumacher...",
     "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
@@ -1451,20 +1458,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "DESTINOS",
     "title": "Superiates de 100 Metros: A Odisseia N...",
     "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
     "tag": "CURADORIA RADAR",
     "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130"
-  },
-  {
-    "id": "film-6",
-    "category": "ARQUITETURA",
-    "title": "Mansão em Nova York: US$ 136,25 Milhõe...",
-    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
-    "tag": "CURADORIA RADAR",
-    "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757"
   }
 ];
 

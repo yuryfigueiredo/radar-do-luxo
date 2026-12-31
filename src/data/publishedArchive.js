@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-vestido-da-vinganca-de-princesa--3500",
+    "slug": "vestido-da-vinganca-de-princesa-diana-us-72-milhoes-e-24-vezes-a-estimativa-com-seda-duquesa-de-alta-costura-3410",
+    "title": "Vestido da Vingança de Princesa Diana: US$ 7,2 Milhões e 24 Vezes a Estimativa com Seda Duquesa de Alta-Costura",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPZDNIS002dlB0TVhuWlUtNjJyTjdZUUZoMmRYUTVQMkVkdlJocU04NzNGZTFScnBUV0VVWWU3Yk1iQXprT08xR2pSRW92SVVZRUVvOTdqLWNKamZCTVd2NkEyU3Z3clhzZmRhWDBjd1NUdjF6QzZCS2tBLU9TMDBtT0l0UWE1eXd1OXgyNjZISzkyenZwZlZJYlYyd016bUZKXzhLbkJqOUhkaTRNZHdmZTkyUjdSWXdMazQwUzJEanRNdXA3bGVEc1NuTW1fVnpSd014U3RWbkdMczd0Rm5kVnNjeHVqcGJ0R1FIZGMxR1pNLWMzdWxkVzNKOHlsUWI5c0tZRUtSM2M1TjlhbEdXUHlsTFMzN0FkTXdoODdhcmpRdFNZMWVTWldmc1NWcGtNWHdKbUk4MUc0VlN1YkkyMlFWVjc3al9ZbnJTelBWbktaLTJ5blJTNGVpc0w1T0NFYmtSSHRWSThhbzA3WFRZZEZuTDdDdTZwWHRkOUI0TUl6dUVZcGtvbGdNMkd4VlowYXlV0gGYA0FVX3lxTE5iUHlGbEpXeERoQnFodTBlNFdPQmdxLVFQOFRtSWxuNXhmem01RldSVzdQZWlIVUZzQVBKdmtjMUNBcEtYSEt0NGhoTWVINC1OcHRhenZVdkx0UHlrWmkwMm16NmpBeUV2SEpfSndRaTJ2OVpHT2s3X3E5ZWh0LUxBVzR2Um1YaVR2WGJEdDVpbUtVZ0VGUUVSTE1hR0FxTzBZWkpsOWMtcGxvc1BtVEI2T0tJZUkyRWR6UDdWTVlFZzVDYUNieUF0YVd3YUZBZVVHYkdaM1FzSDhhNy1EQ3JMUGNObVVKNlkyS2k2M0FPajUxTGhaV0ZEZ0h5S1pvOGFCRDU0emFvYng5N2dQR0V1eUx5RjU2SGdGQ0o3a083NXZReHVHc3BuY1pFRjQtQjFxWWZoOXhJVUJxRkF1WGtUR1FYVlRKYjdzNlJuQWlydUxxSWlZa0ZzNTB2SkdwWl8ySUNkQVF6WDU5dUlPbXhLbENrUG5tWEZEdHl3MTRxTW03d2dWbHZvV0NTWDRBMWJ2Q0YyV2RPeQ?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-31T15:15:23.500Z"
+  },
+  {
     "id": "art-manhattan-palm-beach-os-ativos-d-6095",
     "slug": "manhattan-palm-beach-os-ativos-de-us-400-milhoes-que-redefinem-a-soberania-patrimonial-em-familias-globais-6078",
     "title": "Manhattan & Palm Beach: Os Ativos de US$ 400 Milhões que Redefinem a Soberania Patrimonial em Famílias Globais",
