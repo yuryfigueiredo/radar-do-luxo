@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-st-barths-2026-a-frota-secreta-d-7168",
+    "slug": "st-barths-2026-a-frota-secreta-de-12-superiates-de-aluminio-e-aco-inoxidavel-ancorada-na-baia-dos-bilionarios-7084",
+    "title": "St. Barths 2026: A Frota Secreta de 12 Superiates de Alumínio e Aço Inoxidável Ancorada na Baía dos Bilionários",
+    "image": "https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFQydWUyaUpBcW14RjBHTUtWZ1NSbW1aWURLY2FiQ29WVnRqVWNuUXoyZGpJOUtoa2x3YkM0eTlkY3c0T3FLRWZjZEo4TDJfekhvYjZkM0RVOGF5ajNldm01ZERTam52aF92My04YjJJTjBhWUJqWFJkWGM5NzRwTmpRUXZSYm50cHFhWQ?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2026-12-31T18:27:07.168Z"
+  },
+  {
     "id": "art-vestido-da-vinganca-de-princesa--3500",
     "slug": "vestido-da-vinganca-de-princesa-diana-us-72-milhoes-e-24-vezes-a-estimativa-com-seda-duquesa-de-alta-costura-3410",
     "title": "Vestido da Vingança de Princesa Diana: US$ 7,2 Milhões e 24 Vezes a Estimativa com Seda Duquesa de Alta-Costura",

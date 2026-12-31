@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-st-barths-2026-a-frota-secreta-d-7168",
+    "slug": "st-barths-2026-a-frota-secreta-de-12-superiates-de-aluminio-e-aco-inoxidavel-ancorada-na-baia-dos-bilionarios-7084",
+    "title": "St. Barths 2026: A Frota Secreta de 12 Superiates de Alumínio e Aço Inoxidável Ancorada na Baía dos Bilionários",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "31 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1567899378494-47b22a2ae96a?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Alineamentos de cascos com tolerâncias de mícrons ocupam as águas azul-turquesa caribenhas, revelando a supremacia da arquitetura naval de alta performance.",
+    "contentParagraphs": [
+      "A baía de St. Barths transformou-se no epicentro cinético da soberania naval privada. Enquanto o sol do solstício de verão incide sobre os cascos de compósitos avançados, a concentração de superiates desafia a física dos portos tradicionais. Motores MTU de doze cilindros em V mantêm geradores auxiliares rugindo em silêncio abafado. O ar denso vibra com a exaustão de sistemas hidrodinâmicos que custam mais do que o PIB de pequenas nações insulares.",
+      "A engenharia submersa destes gigantes revela quilhas estabilizadas por giroscópios massivos de inércia variável. Cada metro de eslora é esculpido em ligas navais soldadas sob atmosfera controlada. O fluxo de Venturi gerado pelas proas invertidas corta as marés com arrasto hidrodinâmico mínimo. A telemetria de bordo monitora pressões estruturais em tempo real. Vigas mestras de fibra de carbono e titânio absorvem torções extremas sem fadiga molecular.",
+      "Nos conveses revestidos em teca burmesa com corte radial milimétrico, a arquitetura interior dialoga com a brutalidade dos propulsores. Lojas navais móveis e garagens submersas abrigam embarcações de apoio com cascos de alta velocidade e motores de popa quádruplos. A autonomia transoceânica é garantida por tanques estruturais compartimentados. Nenhum detalhe escapa ao rigor da classificação Lloyd's Register.",
+      "Este encontro anual em águas caribenhas não é um mero desfile de ostentação, mas o teste definitivo de confiabilidade mecânica e engenharia de longínquo alcance. Enquanto os mastros de fibra de carbono apontam para o céu crepuscular, a verdadeira vitória pertence aos estaleiros que transformaram toneladas de metal bruto em refúgios flutuantes de precisão absoluta."
+    ],
+    "content_paragraphs": [
+      "A baía de St. Barths transformou-se no epicentro cinético da soberania naval privada. Enquanto o sol do solstício de verão incide sobre os cascos de compósitos avançados, a concentração de superiates desafia a física dos portos tradicionais. Motores MTU de doze cilindros em V mantêm geradores auxiliares rugindo em silêncio abafado. O ar denso vibra com a exaustão de sistemas hidrodinâmicos que custam mais do que o PIB de pequenas nações insulares.",
+      "A engenharia submersa destes gigantes revela quilhas estabilizadas por giroscópios massivos de inércia variável. Cada metro de eslora é esculpido em ligas navais soldadas sob atmosfera controlada. O fluxo de Venturi gerado pelas proas invertidas corta as marés com arrasto hidrodinâmico mínimo. A telemetria de bordo monitora pressões estruturais em tempo real. Vigas mestras de fibra de carbono e titânio absorvem torções extremas sem fadiga molecular.",
+      "Nos conveses revestidos em teca burmesa com corte radial milimétrico, a arquitetura interior dialoga com a brutalidade dos propulsores. Lojas navais móveis e garagens submersas abrigam embarcações de apoio com cascos de alta velocidade e motores de popa quádruplos. A autonomia transoceânica é garantida por tanques estruturais compartimentados. Nenhum detalhe escapa ao rigor da classificação Lloyd's Register.",
+      "Este encontro anual em águas caribenhas não é um mero desfile de ostentação, mas o teste definitivo de confiabilidade mecânica e engenharia de longínquo alcance. Enquanto os mastros de fibra de carbono apontam para o céu crepuscular, a verdadeira vitória pertence aos estaleiros que transformaram toneladas de metal bruto em refúgios flutuantes de precisão absoluta."
+    ],
+    "specs": {
+      "Eslora Média da Frota": "85 a 120 metros",
+      "Propulsão Principal": "Motores MTU 20V M73L / Diesel-Elétricos",
+      "Casco e Superestrutura": "Alumínio Naval e Aço Inoxidável",
+      "Sistemas de Estabilização": "Giroscópios de Alta Inércia e Aletas Ativas",
+      "Avaliação Média do Portfólio": "US$ 350 Milhões por Unidade"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-31T18:27:07.168Z",
+    "published_at": "2026-12-31T18:27:07.168Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFQydWUyaUpBcW14RjBHTUtWZ1NSbW1aWURLY2FiQ29WVnRqVWNuUXoyZGpJOUtoa2x3YkM0eTlkY3c0T3FLRWZjZEo4TDJfekhvYjZkM0RVOGF5ajNldm01ZERTam52aF92My04YjJJTjBhWUJqWFJkWGM5NzRwTmpRUXZSYm50cHFhWQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZFQydWUyaUpBcW14RjBHTUtWZ1NSbW1aWURLY2FiQ29WVnRqVWNuUXoyZGpJOUtoa2x3YkM0eTlkY3c0T3FLRWZjZEo4TDJfekhvYjZkM0RVOGF5ajNldm01ZERTam52aF92My04YjJJTjBhWUJqWFJkWGM5NzRwTmpRUXZSYm50cHFhWQ?oc=5"
+  },
+  {
     "id": "art-vestido-da-vinganca-de-princesa--3500",
     "slug": "vestido-da-vinganca-de-princesa-diana-us-72-milhoes-e-24-vezes-a-estimativa-com-seda-duquesa-de-alta-costura-3410",
     "title": "Vestido da Vingança de Princesa Diana: US$ 7,2 Milhões e 24 Vezes a Estimativa com Seda Duquesa de Alta-Costura",
@@ -176,7 +228,7 @@ export const ARTICLES = [
     "authorSlug": "henrique-vianna",
     "author_slug": "henrique-vianna",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "31 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -203,10 +255,10 @@ export const ARTICLES = [
       "Estrutura Jurídica": "Governança Dinástica e Custódia Fiduciária"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 83,
@@ -1361,64 +1413,20 @@ export const ARTICLES = [
     "published_at": "2026-12-27T17:09:32.831Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEp4cFQ4Z1JFM0ROb0M0R1hIa3p3ajJmdTRBV1ZNSXFIRjBqbExGdUJtTDNHZG05MFRJbmdxTEkyblgyaWU1a2U3UWtueVE1SEdBYV9zay1VUm82bFRMWnpaZ1hFbUpCeDZKSjN1TEFGZGY4ZWtoS2pqRVdsU1cxYWs0bXZ5UEtXOTRTUjBvdGplZEYx?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEp4cFQ4Z1JFM0ROb0M0R1hIa3p3ajJmdTRBV1ZNSXFIRjBqbExGdUJtTDNHZG05MFRJbmdxTEkyblgyaWU1a2U3UWtueVE1SEdBYV9zay1VUm82bFRMWnpaZ1hFbUpCeDZKSjN1TEFGZGY4ZWtoS2pqRVdsU1cxYWs0bXZ5UEtXOTRTUjBvdGplZEYx?oc=5"
-  },
-  {
-    "id": "art-st-barts-o-refugio-de-40-megaiat-2506",
-    "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498",
-    "title": "St. Barts: O Refúgio de 40 Megaiates e a Soberania Patrimonial que Rejeita o Ruído do Capital Volátil",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "category_slug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "27 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A baía de Gustavia abriga o monólito definitivo da discrição financeira global, onde a imunidade temporal e a custódia fiduciária substituem o espetáculo efêmero das massas.",
-    "contentParagraphs": [
-      "O dinheiro recente faz ruído. O patrimônio dinástico busca o silêncio mineral. Enquanto as rotas marítimas convencionais se corrompem pelo frenesi da ostentação sazonal, St. Barts permanece como a fortaleza inexpugnável das grandes fortunas seculares. Suas águas profundas não acolhem apenas embarcações; elas abrigam o refúgio de liquidez mais intransigente do Atlântico Norte, onde a arquitetura naval de cem metros de comprimento flutua sobre cascos de aço balístico e superestruturas em alumínio naval.",
-      "A geometria portuária de Gustavia impõe limites estritos. Apenas cascos com calados milimetricamente calculados e sistemas de propulsão azimutal conseguem disputar as escassas vagas de atracação durante o solstício de inverno. A engenharia de bordo destes megaiates revela garagens submersas para tenders costeiros, estabilizadores gyroscópicos de última geração e sistemas de dessalinização capazes de garantir autonomia absoluta por meses, operando em silêncio acústico absoluto para preservar o repouso de seus proprietários soberanos.",
-      "Neste ecossistema insular, a governança dinástica dita as regras do real estate e da circulação restrita. Vilas encrustadas em rochas vulcânicas, com paredes de pedra seca e caixilharia em teca burmeses, custam a valorizar-se em múltiplos de dezenas de milhões de euros, trocando de mãos sem jamais tocar em catálogos imobiliários públicos. A privacidade não é um serviço contratado; é uma lei física do relevo e do isolamento jurisdicional rigorosamente protegido por fundos patrimoniais e holdings familiares.",
-      "O verdadeiro luxo, afinal, não reside na exibição de ativos, mas na liberdade de desaparecer diante dos olhos do mundo. St. Barts cumpre esse desígnio histórico com a precisão de um cofre suíço ancorado no Caribe, provando que a soberania patrimonial sobrevive intacta quando blindada contra a pressa e a vulgaridade do mercado moderno."
-    ],
-    "content_paragraphs": [
-      "O dinheiro recente faz ruído. O patrimônio dinástico busca o silêncio mineral. Enquanto as rotas marítimas convencionais se corrompem pelo frenesi da ostentação sazonal, St. Barts permanece como a fortaleza inexpugnável das grandes fortunas seculares. Suas águas profundas não acolhem apenas embarcações; elas abrigam o refúgio de liquidez mais intransigente do Atlântico Norte, onde a arquitetura naval de cem metros de comprimento flutua sobre cascos de aço balístico e superestruturas em alumínio naval.",
-      "A geometria portuária de Gustavia impõe limites estritos. Apenas cascos com calados milimetricamente calculados e sistemas de propulsão azimutal conseguem disputar as escassas vagas de atracação durante o solstício de inverno. A engenharia de bordo destes megaiates revela garagens submersas para tenders costeiros, estabilizadores gyroscópicos de última geração e sistemas de dessalinização capazes de garantir autonomia absoluta por meses, operando em silêncio acústico absoluto para preservar o repouso de seus proprietários soberanos.",
-      "Neste ecossistema insular, a governança dinástica dita as regras do real estate e da circulação restrita. Vilas encrustadas em rochas vulcânicas, com paredes de pedra seca e caixilharia em teca burmeses, custam a valorizar-se em múltiplos de dezenas de milhões de euros, trocando de mãos sem jamais tocar em catálogos imobiliários públicos. A privacidade não é um serviço contratado; é uma lei física do relevo e do isolamento jurisdicional rigorosamente protegido por fundos patrimoniais e holdings familiares.",
-      "O verdadeiro luxo, afinal, não reside na exibição de ativos, mas na liberdade de desaparecer diante dos olhos do mundo. St. Barts cumpre esse desígnio histórico com a precisão de um cofre suíço ancorado no Caribe, provando que a soberania patrimonial sobrevive intacta quando blindada contra a pressa e a vulgaridade do mercado moderno."
-    ],
-    "specs": {
-      "localizacao_alvo": "Baía de Gustavia, St. Barts, Antilhas Menores",
-      "concentracao_media": "Mais de 40 megaiates simultâneos no solstício",
-      "perfil_patrimonial": "Family Offices e Trust Funds de jurisdição suíça e Delaware",
-      "restricao_portuaria": "Calado máximo restrito a cascos de grande porte com propulsão azimutal",
-      "valor_imobiliario_medio": "Vilas privativas a partir de 25 milhões de euros"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 92,
-    "ranking_score": 92,
-    "engineSource": "gemini:gemini-flash-lite-latest",
-    "publishedAt": "2026-12-27T11:09:52.506Z",
-    "published_at": "2026-12-27T11:09:52.506Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR20tZEw2N3VIZFBYVXd0ZXF1Z1JyWHZaRWVMcGxMNTRSbkM2V0VMLVoxRzZ1VkNNNmVRV3RTREZhWFNhZEVBLTVKMVo1eXNmZFBDemp5TVVxVDZqY21Vdmk1a1FUQmdqbDVoNlNmYU9xRmpQdHVVVUpHUXJPUmw1emdtYmRBd01WZnRRZ2IxT3V1TDdyWkxzWVBtUDNWZU1iOGZIaU4yMTFiaGZnM0IzZEl0emMtWjBXT0t5Nm5MTm1DeVd3YmxOVk9PSV9EYlB2UGfSAdcBQVVfeXFMT2Z0Q3FaZjlmbEowbGZ5aV9LcE1KNEFySnB3NUVJTmhydVYwTzBjY2JrTzNINGJBU2syWC1lc0gyaHc5Vk11aTY2bHpBOFFrdGFjVzhYRENaRVkyWnFwRXgyMEdUU3kxdXF2WXZaYTdlcHdpOGRLRGtfdzB0TUIwNFc2OXZBZDFzNHhGdWRQbF9waFV3VVIwd2JBOWQ4MkRrVU82SnNlZXhfN3NLTHc1eDkzS0pBeDRpTEV1eHhaVFc4QXowZmJOQ18zOHRhX09EYkU1ZXpPSlE?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR20tZEw2N3VIZFBYVXd0ZXF1Z1JyWHZaRWVMcGxMNTRSbkM2V0VMLVoxRzZ1VkNNNmVRV3RTREZhWFNhZEVBLTVKMVo1eXNmZFBDemp5TVVxVDZqY21Vdmk1a1FUQmdqbDVoNlNmYU9xRmpQdHVVVUpHUXJPUmw1emdtYmRBd01WZnRRZ2IxT3V1TDdyWkxzWVBtUDNWZU1iOGZIaU4yMTFiaGZnM0IzZEl0emMtWjBXT0t5Nm5MTm1DeVd3YmxOVk9PSV9EYlB2UGfSAdcBQVVfeXFMT2Z0Q3FaZjlmbEowbGZ5aV9LcE1KNEFySnB3NUVJTmhydVYwTzBjY2JrTzNINGJBU2syWC1lc0gyaHc5Vk11aTY2bHpBOFFrdGFjVzhYRENaRVkyWnFwRXgyMEdUU3kxdXF2WXZaYTdlcHdpOGRLRGtfdzB0TUIwNFc2OXZBZDFzNHhGdWRQbF9waFV3VVIwd2JBOWQ4MkRrVU82SnNlZXhfN3NLTHc1eDkzS0pBeDRpTEV1eHhaVFc4QXowZmJOQ18zOHRhX09EYkU1ZXpPSlE?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "ARQUITETURA",
+    "title": "Christie's: O Fechamento Anual de 8,5 ...",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
+    "tag": "CURADORIA RADAR",
+    "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081"
+  },
+  {
+    "id": "film-2",
     "category": "DESTINOS",
     "title": "Scheherazade: Os 140 Metros de Aço e a...",
     "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
@@ -1426,7 +1434,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ARQUITETURA",
     "title": "Cobertura de Jon Bon Jovi em Nova York...",
     "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
@@ -1434,7 +1442,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Hipercarros: Koenigsegg's $5.1 Million...",
     "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
@@ -1442,7 +1450,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ARQUITETURA",
     "title": "Leilões de Prestígio: A Ascensão de 40...",
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
@@ -1450,20 +1458,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Bugatti EB110 SS de Michael Schumacher...",
     "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
     "tag": "CURADORIA RADAR",
     "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986"
-  },
-  {
-    "id": "film-6",
-    "category": "DESTINOS",
-    "title": "Superiates de 100 Metros: A Odisseia N...",
-    "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
-    "tag": "CURADORIA RADAR",
-    "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130"
   }
 ];
 
