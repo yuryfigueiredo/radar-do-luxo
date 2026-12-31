@@ -116,6 +116,57 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-manhattan-palm-beach-os-ativos-d-6095",
+    "slug": "manhattan-palm-beach-os-ativos-de-us-400-milhoes-que-redefinem-a-soberania-patrimonial-em-familias-globais-6078",
+    "title": "Manhattan & Palm Beach: Os Ativos de US$ 400 Milhões que Redefinem a Soberania Patrimonial em Famílias Globais",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "31 de dezembro de 2026",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A liquidez volátil busca refúgio em lares murados e contratos seculares. Análise exaustiva dos recordes imobiliários que provam a fuga definitiva para o silêncio mineral.",
+    "contentParagraphs": [
+      "O capital bruto faz estardalhaço nos mercados secundários. Family offices de primeira linha, contudo, operam em uma frequência distinta, blindando portfólios contra a erosão inflacionária por meio de ativos físicos incorruptíveis. As recentes transações imobiliárias que superam a barreira de setenta milhões de dólares em enclaves costeiros não representam mera aquisição de moradia; consolidam posições de imunidade temporal e refúgio de liquidez.",
+      "A engenharia jurídica por trás de contratos comerciais de quatrocentos milhões de dólares exige arquitetura fiduciária de precisão cirúrgica. Em um cenário onde a instabilidade macroeconômica corrói títulos de papel, o travertino romano Navona e o concreto aparente de fundações profundas tornaram-se os novos padrões-ouro da custódia fiduciária. O dinheiro recente volatiliza-se em ativos digitais efêmeros. O patrimônio dinástico, por sua vez, exige paredes com espessura metropolitana e acervo documental imune a intempéries regulatórias.",
+      "A geografia do capital soberano encolheu para poucos endereços fortificados. Palm Beach, Mayfair e o Upper East Side operam com restrições severas de oferta, transformando cada metro quadrado em um título negociável de soberania patrimonial. A escassez matemática governa essas transações. Não há concessões à estética passageira ou ao capricho decorativo; cada centavo investido obedece a uma lógica estrita de preservação intergeracional e governança dinástica rigorosa.",
+      "Analisar estes recordes de avaliação em moeda forte é compreender o ocaso dos mercados especulativos sem lastro físico. O investidor sofisticado de 2026 abandona a pressa algorítmica para habitar a solidez perene. Restam apenas os ativos que sobrevivem aos ciclos econômicos, protegidos por muralhas físicas e blindagem jurídica intransponível."
+    ],
+    "content_paragraphs": [
+      "O capital bruto faz estardalhaço nos mercados secundários. Family offices de primeira linha, contudo, operam em uma frequência distinta, blindando portfólios contra a erosão inflacionária por meio de ativos físicos incorruptíveis. As recentes transações imobiliárias que superam a barreira de setenta milhões de dólares em enclaves costeiros não representam mera aquisição de moradia; consolidam posições de imunidade temporal e refúgio de liquidez.",
+      "A engenharia jurídica por trás de contratos comerciais de quatrocentos milhões de dólares exige arquitetura fiduciária de precisão cirúrgica. Em um cenário onde a instabilidade macroeconômica corrói títulos de papel, o travertino romano Navona e o concreto aparente de fundações profundas tornaram-se os novos padrões-ouro da custódia fiduciária. O dinheiro recente volatiliza-se em ativos digitais efêmeros. O patrimônio dinástico, por sua vez, exige paredes com espessura metropolitana e acervo documental imune a intempéries regulatórias.",
+      "A geografia do capital soberano encolheu para poucos endereços fortificados. Palm Beach, Mayfair e o Upper East Side operam com restrições severas de oferta, transformando cada metro quadrado em um título negociável de soberania patrimonial. A escassez matemática governa essas transações. Não há concessões à estética passageira ou ao capricho decorativo; cada centavo investido obedece a uma lógica estrita de preservação intergeracional e governança dinástica rigorosa.",
+      "Analisar estes recordes de avaliação em moeda forte é compreender o ocaso dos mercados especulativos sem lastro físico. O investidor sofisticado de 2026 abandona a pressa algorítmica para habitar a solidez perene. Restam apenas os ativos que sobrevivem aos ciclos econômicos, protegidos por muralhas físicas e blindagem jurídica intransponível."
+    ],
+    "specs": {
+      "Ativo Líder": "Residência Costeira em Palm Beach",
+      "Avaliação Mínima": "US$ 70.000.000",
+      "Contrato Comercial": "Locação de Varejo de Luxo em Nova York por US$ 400.000.000",
+      "Estrutura Jurídica": "Governança Dinástica e Custódia Fiduciária"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 83,
+    "ranking_score": 83,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2026-12-31T11:07:26.095Z",
+    "published_at": "2026-12-31T11:07:26.095Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblpkVkdWUkppMjVfZHYtTFdYNHUycXF0cE4zSlEyNkVNQk4yb2pVcXM1TzhaVUgxTk1vTkQxT0dKUW9aUHRXX3ZOLW9DQmMyLUtCanNDZEJNWlJZd0ZGZGRlME0tZzZzallUSlNaeUVxeDljendCSXczRjNCQzhob1NCamItVGdfQVBNckg2MVRkZU9tdnc?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblpkVkdWUkppMjVfZHYtTFdYNHUycXF0cE4zSlEyNkVNQk4yb2pVcXM1TzhaVUgxTk1vTkQxT0dKUW9aUHRXX3ZOLW9DQmMyLUtCanNDZEJNWlJZd0ZGZGRlME0tZzZzallUSlNaeUVxeDljendCSXczRjNCQzhob1NCamItVGdfQVBNckg2MVRkZU9tdnc?oc=5"
+  },
+  {
     "id": "art-leiloes-internacionais-2026-4-re-2693",
     "slug": "leiloes-internacionais-2026-4-recordes-historicos-de-faturamento-em-alta-relojoaria-e-alta-costura-2608",
     "title": "Leilões Internacionais 2026: 4 Recordes Históricos de Faturamento em Alta Relojoaria e Alta-Costura",
@@ -177,7 +228,7 @@ export const ARTICLES = [
     "authorSlug": "henrique-vianna",
     "author_slug": "henrique-vianna",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "30 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -204,10 +255,10 @@ export const ARTICLES = [
       "Horizonte Temporal": "Perpétuo Dinástico"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 89,
@@ -1363,69 +1414,20 @@ export const ARTICLES = [
     "published_at": "2026-12-27T09:24:52.416Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTBET2hEazc5QTdXckUyTFFKZnQzVHNIdGhENVdvRXA1SjZLRmVVcEJzeFhhZWtHTmhhTUhOYXVZYTR1SXNhZmdnS3J4NEh3bURfOGNhVFNXeEY1YTZMRUJkX2E2VjdnVDdiU19DNmhkeFc5Qzc0MHUwWHNFbVFLTTBDQ3ZycWlRMFlPM2VKUFc?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdTBET2hEazc5QTdXckUyTFFKZnQzVHNIdGhENVdvRXA1SjZLRmVVcEJzeFhhZWtHTmhhTUhOYXVZYTR1SXNhZmdnS3J4NEh3bURfOGNhVFNXeEY1YTZMRUJkX2E2VjdnVDdiU19DNmhkeFc5Qzc0MHUwWHNFbVFLTTBDQ3ZycWlRMFlPM2VKUFc?oc=5"
-  },
-  {
-    "id": "art-parure-safiras-sibylla-3714",
-    "slug": "parure-safiras-sibylla-rei-carlos-gustaf-recompra-colar-1932",
-    "title": "A Parure de Safiras de 1932: O Rei Carlos Gustaf Recompra por US$ 1,5 Milhão o Colar da Princesa Sibylla",
-    "category": "Alta-Costura",
-    "categorySlug": "estilo",
-    "category_slug": "estilo",
-    "authorSlug": "clara-meirelles",
-    "author_slug": "clara-meirelles",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "15 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://static.ffx.io/images/$zoom_0.5764%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_461%2C$y_639/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/9a93c024e9d51d753c0ca27062979491d3667473c01df28ba688d8de258c27f6",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "O rei Carlos Gustaf XVI da Suécia recomprou por US$ 1,5 milhão a parure de safiras e diamantes da Princesa Sibylla, que parentes haviam listado a leilão em novembro: o colar e os brincos correspondentes arremataram por 10 milhões de coroas suecas, ao lado de mais seis peças das princesas Sibylla e Birgitta. Uma fundação real que gerencia objetos de arte da casa adquiriu as joias — e na sexta-feira a Princesa Herdeira Victoria as vestiu no King's Dinner for Nobel Laureates, no Palácio Real de Estocolmo.",
-    "contentParagraphs": [
-      "Safira não esquece de onde veio. O rei Carlos Gustaf XVI da Suécia recomprou por US$ 1,5 milhão uma parure de safiras e diamantes — o colar e os brincos correspondentes que pertenceram à Princesa Sibylla de Saxe-Coburgo e Gota e que a Princesa Birgitta, irmã mais velha e finada do rei, usava com frequência. Parentes haviam listado o conjunto à venda em leilão, em novembro; nesta sexta-feira, no Palácio Real de Estocolmo, a joia voltou ao pulso de quem herda o trono: Victoria, 49 anos, apareceu no King's Dinner for Nobel Laureates com o colar e os brincos, combinados à tiara Connaught Diamond e a um vestido azul-marinho.",
-      "A venda que tornou a recompra necessária aconteceu na sessão Royal & Noble Jewels da Sotheby's, em novembro. O colar e os brincos arremataram por 10 milhões de coroas suecas. O mesmo catálogo levou outras seis peças das princesas Sibylla e Birgitta: um broche de diamantes e safira rosa, dois braceletes e três anéis. Na Suécia, especialistas disseram que o rei tinha sido surpreendido pela decisão da família de levar as joias ao mercado aberto; outros classificaram o leilão como 'inapropriado'. Birgitta havia morrido em 2024, aos 87 anos.",
-      "A versão oficial veio do Royal Court of Sweden: uma fundação real — um 'movable property foundation', fundo que gerencia os objetos de arte da casa — adquiriu o colar de safiras da Princesa Sibylla e os brincos correspondentes. A Casa Real afirmou que, por meio da aquisição, as joias passarão a 'pertencer novamente às coleções reais suecas e serão preservadas para as gerações futuras', e que a compra foi realizada 'em diálogo com a família da Princesa Birgitta'. O valor da recompra, segundo o Nine.com.au, foi de US$ 1,5 milhão.",
-      "Ler esta parure é ler um mapa da Europa do século XX. Antes de montadas no colar e nos brincos, as pedras soltas pertenceram à tsarina Maria Feodorovna — nascida Dagmar da Dinamarca, mãe do último tsar da Rússia, Nicolau II, que sobreviveu à revolução e passou os últimos anos na sua Dinamarca natal. Depois vieram a pertencer ao tsar Ferdinand I da Bulgária, nascido príncipe de Saxe-Coburgo e Gota, que as deu de presente de casamento à Princesa Sibylla em 1932, no ano em que ela se casou com o príncipe herdeiro Gustaf Adolf da Suécia. Rússia, Bulgária, Suécia: uma única corrente de custódia atravessou três cortes.",
-      "Sibylla usou a parure em muitas ocasiões oficiais. Depois da morte dela, o conjunto passou à filha Birgitta, que levou o colar e os brincos correspondentes às celebrações da família e às cerimônias reais — entre elas os casamentos da Princesa Herdeira Victoria e da Princesa Madeleine. As joias carregavam, assim, uma dupla procedência: as gemas, de origem imperial; a história de uso, de linhagem dinástica.",
-      "O Royal Court emoldurou a recompra como assunto de patrimônio: ao reincorporar as joias às coleções reais, 'garante-se que estes objetos cultural e historicamente valiosos sejam geridos para o futuro e permaneçam como parte do patrimônio cultural real sueco'. O leilão de novembro expôs exatamente o inverso — que objetos sem guardião institucional circulam como qualquer ativo. A safira voltou ao vestuário de palácio onde sempre foi fotografada, e o próximo martelo que cair sobre as mesmas pedras encontrará uma coleção permanente do outro lado."
-    ],
-    "content_paragraphs": [
-      "Safira não esquece de onde veio. O rei Carlos Gustaf XVI da Suécia recomprou por US$ 1,5 milhão uma parure de safiras e diamantes — o colar e os brincos correspondentes que pertenceram à Princesa Sibylla de Saxe-Coburgo e Gota e que a Princesa Birgitta, irmã mais velha e finada do rei, usava com frequência. Parentes haviam listado o conjunto à venda em leilão, em novembro; nesta sexta-feira, no Palácio Real de Estocolmo, a joia voltou ao pulso de quem herda o trono: Victoria, 49 anos, apareceu no King's Dinner for Nobel Laureates com o colar e os brincos, combinados à tiara Connaught Diamond e a um vestido azul-marinho.",
-      "A venda que tornou a recompra necessária aconteceu na sessão Royal & Noble Jewels da Sotheby's, em novembro. O colar e os brincos arremataram por 10 milhões de coroas suecas. O mesmo catálogo levou outras seis peças das princesas Sibylla e Birgitta: um broche de diamantes e safira rosa, dois braceletes e três anéis. Na Suécia, especialistas disseram que o rei tinha sido surpreendido pela decisão da família de levar as joias ao mercado aberto; outros classificaram o leilão como 'inapropriado'. Birgitta havia morrido em 2024, aos 87 anos.",
-      "A versão oficial veio do Royal Court of Sweden: uma fundação real — um 'movable property foundation', fundo que gerencia os objetos de arte da casa — adquiriu o colar de safiras da Princesa Sibylla e os brincos correspondentes. A Casa Real afirmou que, por meio da aquisição, as joias passarão a 'pertencer novamente às coleções reais suecas e serão preservadas para as gerações futuras', e que a compra foi realizada 'em diálogo com a família da Princesa Birgitta'. O valor da recompra, segundo o Nine.com.au, foi de US$ 1,5 milhão.",
-      "Ler esta parure é ler um mapa da Europa do século XX. Antes de montadas no colar e nos brincos, as pedras soltas pertenceram à tsarina Maria Feodorovna — nascida Dagmar da Dinamarca, mãe do último tsar da Rússia, Nicolau II, que sobreviveu à revolução e passou os últimos anos na sua Dinamarca natal. Depois vieram a pertencer ao tsar Ferdinand I da Bulgária, nascido príncipe de Saxe-Coburgo e Gota, que as deu de presente de casamento à Princesa Sibylla em 1932, no ano em que ela se casou com o príncipe herdeiro Gustaf Adolf da Suécia. Rússia, Bulgária, Suécia: uma única corrente de custódia atravessou três cortes.",
-      "Sibylla usou a parure em muitas ocasiões oficiais. Depois da morte dela, o conjunto passou à filha Birgitta, que levou o colar e os brincos correspondentes às celebrações da família e às cerimônias reais — entre elas os casamentos da Princesa Herdeira Victoria e da Princesa Madeleine. As joias carregavam, assim, uma dupla procedência: as gemas, de origem imperial; a história de uso, de linhagem dinástica.",
-      "O Royal Court emoldurou a recompra como assunto de patrimônio: ao reincorporar as joias às coleções reais, 'garante-se que estes objetos cultural e historicamente valiosos sejam geridos para o futuro e permaneçam como parte do patrimônio cultural real sueco'. O leilão de novembro expôs exatamente o inverso — que objetos sem guardião institucional circulam como qualquer ativo. A safira voltou ao vestuário de palácio onde sempre foi fotografada, e o próximo martelo que cair sobre as mesmas pedras encontrará uma coleção permanente do outro lado."
-    ],
-    "specs": {
-      "A peça": "Parure de safiras e diamantes — colar e brincos correspondentes — montada a partir de pedras soltas de origem imperial, de uso contínuo pela casa bernadotte desde 1932",
-      "Proveniência das pedras": "Tsarina Maria Feodorovna (Dagmar da Dinamarca), mãe do tsar Nicolau II da Rússia → tsar Ferdinand I da Bulgária → presente de casamento à Princesa Sibylla em 1932",
-      "Linhagem de uso": "Princesa Sibylla de Saxe-Coburgo e Gota, descendente da rainha Victoria; Princesa Birgitta (morrida em 2024, aos 87), irmã do rei Carlos Gustaf XVI; vestida nos casamentos de Victoria e Madeleine",
-      "Leilão de novembro": "Sessão Royal & Noble Jewels da Sotheby's: colar e brincos arrematados por 10 milhões de coroas suecas, entre outras seis peças de Sibylla e Birgitta — broche de diamantes e safira rosa, dois braceletes e três anéis",
-      "Recompra": "US$ 1,5 milhão, adquiridos por fundação real — um 'movable property foundation' que gerencia os objetos de arte da casa — anunciada pelo Royal Court of Sweden em diálogo com a família de Birgitta",
-      "Retorno à corte": "Victoria, 49, Princesa Herdeira, vestiu o colar e os brincos na sexta-feira no King's Dinner for Nobel Laureates, no Palácio Real de Estocolmo, com o tiara Connaught Diamond e vestido azul-marinho"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": true,
-    "is_hero_secondary": true,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "qoder:agente-editorial",
-    "publishedAt": "2026-12-15T01:25:00.000Z",
-    "published_at": "2026-12-15T01:25:00.000Z",
-    "sourceUrl": "https://www.nine.com.au/lifestyle/royals/swedens-king-buys-back-royal-jewels-sold-at-auction-20261215-p61mi6.html",
-    "source_url": "https://www.nine.com.au/lifestyle/royals/swedens-king-buys-back-royal-jewels-sold-at-auction-20261215-p61mi6.html"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "ARQUITETURA",
+    "title": "Cobertura de Jon Bon Jovi em Nova York...",
+    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
+    "tag": "CURADORIA RADAR",
+    "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951"
+  },
+  {
+    "id": "film-2",
     "category": "SUPERCARROS",
     "title": "Hipercarros: Koenigsegg's $5.1 Million...",
     "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
@@ -1433,7 +1435,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ARQUITETURA",
     "title": "Leilões de Prestígio: A Ascensão de 40...",
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
@@ -1441,7 +1443,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Bugatti EB110 SS de Michael Schumacher...",
     "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
@@ -1449,7 +1451,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "DESTINOS",
     "title": "Superiates de 100 Metros: A Odisseia N...",
     "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
@@ -1457,20 +1459,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ARQUITETURA",
     "title": "Mansão em Nova York: US$ 136,25 Milhõe...",
     "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
     "tag": "CURADORIA RADAR",
     "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757"
-  },
-  {
-    "id": "film-6",
-    "category": "ARQUITETURA",
-    "title": "St. Barts: O Refúgio de 40 Megaiates e...",
-    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
-    "tag": "CURADORIA RADAR",
-    "slug": "st-barts-o-refugio-de-40-megaiates-e-a-soberania-patrimonial-que-rejeita-o-ruido-do-capital-volatil-2498"
   }
 ];
 

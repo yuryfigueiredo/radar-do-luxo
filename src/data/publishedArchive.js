@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-manhattan-palm-beach-os-ativos-d-6095",
+    "slug": "manhattan-palm-beach-os-ativos-de-us-400-milhoes-que-redefinem-a-soberania-patrimonial-em-familias-globais-6078",
+    "title": "Manhattan & Palm Beach: Os Ativos de US$ 400 Milhões que Redefinem a Soberania Patrimonial em Famílias Globais",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNblpkVkdWUkppMjVfZHYtTFdYNHUycXF0cE4zSlEyNkVNQk4yb2pVcXM1TzhaVUgxTk1vTkQxT0dKUW9aUHRXX3ZOLW9DQmMyLUtCanNDZEJNWlJZd0ZGZGRlME0tZzZzallUSlNaeUVxeDljendCSXczRjNCQzhob1NCamItVGdfQVBNckg2MVRkZU9tdnc?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2026-12-31T11:07:26.095Z"
+  },
+  {
     "id": "art-leiloes-internacionais-2026-4-re-2693",
     "slug": "leiloes-internacionais-2026-4-recordes-historicos-de-faturamento-em-alta-relojoaria-e-alta-costura-2608",
     "title": "Leilões Internacionais 2026: 4 Recordes Históricos de Faturamento em Alta Relojoaria e Alta-Costura",
