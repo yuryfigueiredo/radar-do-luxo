@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-jacqueline-kennedy-onassis-a-min-6933",
+    "slug": "jacqueline-kennedy-onassis-a-minaudiere-de-ouro-doada-por-charles-de-gaulle-e-o-colar-de-esmeraldas-que-desafiam-a-leiloeira-christies-6922",
+    "title": "Jacqueline Kennedy Onassis: A Minaudière de Ouro doada por Charles de Gaulle e o Colar de Esmeraldas que Desafiam a Leiloeira Christie’s",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWHRkZk05OEZ6MGxUWkNqbGdLUHk4RDBYU3BNUllpQm44ekZLVTM4ekN1ZWFzdWJ1SW9yZVA4Mi1jX2JrUFdzbjg0eXdNd2U3eGdlUHFSNXlLTGdxRWN1a0ZvNWVfakp6QTBRY2FSMFN6YkdZcEVYeVZoZWF6ZlJxTFEwY1NiVjVyRHZVREJwM3pvQVo0dnJmRGpSRmxqVHY4YWRWbmhFRGJfMWFTRFVYS2xhNm9mYjFsTHRKQmw1ZTZtbGpvb25pZGZoelRLTjhnVzMwb1BVbnJ0enhmRTZYQXUtSUo1U3hsSXN2cmE4RzdXLTlw?oc=5",
+    "categorySlug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "publishedAt": "2027-01-01T22:16:36.933Z"
+  },
+  {
     "id": "art-ferrari-250-gt-swb-california-sp-2688",
     "slug": "ferrari-250-gt-swb-california-spyder-o-ultimo-chassi-numero-4161gt-e-a-alquimia-do-aluminio-curado-a-mao-2676",
     "title": "Ferrari 250 GT SWB California Spyder: O Último Chassi Número 4161GT e a Alquimia do Alumínio Curado à Mão",

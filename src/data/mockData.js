@@ -116,6 +116,57 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-jacqueline-kennedy-onassis-a-min-6933",
+    "slug": "jacqueline-kennedy-onassis-a-minaudiere-de-ouro-doada-por-charles-de-gaulle-e-o-colar-de-esmeraldas-que-desafiam-a-leiloeira-christies-6922",
+    "title": "Jacqueline Kennedy Onassis: A Minaudière de Ouro doada por Charles de Gaulle e o Colar de Esmeraldas que Desafiam a Leiloeira Christie’s",
+    "category": "Arquitetura",
+    "categorySlug": "arquitetura",
+    "category_slug": "arquitetura",
+    "authorSlug": "henrique-vianna",
+    "author_slug": "henrique-vianna",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "01 de janeiro de 2027",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A soberania patrimonial de uma dinastia americana revela-se não em cifras efêmeras, mas na custódia fiduciária de joias que testemunharam os bastidores da alta diplomacia mundial.",
+    "contentParagraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Quando os cofres da Christie's abrigam o acervo de Jacqueline Kennedy Onassis, o mercado de grandes leilões não negocia ornamentos, mas fragmentos tangíveis da imunidade temporal. A famosa minaudière em ouro macizo ofertada pessoalmente por Charles de Gaulle e o colossal colar de esmeraldas não pertencem à categoria comum do adorno. Representam ativos de governança dinástica, encapsulados em ligas nobres que resistem impassíveis às flutuações das moedas fiat.",
+      "A manufatura da minaudière assinada por mestres joalheiros franceses revela tolerâncias de mícrons em sua dobradiça invisível, exigindo dezenas de horas de cinzelagem manual sobre o metal precioso para alcançar o fecho perfeito. Ao lado dela, o colar de esmeraldas de procedência impecável expõe a raridade de gemas com inclusões naturais preservadas, lapidadas sem concessões à perda de peso bruto. Trata-se de engenharia suntuosa voltada para a eternidade, onde a matéria-prima bruta foi submetida ao rigor absoluto de ateliês centenários.",
+      "Em um ecossistema financeiro saturado de volatilidade digital, possuir peças com esta proveniência equivale a estabelecer um refúgio de liquidez imune a crises sistêmicas. O valor intrínseco destas pedras e metais fundamenta-se na escassez matemática e na raridade histórica irrecuperável. Famílias com visão de longo prazo compreendem que o verdadeiro investimento reside na posse de ativos que acumulam capital simbólico intransferível ao longo de gerações.",
+      "A passagem destas relíquias pelo martelo da Christie's consolida um capítulo definitivo na história dos leilões de alta curadoria. O acervo de Jackie Onassis permanece como monumento à elegância desprovida de artifícios efêmeros, atestando que a verdadeira aristocracia escolhe o silêncio dos cofres blindados em detrimento da efemeridade do mundo moderno."
+    ],
+    "content_paragraphs": [
+      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Quando os cofres da Christie's abrigam o acervo de Jacqueline Kennedy Onassis, o mercado de grandes leilões não negocia ornamentos, mas fragmentos tangíveis da imunidade temporal. A famosa minaudière em ouro macizo ofertada pessoalmente por Charles de Gaulle e o colossal colar de esmeraldas não pertencem à categoria comum do adorno. Representam ativos de governança dinástica, encapsulados em ligas nobres que resistem impassíveis às flutuações das moedas fiat.",
+      "A manufatura da minaudière assinada por mestres joalheiros franceses revela tolerâncias de mícrons em sua dobradiça invisível, exigindo dezenas de horas de cinzelagem manual sobre o metal precioso para alcançar o fecho perfeito. Ao lado dela, o colar de esmeraldas de procedência impecável expõe a raridade de gemas com inclusões naturais preservadas, lapidadas sem concessões à perda de peso bruto. Trata-se de engenharia suntuosa voltada para a eternidade, onde a matéria-prima bruta foi submetida ao rigor absoluto de ateliês centenários.",
+      "Em um ecossistema financeiro saturado de volatilidade digital, possuir peças com esta proveniência equivale a estabelecer um refúgio de liquidez imune a crises sistêmicas. O valor intrínseco destas pedras e metais fundamenta-se na escassez matemática e na raridade histórica irrecuperável. Famílias com visão de longo prazo compreendem que o verdadeiro investimento reside na posse de ativos que acumulam capital simbólico intransferível ao longo de gerações.",
+      "A passagem destas relíquias pelo martelo da Christie's consolida um capítulo definitivo na história dos leilões de alta curadoria. O acervo de Jackie Onassis permanece como monumento à elegância desprovida de artifícios efêmeros, atestando que a verdadeira aristocracia escolhe o silêncio dos cofres blindados em detrimento da efemeridade do mundo moderno."
+    ],
+    "specs": {
+      "proveniencia": "Acervo Pessoal de Jacqueline Kennedy Onassis",
+      "casa_de_leiloes": "Christie's Private Sales & Major Auctions",
+      "materiais_principais": "Ouro Amarelo 18k e Esmeraldas Naturais de Alta Graduação",
+      "tipo_de_ativo": "Patrimônio Histórico e Custódia Fiduciária de Luxo"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2027-01-01T22:16:36.933Z",
+    "published_at": "2027-01-01T22:16:36.933Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWHRkZk05OEZ6MGxUWkNqbGdLUHk4RDBYU3BNUllpQm44ekZLVTM4ekN1ZWFzdWJ1SW9yZVA4Mi1jX2JrUFdzbjg0eXdNd2U3eGdlUHFSNXlLTGdxRWN1a0ZvNWVfakp6QTBRY2FSMFN6YkdZcEVYeVZoZWF6ZlJxTFEwY1NiVjVyRHZVREJwM3pvQVo0dnJmRGpSRmxqVHY4YWRWbmhFRGJfMWFTRFVYS2xhNm9mYjFsTHRKQmw1ZTZtbGpvb25pZGZoelRLTjhnVzMwb1BVbnJ0enhmRTZYQXUtSUo1U3hsSXN2cmE4RzdXLTlw?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWHRkZk05OEZ6MGxUWkNqbGdLUHk4RDBYU3BNUllpQm44ekZLVTM4ekN1ZWFzdWJ1SW9yZVA4Mi1jX2JrUFdzbjg0eXdNd2U3eGdlUHFSNXlLTGdxRWN1a0ZvNWVfakp6QTBRY2FSMFN6YkdZcEVYeVZoZWF6ZlJxTFEwY1NiVjVyRHZVREJwM3pvQVo0dnJmRGpSRmxqVHY4YWRWbmhFRGJfMWFTRFVYS2xhNm9mYjFsTHRKQmw1ZTZtbGpvb25pZGZoelRLTjhnVzMwb1BVbnJ0enhmRTZYQXUtSUo1U3hsSXN2cmE4RzdXLTlw?oc=5"
+  },
+  {
     "id": "art-ferrari-250-gt-swb-california-sp-2688",
     "slug": "ferrari-250-gt-swb-california-spyder-o-ultimo-chassi-numero-4161gt-e-a-alquimia-do-aluminio-curado-a-mao-2676",
     "title": "Ferrari 250 GT SWB California Spyder: O Último Chassi Número 4161GT e a Alquimia do Alumínio Curado à Mão",
@@ -1363,64 +1414,20 @@ export const ARTICLES = [
     "published_at": "2026-12-28T18:30:35.184Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlUVk4wakF4NjlHQnFoMUVTbkF0bUpfNWlmYUNwX0JjWjBnZmVIMjJTZ3Z3MWxRanpZUFRFRHJ1VGw0cmE2UFRrU1FLaGR6c25YeE1JZHcxanhONjdaRFk3cm9uaTFFS1FjV2o2S1ltZVpwVGNTR3ZydEs2OE1QaXUteHYzbXp3TkNzcld0OWJKVEhzOU9ndXJnM05udHdqRTVKc2VZMTEya2ZIZkduRVd2MW9xRzdUT3liNFVpVlBrVE1lUl9BSDMySlp6cFlL0gHPAUFVX3lxTE5tVnBzanRvS3pIbThCUEhRZ0dBNjQ4X2I0UWtrSHFjQVlGaHBKYVNodERYTDBqZFY3U09hRmd2Y0RBakFqUlozNGhIcVNxQTlJV2J6ZmVUXzgwYWNpVEIwQlIzZWo0QTMxa1NudWROTWxSSEhTNlRQeHgxdm5mbzJIUU44RVgxNW9LOHpiUldXQUZaM0p5S2hzTng3SEhsNkN5eDcxbnNYSm5fc0tibG9LaE9BYkhYTVBhOTRFamFiTVpxemlzMjhDdlJ1aVIzOA?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlUVk4wakF4NjlHQnFoMUVTbkF0bUpfNWlmYUNwX0JjWjBnZmVIMjJTZ3Z3MWxRanpZUFRFRHJ1VGw0cmE2UFRrU1FLaGR6c25YeE1JZHcxanhONjdaRFk3cm9uaTFFS1FjV2o2S1ltZVpwVGNTR3ZydEs2OE1QaXUteHYzbXp3TkNzcld0OWJKVEhzOU9ndXJnM05udHdqRTVKc2VZMTEya2ZIZkduRVd2MW9xRzdUT3liNFVpVlBrVE1lUl9BSDMySlp6cFlL0gHPAUFVX3lxTE5tVnBzanRvS3pIbThCUEhRZ0dBNjQ4X2I0UWtrSHFjQVlGaHBKYVNodERYTDBqZFY3U09hRmd2Y0RBakFqUlozNGhIcVNxQTlJV2J6ZmVUXzgwYWNpVEIwQlIzZWo0QTMxa1NudWROTWxSSEhTNlRQeHgxdm5mbzJIUU44RVgxNW9LOHpiUldXQUZaM0p5S2hzTng3SEhsNkN5eDcxbnNYSm5fc0tibG9LaE9BYkhYTVBhOTRFamFiTVpxemlzMjhDdlJ1aVIzOA?oc=5"
-  },
-  {
-    "id": "art-cobertura-de-jon-bon-jovi-em-nov-0963",
-    "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951",
-    "title": "Cobertura de Jon Bon Jovi em Nova York: Os 38 Milhões de Dólares da Arquitetura de Aço e Vidro com Vista para o Hudson",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "category_slug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "28 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A antiga residência vertical do ícone do rock retorna ao mercado imobiliário global. Um ativo imune ancorado nos 38 milhões de dólares, erguido sobre a geometria severa do West Village.",
-    "contentParagraphs": [
-      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nas alturas gélidas de Nova York, a antiga cobertura de Jon Bon Jovi ressurge como um monumento de soberania patrimonial. Trinta e oito milhões de dólares não compõem apenas uma cifra de transação; representam um refúgio de liquidez esculpido em proporções monumentais sobre o Rio Hudson.",
-      "As paredes de vidro estrutural desafiam o vento atlântico com tolerâncias de mícrons. A engenharia do edifício prioriza a privacidade absoluta através de acessos fiduciários restritos e elevadores privativos blindados. No interior, pisos em carvalho maciço recuperado absorvem os passos enquanto a luz natural banha os terraços suspensos com vistas panorâmicas de 360 graus para Manhattan.",
-      "Em leilões e transações de prime real estate, ativos com essa proveniência operam acima das flutuações macroeconômicas. A governança dinástica exige propriedades que funcionem simultaneamente como residência de guarda e reserva de valor inegociável. Aqui, cada metro quadrado reflete a solidez exigida por entes de alta renda que tratam o espaço edificado como um cofre arquitetônico.",
-      "O mercado global de ultra-luxo testemunha uma migração silenciosa rumo a ativos tangíveis e irreplicáveis. Esta cobertura não oferece apenas shelter; consolida um testamento de solidez urbana. Henrique Vianna assina a curadoria deste registro, atestando que o verdadeiro valor reside na permanência inalterada da matéria nobre perante o colapso do efêmero."
-    ],
-    "content_paragraphs": [
-      "O dinheiro recente faz ruído; o patrimônio dinástico busca o silêncio mineral. Nas alturas gélidas de Nova York, a antiga cobertura de Jon Bon Jovi ressurge como um monumento de soberania patrimonial. Trinta e oito milhões de dólares não compõem apenas uma cifra de transação; representam um refúgio de liquidez esculpido em proporções monumentais sobre o Rio Hudson.",
-      "As paredes de vidro estrutural desafiam o vento atlântico com tolerâncias de mícrons. A engenharia do edifício prioriza a privacidade absoluta através de acessos fiduciários restritos e elevadores privativos blindados. No interior, pisos em carvalho maciço recuperado absorvem os passos enquanto a luz natural banha os terraços suspensos com vistas panorâmicas de 360 graus para Manhattan.",
-      "Em leilões e transações de prime real estate, ativos com essa proveniência operam acima das flutuações macroeconômicas. A governança dinástica exige propriedades que funcionem simultaneamente como residência de guarda e reserva de valor inegociável. Aqui, cada metro quadrado reflete a solidez exigida por entes de alta renda que tratam o espaço edificado como um cofre arquitetônico.",
-      "O mercado global de ultra-luxo testemunha uma migração silenciosa rumo a ativos tangíveis e irreplicáveis. Esta cobertura não oferece apenas shelter; consolida um testamento de solidez urbana. Henrique Vianna assina a curadoria deste registro, atestando que o verdadeiro valor reside na permanência inalterada da matéria nobre perante o colapso do efêmero."
-    ],
-    "specs": {
-      "localizacao": "West Village, Manhattan, Nova York",
-      "valor_patrimonial": "USD 38.000.000",
-      "elementos_estruturais": "Vidro temperado de alta espessura e aço estrutural",
-      "providencia_historica": "Ex-residência de Jon Bon Jovi",
-      "tipo_de_ativo": "Cobertura duplex com terraço privativo"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 83,
-    "ranking_score": 83,
-    "engineSource": "gemini:gemini-flash-lite-latest",
-    "publishedAt": "2026-12-28T17:09:40.962Z",
-    "published_at": "2026-12-28T17:09:40.962Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnpNLXZUSkRWR0FneVhjLUN1VEw2UWcyOExwSXotbGNNZTBBVld0ZnY2RG5mY2ZhM3ZMSTNfVWV3ZDJ2aURHZVJaS2xNVC04V0JPV2VwSzhGX1RSNXlZRk9Mb2MzTkhaVWlTRDVyRDhkejYtX0d1OU5Mb0dSbGpTOUhtLWNuN3ZXQldaZGpjUUgyMmN5UWZpX3lIaVMxZ2VMbm93MEhhOF9GNDjSAbABQVVfeXFMUEFvWWdOc1MyemlQTTEwaXFZT09oRjBPZ0NtZ1lpQ3BxeVFlNXNTLU1fclBsZjlWRzRicmFKbktLVWdiMlBER0dDaEo3RXFZc19JcVlnSXNIeTJZNGZncVgyRDY0d196TWM1VTFjQV9sMVdXQ2RPMENVdE50RjE2bjBneUtIRGFXNHk3bW1rSldUWlhNY3dJbVdlMzlCeXFfdEVCZUNJelpfb1l4OVJzYkg?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnpNLXZUSkRWR0FneVhjLUN1VEw2UWcyOExwSXotbGNNZTBBVld0ZnY2RG5mY2ZhM3ZMSTNfVWV3ZDJ2aURHZVJaS2xNVC04V0JPV2VwSzhGX1RSNXlZRk9Mb2MzTkhaVWlTRDVyRDhkejYtX0d1OU5Mb0dSbGpTOUhtLWNuN3ZXQldaZGpjUUgyMmN5UWZpX3lIaVMxZ2VMbm93MEhhOF9GNDjSAbABQVVfeXFMUEFvWWdOc1MyemlQTTEwaXFZT09oRjBPZ0NtZ1lpQ3BxeVFlNXNTLU1fclBsZjlWRzRicmFKbktLVWdiMlBER0dDaEo3RXFZc19JcVlnSXNIeTJZNGZncVgyRDY0d196TWM1VTFjQV9sMVdXQ2RPMENVdE50RjE2bjBneUtIRGFXNHk3bW1rSldUWlhNY3dJbVdlMzlCeXFfdEVCZUNJelpfb1l4OVJzYkg?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "RELOGIOS",
+    "title": "Rolex Daytona: Os 4 Exemplares de Leil...",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=max&q=85&w=1800",
+    "tag": "CURADORIA RADAR",
+    "slug": "rolex-daytona-os-4-exemplares-de-leilao-com-martelos-acima-de-17-milhoes-de-dolares-e-a-proveniencia-de-aco-inoxidavel-3101"
+  },
+  {
+    "id": "film-2",
     "category": "DESTINOS",
     "title": "Saint-Barthélemy: 60 Megaiates Confina...",
     "image": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=max&q=80&w=1400",
@@ -1428,7 +1435,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "saint-barthelemy-60-megaiates-confinados-e-a-colapso-energetico-do-eden-do-caribe-4510"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "SUPERCARROS",
     "title": "Bugatti Bolide: O Monstro Track-Only d...",
     "image": "https://images.unsplash.com/photo-1660326040484-fc0cb33d0b23?auto=format&fit=max&q=80&w=1400",
@@ -1436,7 +1443,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ARQUITETURA",
     "title": "The William A. Richardson Collection: ...",
     "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=max&q=85&w=1800",
@@ -1444,7 +1451,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "DESTINOS",
     "title": "Top Ships: A Negociação de US$ 31 Milh...",
     "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
@@ -1452,20 +1459,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "DESTINOS",
     "title": "Dubai Sotheby’s International Realty: ...",
     "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
     "tag": "CURADORIA RADAR",
     "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035"
-  },
-  {
-    "id": "film-6",
-    "category": "ARQUITETURA",
-    "title": "Christie's: O Fechamento Anual de 8,5 ...",
-    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
-    "tag": "CURADORIA RADAR",
-    "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081"
   }
 ];
 
