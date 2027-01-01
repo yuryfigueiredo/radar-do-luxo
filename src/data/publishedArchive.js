@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-ferrari-900-a-anomalia-de-duas-r-2788",
+    "slug": "ferrari-900-a-anomalia-de-duas-rodas-com-motor-de-105-cv-que-desafiou-a-geometria-de-maranello-2733",
+    "title": "Ferrari 900: A Anomalia de Duas Rodas com Motor de 105 cv que Desafiou a Geometria de Maranello",
+    "image": "https://images.unsplash.com/photo-1650444684180-3f72abb15263?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wTTFHMjBTWE5XLWdkaEs1UXFwM1NrdlV2dXpsQVVpNnZkVXRlNmdQMjNJbEs2ZnJBOUw1ZjBnMHRVTHgzZUJYc3A5Rk85VFB4bFlRT2kxQVpnZlhFZ1N5dFc5Ty1CM0FXZDA1Q3RpSQ?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2027-01-01T09:23:32.788Z"
+  },
+  {
     "id": "art-st-barths-2026-a-frota-secreta-d-7168",
     "slug": "st-barths-2026-a-frota-secreta-de-12-superiates-de-aluminio-e-aco-inoxidavel-ancorada-na-baia-dos-bilionarios-7084",
     "title": "St. Barths 2026: A Frota Secreta de 12 Superiates de Alumínio e Aço Inoxidável Ancorada na Baía dos Bilionários",

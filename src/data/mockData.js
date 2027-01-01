@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-900-a-anomalia-de-duas-r-2788",
+    "slug": "ferrari-900-a-anomalia-de-duas-rodas-com-motor-de-105-cv-que-desafiou-a-geometria-de-maranello-2733",
+    "title": "Ferrari 900: A Anomalia de Duas Rodas com Motor de 105 cv que Desafiou a Geometria de Maranello",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "01 de janeiro de 2027",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1650444684180-3f72abb15263?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "Esquecida nas crônicas de Maranello, a Ferrari 900 permanece como um paradoxo de engenharia, um protótipo de 172 kg que nunca deveria ter existido sob o brasão do Cavallino Rampante.",
+    "contentParagraphs": [
+      "A história do motociclismo italiano guarda segredos de uma densidade quase insuportável. Em 1995, David Kay, um engenheiro britânico, obteve uma autorização inusitada da família Ferrari para erigir uma estrutura tubular de aço cromo-molibdênio que abrigasse um propulsor de quatro cilindros em linha. O resultado foi um objeto de 172 kg, desprovido de qualquer assistência eletrônica, onde a conexão entre o punho do acelerador e a combustão interna é de uma pureza absoluta, quase brutal.",
+      "O motor de 900 cc, montado transversalmente, entrega 105 cv a 8.800 RPM, uma cifra que, embora modesta para os padrões atuais de telemetria, traduz-se em uma relação peso-potência que exige respeito visceral. A balança de torque não é mediada por algoritmos, mas pela sensibilidade do pulso sobre o Inconel. A estrutura frontal utiliza um garfo invertido de alta performance, projetado para suportar forças G laterais em inclinações que testam o limite da aderência dos compostos de borracha contra o asfalto.",
+      "Enquanto o mercado se afogava em plásticos e carenagens de descarte planejado, esta Ferrari de duas rodas foi forjada com a mentalidade de um chassi de competição dos anos 90. Cada solda no chassi tubular foi inspecionada sob rigorosa tolerância de mícrons, um exercício de manufatura que espelha o monocoque em carbo-titânio de um F40. É um artefato que ignora o conforto para priorizar a física pura do efeito solo e a transferência de massa em frenagens de alta inércia.",
+      "O silêncio que envolve esta peça hoje é o seu maior atributo de raridade. Não é uma máquina de catálogo, mas um exercício de rebeldia humana contra a padronização industrial. Em um mercado saturado por ícones de marketing, a Ferrari 900 permanece como um lembrete físico de que, quando a engenharia se liberta das amarras do lucro imediato, o resultado é um objeto de culto que transcende a própria mecânica para habitar a esfera da história viva."
+    ],
+    "content_paragraphs": [
+      "A história do motociclismo italiano guarda segredos de uma densidade quase insuportável. Em 1995, David Kay, um engenheiro britânico, obteve uma autorização inusitada da família Ferrari para erigir uma estrutura tubular de aço cromo-molibdênio que abrigasse um propulsor de quatro cilindros em linha. O resultado foi um objeto de 172 kg, desprovido de qualquer assistência eletrônica, onde a conexão entre o punho do acelerador e a combustão interna é de uma pureza absoluta, quase brutal.",
+      "O motor de 900 cc, montado transversalmente, entrega 105 cv a 8.800 RPM, uma cifra que, embora modesta para os padrões atuais de telemetria, traduz-se em uma relação peso-potência que exige respeito visceral. A balança de torque não é mediada por algoritmos, mas pela sensibilidade do pulso sobre o Inconel. A estrutura frontal utiliza um garfo invertido de alta performance, projetado para suportar forças G laterais em inclinações que testam o limite da aderência dos compostos de borracha contra o asfalto.",
+      "Enquanto o mercado se afogava em plásticos e carenagens de descarte planejado, esta Ferrari de duas rodas foi forjada com a mentalidade de um chassi de competição dos anos 90. Cada solda no chassi tubular foi inspecionada sob rigorosa tolerância de mícrons, um exercício de manufatura que espelha o monocoque em carbo-titânio de um F40. É um artefato que ignora o conforto para priorizar a física pura do efeito solo e a transferência de massa em frenagens de alta inércia.",
+      "O silêncio que envolve esta peça hoje é o seu maior atributo de raridade. Não é uma máquina de catálogo, mas um exercício de rebeldia humana contra a padronização industrial. Em um mercado saturado por ícones de marketing, a Ferrari 900 permanece como um lembrete físico de que, quando a engenharia se liberta das amarras do lucro imediato, o resultado é um objeto de culto que transcende a própria mecânica para habitar a esfera da história viva."
+    ],
+    "specs": {
+      "Motor": "4 cilindros em linha, 900cc",
+      "Potência": "105 cv a 8.800 RPM",
+      "Peso": "172 kg (a seco)",
+      "Chassi": "Tubular em aço cromo-molibdênio",
+      "Tiragem": "Unidade única (protótipo de engenharia)"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2027-01-01T09:23:32.788Z",
+    "published_at": "2027-01-01T09:23:32.788Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wTTFHMjBTWE5XLWdkaEs1UXFwM1NrdlV2dXpsQVVpNnZkVXRlNmdQMjNJbEs2ZnJBOUw1ZjBnMHRVTHgzZUJYc3A5Rk85VFB4bFlRT2kxQVpnZlhFZ1N5dFc5Ty1CM0FXZDA1Q3RpSQ?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wTTFHMjBTWE5XLWdkaEs1UXFwM1NrdlV2dXpsQVVpNnZkVXRlNmdQMjNJbEs2ZnJBOUw1ZjBnMHRVTHgzZUJYc3A5Rk85VFB4bFlRT2kxQVpnZlhFZ1N5dFc5Ty1CM0FXZDA1Q3RpSQ?oc=5"
+  },
+  {
     "id": "art-st-barths-2026-a-frota-secreta-d-7168",
     "slug": "st-barths-2026-a-frota-secreta-de-12-superiates-de-aluminio-e-aco-inoxidavel-ancorada-na-baia-dos-bilionarios-7084",
     "title": "St. Barths 2026: A Frota Secreta de 12 Superiates de Alumínio e Aço Inoxidável Ancorada na Baía dos Bilionários",
@@ -1361,64 +1413,20 @@ export const ARTICLES = [
     "published_at": "2026-12-27T18:33:35.197Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTdVJlQnI3VXVsNnhJdkxmVklSVkFBWkFtYlM5bmJGai1yWXlhakprRnZIS1ZpLWlkdEtsbFpGVVdUS2R1RXZiUnU3YTA?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTdVJlQnI3VXVsNnhJdkxmVklSVkFBWkFtYlM5bmJGai1yWXlhakprRnZIS1ZpLWlkdEtsbFpGVVdUS2R1RXZiUnU3YTA?oc=5"
-  },
-  {
-    "id": "art-mansao-em-nova-york-us-13625-mil-2832",
-    "slug": "mansao-em-nova-york-us-13625-milhoes-por-uma-concha-de-concreto-em-estado-bruto-de-construcao-2757",
-    "title": "Mansão em Nova York: US$ 136,25 Milhões por uma Concha de Concreto em Estado Bruto de Construção",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "category_slug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "27 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=max&q=85&w=1800",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A transação imobiliária de maior monta em Manhattan desafia a lógica do mercado ao precificar o vazio arquitetônico e a promessa de soberania residencial em um mercado de liquidez escassa.",
-    "contentParagraphs": [
-      "O silêncio mineral que envolve esta transação de nove dígitos em Nova York não é fruto de uma entrega finalizada, mas da audácia de uma aquisição em meio ao canteiro de obras. O mercado imobiliário de ultra-alto padrão, frequentemente ruidoso em suas avaliações, encontra aqui uma exceção à regra: o comprador não adquiriu metros quadrados habitáveis, mas a soberania total sobre um volume espacial ainda virgem, pronto para ser moldado por uma governança dinástica que despreza o conceito de 'chave na mão'.",
-      "A métrica de US$ 136,25 milhões impõe um novo patamar de custo por metro quadrado para o mercado de residências unifamiliares, superando as barreiras de entrada tradicionais de Manhattan. A estrutura, ainda em fase de esqueleto, exige uma logística de conservação e um aporte adicional de capital que elevará o custo total do patrimônio para patamares inatingíveis para o investidor institucional médio. A precisão deste investimento reside na localização geodésica e na imunidade temporal que apenas propriedades desta magnitude conseguem garantir contra a desvalorização cambial.",
-      "Enquanto o dinheiro novo busca o ruído de acabamentos efêmeros e a ostentação de tecnologias que se tornarão obsoletas em um ciclo de cinco anos, esta aquisição foca no travertino romano navona e na solidez estrutural que resiste a séculos de intempéries. É um refúgio de liquidez tangível, um ativo que não depende da volatilidade dos mercados de capitais, consolidando-se como um pilar de custódia fiduciária para famílias que operam fora da órbita do varejo financeiro.",
-      "O veredito é inequívoco: o valor não reside no luxo aparente, mas na escassez absoluta de espaços desta dimensão na ilha de Manhattan. Este ativo não é uma moradia, mas um monumento à preservação de capital, onde a ausência de acabamentos finais é a prova definitiva de que o proprietário detém controle absoluto sobre o tempo e a forma, transformando o concreto bruto em um cofre habitável de proporções monumentais."
-    ],
-    "content_paragraphs": [
-      "O silêncio mineral que envolve esta transação de nove dígitos em Nova York não é fruto de uma entrega finalizada, mas da audácia de uma aquisição em meio ao canteiro de obras. O mercado imobiliário de ultra-alto padrão, frequentemente ruidoso em suas avaliações, encontra aqui uma exceção à regra: o comprador não adquiriu metros quadrados habitáveis, mas a soberania total sobre um volume espacial ainda virgem, pronto para ser moldado por uma governança dinástica que despreza o conceito de 'chave na mão'.",
-      "A métrica de US$ 136,25 milhões impõe um novo patamar de custo por metro quadrado para o mercado de residências unifamiliares, superando as barreiras de entrada tradicionais de Manhattan. A estrutura, ainda em fase de esqueleto, exige uma logística de conservação e um aporte adicional de capital que elevará o custo total do patrimônio para patamares inatingíveis para o investidor institucional médio. A precisão deste investimento reside na localização geodésica e na imunidade temporal que apenas propriedades desta magnitude conseguem garantir contra a desvalorização cambial.",
-      "Enquanto o dinheiro novo busca o ruído de acabamentos efêmeros e a ostentação de tecnologias que se tornarão obsoletas em um ciclo de cinco anos, esta aquisição foca no travertino romano navona e na solidez estrutural que resiste a séculos de intempéries. É um refúgio de liquidez tangível, um ativo que não depende da volatilidade dos mercados de capitais, consolidando-se como um pilar de custódia fiduciária para famílias que operam fora da órbita do varejo financeiro.",
-      "O veredito é inequívoco: o valor não reside no luxo aparente, mas na escassez absoluta de espaços desta dimensão na ilha de Manhattan. Este ativo não é uma moradia, mas um monumento à preservação de capital, onde a ausência de acabamentos finais é a prova definitiva de que o proprietário detém controle absoluto sobre o tempo e a forma, transformando o concreto bruto em um cofre habitável de proporções monumentais."
-    ],
-    "specs": {
-      "valor_transacao": "US$ 136.250.000,00",
-      "status_imovel": "Em construção (Raw Shell)",
-      "localizacao": "Manhattan, Nova York",
-      "ativo": "Patrimônio Imobiliário de Ultra-Alto Valor",
-      "natureza": "Residência Unifamiliar Privada"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 83,
-    "ranking_score": 83,
-    "engineSource": "gemini:gemini-3.1-flash-lite",
-    "publishedAt": "2026-12-27T17:09:32.831Z",
-    "published_at": "2026-12-27T17:09:32.831Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEp4cFQ4Z1JFM0ROb0M0R1hIa3p3ajJmdTRBV1ZNSXFIRjBqbExGdUJtTDNHZG05MFRJbmdxTEkyblgyaWU1a2U3UWtueVE1SEdBYV9zay1VUm82bFRMWnpaZ1hFbUpCeDZKSjN1TEFGZGY4ZWtoS2pqRVdsU1cxYWs0bXZ5UEtXOTRTUjBvdGplZEYx?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZEp4cFQ4Z1JFM0ROb0M0R1hIa3p3ajJmdTRBV1ZNSXFIRjBqbExGdUJtTDNHZG05MFRJbmdxTEkyblgyaWU1a2U3UWtueVE1SEdBYV9zay1VUm82bFRMWnpaZ1hFbUpCeDZKSjN1TEFGZGY4ZWtoS2pqRVdsU1cxYWs0bXZ5UEtXOTRTUjBvdGplZEYx?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "DESTINOS",
+    "title": "Dubai Sotheby’s International Realty: ...",
+    "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035"
+  },
+  {
+    "id": "film-2",
     "category": "ARQUITETURA",
     "title": "Christie's: O Fechamento Anual de 8,5 ...",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
@@ -1426,7 +1434,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "DESTINOS",
     "title": "Scheherazade: Os 140 Metros de Aço e a...",
     "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
@@ -1434,7 +1442,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ARQUITETURA",
     "title": "Cobertura de Jon Bon Jovi em Nova York...",
     "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
@@ -1442,7 +1450,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "SUPERCARROS",
     "title": "Hipercarros: Koenigsegg's $5.1 Million...",
     "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
@@ -1450,20 +1458,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ARQUITETURA",
     "title": "Leilões de Prestígio: A Ascensão de 40...",
     "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
     "tag": "CURADORIA RADAR",
     "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Bugatti EB110 SS de Michael Schumacher...",
-    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
-    "tag": "CURADORIA RADAR",
-    "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986"
   }
 ];
 
