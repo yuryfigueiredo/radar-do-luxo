@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-st-barts-120-gigateses-navais-e--3924",
+    "slug": "st-barts-120-gigateses-navais-e-monocoques-de-aluminio-ancorados-no-caribe-para-o-reveillon-dos-magnatas-da-tecnologia-3911",
+    "title": "St. Barts: 120 Gigateses Navais e Monocoques de Alumínio Ancorados no Caribe para o Réveillon dos Magnatas da Tecnologia",
+    "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2hSYXJhV2h6cDhOd04xVVhJV3BmVXZpLWlUT2RHQzMtQjVwbERxOEdUcVBuSnpQbTRfQzdUdTNlaDFPbTdjNy1CRjB6MlNzckZUa2pVaTlJSW5yMEE5M0Z1OW9EckZTbzIzY01Fdmd0SDFIcTFuQ1MteU4zMmRGWDE3eFhGeUF5SmtlWlF3VmwxS1ZNZ0RabVZB?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2027-01-01T11:06:23.924Z"
+  },
+  {
     "id": "art-ferrari-900-a-anomalia-de-duas-r-2788",
     "slug": "ferrari-900-a-anomalia-de-duas-rodas-com-motor-de-105-cv-que-desafiou-a-geometria-de-maranello-2733",
     "title": "Ferrari 900: A Anomalia de Duas Rodas com Motor de 105 cv que Desafiou a Geometria de Maranello",

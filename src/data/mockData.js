@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-st-barts-120-gigateses-navais-e--3924",
+    "slug": "st-barts-120-gigateses-navais-e-monocoques-de-aluminio-ancorados-no-caribe-para-o-reveillon-dos-magnatas-da-tecnologia-3911",
+    "title": "St. Barts: 120 Gigateses Navais e Monocoques de Alumínio Ancorados no Caribe para o Réveillon dos Magnatas da Tecnologia",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "01 de janeiro de 2027",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "Enquanto o Atlântico registra vagas severas, o porto de Gustavia se transforma no epicentro mundial da engenharia naval de altíssima escala, reunindo cascos de mais de 100 metros e ligas exóticas ao abrigo das correntes tropicais.",
+    "contentParagraphs": [
+      "O horizonte de Gustavia foi redesenhado por uma geometria estrita de aço naval e fibra de carbono. Cento e vinte superiates de construtores como Lürssen e Feadship alinham suas superestruturas na baía, desafiando a dinâmica de fluidos com calados imensos e sistemas de posicionamento dinâmico que ignoram a vagalhão caribenha.",
+      "A bordo desses monstro flutuantes, a arquitetura naval atinge tolerâncias de mícrons. Blocos de geradores MTU V20 trabalham em silêncio acústico absoluto no porão, alimentando estabilizadores giroscópicos massivos que anulam qualquer força G lateral para os magnatas da tecnologia a bordo. Não há espaço para concessões estéticas quando o deslocamento ultrapassa cinco mil toneladas brutas.",
+      "Cada embarcação ancorada representa um refúgio de liquidez móvel, avaliada em centenas de milhões de dólares e blindada contra a volatilidade dos mercados globais. Os cascos em aço balístico e superestruturas em compósitos avançados cortam as águas azul-turquesa com coeficientes de arrasto otimizados em canais de prova hidrodinâmica na Alemanha e na Holanda.",
+      "Ao fechar o ciclo anual sob a queima de fogos em St. Barts, a elite global valida o triunfo definitivo da engenharia sobre os elementos. O verdadeiro luxo náutico não reside na ostentação do convés principal, mas na capacidade implacável de cruzar oceanos inteiros mantendo a calmaria absoluta de um escritório hermético."
+    ],
+    "content_paragraphs": [
+      "O horizonte de Gustavia foi redesenhado por uma geometria estrita de aço naval e fibra de carbono. Cento e vinte superiates de construtores como Lürssen e Feadship alinham suas superestruturas na baía, desafiando a dinâmica de fluidos com calados imensos e sistemas de posicionamento dinâmico que ignoram a vagalhão caribenha.",
+      "A bordo desses monstro flutuantes, a arquitetura naval atinge tolerâncias de mícrons. Blocos de geradores MTU V20 trabalham em silêncio acústico absoluto no porão, alimentando estabilizadores giroscópicos massivos que anulam qualquer força G lateral para os magnatas da tecnologia a bordo. Não há espaço para concessões estéticas quando o deslocamento ultrapassa cinco mil toneladas brutas.",
+      "Cada embarcação ancorada representa um refúgio de liquidez móvel, avaliada em centenas de milhões de dólares e blindada contra a volatilidade dos mercados globais. Os cascos em aço balístico e superestruturas em compósitos avançados cortam as águas azul-turquesa com coeficientes de arrasto otimizados em canais de prova hidrodinâmica na Alemanha e na Holanda.",
+      "Ao fechar o ciclo anual sob a queima de fogos em St. Barts, a elite global valida o triunfo definitivo da engenharia sobre os elementos. O verdadeiro luxo náutico não reside na ostentação do convés principal, mas na capacidade implacável de cruzar oceanos inteiros mantendo a calmaria absoluta de um escritório hermético."
+    ],
+    "specs": {
+      "Concentração Naval": "120 Superiates com mais de 70 metros",
+      "Propulsão Média": "Motores gêmeos MTU Series 4000 V20",
+      "Casco e Estrutura": "Aço naval de alta resistência e superestrutura em alumínio",
+      "Estabilização": "Sistemas giroscópicos de nulidade de balanço",
+      "Localização Crítica": "Baía de Gustavia, St. Barts",
+      "Avaliação Média do Frota": "USD 350 Milhões por unidade"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 89,
+    "ranking_score": 89,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2027-01-01T11:06:23.924Z",
+    "published_at": "2027-01-01T11:06:23.924Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2hSYXJhV2h6cDhOd04xVVhJV3BmVXZpLWlUT2RHQzMtQjVwbERxOEdUcVBuSnpQbTRfQzdUdTNlaDFPbTdjNy1CRjB6MlNzckZUa2pVaTlJSW5yMEE5M0Z1OW9EckZTbzIzY01Fdmd0SDFIcTFuQ1MteU4zMmRGWDE3eFhGeUF5SmtlWlF3VmwxS1ZNZ0RabVZB?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb2hSYXJhV2h6cDhOd04xVVhJV3BmVXZpLWlUT2RHQzMtQjVwbERxOEdUcVBuSnpQbTRfQzdUdTNlaDFPbTdjNy1CRjB6MlNzckZUa2pVaTlJSW5yMEE5M0Z1OW9EckZTbzIzY01Fdmd0SDFIcTFuQ1MteU4zMmRGWDE3eFhGeUF5SmtlWlF3VmwxS1ZNZ0RabVZB?oc=5"
+  },
+  {
     "id": "art-ferrari-900-a-anomalia-de-duas-r-2788",
     "slug": "ferrari-900-a-anomalia-de-duas-rodas-com-motor-de-105-cv-que-desafiou-a-geometria-de-maranello-2733",
     "title": "Ferrari 900: A Anomalia de Duas Rodas com Motor de 105 cv que Desafiou a Geometria de Maranello",
@@ -177,7 +230,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "31 de dezembro de 2026",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -205,10 +258,10 @@ export const ARTICLES = [
       "Avaliação Média do Portfólio": "US$ 350 Milhões por Unidade"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 92,
@@ -1360,59 +1413,6 @@ export const ARTICLES = [
     "published_at": "2026-12-28T09:26:06.997Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDFLbGJVZEpKejBjUlJUcDZUdXE1R0lyS09qdmZROHJpXzJKNEpKdXIyaTRVWVpCZlRWaXB6SUhSVXNmODZiRnI5Yy1iUVB3a1hzTGxYdkZpVXZRa2NWOHRxaGxfSzVHcm4tamFDaGtvQld2dFhZRzdDYjBFSDY5bFR4bjNzck1zS1ExbE55NVJZQWVPYUtLTEJvekFiMDJOTzQ2UElaQQ?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDFLbGJVZEpKejBjUlJUcDZUdXE1R0lyS09qdmZROHJpXzJKNEpKdXIyaTRVWVpCZlRWaXB6SUhSVXNmODZiRnI5Yy1iUVB3a1hzTGxYdkZpVXZRa2NWOHRxaGxfSzVHcm4tamFDaGtvQld2dFhZRzdDYjBFSDY5bFR4bjNzck1zS1ExbE55NVJZQWVPYUtLTEJvekFiMDJOTzQ2UElaQQ?oc=5"
-  },
-  {
-    "id": "art-superiates-de-100-metros-a-odiss-5198",
-    "slug": "superiates-de-100-metros-a-odisseia-nautica-de-30-nos-em-aguas-caribenhas-para-a-virada-de-2027-5130",
-    "title": "Superiates de 100 Metros: A Odisseia Náutica de 30 Nós em Aguas Caribenhas para a Virada de 2027",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "27 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1783408360163-3ad59ed27c25?auto=format&fit=max&q=80&w=1400",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "Enquanto os portos tradicionais acumulam excessos, a elite global isola seus cascos de alumínio e titânio em baias protegidas das Granadinas, queimando combustíveis fósseis em silêncio absoluto.",
-    "contentParagraphs": [
-      "O Atlântico tropical não perdoa tolerâncias imprecisas. Cascos projetados com coeficientes de arrasto hidrodinâmico rigorosos cortam as marés do Caribe a velocidades que desafiam a lógica de embarcações de deslocamento completo, estabilizados por aletas giroscópicas que anulam qualquer força G lateral indesejada. A chegada de 2027 nos conveses de popa em teca burmesa não é celebrada com brindes superficiais, mas com a telemetria inercial monitorando a posição estática exata de cada superiate ancorado entre ilhas privadas.",
-      "A engenharia naval aplicada a essas plataformas flutuantes supera em complexidade a de muitos complexos aeroespaciais. Seis geradores a diesel acoplados a propulsores azimutais mantêm o posicionamento dinâmico milimétrico, ignorando rajadas de vento enquanto centenas de convidados desfrutam de interiores revestidos em fibra de carbono exposta e painéis de Inconel 625. Cada linha d'água foi calculada em canal de provas para otimizar o fluxo de Venturi sob a quilha, garantindo estabilidade absoluta mesmo quando os botes de apoio tenderem a registrar picos de aceleração de 50 nós sobre vagas encrespadas.",
-      "Bilionários não buscam apenas discrição geográfica; eles exigem imunidade operacional. Os sistemas de filtragem de ar de grau hospitalar e as blindagens balísticas discretas integradas aos superestruturas em compósito de vidro e aramida transformam o convés principal em um refúgio intransponível contra o escrutínio global. O consumo de combustível por hora de navegação equivale ao orçamento energético de uma pequena municipalidade, queimado sem remorso para garantir que a transição para o novo ano ocorra exatamente na longitude e latitude desejadas.",
-      "No final, a ostentação silenciosa dessas fortalezas flutuantes revela a verdadeira natureza do luxo marítimo contemporâneo. Não se trata de ostentar ostensivamente nos píers de St. Barths, mas de manter motores V12 a diesel em marcha lenta rigorosa, aguardando o momento exato em que a proa cortará novamente o horizonte azul-turquesa em direção ao desconhecido."
-    ],
-    "content_paragraphs": [
-      "O Atlântico tropical não perdoa tolerâncias imprecisas. Cascos projetados com coeficientes de arrasto hidrodinâmico rigorosos cortam as marés do Caribe a velocidades que desafiam a lógica de embarcações de deslocamento completo, estabilizados por aletas giroscópicas que anulam qualquer força G lateral indesejada. A chegada de 2027 nos conveses de popa em teca burmesa não é celebrada com brindes superficiais, mas com a telemetria inercial monitorando a posição estática exata de cada superiate ancorado entre ilhas privadas.",
-      "A engenharia naval aplicada a essas plataformas flutuantes supera em complexidade a de muitos complexos aeroespaciais. Seis geradores a diesel acoplados a propulsores azimutais mantêm o posicionamento dinâmico milimétrico, ignorando rajadas de vento enquanto centenas de convidados desfrutam de interiores revestidos em fibra de carbono exposta e painéis de Inconel 625. Cada linha d'água foi calculada em canal de provas para otimizar o fluxo de Venturi sob a quilha, garantindo estabilidade absoluta mesmo quando os botes de apoio tenderem a registrar picos de aceleração de 50 nós sobre vagas encrespadas.",
-      "Bilionários não buscam apenas discrição geográfica; eles exigem imunidade operacional. Os sistemas de filtragem de ar de grau hospitalar e as blindagens balísticas discretas integradas aos superestruturas em compósito de vidro e aramida transformam o convés principal em um refúgio intransponível contra o escrutínio global. O consumo de combustível por hora de navegação equivale ao orçamento energético de uma pequena municipalidade, queimado sem remorso para garantir que a transição para o novo ano ocorra exatamente na longitude e latitude desejadas.",
-      "No final, a ostentação silenciosa dessas fortalezas flutuantes revela a verdadeira natureza do luxo marítimo contemporâneo. Não se trata de ostentar ostensivamente nos píers de St. Barths, mas de manter motores V12 a diesel em marcha lenta rigorosa, aguardando o momento exato em que a proa cortará novamente o horizonte azul-turquesa em direção ao desconhecido."
-    ],
-    "specs": {
-      "Comprimento Total": "115 metros",
-      "Propulsão": "2x Motores MTU 20V 4000 M73L",
-      "Casco": "Alumínio naval e superestrutura em compósito",
-      "Velocidade de Cruzeiro": "22 nós",
-      "Autonomia": "6.500 milhas náuticas a 15 nós",
-      "Estabilização": "Sistema giroscópico ativo Zero-Speed"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": true,
-    "is_hero_secondary": true,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 92,
-    "ranking_score": 92,
-    "engineSource": "gemini:gemini-flash-lite-latest",
-    "publishedAt": "2026-12-27T18:33:35.197Z",
-    "published_at": "2026-12-27T18:33:35.197Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTdVJlQnI3VXVsNnhJdkxmVklSVkFBWkFtYlM5bmJGai1yWXlhakprRnZIS1ZpLWlkdEtsbFpGVVdUS2R1RXZiUnU3YTA?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBTdVJlQnI3VXVsNnhJdkxmVklSVkFBWkFtYlM5bmJGai1yWXlhakprRnZIS1ZpLWlkdEtsbFpGVVdUS2R1RXZiUnU3YTA?oc=5"
   }
 ];
 
@@ -1420,13 +1420,21 @@ export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
     "category": "DESTINOS",
+    "title": "Top Ships: A Negociação de US$ 31 Milh...",
+    "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034"
+  },
+  {
+    "id": "film-2",
+    "category": "DESTINOS",
     "title": "Dubai Sotheby’s International Realty: ...",
     "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
     "tag": "CURADORIA RADAR",
     "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ARQUITETURA",
     "title": "Christie's: O Fechamento Anual de 8,5 ...",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
@@ -1434,7 +1442,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "DESTINOS",
     "title": "Scheherazade: Os 140 Metros de Aço e a...",
     "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
@@ -1442,7 +1450,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ARQUITETURA",
     "title": "Cobertura de Jon Bon Jovi em Nova York...",
     "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
@@ -1450,20 +1458,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "SUPERCARROS",
     "title": "Hipercarros: Koenigsegg's $5.1 Million...",
     "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
     "tag": "REDIGIDA SEM IA",
     "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728"
-  },
-  {
-    "id": "film-6",
-    "category": "ARQUITETURA",
-    "title": "Leilões de Prestígio: A Ascensão de 40...",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
-    "tag": "CURADORIA RADAR",
-    "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094"
   }
 ];
 
