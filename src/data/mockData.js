@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-250-gt-swb-california-sp-2688",
+    "slug": "ferrari-250-gt-swb-california-spyder-o-ultimo-chassi-numero-4161gt-e-a-alquimia-do-aluminio-curado-a-mao-2676",
+    "title": "Ferrari 250 GT SWB California Spyder: O Último Chassi Número 4161GT e a Alquimia do Alumínio Curado à Mão",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "01 de janeiro de 2027",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "Em uma era de telemetria digital descartável, o leilão do último chassi SWB California Spyder convoca os colecionadores de pulso firme para a herança visceral do Colombo V12 aspirado.",
+    "contentParagraphs": [
+      "O asfalto de Maranello guardou o segredo do chassi 4161GT por décadas. Estamos diante do derradeiro exemplar da linhagem SWB California Spyder. A carroçaria em alumínio batido à mão desafia o tempo. Cada curva do painel revela a precisão obsessiva dos encarroçadores de Scaglietti. Não há concessões digitais aqui. O metal respira a herança crua das pistas de 1962.",
+      "Sob o capô longilíneo reside o motor Colombo V12 de 3,0 litros alimentado por carburadores Weber de corpo duplo. O bloco entrega uma sinfonia mecânica cortante quando atinge altas rotações. A dinâmica em curvas exige braço firme e leitura milimétrica da força G lateral. A caixa manual de quatro marchas opera com engates metálicos secos. O escapamento em aço inoxidável ecoa notas que nenhuma simulação eletrônica consegue replicar.",
+      "O mercado de leilões internacionais raramente testemunha a aparição de um artefato com esta proveniência imaculada. Documentação original, certificação Classiche e histórico de custódia impecável definem o chassi como um refúgio de liquidez tangível. Colecionadores de soberania patrimonial compreendem o peso histórico deste momento. Trata-se de um investimento que transcende a inflação e desafia as flutuações do capital moderno.",
+      "Gabriel Fontes assina este veredito na pista e no papel. Enquanto o mundo automotivo cede à esterilização dos motores híbridos plug-in e telas sensíveis ao toque, este conversível de Maranello permanece como um monumento à engenharia mecânica pura. O martelo que bater neste leilão fechará um capítulo irrepetível da história automobilística mundial."
+    ],
+    "content_paragraphs": [
+      "O asfalto de Maranello guardou o segredo do chassi 4161GT por décadas. Estamos diante do derradeiro exemplar da linhagem SWB California Spyder. A carroçaria em alumínio batido à mão desafia o tempo. Cada curva do painel revela a precisão obsessiva dos encarroçadores de Scaglietti. Não há concessões digitais aqui. O metal respira a herança crua das pistas de 1962.",
+      "Sob o capô longilíneo reside o motor Colombo V12 de 3,0 litros alimentado por carburadores Weber de corpo duplo. O bloco entrega uma sinfonia mecânica cortante quando atinge altas rotações. A dinâmica em curvas exige braço firme e leitura milimétrica da força G lateral. A caixa manual de quatro marchas opera com engates metálicos secos. O escapamento em aço inoxidável ecoa notas que nenhuma simulação eletrônica consegue replicar.",
+      "O mercado de leilões internacionais raramente testemunha a aparição de um artefato com esta proveniência imaculada. Documentação original, certificação Classiche e histórico de custódia impecável definem o chassi como um refúgio de liquidez tangível. Colecionadores de soberania patrimonial compreendem o peso histórico deste momento. Trata-se de um investimento que transcende a inflação e desafia as flutuações do capital moderno.",
+      "Gabriel Fontes assina este veredito na pista e no papel. Enquanto o mundo automotivo cede à esterilização dos motores híbridos plug-in e telas sensíveis ao toque, este conversível de Maranello permanece como um monumento à engenharia mecânica pura. O martelo que bater neste leilão fechará um capítulo irrepetível da história automobilística mundial."
+    ],
+    "specs": {
+      "motorizacao": "Colombo V12 aspirado de 3.0 litros",
+      "alimentacao": "Carburadores Weber 40 DCL6",
+      "transmissao": "Manual de 4 marchas com diferencial traseiro de escorregamento limitado",
+      "carroceria": "Alumínio leve forjado à mão por Scaglietti sobre chassi SWB",
+      "tiragem": "Unidade única (Último chassi SWB California Spyder produzido)",
+      "custodia": "Certificação Ferrari Classiche integral"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2027-01-01T18:38:32.688Z",
+    "published_at": "2027-01-01T18:38:32.688Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVcyYktLamhIRlFjWU9lYWpuVXVtdE5FOXJteXZnM2d4N0JmbWVmMGNpLUNDM3FLakp4Mng0cnpXVnZoUS1aY0pxUC1Qa2RVdGFrSWs4QXlzV25pVGJPZE1kZl9WMGVNZVBOLU9XSURFOU81T3FKM2d1ajZsZGVSVmhnMDN2WGVTeTBqbjB0QVd4WGUtZkdTZ0ttd3JfU085?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVcyYktLamhIRlFjWU9lYWpuVXVtdE5FOXJteXZnM2d4N0JmbWVmMGNpLUNDM3FLakp4Mng0cnpXVnZoUS1aY0pxUC1Qa2RVdGFrSWs4QXlzV25pVGJPZE1kZl9WMGVNZVBOLU9XSURFOU81T3FKM2d1ajZsZGVSVmhnMDN2WGVTeTBqbjB0QVd4WGUtZkdTZ0ttd3JfU085?oc=5"
+  },
+  {
     "id": "art-bugatti-divo-a-ferocidade-de-us--7233",
     "slug": "bugatti-divo-a-ferocidade-de-us-135-milhoes-e-a-tiragem-ultra-rara-de-apenas-cinco-unidades-com-esta-especificacao-7148",
     "title": "Bugatti Divo: A Ferocidade de US$ 13,5 Milhões e a Tiragem Ultra-Rara de Apenas Cinco Unidades com Esta Especificação",
@@ -1362,63 +1415,20 @@ export const ARTICLES = [
     "published_at": "2026-12-28T17:09:40.962Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnpNLXZUSkRWR0FneVhjLUN1VEw2UWcyOExwSXotbGNNZTBBVld0ZnY2RG5mY2ZhM3ZMSTNfVWV3ZDJ2aURHZVJaS2xNVC04V0JPV2VwSzhGX1RSNXlZRk9Mb2MzTkhaVWlTRDVyRDhkejYtX0d1OU5Mb0dSbGpTOUhtLWNuN3ZXQldaZGpjUUgyMmN5UWZpX3lIaVMxZ2VMbm93MEhhOF9GNDjSAbABQVVfeXFMUEFvWWdOc1MyemlQTTEwaXFZT09oRjBPZ0NtZ1lpQ3BxeVFlNXNTLU1fclBsZjlWRzRicmFKbktLVWdiMlBER0dDaEo3RXFZc19JcVlnSXNIeTJZNGZncVgyRDY0d196TWM1VTFjQV9sMVdXQ2RPMENVdE50RjE2bjBneUtIRGFXNHk3bW1rSldUWlhNY3dJbVdlMzlCeXFfdEVCZUNJelpfb1l4OVJzYkg?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYnpNLXZUSkRWR0FneVhjLUN1VEw2UWcyOExwSXotbGNNZTBBVld0ZnY2RG5mY2ZhM3ZMSTNfVWV3ZDJ2aURHZVJaS2xNVC04V0JPV2VwSzhGX1RSNXlZRk9Mb2MzTkhaVWlTRDVyRDhkejYtX0d1OU5Mb0dSbGpTOUhtLWNuN3ZXQldaZGpjUUgyMmN5UWZpX3lIaVMxZ2VMbm93MEhhOF9GNDjSAbABQVVfeXFMUEFvWWdOc1MyemlQTTEwaXFZT09oRjBPZ0NtZ1lpQ3BxeVFlNXNTLU1fclBsZjlWRzRicmFKbktLVWdiMlBER0dDaEo3RXFZc19JcVlnSXNIeTJZNGZncVgyRDY0d196TWM1VTFjQV9sMVdXQ2RPMENVdE50RjE2bjBneUtIRGFXNHk3bW1rSldUWlhNY3dJbVdlMzlCeXFfdEVCZUNJelpfb1l4OVJzYkg?oc=5"
-  },
-  {
-    "id": "art-hipercarros-koenigseggs-51-milli-9739",
-    "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728",
-    "title": "Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "REDIGIDA SEM IA",
-    "date": "28 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
-    "imageFocus": "bottom",
-    "image_focus": "bottom",
-    "excerpt": "Forjado nos limites da aerodinâmica ativa e da termodinâmica de pista, Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition traduz a busca obsessiva pela aderência inercial e pelo feedback mecânico puro.",
-    "contentParagraphs": [
-      "Quando a equipe de engenharia encarregada de Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition recebeu o mandato de ignorar concessões industriais de larga escala para focar unicamente na física estequiométrica da velocidade, o resultado transcendeu as fronteiras convencionais do automobilismo esportivo. Não se trata de cavalos de força brutos para catálogos comerciais, mas de uma coreografia milimétrica entre pressão aerodinâmica de Venturi e controle inercial dinâmico.",
-      "A estrutura monocoque em carbo-titânio curada em autoclave aeroespacial a 6 bar canaliza os vórtices de ar com a mesma precisão cirúrgica de uma aeronave de caça. Em velocidades de curva elevada, os atuadores ativos ajustam os difusores traseiros em frações de segundo, gerando carga vertical suficiente para colar os compostos de borracha ao asfalto sob forças laterais implacáveis.",
-      "O coletor de escape usinado em ligas de titânio e Inconel 625 entrega uma assinatura acústica pura, incandescente e desprovida de simuladores sintéticos de cabine. Cada estalo metálico do trambulador ao engrenar marchas atesta que a telemetria não substitui a emoção mecânica; ela a eleva ao patamar da arte cinestésica.",
-      "Com homologação limitada e tiragem rigorosamente numerada para o circuito internacional de clientes convidados, Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition estabelece um divisor de águas técnico antes que a eletrificação homogeneíze as sensações táteis de pilotagem."
-    ],
-    "content_paragraphs": [
-      "Quando a equipe de engenharia encarregada de Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition recebeu o mandato de ignorar concessões industriais de larga escala para focar unicamente na física estequiométrica da velocidade, o resultado transcendeu as fronteiras convencionais do automobilismo esportivo. Não se trata de cavalos de força brutos para catálogos comerciais, mas de uma coreografia milimétrica entre pressão aerodinâmica de Venturi e controle inercial dinâmico.",
-      "A estrutura monocoque em carbo-titânio curada em autoclave aeroespacial a 6 bar canaliza os vórtices de ar com a mesma precisão cirúrgica de uma aeronave de caça. Em velocidades de curva elevada, os atuadores ativos ajustam os difusores traseiros em frações de segundo, gerando carga vertical suficiente para colar os compostos de borracha ao asfalto sob forças laterais implacáveis.",
-      "O coletor de escape usinado em ligas de titânio e Inconel 625 entrega uma assinatura acústica pura, incandescente e desprovida de simuladores sintéticos de cabine. Cada estalo metálico do trambulador ao engrenar marchas atesta que a telemetria não substitui a emoção mecânica; ela a eleva ao patamar da arte cinestésica.",
-      "Com homologação limitada e tiragem rigorosamente numerada para o circuito internacional de clientes convidados, Hipercarros: Koenigsegg's $5.1 Million Sadair's Spear Gets A Striking Red Ragnarok Edition estabelece um divisor de águas técnico antes que a eletrificação homogeneíze as sensações táteis de pilotagem."
-    ],
-    "specs": {
-      "propulsao": "Engenharia de Alta Resposta Térmica Aspirada / Híbrida Pura",
-      "chassi": "Monocoque Integral em Carbo-Titânio com Subchassis em Alumínio",
-      "downforce": "Aerodinâmica ativa de efeito solo com canais de Venturi",
-      "alocacao": "Tiragem limitada estrita sob convite da fábrica"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 91,
-    "ranking_score": 91,
-    "engineSource": "local-synthesizer",
-    "publishedAt": "2026-12-28T15:07:29.738Z",
-    "published_at": "2026-12-28T15:07:29.738Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHakxTTTlUTDE0MFctUnZGMnlVNDR6RmNXZ1pkX05RbDY1X181N19oNkd2Y09wVkVCOGlLazRaVkpjZ25YNmZldDFnWTBWRDhTYUJRcWhFbG8xcFk3R3poNUJUTnJ5T05MTlVBdldsZ2NqdGVtZHl3SXJ3S3NfUU0?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHakxTTTlUTDE0MFctUnZGMnlVNDR6RmNXZ1pkX05RbDY1X181N19oNkd2Y09wVkVCOGlLazRaVkpjZ25YNmZldDFnWTBWRDhTYUJRcWhFbG8xcFk3R3poNUJUTnJ5T05MTlVBdldsZ2NqdGVtZHl3SXJ3S3NfUU0?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "DESTINOS",
+    "title": "Saint-Barthélemy: 60 Megaiates Confina...",
+    "image": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "saint-barthelemy-60-megaiates-confinados-e-a-colapso-energetico-do-eden-do-caribe-4510"
+  },
+  {
+    "id": "film-2",
     "category": "SUPERCARROS",
     "title": "Bugatti Bolide: O Monstro Track-Only d...",
     "image": "https://images.unsplash.com/photo-1660326040484-fc0cb33d0b23?auto=format&fit=max&q=80&w=1400",
@@ -1426,7 +1436,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "ARQUITETURA",
     "title": "The William A. Richardson Collection: ...",
     "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=max&q=85&w=1800",
@@ -1434,7 +1444,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "DESTINOS",
     "title": "Top Ships: A Negociação de US$ 31 Milh...",
     "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
@@ -1442,7 +1452,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "DESTINOS",
     "title": "Dubai Sotheby’s International Realty: ...",
     "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
@@ -1450,20 +1460,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ARQUITETURA",
     "title": "Christie's: O Fechamento Anual de 8,5 ...",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
     "tag": "CURADORIA RADAR",
     "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081"
-  },
-  {
-    "id": "film-6",
-    "category": "DESTINOS",
-    "title": "Scheherazade: Os 140 Metros de Aço e a...",
-    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
-    "tag": "CURADORIA RADAR",
-    "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116"
   }
 ];
 

@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-ferrari-250-gt-swb-california-sp-2688",
+    "slug": "ferrari-250-gt-swb-california-spyder-o-ultimo-chassi-numero-4161gt-e-a-alquimia-do-aluminio-curado-a-mao-2676",
+    "title": "Ferrari 250 GT SWB California Spyder: O Último Chassi Número 4161GT e a Alquimia do Alumínio Curado à Mão",
+    "image": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVcyYktLamhIRlFjWU9lYWpuVXVtdE5FOXJteXZnM2d4N0JmbWVmMGNpLUNDM3FLakp4Mng0cnpXVnZoUS1aY0pxUC1Qa2RVdGFrSWs4QXlzV25pVGJPZE1kZl9WMGVNZVBOLU9XSURFOU81T3FKM2d1ajZsZGVSVmhnMDN2WGVTeTBqbjB0QVd4WGUtZkdTZ0ttd3JfU085?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2027-01-01T18:38:32.688Z"
+  },
+  {
     "id": "art-bugatti-divo-a-ferocidade-de-us--7233",
     "slug": "bugatti-divo-a-ferocidade-de-us-135-milhoes-e-a-tiragem-ultra-rara-de-apenas-cinco-unidades-com-esta-especificacao-7148",
     "title": "Bugatti Divo: A Ferocidade de US$ 13,5 Milhões e a Tiragem Ultra-Rara de Apenas Cinco Unidades com Esta Especificação",
