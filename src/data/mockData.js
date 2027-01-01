@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-bugatti-divo-a-ferocidade-de-us--7233",
+    "slug": "bugatti-divo-a-ferocidade-de-us-135-milhoes-e-a-tiragem-ultra-rara-de-apenas-cinco-unidades-com-esta-especificacao-7148",
+    "title": "Bugatti Divo: A Ferocidade de US$ 13,5 Milhões e a Tiragem Ultra-Rara de Apenas Cinco Unidades com Esta Especificação",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "01 de janeiro de 2027",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=max&q=85&w=1800",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "Um exemplar intocado da Divo emerge no mercado secundário exigindo cifras milionárias. Engenharia de pista pura, aerodinâmica refinada em túnel de vento e uma tiragem estritamente limitada a 40 unidades globais redefinem o conceito de transação hiperautomotiva.",
+    "contentParagraphs": [
+      "O mercado de hipercarros raramente testemunha a transmutação de metal e fibra de carbono em ativos de liquidez líquida com tanta selvageria mecânica. Quando uma Bugatti Divo é anunciada por 13,5 milhões de dólares, o valor não reflete apenas a inflação do colecionismo de alta estirpe; é a tributação cobrada pela escassez matemática. Apenas quarenta unidades deixaram o ateliê de Molsheim, mas esta especificação em particular restringe o universo de desejo a um grupo ainda mais hermético de apenas cinco exemplares com idêntica configuração cromática e aerodinâmica.",
+      "Sob o capô traseiro pulsa a herança indomável do bloco W16 quadriturbo de 8 litros, despejando 1.500 cavalos de potência bruta diretamente em tração integral permanente. Não há concessões ao silêncio artificial ou à hibridização complacente. O monocoque em carbo-titânio foi rigorosamente curado em autoclave a 6 bar, garantindo rigidez torsional estelar para suportar os brutais 1,6 G de força G lateral nas curvas de alta velocidade. O fluxo de Venturi esculpido sob o assoalho e a asa traseira ativa de 1,8 metro geram 456 quilos de downforce puro, colando o chassi ao asfalto enquanto o escape em Inconel 625 ruge em frequências que desafiam a audição urbana.",
+      "Em uma era de telas táteis reluzentes destinadas ao descarte em cinco anos, o verdadeiro ato de rebeldia humana é um hipercarro focado puramente na física implacável da pista. A Divo sacrificou a velocidade máxima de linha reta da Chiron em favor de agilidade lateral cirúrgica, adotando cáster revisado, cambagem agressiva e uma relação de direção mais direta. Cada milímetro da carroceria foi otimizado para gerenciar o ar de maneira hostil e eficiente, transformando o arrasto aerodinâmico em aderência absoluta sobre o asfalto.",
+      "O proprietário que agora deposita este exemplar no mercado secundário compreende perfeitamente a mecânica da escassez soberana. Trata-se de um refúgio de liquidez tangível para colecionadores que desprezam a volatilidade dos ativos tradicionais. Enquanto o dinheiro recente busca ostentação efêmera, o patrimônio dinástico investe na permanência de um motor endotérmico em extinção, eternizado por tolerâncias de mícrons e pela engenharia mais intransigente do século XXI."
+    ],
+    "content_paragraphs": [
+      "O mercado de hipercarros raramente testemunha a transmutação de metal e fibra de carbono em ativos de liquidez líquida com tanta selvageria mecânica. Quando uma Bugatti Divo é anunciada por 13,5 milhões de dólares, o valor não reflete apenas a inflação do colecionismo de alta estirpe; é a tributação cobrada pela escassez matemática. Apenas quarenta unidades deixaram o ateliê de Molsheim, mas esta especificação em particular restringe o universo de desejo a um grupo ainda mais hermético de apenas cinco exemplares com idêntica configuração cromática e aerodinâmica.",
+      "Sob o capô traseiro pulsa a herança indomável do bloco W16 quadriturbo de 8 litros, despejando 1.500 cavalos de potência bruta diretamente em tração integral permanente. Não há concessões ao silêncio artificial ou à hibridização complacente. O monocoque em carbo-titânio foi rigorosamente curado em autoclave a 6 bar, garantindo rigidez torsional estelar para suportar os brutais 1,6 G de força G lateral nas curvas de alta velocidade. O fluxo de Venturi esculpido sob o assoalho e a asa traseira ativa de 1,8 metro geram 456 quilos de downforce puro, colando o chassi ao asfalto enquanto o escape em Inconel 625 ruge em frequências que desafiam a audição urbana.",
+      "Em uma era de telas táteis reluzentes destinadas ao descarte em cinco anos, o verdadeiro ato de rebeldia humana é um hipercarro focado puramente na física implacável da pista. A Divo sacrificou a velocidade máxima de linha reta da Chiron em favor de agilidade lateral cirúrgica, adotando cáster revisado, cambagem agressiva e uma relação de direção mais direta. Cada milímetro da carroceria foi otimizado para gerenciar o ar de maneira hostil e eficiente, transformando o arrasto aerodinâmico em aderência absoluta sobre o asfalto.",
+      "O proprietário que agora deposita este exemplar no mercado secundário compreende perfeitamente a mecânica da escassez soberana. Trata-se de um refúgio de liquidez tangível para colecionadores que desprezam a volatilidade dos ativos tradicionais. Enquanto o dinheiro recente busca ostentação efêmera, o patrimônio dinástico investe na permanência de um motor endotérmico em extinção, eternizado por tolerâncias de mícrons e pela engenharia mais intransigente do século XXI."
+    ],
+    "specs": {
+      "motorizacao": "W16 de 8.0 litros com 4 turbocompressores",
+      "potencia": "1.500 cv a 6.700 RPM",
+      "downforce_maximo": "456 kg a velocidade de cruzeiro na pista",
+      "tiragem_global": "40 unidades no mundo (apenas 5 nesta especificação)",
+      "valor_solicitado": "USD 13.500.000"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 91,
+    "ranking_score": 91,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2027-01-01T18:17:07.233Z",
+    "published_at": "2027-01-01T18:17:07.233Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0JQNWdKMXZpWHo1ZVIwaUJnRlFjSDRZSmRqYWM1V2tJc3BHTHNUbkZueHpSRHpRMWJma3JFSThFTExzTTdfWXBlRDB6TUV1NzlpUHVock1IblBJVWpLMExMN2ZOWlJJZEQ0N1RHU3h5TDliajFQWVdXdHNrR2pfM1hSTmtFdDh4eTBlVUVIaUFrNWJISFNjQVp4ZTB6WURMRkE?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0JQNWdKMXZpWHo1ZVIwaUJnRlFjSDRZSmRqYWM1V2tJc3BHTHNUbkZueHpSRHpRMWJma3JFSThFTExzTTdfWXBlRDB6TUV1NzlpUHVock1IblBJVWpLMExMN2ZOWlJJZEQ0N1RHU3h5TDliajFQWVdXdHNrR2pfM1hSTmtFdDh4eTBlVUVIaUFrNWJISFNjQVp4ZTB6WURMRkE?oc=5"
+  },
+  {
     "id": "art-ferrari-512-bb-oro-chiaro-metall-2085",
     "slug": "ferrari-512-bb-oro-chiaro-metallizzato-1977-o-boxer-de-12-cilindros-que-desafia-o-leilao-sem-reserva-2000",
     "title": "Ferrari 512 BB Oro Chiaro Metallizzato 1977: O Boxer de 12 Cilindros que Desafia o Leilão Sem Reserva",
@@ -178,7 +230,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "01 de janeiro de 2027",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -207,10 +259,10 @@ export const ARTICLES = [
       "Avaliação Média do Frota": "USD 350 Milhões por unidade"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 89,
@@ -1361,64 +1413,20 @@ export const ARTICLES = [
     "published_at": "2026-12-28T15:07:29.738Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHakxTTTlUTDE0MFctUnZGMnlVNDR6RmNXZ1pkX05RbDY1X181N19oNkd2Y09wVkVCOGlLazRaVkpjZ25YNmZldDFnWTBWRDhTYUJRcWhFbG8xcFk3R3poNUJUTnJ5T05MTlVBdldsZ2NqdGVtZHl3SXJ3S3NfUU0?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBHakxTTTlUTDE0MFctUnZGMnlVNDR6RmNXZ1pkX05RbDY1X181N19oNkd2Y09wVkVCOGlLazRaVkpjZ25YNmZldDFnWTBWRDhTYUJRcWhFbG8xcFk3R3poNUJUTnJ5T05MTlVBdldsZ2NqdGVtZHl3SXJ3S3NfUU0?oc=5"
-  },
-  {
-    "id": "art-leiloes-de-prestigio-a-ascensao--4104",
-    "slug": "leiloes-de-prestigio-a-ascensao-de-400-na-liquidez-de-ativos-tangiveis-como-refugio-de-imunidade-patrimonial-4094",
-    "title": "Leilões de Prestígio: A Ascensão de 400% na Liquidez de Ativos Tangíveis como Refúgio de Imunidade Patrimonial",
-    "category": "Arquitetura",
-    "categorySlug": "arquitetura",
-    "category_slug": "arquitetura",
-    "authorSlug": "henrique-vianna",
-    "author_slug": "henrique-vianna",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "28 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=max&q=85&w=1800",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "Em um mercado global saturado por volatilidade digital, a elite dinástica migra sua custódia para o silêncio mineral de objetos com proveniência inquestionável e escassez matemática.",
-    "contentParagraphs": [
-      "O dinheiro recente produz ruído, dispersão e entropia. Em contrapartida, o capital de longo curso busca o silêncio mineral de ativos que desafiam a obsolescência programada. Observamos um movimento tectônico nos grandes leilões globais: a transição definitiva da especulação volátil para a soberania patrimonial imune. Não se trata de consumo, mas de ancoragem de valor em um mundo onde a liquidez tornou-se um espectro elusivo.",
-      "A análise de dados aponta uma convergência técnica precisa. Peças de alta relojoaria com calibres de manufatura pré-1970 e mobiliário de design assinado em travertino romano navona registraram valorizações que superam índices tradicionais de mercado. A escassez não é apenas uma métrica de oferta; é a garantia de que a peça, submetida ao escrutínio de um leilão de primeira linha, possui a integridade estrutural necessária para sobreviver aos ciclos de instabilidade econômica.",
-      "A governança dinástica exige mais do que números; demanda a curadoria de legados físicos. Ao adquirir uma obra com histórico documentado, o colecionador adquire uma fração de tempo imobilizado. A autenticidade, validada por casas de leilão sob rigorosos critérios de custódia fiduciária, transforma o objeto em uma reserva de valor que ignora as flutuações das moedas fiduciárias e a fragilidade das plataformas digitais de custódia.",
-      "O veredito é incontestável. O mercado de bens raros deixou de ser um nicho de colecionadores para se tornar a espinha dorsal de portfólios resilientes. A busca por objetos que carregam a marca do tempo, sem o desgaste da obsolescência, é o único caminho para a preservação de patrimônio em eras de incerteza absoluta. O luxo, aqui, é a ausência de ruído e a presença absoluta da matéria eterna."
-    ],
-    "content_paragraphs": [
-      "O dinheiro recente produz ruído, dispersão e entropia. Em contrapartida, o capital de longo curso busca o silêncio mineral de ativos que desafiam a obsolescência programada. Observamos um movimento tectônico nos grandes leilões globais: a transição definitiva da especulação volátil para a soberania patrimonial imune. Não se trata de consumo, mas de ancoragem de valor em um mundo onde a liquidez tornou-se um espectro elusivo.",
-      "A análise de dados aponta uma convergência técnica precisa. Peças de alta relojoaria com calibres de manufatura pré-1970 e mobiliário de design assinado em travertino romano navona registraram valorizações que superam índices tradicionais de mercado. A escassez não é apenas uma métrica de oferta; é a garantia de que a peça, submetida ao escrutínio de um leilão de primeira linha, possui a integridade estrutural necessária para sobreviver aos ciclos de instabilidade econômica.",
-      "A governança dinástica exige mais do que números; demanda a curadoria de legados físicos. Ao adquirir uma obra com histórico documentado, o colecionador adquire uma fração de tempo imobilizado. A autenticidade, validada por casas de leilão sob rigorosos critérios de custódia fiduciária, transforma o objeto em uma reserva de valor que ignora as flutuações das moedas fiduciárias e a fragilidade das plataformas digitais de custódia.",
-      "O veredito é incontestável. O mercado de bens raros deixou de ser um nicho de colecionadores para se tornar a espinha dorsal de portfólios resilientes. A busca por objetos que carregam a marca do tempo, sem o desgaste da obsolescência, é o único caminho para a preservação de patrimônio em eras de incerteza absoluta. O luxo, aqui, é a ausência de ruído e a presença absoluta da matéria eterna."
-    ],
-    "specs": {
-      "crescimento_segmento": "42% CAGR em ativos de raridade histórica",
-      "foco_custodia": "Objetos com proveniência certificada pré-1980",
-      "ativo_refugio": "Alta relojoaria e design de interiores curado",
-      "metodologia_validacao": "Análise forense de procedência e estado de conservação",
-      "horizonte_liquidez": "Ciclos de retenção superiores a 15 anos"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 89,
-    "ranking_score": 89,
-    "engineSource": "gemini:gemini-3.1-flash-lite",
-    "publishedAt": "2026-12-28T11:19:24.103Z",
-    "published_at": "2026-12-28T11:19:24.103Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJmME1HeFlEM2pPLUhTaDNqdjIwS3hHdy1aQjR2cF9odk1VT2F1dlpvUU5JMEF4Y1ppclhSZ0c0ZmhTT3psZWMyb0FTZVUybHBMaFlaUHNWRkZCbkM3RzJTR2M1NTRlZW14d00tMUQ2azhDVlU3c3huSENRR2pEQ0o3cWVWalpf0gGcAUFVX3lxTFBQcDVfNHBINHM3azZFR1JpQ2RRcXAtTHRNVzE4VEdaOS1BRzRQWi11RDV1b1lQUUFKelJoc2l3NlhINTIyeGFWZ2ZSQkhSNlJIMEoyWS1XX3lyZlZiLTY1SmdkVDRjWUtBQXEycUF4WVkwYTNsdVA5TDZRQ09aSlpfMnoxWnlSOHAxMTQ5VE03dnRZWlpyb2NmT1hOZw?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJmME1HeFlEM2pPLUhTaDNqdjIwS3hHdy1aQjR2cF9odk1VT2F1dlpvUU5JMEF4Y1ppclhSZ0c0ZmhTT3psZWMyb0FTZVUybHBMaFlaUHNWRkZCbkM3RzJTR2M1NTRlZW14d00tMUQ2azhDVlU3c3huSENRR2pEQ0o3cWVWalpf0gGcAUFVX3lxTFBQcDVfNHBINHM3azZFR1JpQ2RRcXAtTHRNVzE4VEdaOS1BRzRQWi11RDV1b1lQUUFKelJoc2l3NlhINTIyeGFWZ2ZSQkhSNlJIMEoyWS1XX3lyZlZiLTY1SmdkVDRjWUtBQXEycUF4WVkwYTNsdVA5TDZRQ09aSlpfMnoxWnlSOHAxMTQ5VE03dnRZWlpyb2NmT1hOZw?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Bugatti Bolide: O Monstro Track-Only d...",
+    "image": "https://images.unsplash.com/photo-1660326040484-fc0cb33d0b23?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647"
+  },
+  {
+    "id": "film-2",
     "category": "ARQUITETURA",
     "title": "The William A. Richardson Collection: ...",
     "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=max&q=85&w=1800",
@@ -1426,7 +1434,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "DESTINOS",
     "title": "Top Ships: A Negociação de US$ 31 Milh...",
     "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
@@ -1434,7 +1442,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "DESTINOS",
     "title": "Dubai Sotheby’s International Realty: ...",
     "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
@@ -1442,7 +1450,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ARQUITETURA",
     "title": "Christie's: O Fechamento Anual de 8,5 ...",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
@@ -1450,20 +1458,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "DESTINOS",
     "title": "Scheherazade: Os 140 Metros de Aço e a...",
     "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
     "tag": "CURADORIA RADAR",
     "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116"
-  },
-  {
-    "id": "film-6",
-    "category": "ARQUITETURA",
-    "title": "Cobertura de Jon Bon Jovi em Nova York...",
-    "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
-    "tag": "CURADORIA RADAR",
-    "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951"
   }
 ];
 

@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-bugatti-divo-a-ferocidade-de-us--7233",
+    "slug": "bugatti-divo-a-ferocidade-de-us-135-milhoes-e-a-tiragem-ultra-rara-de-apenas-cinco-unidades-com-esta-especificacao-7148",
+    "title": "Bugatti Divo: A Ferocidade de US$ 13,5 Milhões e a Tiragem Ultra-Rara de Apenas Cinco Unidades com Esta Especificação",
+    "image": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=max&q=85&w=1800",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT0JQNWdKMXZpWHo1ZVIwaUJnRlFjSDRZSmRqYWM1V2tJc3BHTHNUbkZueHpSRHpRMWJma3JFSThFTExzTTdfWXBlRDB6TUV1NzlpUHVock1IblBJVWpLMExMN2ZOWlJJZEQ0N1RHU3h5TDliajFQWVdXdHNrR2pfM1hSTmtFdDh4eTBlVUVIaUFrNWJISFNjQVp4ZTB6WURMRkE?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2027-01-01T18:17:07.233Z"
+  },
+  {
     "id": "art-ferrari-512-bb-oro-chiaro-metall-2085",
     "slug": "ferrari-512-bb-oro-chiaro-metallizzato-1977-o-boxer-de-12-cilindros-que-desafia-o-leilao-sem-reserva-2000",
     "title": "Ferrari 512 BB Oro Chiaro Metallizzato 1977: O Boxer de 12 Cilindros que Desafia o Leilão Sem Reserva",
