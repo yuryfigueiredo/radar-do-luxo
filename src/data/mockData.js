@@ -116,6 +116,59 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-ferrari-512-bb-oro-chiaro-metall-2085",
+    "slug": "ferrari-512-bb-oro-chiaro-metallizzato-1977-o-boxer-de-12-cilindros-que-desafia-o-leilao-sem-reserva-2000",
+    "title": "Ferrari 512 BB Oro Chiaro Metallizzato 1977: O Boxer de 12 Cilindros que Desafia o Leilão Sem Reserva",
+    "category": "Supercarros",
+    "categorySlug": "supercarros",
+    "category_slug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "CURADORIA RADAR",
+    "date": "01 de janeiro de 2027",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1731770758454-9d283a702306?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "bottom",
+    "image_focus": "bottom",
+    "excerpt": "Um exemplar intocado em pintura Oro Chiaro Metallizzato emerge para o mercado com chassi exposto à liquidez absoluta e mecânica de doze cilindros opostos.",
+    "contentParagraphs": [
+      "A pintura Oro Chiaro Metallizzato brilha sob a luz fria do recinto. É uma tonalidade que evoca a audácia técnica de Maranello no final da década de setenta. A silhueta cunhada por Pininfarina corta o ar com precisão milimétrica. Sob a tampa traseira repousa o motor boxer de doze cilindros e cinco litros. Cada centímetro cúbico foi concebido para desafiar a física em altas rotações.",
+      "A arquitetura mecânica abandona os tradicionais V em favor de cilindros horizontalmente opostos. O centro de gravidade desaba para perto do solo. O fluxo de Venturi sob o assoalho gera downforce sem artifícios aerodinâmicos espalhafatosos. A tolerância de mícrons nos pistões forjados garante uma resposta linear ao acelerador. Não há assistência eletrônica para salvar o piloto de uma entrada de curva mal calculada.",
+      "Leiloar um monstro desta estirpe sem preço de reserva é um ato de soberania financeira. Colecionadores de alto gabarito monitoram a procedência com rigor cirúrgico. O habitáculo exibe o cheiro característico do couro Connolly envelhecido e o metal polido da alavanca de câmbio em grelha exposta. Cada engate exige firmeza muscular e precisão mecânica absoluta.",
+      "Este exemplar representa a pureza mecânica em sua forma mais visceral. Em uma época dominada por telas táteis efêmeras, a 512 BB permanece como um monumento à combustão pura. O ronco metálico emanado pelos quatro escapes em Inconel corta o silêncio com a autoridade de uma peça de museu em pleno funcionamento."
+    ],
+    "content_paragraphs": [
+      "A pintura Oro Chiaro Metallizzato brilha sob a luz fria do recinto. É uma tonalidade que evoca a audácia técnica de Maranello no final da década de setenta. A silhueta cunhada por Pininfarina corta o ar com precisão milimétrica. Sob a tampa traseira repousa o motor boxer de doze cilindros e cinco litros. Cada centímetro cúbico foi concebido para desafiar a física em altas rotações.",
+      "A arquitetura mecânica abandona os tradicionais V em favor de cilindros horizontalmente opostos. O centro de gravidade desaba para perto do solo. O fluxo de Venturi sob o assoalho gera downforce sem artifícios aerodinâmicos espalhafatosos. A tolerância de mícrons nos pistões forjados garante uma resposta linear ao acelerador. Não há assistência eletrônica para salvar o piloto de uma entrada de curva mal calculada.",
+      "Leiloar um monstro desta estirpe sem preço de reserva é um ato de soberania financeira. Colecionadores de alto gabarito monitoram a procedência com rigor cirúrgico. O habitáculo exibe o cheiro característico do couro Connolly envelhecido e o metal polido da alavanca de câmbio em grelha exposta. Cada engate exige firmeza muscular e precisão mecânica absoluta.",
+      "Este exemplar representa a pureza mecânica em sua forma mais visceral. Em uma época dominada por telas táteis efêmeras, a 512 BB permanece como um monumento à combustão pura. O ronco metálico emanado pelos quatro escapes em Inconel corta o silêncio com a autoridade de uma peça de museu em pleno funcionamento."
+    ],
+    "specs": {
+      "motorizacao": "5.0L Boxer V12 aspirado",
+      "potencia": "360 cv a 7.700 RPM",
+      "transmissao": "Manual de 5 marchas com grelha exposta",
+      "chassi": "Tubular em aço com carroceria em alumínio e aço",
+      "tiragem": "Raríssima especificação de fábrica Oro Chiaro Metallizzato",
+      "status": "Leilão sem reserva"
+    },
+    "status": "published",
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-flash-lite-latest",
+    "publishedAt": "2027-01-01T15:18:32.085Z",
+    "published_at": "2027-01-01T15:18:32.085Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3ZqSTRCcmFJRFZfZUtWVDhQZDY3UTNnMGtYZWN5Y2RRUmVka2ZCMWptTFFNSGxObDdILWdMYXo5d21oWVV3QzNmR3hELXNTVUJBaHNubGQxU18tOXl6Ujk0MkdHMWZjSFowYy1KcVFWZEszSWNveVJGM05Gb3RRQUtqQzhNMlFaZXhsR3ZXdlFObTJ3N3FaVXhHbVhDdXRCanRNMjU0MUVOME9DakFkNlhFbHdNQzY2NGVydHlOT0s?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3ZqSTRCcmFJRFZfZUtWVDhQZDY3UTNnMGtYZWN5Y2RRUmVka2ZCMWptTFFNSGxObDdILWdMYXo5d21oWVV3QzNmR3hELXNTVUJBaHNubGQxU18tOXl6Ujk0MkdHMWZjSFowYy1KcVFWZEszSWNveVJGM05Gb3RRQUtqQzhNMlFaZXhsR3ZXdlFObTJ3N3FaVXhHbVhDdXRCanRNMjU0MUVOME9DakFkNlhFbHdNQzY2NGVydHlOT0s?oc=5"
+  },
+  {
     "id": "art-st-barts-120-gigateses-navais-e--3924",
     "slug": "st-barts-120-gigateses-navais-e-monocoques-de-aluminio-ancorados-no-caribe-para-o-reveillon-dos-magnatas-da-tecnologia-3911",
     "title": "St. Barts: 120 Gigateses Navais e Monocoques de Alumínio Ancorados no Caribe para o Réveillon dos Magnatas da Tecnologia",
@@ -1360,65 +1413,20 @@ export const ARTICLES = [
     "published_at": "2026-12-28T11:19:24.103Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJmME1HeFlEM2pPLUhTaDNqdjIwS3hHdy1aQjR2cF9odk1VT2F1dlpvUU5JMEF4Y1ppclhSZ0c0ZmhTT3psZWMyb0FTZVUybHBMaFlaUHNWRkZCbkM3RzJTR2M1NTRlZW14d00tMUQ2azhDVlU3c3huSENRR2pEQ0o3cWVWalpf0gGcAUFVX3lxTFBQcDVfNHBINHM3azZFR1JpQ2RRcXAtTHRNVzE4VEdaOS1BRzRQWi11RDV1b1lQUUFKelJoc2l3NlhINTIyeGFWZ2ZSQkhSNlJIMEoyWS1XX3lyZlZiLTY1SmdkVDRjWUtBQXEycUF4WVkwYTNsdVA5TDZRQ09aSlpfMnoxWnlSOHAxMTQ5VE03dnRZWlpyb2NmT1hOZw?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObXJmME1HeFlEM2pPLUhTaDNqdjIwS3hHdy1aQjR2cF9odk1VT2F1dlpvUU5JMEF4Y1ppclhSZ0c0ZmhTT3psZWMyb0FTZVUybHBMaFlaUHNWRkZCbkM3RzJTR2M1NTRlZW14d00tMUQ2azhDVlU3c3huSENRR2pEQ0o3cWVWalpf0gGcAUFVX3lxTFBQcDVfNHBINHM3azZFR1JpQ2RRcXAtTHRNVzE4VEdaOS1BRzRQWi11RDV1b1lQUUFKelJoc2l3NlhINTIyeGFWZ2ZSQkhSNlJIMEoyWS1XX3lyZlZiLTY1SmdkVDRjWUtBQXEycUF4WVkwYTNsdVA5TDZRQ09aSlpfMnoxWnlSOHAxMTQ5VE03dnRZWlpyb2NmT1hOZw?oc=5"
-  },
-  {
-    "id": "art-bugatti-eb110-ss-de-michael-schu-6997",
-    "slug": "bugatti-eb110-ss-de-michael-schumacher-o-icone-de-612-cv-que-define-o-valor-de-mercado-em-85-milhoes-de-dolares-6986",
-    "title": "Bugatti EB110 SS de Michael Schumacher: O Ícone de 612 cv que Define o Valor de Mercado em 8,5 Milhões de Dólares",
-    "category": "Supercarros",
-    "categorySlug": "supercarros",
-    "category_slug": "supercarros",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "28 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=max&q=80&w=1400",
-    "imageFocus": "bottom",
-    "image_focus": "bottom",
-    "excerpt": "A unidade única que pertenceu ao heptacampeão mundial retorna ao mercado, consolidando-se como um ativo de liquidez inquestionável e um marco na engenharia de superesportivos dos anos 90.",
-    "contentParagraphs": [
-      "O Bugatti EB110 Super Sport de Michael Schumacher não é apenas um automóvel. É uma cápsula do tempo forjada em alumínio aeronáutico. A carroceria, desenhada para rasgar o ar com precisão cirúrgica, ostenta o tom Giallo Bugatti que contrastava com a sobriedade das pistas. O chassi de fibra de carbono, uma inovação radical para a década de 90, permanece estruturalmente impecável, desafiando a entropia dos anos.",
-      "Sob a tampa traseira, o motor V12 de 3,5 litros respira através de quatro turbocompressores IHI. A resposta é imediata. Com tração integral e uma caixa manual de seis velocidades, o conjunto entrega 612 cavalos de potência, catapultando o ocupante aos 100 km/h em 3,2 segundos. Cada componente mecânico foi ajustado para suportar forças G laterais elevadas, mantendo a estabilidade dinâmica mesmo em pisos de aderência duvidosa.",
-      "A procedência é soberana. Adquirido pelo piloto em 1994, este exemplar não foi apenas uma aquisição, mas uma declaração de intenções de quem dominava a telemetria inercial da Fórmula 1. A ausência de auxílios eletrônicos modernos força uma conexão visceral entre o condutor e o diferencial mecânico, exigindo habilidade técnica pura para extrair o máximo do efeito solo gerado pelo desenho do chassi.",
-      "O leilão, com estimativa de 8,5 milhões de dólares, ignora as oscilações de mercado e foca na escassez matemática. Enquanto o mundo se rende a sistemas autônomos e assistências digitais, este EB110 permanece como o testamento de uma era onde a engenharia exigia respeito. É a definição de um ativo de refúgio, onde a história do automobilismo encontra a precisão mecânica imutável."
-    ],
-    "content_paragraphs": [
-      "O Bugatti EB110 Super Sport de Michael Schumacher não é apenas um automóvel. É uma cápsula do tempo forjada em alumínio aeronáutico. A carroceria, desenhada para rasgar o ar com precisão cirúrgica, ostenta o tom Giallo Bugatti que contrastava com a sobriedade das pistas. O chassi de fibra de carbono, uma inovação radical para a década de 90, permanece estruturalmente impecável, desafiando a entropia dos anos.",
-      "Sob a tampa traseira, o motor V12 de 3,5 litros respira através de quatro turbocompressores IHI. A resposta é imediata. Com tração integral e uma caixa manual de seis velocidades, o conjunto entrega 612 cavalos de potência, catapultando o ocupante aos 100 km/h em 3,2 segundos. Cada componente mecânico foi ajustado para suportar forças G laterais elevadas, mantendo a estabilidade dinâmica mesmo em pisos de aderência duvidosa.",
-      "A procedência é soberana. Adquirido pelo piloto em 1994, este exemplar não foi apenas uma aquisição, mas uma declaração de intenções de quem dominava a telemetria inercial da Fórmula 1. A ausência de auxílios eletrônicos modernos força uma conexão visceral entre o condutor e o diferencial mecânico, exigindo habilidade técnica pura para extrair o máximo do efeito solo gerado pelo desenho do chassi.",
-      "O leilão, com estimativa de 8,5 milhões de dólares, ignora as oscilações de mercado e foca na escassez matemática. Enquanto o mundo se rende a sistemas autônomos e assistências digitais, este EB110 permanece como o testamento de uma era onde a engenharia exigia respeito. É a definição de um ativo de refúgio, onde a história do automobilismo encontra a precisão mecânica imutável."
-    ],
-    "specs": {
-      "motor": "V12 3.5L 60-valve Quad-Turbo",
-      "potencia": "612 cv a 8.250 RPM",
-      "chassi": "Monocoque em fibra de carbono",
-      "transmissao": "Manual de 6 velocidades",
-      "aceleracao_0_100": "3,2 segundos",
-      "estimativa_leilao": "Até 8,5 milhões de dólares"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 95,
-    "ranking_score": 95,
-    "engineSource": "gemini:gemini-3.1-flash-lite",
-    "publishedAt": "2026-12-28T09:26:06.997Z",
-    "published_at": "2026-12-28T09:26:06.997Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDFLbGJVZEpKejBjUlJUcDZUdXE1R0lyS09qdmZROHJpXzJKNEpKdXIyaTRVWVpCZlRWaXB6SUhSVXNmODZiRnI5Yy1iUVB3a1hzTGxYdkZpVXZRa2NWOHRxaGxfSzVHcm4tamFDaGtvQld2dFhZRzdDYjBFSDY5bFR4bjNzck1zS1ExbE55NVJZQWVPYUtLTEJvekFiMDJOTzQ2UElaQQ?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUDFLbGJVZEpKejBjUlJUcDZUdXE1R0lyS09qdmZROHJpXzJKNEpKdXIyaTRVWVpCZlRWaXB6SUhSVXNmODZiRnI5Yy1iUVB3a1hzTGxYdkZpVXZRa2NWOHRxaGxfSzVHcm4tamFDaGtvQld2dFhZRzdDYjBFSDY5bFR4bjNzck1zS1ExbE55NVJZQWVPYUtLTEJvekFiMDJOTzQ2UElaQQ?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "ARQUITETURA",
+    "title": "The William A. Richardson Collection: ...",
+    "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=max&q=85&w=1800",
+    "tag": "CURADORIA RADAR",
+    "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740"
+  },
+  {
+    "id": "film-2",
     "category": "DESTINOS",
     "title": "Top Ships: A Negociação de US$ 31 Milh...",
     "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
@@ -1426,7 +1434,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "DESTINOS",
     "title": "Dubai Sotheby’s International Realty: ...",
     "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
@@ -1434,7 +1442,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "ARQUITETURA",
     "title": "Christie's: O Fechamento Anual de 8,5 ...",
     "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=max&q=85&w=1800",
@@ -1442,7 +1450,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "christies-o-fechamento-anual-de-85-bilhoes-de-dolares-que-consagrou-tres-recordes-absolutos-de-pollock-brancusi-e-rothko-2081"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "DESTINOS",
     "title": "Scheherazade: Os 140 Metros de Aço e a...",
     "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
@@ -1450,20 +1458,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "ARQUITETURA",
     "title": "Cobertura de Jon Bon Jovi em Nova York...",
     "image": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=max&q=85&w=1800",
     "tag": "CURADORIA RADAR",
     "slug": "cobertura-de-jon-bon-jovi-em-nova-york-os-38-milhoes-de-dolares-da-arquitetura-de-aco-e-vidro-com-vista-para-o-hudson-0951"
-  },
-  {
-    "id": "film-6",
-    "category": "SUPERCARROS",
-    "title": "Hipercarros: Koenigsegg's $5.1 Million...",
-    "image": "https://images.unsplash.com/photo-1635488591151-c7a12939669b?auto=format&fit=max&q=80&w=1400",
-    "tag": "REDIGIDA SEM IA",
-    "slug": "hipercarros-koenigseggs-51-million-sadairs-spear-gets-a-striking-red-ragnarok-edition-9728"
   }
 ];
 

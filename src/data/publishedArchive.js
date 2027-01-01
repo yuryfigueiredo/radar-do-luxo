@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-ferrari-512-bb-oro-chiaro-metall-2085",
+    "slug": "ferrari-512-bb-oro-chiaro-metallizzato-1977-o-boxer-de-12-cilindros-que-desafia-o-leilao-sem-reserva-2000",
+    "title": "Ferrari 512 BB Oro Chiaro Metallizzato 1977: O Boxer de 12 Cilindros que Desafia o Leilão Sem Reserva",
+    "image": "https://images.unsplash.com/photo-1731770758454-9d283a702306?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOd3ZqSTRCcmFJRFZfZUtWVDhQZDY3UTNnMGtYZWN5Y2RRUmVka2ZCMWptTFFNSGxObDdILWdMYXo5d21oWVV3QzNmR3hELXNTVUJBaHNubGQxU18tOXl6Ujk0MkdHMWZjSFowYy1KcVFWZEszSWNveVJGM05Gb3RRQUtqQzhNMlFaZXhsR3ZXdlFObTJ3N3FaVXhHbVhDdXRCanRNMjU0MUVOME9DakFkNlhFbHdNQzY2NGVydHlOT0s?oc=5",
+    "categorySlug": "supercarros",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2027-01-01T15:18:32.085Z"
+  },
+  {
     "id": "art-st-barts-120-gigateses-navais-e--3924",
     "slug": "st-barts-120-gigateses-navais-e-monocoques-de-aluminio-ancorados-no-caribe-para-o-reveillon-dos-magnatas-da-tecnologia-3911",
     "title": "St. Barts: 120 Gigateses Navais e Monocoques de Alumínio Ancorados no Caribe para o Réveillon dos Magnatas da Tecnologia",
