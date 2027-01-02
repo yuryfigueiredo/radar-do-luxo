@@ -116,6 +116,58 @@ export const WEEKLY_DROPS = [
 
 export const ARTICLES = [
   {
+    "id": "art-st-barts-2027-a-convergencia-de--5816",
+    "slug": "st-barts-2027-a-convergencia-de-167-superiates-e-500-bilhoes-de-dolares-em-deslocamento-hidrodinamico-5759",
+    "title": "St. Barts 2027: A Convergência de 167 Superiates e 500 Bilhões de Dólares em Deslocamento Hidrodinâmico",
+    "category": "Destinos & Iates",
+    "categorySlug": "destinos",
+    "category_slug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "author_slug": "gabriel-fontes",
+    "type": "article",
+    "badge": "DESTAQUE MUNDIAL",
+    "date": "02 de janeiro de 2027",
+    "readTime": "5 min de leitura",
+    "read_time": "5 min de leitura",
+    "image": "https://images.unsplash.com/photo-1562281302-809108fd533c?auto=format&fit=max&q=80&w=1400",
+    "imageFocus": "center",
+    "image_focus": "center",
+    "excerpt": "A baía de Gustavia transforma-se em um laboratório de engenharia naval de elite, onde o capital global se ancora sob o rigor da telemetria de luxo e a inércia dos cascos de aço naval.",
+    "contentParagraphs": [
+      "A baía de Gustavia não é um porto; é um campo de forças inerciais. Cento e sessenta e sete superiates ancorados definem o novo padrão de soberania marítima, onde a soma dos ativos ultrapassa a marca dos 500 bilhões de dólares. O silêncio da noite caribenha é interrompido apenas pelo zumbido dos estabilizadores giroscópicos, mantendo cada embarcação em uma imobilidade absoluta contra o balanço do Atlântico.",
+      "Sob as linhas de flutuação, a engenharia atinge o ápice. Cascos de aço naval e superestruturas em liga de alumínio de grau aeroespacial formam monocoques flutuantes desenhados para reduzir o coeficiente de arrasto hidrodinâmico. Motores diesel-elétricos com gestão de emissões em ciclo fechado operam em sincronia com sistemas de posicionamento dinâmico, permitindo que colossos de 100 metros mantenham coordenadas precisas com tolerâncias de centímetros.",
+      "O valor de mercado destas embarcações é uma função direta da escassez de engenharia. Cada convés é um estudo de caso em arquitetura de materiais, utilizando teca de manejo sustentável e painéis de vidro estrutural que suportam pressões de alto mar sem distorção visual. Aqui, a liquidez encontra a resistência dos materiais, transformando o capital em um ativo tangível que desafia a corrosão salina e a obsolescência programada.",
+      "Ao observar o horizonte de St. Barts, a conclusão é matemática e irrefutável. A frota presente não é apenas um exercício de poder financeiro, mas uma demonstração da capacidade humana de dominar a física dos fluidos em escala monumental. Enquanto o mundo oscila em incertezas, estes 167 exemplares de precisão naval permanecem como âncoras de estabilidade, imunes às correntes da volatilidade global."
+    ],
+    "content_paragraphs": [
+      "A baía de Gustavia não é um porto; é um campo de forças inerciais. Cento e sessenta e sete superiates ancorados definem o novo padrão de soberania marítima, onde a soma dos ativos ultrapassa a marca dos 500 bilhões de dólares. O silêncio da noite caribenha é interrompido apenas pelo zumbido dos estabilizadores giroscópicos, mantendo cada embarcação em uma imobilidade absoluta contra o balanço do Atlântico.",
+      "Sob as linhas de flutuação, a engenharia atinge o ápice. Cascos de aço naval e superestruturas em liga de alumínio de grau aeroespacial formam monocoques flutuantes desenhados para reduzir o coeficiente de arrasto hidrodinâmico. Motores diesel-elétricos com gestão de emissões em ciclo fechado operam em sincronia com sistemas de posicionamento dinâmico, permitindo que colossos de 100 metros mantenham coordenadas precisas com tolerâncias de centímetros.",
+      "O valor de mercado destas embarcações é uma função direta da escassez de engenharia. Cada convés é um estudo de caso em arquitetura de materiais, utilizando teca de manejo sustentável e painéis de vidro estrutural que suportam pressões de alto mar sem distorção visual. Aqui, a liquidez encontra a resistência dos materiais, transformando o capital em um ativo tangível que desafia a corrosão salina e a obsolescência programada.",
+      "Ao observar o horizonte de St. Barts, a conclusão é matemática e irrefutável. A frota presente não é apenas um exercício de poder financeiro, mas uma demonstração da capacidade humana de dominar a física dos fluidos em escala monumental. Enquanto o mundo oscila em incertezas, estes 167 exemplares de precisão naval permanecem como âncoras de estabilidade, imunes às correntes da volatilidade global."
+    ],
+    "specs": {
+      "Frota_Concentrada": "167 superiates",
+      "Capital_Estimado": "USD 500 bilhões",
+      "Material_Estrutural": "Aço Naval e Alumínio 5083-H116",
+      "Estabilização": "Sistema giroscópico de alta inércia",
+      "Conectividade": "VSAT de banda larga via satélite de baixa órbita"
+    },
+    "status": "published",
+    "isHero": true,
+    "is_hero": true,
+    "isHeroSecondary": false,
+    "is_hero_secondary": false,
+    "isPinnedHero": false,
+    "is_pinned_hero": false,
+    "rankingScore": 92,
+    "ranking_score": 92,
+    "engineSource": "gemini:gemini-3.1-flash-lite",
+    "publishedAt": "2027-01-02T09:19:15.815Z",
+    "published_at": "2027-01-02T09:19:15.815Z",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXEybXVfem9lcUpwVTdQbUJkTUNFOHhXSG9LZm1KV0tUX2w4UnNqMTJ4OEw2RnI3WFFOQ19QekllOXRYT0VaSnhsMXFxbmFkd21Kbll1TmhmWXY5VW9ETTZKeXp5ZGFONDZOakNJSDRDRl9zM3BRWkVhVUNvbC1KTFpNa2lNY3ZxVVBXanlhZmtuWkxKQUE?oc=5",
+    "source_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXEybXVfem9lcUpwVTdQbUJkTUNFOHhXSG9LZm1KV0tUX2w4UnNqMTJ4OEw2RnI3WFFOQ19QekllOXRYT0VaSnhsMXFxbmFkd21Kbll1TmhmWXY5VW9ETTZKeXp5ZGFONDZOakNJSDRDRl9zM3BRWkVhVUNvbC1KTFpNa2lNY3ZxVVBXanlhZmtuWkxKQUE?oc=5"
+  },
+  {
     "id": "art-jacqueline-kennedy-onassis-a-min-6933",
     "slug": "jacqueline-kennedy-onassis-a-minaudiere-de-ouro-doada-por-charles-de-gaulle-e-o-colar-de-esmeraldas-que-desafiam-a-leiloeira-christies-6922",
     "title": "Jacqueline Kennedy Onassis: A Minaudière de Ouro doada por Charles de Gaulle e o Colar de Esmeraldas que Desafiam a Leiloeira Christie’s",
@@ -229,7 +281,7 @@ export const ARTICLES = [
     "authorSlug": "gabriel-fontes",
     "author_slug": "gabriel-fontes",
     "type": "article",
-    "badge": "DESTAQUE MUNDIAL",
+    "badge": "CURADORIA RADAR",
     "date": "01 de janeiro de 2027",
     "readTime": "5 min de leitura",
     "read_time": "5 min de leitura",
@@ -257,10 +309,10 @@ export const ARTICLES = [
       "valor_solicitado": "USD 13.500.000"
     },
     "status": "published",
-    "isHero": true,
-    "is_hero": true,
-    "isHeroSecondary": false,
-    "is_hero_secondary": false,
+    "isHero": false,
+    "is_hero": false,
+    "isHeroSecondary": true,
+    "is_hero_secondary": true,
     "isPinnedHero": false,
     "is_pinned_hero": false,
     "rankingScore": 91,
@@ -1362,64 +1414,20 @@ export const ARTICLES = [
     "published_at": "2026-12-28T22:14:22.099Z",
     "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDg4ZVJCdmg3bjhYTUZiaUJTa2pPelJzRW1GeUlVQTVId1ZrOGhBTG5QNERPbjMxYnFDbExHbGt1NUxlbzl1Sk1oNHU5QnQzR19UQTRYMHcwb1MwTHJnRnVxbEJNblVURTZIamNIVjFJbzJUdFlUMlN3TjNZQnh1R2Fxd3JwN1hEYjFtYWRn?oc=5",
     "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcDg4ZVJCdmg3bjhYTUZiaUJTa2pPelJzRW1GeUlVQTVId1ZrOGhBTG5QNERPbjMxYnFDbExHbGt1NUxlbzl1Sk1oNHU5QnQzR19UQTRYMHcwb1MwTHJnRnVxbEJNblVURTZIamNIVjFJbzJUdFlUMlN3TjNZQnh1R2Fxd3JwN1hEYjFtYWRn?oc=5"
-  },
-  {
-    "id": "art-scheherazade-os-140-metros-de-ac-5185",
-    "slug": "scheherazade-os-140-metros-de-aco-e-a-fatura-de-50-milhoes-de-euros-que-a-italia-repudiou-5116",
-    "title": "Scheherazade: Os 140 Metros de Aço e a Fatura de 50 Milhões de Euros que a Itália Repudiou",
-    "category": "Destinos & Iates",
-    "categorySlug": "destinos",
-    "category_slug": "destinos",
-    "authorSlug": "gabriel-fontes",
-    "author_slug": "gabriel-fontes",
-    "type": "article",
-    "badge": "CURADORIA RADAR",
-    "date": "28 de dezembro de 2026",
-    "readTime": "5 min de leitura",
-    "read_time": "5 min de leitura",
-    "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=max&q=80&w=1400",
-    "imageFocus": "center",
-    "image_focus": "center",
-    "excerpt": "A custódia de um superiate de 700 milhões de dólares revelou a fragilidade financeira da manutenção marítima sob sanções geopolíticas e a ineficiência do Estado diante de ativos imobilizados.",
-    "contentParagraphs": [
-      "O Scheherazade não é apenas uma embarcação de lazer. É uma fortaleza flutuante de 140 metros de comprimento, desenhada com tolerâncias de mícrons que desafiam a própria gravidade oceânica. Quando a Itália assumiu a custódia forçada deste monstro de aço, o Estado não herdou apenas uma obra de engenharia naval, mas uma hemorragia de capital. Manter seus sistemas de propulsão, estabilizadores ativos e o complexo sistema de tratamento de águas operando custou ao erário italiano quase 50 milhões de euros em mera inércia.",
-      "A engenharia de um iate desta magnitude exige um regime de manutenção rigoroso, quase um metabolismo artificial. Sem o funcionamento constante dos geradores e a circulação de fluidos nos motores MTU, a corrosão galvânica ataca o casco de aço naval com precisão cirúrgica. O custo de 50 milhões não foi um luxo, mas uma necessidade técnica para impedir que a estrutura entrasse em colapso estrutural. O descarte desse ônus financeiro, através de manobras de liquidação, marca o fim de um experimento onde a burocracia estatal tentou gerir a complexidade de um navio que exige uma equipe técnica de elite e peças sob medida.",
-      "O casco, projetado para enfrentar mares agitados com um deslocamento que exige toneladas de combustível para manter o fluxo de Venturi e a estabilidade, tornou-se um peso morto sem o seu proprietário original. Enquanto o mercado de superiates valoriza a autonomia e a eficiência dos sistemas de propulsão diesel-elétrica, o Estado italiano observou apenas o desgaste acelerado dos componentes eletrônicos expostos à maresia. O custo de manutenção superou a própria depreciação anual do ativo em muitos cenários de mercado.",
-      "A decisão de se livrar deste encargo não foi uma escolha estratégica de portfólio, mas uma capitulação perante a realidade matemática. Manter um objeto de tal complexidade sem um propósito operacional é um erro de gestão que o Radar do Luxo condena com severidade. O Scheherazade agora segue para um novo capítulo, longe dos cofres públicos, enquanto a engenharia naval observa a lição: a soberania de um iate de alto luxo exige mais do que apenas capital; exige um ecossistema de manutenção que o Estado, em sua rigidez, jamais poderá replicar."
-    ],
-    "content_paragraphs": [
-      "O Scheherazade não é apenas uma embarcação de lazer. É uma fortaleza flutuante de 140 metros de comprimento, desenhada com tolerâncias de mícrons que desafiam a própria gravidade oceânica. Quando a Itália assumiu a custódia forçada deste monstro de aço, o Estado não herdou apenas uma obra de engenharia naval, mas uma hemorragia de capital. Manter seus sistemas de propulsão, estabilizadores ativos e o complexo sistema de tratamento de águas operando custou ao erário italiano quase 50 milhões de euros em mera inércia.",
-      "A engenharia de um iate desta magnitude exige um regime de manutenção rigoroso, quase um metabolismo artificial. Sem o funcionamento constante dos geradores e a circulação de fluidos nos motores MTU, a corrosão galvânica ataca o casco de aço naval com precisão cirúrgica. O custo de 50 milhões não foi um luxo, mas uma necessidade técnica para impedir que a estrutura entrasse em colapso estrutural. O descarte desse ônus financeiro, através de manobras de liquidação, marca o fim de um experimento onde a burocracia estatal tentou gerir a complexidade de um navio que exige uma equipe técnica de elite e peças sob medida.",
-      "O casco, projetado para enfrentar mares agitados com um deslocamento que exige toneladas de combustível para manter o fluxo de Venturi e a estabilidade, tornou-se um peso morto sem o seu proprietário original. Enquanto o mercado de superiates valoriza a autonomia e a eficiência dos sistemas de propulsão diesel-elétrica, o Estado italiano observou apenas o desgaste acelerado dos componentes eletrônicos expostos à maresia. O custo de manutenção superou a própria depreciação anual do ativo em muitos cenários de mercado.",
-      "A decisão de se livrar deste encargo não foi uma escolha estratégica de portfólio, mas uma capitulação perante a realidade matemática. Manter um objeto de tal complexidade sem um propósito operacional é um erro de gestão que o Radar do Luxo condena com severidade. O Scheherazade agora segue para um novo capítulo, longe dos cofres públicos, enquanto a engenharia naval observa a lição: a soberania de um iate de alto luxo exige mais do que apenas capital; exige um ecossistema de manutenção que o Estado, em sua rigidez, jamais poderá replicar."
-    ],
-    "specs": {
-      "Comprimento": "140 metros",
-      "Ano de Construção": "2020",
-      "Estaleiro": "Lürssen",
-      "Custo de Manutenção Estimado": "50 milhões de euros",
-      "Propulsão": "Diesel-elétrica"
-    },
-    "status": "published",
-    "isHero": false,
-    "is_hero": false,
-    "isHeroSecondary": true,
-    "is_hero_secondary": true,
-    "isPinnedHero": false,
-    "is_pinned_hero": false,
-    "rankingScore": 88,
-    "ranking_score": 88,
-    "engineSource": "gemini:gemini-3.1-flash-lite",
-    "publishedAt": "2026-12-28T18:30:35.184Z",
-    "published_at": "2026-12-28T18:30:35.184Z",
-    "sourceUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlUVk4wakF4NjlHQnFoMUVTbkF0bUpfNWlmYUNwX0JjWjBnZmVIMjJTZ3Z3MWxRanpZUFRFRHJ1VGw0cmE2UFRrU1FLaGR6c25YeE1JZHcxanhONjdaRFk3cm9uaTFFS1FjV2o2S1ltZVpwVGNTR3ZydEs2OE1QaXUteHYzbXp3TkNzcld0OWJKVEhzOU9ndXJnM05udHdqRTVKc2VZMTEya2ZIZkduRVd2MW9xRzdUT3liNFVpVlBrVE1lUl9BSDMySlp6cFlL0gHPAUFVX3lxTE5tVnBzanRvS3pIbThCUEhRZ0dBNjQ4X2I0UWtrSHFjQVlGaHBKYVNodERYTDBqZFY3U09hRmd2Y0RBakFqUlozNGhIcVNxQTlJV2J6ZmVUXzgwYWNpVEIwQlIzZWo0QTMxa1NudWROTWxSSEhTNlRQeHgxdm5mbzJIUU44RVgxNW9LOHpiUldXQUZaM0p5S2hzTng3SEhsNkN5eDcxbnNYSm5fc0tibG9LaE9BYkhYTVBhOTRFamFiTVpxemlzMjhDdlJ1aVIzOA?oc=5",
-    "source_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlUVk4wakF4NjlHQnFoMUVTbkF0bUpfNWlmYUNwX0JjWjBnZmVIMjJTZ3Z3MWxRanpZUFRFRHJ1VGw0cmE2UFRrU1FLaGR6c25YeE1JZHcxanhONjdaRFk3cm9uaTFFS1FjV2o2S1ltZVpwVGNTR3ZydEs2OE1QaXUteHYzbXp3TkNzcld0OWJKVEhzOU9ndXJnM05udHdqRTVKc2VZMTEya2ZIZkduRVd2MW9xRzdUT3liNFVpVlBrVE1lUl9BSDMySlp6cFlL0gHPAUFVX3lxTE5tVnBzanRvS3pIbThCUEhRZ0dBNjQ4X2I0UWtrSHFjQVlGaHBKYVNodERYTDBqZFY3U09hRmd2Y0RBakFqUlozNGhIcVNxQTlJV2J6ZmVUXzgwYWNpVEIwQlIzZWo0QTMxa1NudWROTWxSSEhTNlRQeHgxdm5mbzJIUU44RVgxNW9LOHpiUldXQUZaM0p5S2hzTng3SEhsNkN5eDcxbnNYSm5fc0tibG9LaE9BYkhYTVBhOTRFamFiTVpxemlzMjhDdlJ1aVIzOA?oc=5"
   }
 ];
 
 export const FILMSTRIP_ITEMS = [
   {
     "id": "film-1",
+    "category": "SUPERCARROS",
+    "title": "Ferrari 312 T4 de Jody Scheckter: O Ca...",
+    "image": "https://images.unsplash.com/photo-1766353134008-bb3b8b99ddd2?auto=format&fit=max&q=80&w=1400",
+    "tag": "CURADORIA RADAR",
+    "slug": "ferrari-312-t4-de-jody-scheckter-o-campeao-v12-de-efeito-solo-que-multiplicou-seu-preco-historico-por-cem-6670"
+  },
+  {
+    "id": "film-2",
     "category": "RELOGIOS",
     "title": "Rolex Daytona: Os 4 Exemplares de Leil...",
     "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=max&q=85&w=1800",
@@ -1427,7 +1435,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "rolex-daytona-os-4-exemplares-de-leilao-com-martelos-acima-de-17-milhoes-de-dolares-e-a-proveniencia-de-aco-inoxidavel-3101"
   },
   {
-    "id": "film-2",
+    "id": "film-3",
     "category": "DESTINOS",
     "title": "Saint-Barthélemy: 60 Megaiates Confina...",
     "image": "https://images.unsplash.com/photo-1783344422200-a5493824bcb9?auto=format&fit=max&q=80&w=1400",
@@ -1435,7 +1443,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "saint-barthelemy-60-megaiates-confinados-e-a-colapso-energetico-do-eden-do-caribe-4510"
   },
   {
-    "id": "film-3",
+    "id": "film-4",
     "category": "SUPERCARROS",
     "title": "Bugatti Bolide: O Monstro Track-Only d...",
     "image": "https://images.unsplash.com/photo-1660326040484-fc0cb33d0b23?auto=format&fit=max&q=80&w=1400",
@@ -1443,7 +1451,7 @@ export const FILMSTRIP_ITEMS = [
     "slug": "bugatti-bolide-o-monstro-track-only-de-48-milhoes-de-dolares-submetido-ao-gelo-artico-com-telemetria-extrema-2647"
   },
   {
-    "id": "film-4",
+    "id": "film-5",
     "category": "ARQUITETURA",
     "title": "The William A. Richardson Collection: ...",
     "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=max&q=85&w=1800",
@@ -1451,20 +1459,12 @@ export const FILMSTRIP_ITEMS = [
     "slug": "the-william-a-richardson-collection-1200-garrafas-de-destilados-raros-que-desafiam-a-liquidez-do-mercado-global-5740"
   },
   {
-    "id": "film-5",
+    "id": "film-6",
     "category": "DESTINOS",
     "title": "Top Ships: A Negociação de US$ 31 Milh...",
     "image": "https://images.unsplash.com/photo-1569263979104-865ab7cd8d13?auto=format&fit=max&q=80&w=1400",
     "tag": "CURADORIA RADAR",
     "slug": "top-ships-a-negociacao-de-us-31-milhoes-do-suezmax-mt-eco-oceano-ca-e-a-liquidez-em-aco-naval-de-alta-densidade-6034"
-  },
-  {
-    "id": "film-6",
-    "category": "DESTINOS",
-    "title": "Dubai Sotheby’s International Realty: ...",
-    "image": "https://images.unsplash.com/photo-1781872324499-e51350ed640e?auto=format&fit=max&q=80&w=1400",
-    "tag": "CURADORIA RADAR",
-    "slug": "dubai-sothebys-international-realty-a-estadia-de-45-dias-a-bordo-do-superiate-dinastico-nas-aguas-do-golfo-persico-8035"
   }
 ];
 

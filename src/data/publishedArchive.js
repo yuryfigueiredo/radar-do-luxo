@@ -12,6 +12,16 @@
 
 export const PUBLISHED_ARCHIVE = [
   {
+    "id": "art-st-barts-2027-a-convergencia-de--5816",
+    "slug": "st-barts-2027-a-convergencia-de-167-superiates-e-500-bilhoes-de-dolares-em-deslocamento-hidrodinamico-5759",
+    "title": "St. Barts 2027: A Convergência de 167 Superiates e 500 Bilhões de Dólares em Deslocamento Hidrodinâmico",
+    "image": "https://images.unsplash.com/photo-1562281302-809108fd533c?auto=format&fit=max&q=80&w=1400",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXEybXVfem9lcUpwVTdQbUJkTUNFOHhXSG9LZm1KV0tUX2w4UnNqMTJ4OEw2RnI3WFFOQ19QekllOXRYT0VaSnhsMXFxbmFkd21Kbll1TmhmWXY5VW9ETTZKeXp5ZGFONDZOakNJSDRDRl9zM3BRWkVhVUNvbC1KTFpNa2lNY3ZxVVBXanlhZmtuWkxKQUE?oc=5",
+    "categorySlug": "destinos",
+    "authorSlug": "gabriel-fontes",
+    "publishedAt": "2027-01-02T09:19:15.815Z"
+  },
+  {
     "id": "art-jacqueline-kennedy-onassis-a-min-6933",
     "slug": "jacqueline-kennedy-onassis-a-minaudiere-de-ouro-doada-por-charles-de-gaulle-e-o-colar-de-esmeraldas-que-desafiam-a-leiloeira-christies-6922",
     "title": "Jacqueline Kennedy Onassis: A Minaudière de Ouro doada por Charles de Gaulle e o Colar de Esmeraldas que Desafiam a Leiloeira Christie’s",
